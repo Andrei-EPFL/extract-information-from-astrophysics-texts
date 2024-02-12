@@ -34,7 +34,7 @@ def correct_names_simbad(infile, outfile):
         
         
 if __name__ == "__main__":
-    outfile = "/home/lapy/postdoc/output/sources_atels/sources/dictionary_names_otypes.json"
+    outfile = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/dictionary_names_otypes.json"
     infile  = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/list_sources.csv"
     correct_names_simbad(infile, outfile)
 
