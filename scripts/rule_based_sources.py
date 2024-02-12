@@ -3,6 +3,10 @@ import numpy as np
 import json
 import re
 
+## To add:
+## [hb89]0234+285 also known as BZQJ0237+2848, cross-correlated with the radio source 4C+28.07 and the Gamma-ray source 3FGLJ0237.9+2848. (ATEL12321)
+## LEDA 499631 (2MASS J06092523-4732490) ATEL 12343
+
 def create_patter_list():
     pattern_list = []
     pattern_list += ["\\b(ngc) *?([0-9]{1,4})\\b", "\\b(m) *?([0-9]{1,3})\\b"]
