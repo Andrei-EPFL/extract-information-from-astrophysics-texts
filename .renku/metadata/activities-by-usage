@@ -12,6 +12,12 @@
               {
                 "@renku_data_type": "builtins.tuple",
                 "@renku_data_value": [
+                  "scripts/add_info_simbad.py",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "5fcfff598bd043b28ee0e93d30d64d917fb7c959c008409a9168b50337ac0542",
+                    "@renku_reference": true
+                  },
                   "scripts/rule_based_sources.py",
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
