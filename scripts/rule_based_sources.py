@@ -49,7 +49,7 @@ def rule_based_source_detector(pattern_list, file_atels, outpath):
                 atel_sources.remove("asassn18xx")
             
             if len(atel_sources) != 0:
-                df_save = pd.DataFrame({"Sources": list_})
+                df_save = pd.DataFrame({"Sources": atel_sources})
                 df_save.to_csv(outpath + f"/sources/ATEL{atel_[-5:]}_SOURCES.csv")
 
     all_sources = list(set(all_sources))
