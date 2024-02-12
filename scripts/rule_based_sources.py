@@ -59,7 +59,7 @@ def rule_based_source_detector(pattern_list, file_atels, outpath):
                     df_save = pd.concat([df_save, df_data], ignore_index=True)
 
     if len(all_sources) != 0:
-        df_save.to_csv(outpath + f"/sources/ATEL_SOURCES.csv")
+        df_save.to_csv(outpath + f"/ATEL_SOURCES.csv")
 
         all_sources = list(set(all_sources))
 
