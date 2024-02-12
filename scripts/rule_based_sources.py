@@ -24,12 +24,13 @@ def create_patter_list():
 def rule_based_source_detector(pattern_list, file_atels, outpath):
     df_atels   = pd.read_csv(file_atels)
     atels_ = df_atels["number"].values
-
     all_sources = []
-    for atel_ in atels_:
+    for i, atel_ in enumerate(atels_):
         atel_text = df_atels["Text processed"][df_atels["number"]==atel_].values[0].lower()
 
         atel_sources = []
+        dict_data = {}
+
         for pattern in pattern_list:    
             for m in re.finditer(pattern, atel_text):
                 source_ = m.group(0).replace(" ","")
@@ -49,21 +50,29 @@ def rule_based_source_detector(pattern_list, file_atels, outpath):
                 atel_sources.remove("asassn18xx")
             
             if len(atel_sources) != 0:
-                df_save = pd.DataFrame({"Sources": atel_sources})
-                df_save.to_csv(outpath + f"/sources/ATEL{atel_[-5:]}_SOURCES.csv")
+                dict_data = {"ATELNO": [atel_] * len(atel_sources), "Sources": atel_sources}
+                df_data = pd.DataFrame(dict_data)
+                
+                if i == 0:
+                    df_save = df_data
+                else:
+                    df_save = pd.concat([df_save, df_data], ignore_index=True)
 
-    all_sources = list(set(all_sources))
-    
-    if "at2018xyz" in all_sources:
-        all_sources.remove("at2018xyz")
-    if "asassn18xx" in all_sources:
-        all_sources.remove("asassn18xx")
+    if len(all_sources) != 0:
+        df_save.to_csv(outpath + f"/ATEL_SOURCES.csv")
 
-    print(len(all_sources))
+        all_sources = list(set(all_sources))
 
-    dict_tmp = {"Sources": all_sources}
-    df_tmp = pd.DataFrame(dict_tmp)
-    df_tmp.to_csv(outpath + "list_sources.csv", index=False)
+        if "at2018xyz" in all_sources:
+            all_sources.remove("at2018xyz")
+        if "asassn18xx" in all_sources:
+            all_sources.remove("asassn18xx")
+
+        print(len(all_sources))
+
+        dict_tmp = {"Sources": all_sources}
+        df_tmp = pd.DataFrame(dict_tmp)
+        df_tmp.to_csv(outpath + "list_sources.csv", index=False)
 
 
 if __name__ == "__main__":
