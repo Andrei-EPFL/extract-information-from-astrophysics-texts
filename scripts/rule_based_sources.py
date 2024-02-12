@@ -68,7 +68,7 @@ def rule_based_source_detector(pattern_list, file_atels, outpath):
 
 if __name__ == "__main__":
     pattern_list = create_patter_list()
-    file_atels   = "../data/Processed_Atels.csv"
-    outpath      = "../data/
+    file_atels   = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels.csv"
+    outpath      = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/
     rule_based_source_detector(pattern_list, file_atels, outpath)
 
