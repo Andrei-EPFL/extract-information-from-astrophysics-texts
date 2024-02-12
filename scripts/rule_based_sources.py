@@ -1,0 +1,74 @@
+import pandas as pd
+import numpy as np
+import json
+import re
+
+def create_patter_list():
+    pattern_list = []
+    pattern_list += ["\\b(ngc) *?([0-9]{1,4})\\b", "\\b(m) *?([0-9]{1,3})\\b"]
+    pattern_list += ["\\b(icecube|grb|frb|pks|mrk|hawc|maxi|gw)([ -]?)([0-9\\.\\-\\+]{2,}[a-z]?)\\b"]
+    pattern_list += ["\\b(ic)([ -]?)([0-9]{1,4})\\b"]
+    pattern_list += ["\\b(at|sn) *?([1-2]{1}[0-9]{3}[a-z]{1,4})\\b"]
+    pattern_list += ["\\b(ztf) *?([0-9]{2}[a-z]{7})\\b"]
+    pattern_list += ["\\b(atlas)([0-9]{2}[a-z]{1,4})\\b"]
+    pattern_list += ["\\b(at|sn) *?([1-2]{1}[0-9]{3}[a-z]{1,4})\\b"]
+    pattern_list += ["\\b(gaia) *?([1-2]{1}[0-9]{1}[a-z]{1,4})\\b"]
+    pattern_list += ["\\b(ps) *?([1-2]{1}[0-9]{1}[a-z]{1,4})\\b"]
+    pattern_list += ["\\b(pnv) *?(j[0-9]{8}\\+[0-9]{7})\\b"]
+    pattern_list += ["\\b(ugc) *?([0-9]{1,5})\\b"]
+    pattern_list += ["\\b(maxi) *?(j[0-9]{4}\\+[0-9]{3})\\b"]
+    pattern_list += ["\\b(asas)([ -]?)(sn)([ -]?)([0-9]{2}[a-z]{2,3})\\b"]
+
+    return pattern_list
+
+def rule_based_source_detector(pattern_list, file_atels, outpath):
+    df_atels   = pd.read_csv(file_atels)
+    atels_ = df_atels["number"].values
+
+    all_sources = []
+    for atel_ in atels_:
+        atel_text = df_atels["Text processed"][df_atels["number"]==atel_].values[0].lower()
+
+        atel_sources = []
+        for pattern in pattern_list:    
+            for m in re.finditer(pattern, atel_text):
+                source_ = m.group(0).replace(" ","")
+                
+                if "asas" in source_:
+                    source_ = source_.replace("-", "")
+                    source_ = source_.replace("sn", "sn-")
+
+                atel_sources.append(source_)
+                all_sources.append(source_)
+
+        if len(atel_sources) != 0:
+            atel_sources = list(set(atel_sources))
+            if "at2018xyz" in atel_sources:
+                atel_sources.remove("at2018xyz")
+            if "asassn18xx" in atel_sources:
+                atel_sources.remove("asassn18xx")
+            
+            if len(atel_sources) != 0:
+                df_save = pd.DataFrame({"Sources": list_})
+                df_save.to_csv(outpath + f"/sources/ATEL{atel_[-5:]}_SOURCES.csv")
+
+    all_sources = list(set(all_sources))
+    
+    if "at2018xyz" in all_sources:
+        all_sources.remove("at2018xyz")
+    if "asassn18xx" in all_sources:
+        all_sources.remove("asassn18xx")
+
+    print(len(all_sources))
+
+    dict_tmp = {"Sources": all_sources}
+    df_tmp = pd.DataFrame(dict_tmp)
+    df_tmp.to_csv(outpath + "list_sources.csv", index=False)
+
+
+if __name__ == "__main__":
+    pattern_list = create_patter_list()
+    file_atels   = "../data/Processed_Atels.csv"
+    outpath      = "../data/
+    rule_based_source_detector(pattern_list, file_atels, outpath)
+
