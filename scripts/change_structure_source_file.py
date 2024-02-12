@@ -22,6 +22,7 @@ def change_structure(infile, outfile):
         dict_out[score_] = [1] * len(dict_out["ATELNO"])
     
     dict_out["PageID"] = [0] * len(dict_out["ATELNO"])
+    dict_out["PageIDCounts"] = np.nan * len(dict_out["ATELNO"])
     
     df_out = pd.DataFrame(dict_out)
     df_out.to_csv(outfile)
