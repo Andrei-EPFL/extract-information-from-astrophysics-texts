@@ -2,16 +2,25 @@ import pandas as pd
 import numpy as np
 import json
 import sys
+import os
 from astroquery.simbad import Simbad
 
 
 def correct_names_simbad(infile, outfile):
     df_raw_names = pd.read_csv(infile)
-    dict_complete = {}
     Simbad.remove_votable_fields("coordinates")
     Simbad.add_votable_fields("otypes")
     
+    if os.path.isfile(outfile):
+        with open(outfile, "r") as fi:
+            dict_complete = json.load(fi)
+    else:
+        dict_complete = {}
+        
     for i, name in enumerate(df_raw_names["Sources"]):
+        if os.path.isfile(outfile) and name in dict_complete.keys():
+            continue
+
         print(i)
         table_ids = Simbad.query_objectids(name)
         table_obj = Simbad.query_object(name)
