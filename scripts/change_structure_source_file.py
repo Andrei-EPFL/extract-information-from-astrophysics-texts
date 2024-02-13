@@ -1,6 +1,6 @@
 import pandas as pd
 import numpy as np
-
+import sys
 
 def change_structure(infile, outfile):
     necessary_cols = ["PageID", "PageTitle", "ATELNO"]
@@ -29,7 +29,6 @@ def change_structure(infile, outfile):
     
     
 if __name__ == "__main__":
-    data_path = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/"
-    infile  = f"{data_path}/ATEL_SOURCES_MAIN_ID_OTYPE.csv"
-    outfile = f"{data_path}/ATEL_SOURCES_AS_CONCEPTS.csv"
+    infile  = sys.argv[1]
+    outfile = sys.argv[2]
     change_structure(infile, outfile)

@@ -1,6 +1,7 @@
 import pandas as pd
 import numpy as np
 import json
+import sys
 
 
 def add_info(infile, outfile, dict_file, null_file):
@@ -32,9 +33,8 @@ def add_info(infile, outfile, dict_file, null_file):
     
     
 if __name__ == "__main__":
-    data_path = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/"
-    infile    = f"{data_path}/ATEL_SOURCES.csv"
-    outfile   = f"{data_path}/ATEL_SOURCES_MAIN_ID_OTYPE.csv"
-    nullfile   = f"{data_path}/ATEL_SOURCES_MAIN_ID_NULL_OTYPE.csv"
-    dictfile  = f"{data_path}/dictionary_names_otypes.json"
+    infile    = sys.argv[1]
+    dictfile  = sys.argv[2] 
+    outfile   = sys.argv[3]
+    nullfile  = sys.argv[4]
     add_info(infile, outfile, dictfile, nullfile)

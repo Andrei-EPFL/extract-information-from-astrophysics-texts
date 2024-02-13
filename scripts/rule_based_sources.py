@@ -2,10 +2,12 @@ import pandas as pd
 import numpy as np
 import json
 import re
+import sys
 
 ## To add:
 ## [hb89]0234+285 also known as BZQJ0237+2848, cross-correlated with the radio source 4C+28.07 and the Gamma-ray source 3FGLJ0237.9+2848. (ATEL12321)
 ## LEDA 499631 (2MASS J06092523-4732490) ATEL 12343
+#DES17E1ckd
 
 def create_patter_list():
     pattern_list = []
@@ -25,7 +27,7 @@ def create_patter_list():
 
     return pattern_list
 
-def rule_based_source_detector(pattern_list, file_atels, outpath):
+def rule_based_source_detector(pattern_list, file_atels, file_atel_sources, file_allunique_sources):
     df_atels   = pd.read_csv(file_atels)
     atels_ = df_atels["number"].values
     all_sources = []
@@ -63,7 +65,7 @@ def rule_based_source_detector(pattern_list, file_atels, outpath):
                     df_save = pd.concat([df_save, df_data], ignore_index=True)
 
     if len(all_sources) != 0:
-        df_save.to_csv(outpath + f"/ATEL_SOURCES.csv")
+        df_save.to_csv(file_atel_sources)
 
         all_sources = list(set(all_sources))
 
@@ -76,12 +78,17 @@ def rule_based_source_detector(pattern_list, file_atels, outpath):
 
         dict_tmp = {"Sources": all_sources}
         df_tmp = pd.DataFrame(dict_tmp)
-        df_tmp.to_csv(outpath + "list_sources.csv", index=False)
+        df_tmp.to_csv(file_allunique_sources, index=False)
 
 
 if __name__ == "__main__":
     pattern_list = create_patter_list()
-    file_atels   = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels.csv"
-    outpath      = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/"
-    rule_based_source_detector(pattern_list, file_atels, outpath)
+    
+    # file_atels   = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels.csv"
+    file_atels             = sys.argv[1]
+    # file_atel_sources      = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_SOURCES.csv"
+    file_atel_sources      = sys.argv[2]
+    # file_allunique_sources = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/list_all_unique_sources.csv"
+    file_allunique_sources = sys.argv[3]
+    rule_based_source_detector(pattern_list, file_atels, file_atel_sources, file_allunique_sources)
 

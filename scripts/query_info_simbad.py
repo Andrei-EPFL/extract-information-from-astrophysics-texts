@@ -1,6 +1,7 @@
 import pandas as pd
 import numpy as np
 import json
+import sys
 from astroquery.simbad import Simbad
 
 
@@ -34,7 +35,8 @@ def correct_names_simbad(infile, outfile):
         
         
 if __name__ == "__main__":
-    outfile = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/dictionary_names_otypes.json"
-    infile  = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/list_sources.csv"
+    infile  = sys.argv[1]
+    outfile = sys.argv[2]
+
     correct_names_simbad(infile, outfile)
 
