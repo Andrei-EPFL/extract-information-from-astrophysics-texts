@@ -1,5 +1,30 @@
 {
   "@renku_data_type": "renku.infrastructure.database.RenkuOOBTree",
-  "@renku_data_value": null,
+  "@renku_data_value": {
+    "@renku_data_type": "builtins.tuple",
+    "@renku_data_value": [
+      {
+        "@renku_data_type": "builtins.tuple",
+        "@renku_data_value": [
+          {
+            "@renku_data_type": "builtins.tuple",
+            "@renku_data_value": [
+              {
+                "@renku_data_type": "builtins.tuple",
+                "@renku_data_value": [
+                  "/workflow-file-activity-collection/e2f506e9027d4cb380096cf4a26dd103",
+                  {
+                    "@renku_data_type": "renku.domain_model.provenance.activity.WorkflowFileActivityCollection",
+                    "@renku_oid": "23a5debd23c30e0cb5bf5c353bf8005e27452b33bd2c30b420eb9735b5299b6d",
+                    "@renku_reference": true
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
   "@renku_oid": "activity-collections"
 }

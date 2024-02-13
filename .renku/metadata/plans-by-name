@@ -29,6 +29,36 @@
                     "@renku_data_type": "renku.domain_model.workflow.plan.Plan",
                     "@renku_oid": "b5da59531ab2e99b18b739da07a8b87e8070407977093c1ee5427e40fc94f360",
                     "@renku_reference": true
+                  },
+                  "select-sources",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFileCompositePlan",
+                    "@renku_oid": "6c33dfd4b82d44d05e9aa50af2d75436d636b59c642dddccfaba0c04b8584dea",
+                    "@renku_reference": true
+                  },
+                  "select-sources.step-four",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "562800bb7a0bea81eb49d097445545a558c0fafe2221b45784a8599d62fc06a1",
+                    "@renku_reference": true
+                  },
+                  "select-sources.step-one",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "5d3cdf68ae34d758d7664321f2a1ce3e893b0286f6c4fbdcbc286defa570ad59",
+                    "@renku_reference": true
+                  },
+                  "select-sources.step-three",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "d099d118ff38446ba4bfa3012d36b6b8c493f19f96d681f282d5bc64b2e971b4",
+                    "@renku_reference": true
+                  },
+                  "select-sources.step-two",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "e4344d0fe01add0c18dc2cf1fe6cd8abccad927e6dc194845fd60fb5ddf75972",
+                    "@renku_reference": true
                   }
                 ]
               }
