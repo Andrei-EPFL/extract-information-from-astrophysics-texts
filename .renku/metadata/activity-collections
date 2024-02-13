@@ -12,6 +12,12 @@
               {
                 "@renku_data_type": "builtins.tuple",
                 "@renku_data_value": [
+                  "/activity-collection/c55f467a098f42daac0b83d01244b14f",
+                  {
+                    "@renku_data_type": "renku.domain_model.provenance.activity.ActivityCollection",
+                    "@renku_oid": "311a850e4188a1a14d8a6387810b12f2d012aa4d9b8399ae2ab3a79bf01edbb2",
+                    "@renku_reference": true
+                  },
                   "/workflow-file-activity-collection/e2f506e9027d4cb380096cf4a26dd103",
                   {
                     "@renku_data_type": "renku.domain_model.provenance.activity.WorkflowFileActivityCollection",
