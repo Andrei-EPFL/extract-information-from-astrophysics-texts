@@ -1,6 +1,7 @@
 import pandas as pd
 import numpy as np
 import sys
+import json
 
 def main_id_to_int_id(infile, outfile):
     df_in = pd.read_csv(infile)

@@ -1,6 +1,7 @@
 import pandas as pd
 import numpy as np
 import sys
+import json
 
 def change_structure(infile, dict_file, outfile):
     necessary_cols = ["PageID", "PageTitle", "ATELNO"]
@@ -21,7 +22,7 @@ def change_structure(infile, dict_file, outfile):
         dict_out["ATELNO"] += len(sources_) * [atel_]
         
         page_ids = []
-        for source_ in sources:
+        for source_ in sources_:
             page_ids.append(dict_main_int[source_])
         
         dict_out["PageID"] += page_ids

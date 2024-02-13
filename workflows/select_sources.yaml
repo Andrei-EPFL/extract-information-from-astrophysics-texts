@@ -53,14 +53,14 @@ steps:
     command: python $my-script $atel-sources-complete $dictionary-main-int
     inputs:
       - my-script:
-          path: scripts/create_link_main_id_int_id
+          path: scripts/create_link_main_id_int_id.py
       - atel-sources-complete:
           path: data/ATEL_SOURCES_MAIN_ID_OTYPE.csv
     outputs:
       - dictionary-main-int:
           path: data/dictionary_main_id_2_int_id.json
   step-five:
-    command: python $my-script $atel-sources-complete $concept-sources
+    command: python $my-script $atel-sources-complete $dictionary-main-int $concept-sources
     inputs:
       - my-script:
           path: scripts/change_structure_source_file.py
