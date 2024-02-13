@@ -2,10 +2,13 @@ import pandas as pd
 import numpy as np
 import sys
 
-def change_structure(infile, outfile):
+def change_structure(infile, dict_file, outfile):
     necessary_cols = ["PageID", "PageTitle", "ATELNO"]
     scores_ = ["SearchScore", "LevenshteinScore", "GraphScore", "OntologyLocalScore", "OntologyGlobalScore", "KeywordsScore", "MixedScore"]
-
+    
+    with open(dict_file, "r") as fi:
+        dict_main_int = json.load(fi)
+            
     df_in = pd.read_csv(infile)
     df_in.dropna(inplace=True)
     atels  = np.unique(df_in["ATELNO"].values)
@@ -16,12 +19,16 @@ def change_structure(infile, outfile):
         sources_ = np.unique(df_tmp["Main ID (Simbad)"])
         dict_out["PageTitle"] += list(sources_)
         dict_out["ATELNO"] += len(sources_) * [atel_]
-    
-    
+        
+        page_ids = []
+        for source_ in sources:
+            page_ids.append(dict_main_int[source_])
+        
+        dict_out["PageID"] += page_ids
+        
     for score_ in scores_:
         dict_out[score_] = [1] * len(dict_out["ATELNO"])
     
-    dict_out["PageID"] = - np.arange(0, len(dict_out["ATELNO"]), 1)
     dict_out["PageIDCounts"] = [-1] * len(dict_out["ATELNO"])
     
     df_out = pd.DataFrame(dict_out)
@@ -29,6 +36,7 @@ def change_structure(infile, outfile):
     
     
 if __name__ == "__main__":
-    infile  = sys.argv[1]
-    outfile = sys.argv[2]
-    change_structure(infile, outfile)
+    infile   = sys.argv[1]
+    dict_file = sys.argv[2]
+    outfile  = sys.argv[3]
+    change_structure(infile, dict_file, outfile)

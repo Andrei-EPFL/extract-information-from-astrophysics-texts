@@ -50,12 +50,24 @@ steps:
       - atel-sources-null:
           path: data/ATEL_SOURCES_MAIN_ID_NULL_OTYPE.csv
   step-four:
+    command: python $my-script $atel-sources-complete $dictionary-main-int
+    inputs:
+      - my-script:
+          path: scripts/create_link_main_id_int_id
+      - atel-sources-complete:
+          path: data/ATEL_SOURCES_MAIN_ID_OTYPE.csv
+    outputs:
+      - dictionary-main-int:
+          path: data/dictionary_main_id_2_int_id.json
+  step-five:
     command: python $my-script $atel-sources-complete $concept-sources
     inputs:
       - my-script:
           path: scripts/change_structure_source_file.py
       - atel-sources-complete:
           path: data/ATEL_SOURCES_MAIN_ID_OTYPE.csv
+      - dictionary-main-int:
+          path: data/dictionary_main_id_2_int_id.json
     outputs:
       - concept-sources:
           path: data/ATEL_SOURCES_AS_CONCEPTS.csv
