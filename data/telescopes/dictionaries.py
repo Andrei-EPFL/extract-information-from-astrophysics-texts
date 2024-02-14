@@ -1,0 +1,62 @@
+dict_t = {}
+dict_s = {}
+dict_o = {}
+
+dict_t["AAT"]    = {"full": "Anglo-Australian Telescope", "name": "Anglo-Australian"}
+dict_t["TACTIC"] = {"full": "TeV Atmospheric Cherenkov Telescope with Imaging Camera", "name": None}
+dict_t["IACT"]   = {"full": "Imaging Atmospheric Cherenkov Telescope", "name": None} 
+dict_t["BT"]     = {"full": "Bok telescope", "name": "Bok"}
+dict_t["FGST"]   = {"full": "Fermi Gamma-ray Space Telescope", "name": "Fermi"}
+dict_t["ST"]     = {"full": "Shane telescope", "name": "Shane"}
+dict_t["HT"]     = {"full": "Hale telescope", "name": "Hale"}
+dict_t["KI"]     = {"full": "Keck I telescope", "name": "Keck I"}
+dict_t["REM"]    = {"full": "REM telescope", "name": None}
+dict_t["FACT"]   = {"full": "First G-APD Cherenkov Telescope", "name": None}
+dict_t["ScT"]    = {"full": "Schmidt telescope", "name": "Schmidt"}
+dict_t["FT"]     = {"full": "Faulkes Telescope", "name": "Faulkes"}
+dict_t["CT"]     = {"full": "Copernico Telescope", "name": "Copernico"}
+dict_t["HST"]    = {"full": "Hubble Space Telescope", "name": "Hubble"}
+dict_t["NOT"]    = {"full": "Nordic Optical Telescope", "name": None}
+dict_t["SaT"]    = {"full": "SARA telescope", "name": "SARA"}
+dict_t["LAT"]    = {"full": "Large Area Telescope", "name": None}
+dict_t["MDM"]    = {"full": "MDM telescope", "name": None}
+dict_t["LT"]     = {"full": "Liverpool Telescope", "name": "Liverpool"}
+dict_t["JKT"]    = {"full": "Jacobus Kapteyn Telescope", "name": "Jacobus Kapteyn"}
+dict_t["CDK"]    = {"full": "CDK Cassegrain telescope", "name": None}
+dict_t["AGILE"]  = {"full": "AGILE Gamma-ray satellite", "name": None}
+dict_t["MT"]     = {"full": "Magellan Telescope", "name": "Magellan"}
+dict_t["BT"]     = {"full": "Baade telescope", "name":"Baade"}
+dict_t["BrT"]    = {"full": "Brutus telescope", "name":"Brutus"}
+dict_t["LeT"]    = {"full": "Leavitt telescope", "name":"Leavitt"}
+dict_t["PGT"]    = {"full": "Payne-Gaposchkin telescope", "name":"Payne-Gaposchkin"}
+dict_t["CaT"]    = {"full": "Cassius telescope", "name":"Cassius"}
+dict_t["PaT"]    = {"full": "Paczynski telescope", "name":"Paczynski"}
+dict_t["VLT"]    = {"full": "Very Large Telescope", "name": None}
+dict_t["UH88"]   = {"full": "University of Hawaii 88-inch telescope", "name": "University of Hawaii 88-inch"}
+dict_t["ENTT"]   = {"full": "ESO New Technology Telescope", "name":None}
+dict_t["VISTA"]  = {"full": "VISTA telescope", "name":None}
+dict_t["SALT"]   = {"full": "Southern African Large Telescope", "name":None}
+dict_t["RATAN"]  = {"full": "RATAN-600 radio telescope", "name":None}
+
+dict_s["NUTS"]   = {"full": "NOT Unbiased Transient Survey", "name": "Unbiased Transient Survey"}
+dict_s["DES"]    = {"full": "Dark Energy Survey", "name": None}
+dict_s["ASASSN"] = {"full": "All Sky Automated Survey for SuperNovae", "name": None} 
+dict_s["SCAT"]   = {"full": "Spectral Classification of Astronomical Transients survey", "name": "Spectral Classification of Astronomical Transients"} 
+dict_s["BTS"]   = {"full": "Bright Transient Survey", "name": None} 
+dict_s["PSST"] = {"full": "Pan-STARRS Survey for Transients", "name": None} 
+
+
+
+dict_o["TO"]     = {"full":"Terskol Observatory", "name": "Terskol"}
+dict_o["LCO"]    = {"full":"Las Cumbres Observatory", "name": "Las Cumbres"}
+dict_o["HO"]     = {"full":"Haleakala Observatory", "name": "Haleakala"}
+dict_o["FLWO"]   = {"full":"F. L. Whipple Observatory", "name": "Whipple"}
+dict_o["GHO"]    = {"full": "Guillermo Haro Observatory", "name": "Guillermo Haro"}
+dict_o["OO"]     = {"full": "Ondrejov observatory", "name": "Ondrejov"}
+dict_o["FO"]     = {"full": "Foligno Observatory", "name": "Foligno"}
+dict_o["PO"]     = {"full": "Post Observatory", "name": "Post"}
+dict_o["NAOC"]   = {"full": "National Astronomical Observatories of China", "name":None}
+dict_o["LCO"]    = {"full": "Las Campinas Observatory", "name":"Las Campinas"}
+dict_o["ORM"]     = {"full": "Observatorio del Roque de los Muchachos", "name": None}
+dict_o["PaO"]     = {"full": "Palomar Observatory", "name": "Palomar"}
+dict_o["CXO"]     = {"full": "Chandra X-ray Observatory", "name":"Chandra"}
