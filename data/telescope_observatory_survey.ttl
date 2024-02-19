@@ -1,0 +1,1166 @@
+@prefix dcterms: <http://purl.org/dc/terms/> .
+@prefix ex: <http://example.org/> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+ex:observatory a rdfs:Class .
+
+ex:survey a rdfs:Class .
+
+ex:telescope a rdfs:Class .
+
+ex:0.6m-boller-and-chivens a ex:telescope ;
+    rdfs:label "0.6m Boller & Chivens" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q62539660" ;
+    dcterms:isPartOf ex:pico-dos-dias-observatory ;
+    skos:hiddenLabel "boller" .
+
+ex:0.6m-zeiss-jena a ex:telescope ;
+    rdfs:label "0.6m Zeiss Jena" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q62540954" ;
+    dcterms:isPartOf ex:pico-dos-dias-observatory .
+
+ex:1.2-m-millimeter-wave-telescope a ex:telescope ;
+    rdfs:label "1.2 m Millimeter-Wave Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q5065853" ;
+    dcterms:isPartOf ex:harvard-smithsonian-center-for-astrophysics ;
+    skos:altLabel "MWT" .
+
+ex:1.3m-devasthal-optical-telescope a ex:telescope ;
+    rdfs:label "1.3m Devasthal Optical Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q42296971" ;
+    dcterms:isPartOf ex:devasthal-observatory .
+
+ex:1.5-meter-tillinghast-\(60-inch\)-telescope a ex:telescope ;
+    rdfs:label "1.5-meter Tillinghast (60-inch) Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q123914718" ;
+    dcterms:isPartOf ex:whipple-observatory ;
+    skos:hiddenLabel "tillinghast" .
+
+ex:1.6m-perkin-elmer a ex:telescope ;
+    rdfs:label "1.6m Perkin-Elmer" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q62538116" ;
+    dcterms:isPartOf ex:pico-dos-dias-observatory ;
+    skos:hiddenLabel "perkin-elmer" .
+
+ex:10m-mizusawa-radio-telescope a ex:telescope ;
+    rdfs:label "10m Mizusawa radio telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q40703841" ;
+    dcterms:isPartOf ex:mizusawa-vera-observatory .
+
+ex:12-inch-alvan-clark-and-sons-telescope a ex:telescope ;
+    rdfs:label "12-inch Alvan Clark & Sons telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q32179189" ;
+    dcterms:isPartOf ex:jewett-observatory .
+
+ex:15.6-inch-clark-refractor a ex:telescope ;
+    rdfs:label "15.6-inch Clark refractor" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q50819710" ;
+    dcterms:isPartOf ex:washburn-observatory .
+
+ex:150-cm-reflector-telescope a ex:telescope ;
+    rdfs:label "150-cm Reflector Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q124219159" ;
+    dcterms:isPartOf ex:gunma-astronomical-observatory .
+
+ex:18-inch-schmidt-telescope a ex:telescope ;
+    rdfs:label "18-inch Schmidt telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q30322707" ;
+    dcterms:isPartOf ex:palomar-mountain-observatory .
+
+ex:20m-vera-antenna a ex:telescope ;
+    rdfs:label "20m VERA antenna" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q40703455" ;
+    dcterms:isPartOf ex:mizusawa-vera-observatory .
+
+ex:3.6m-devasthal-optical-telescope a ex:telescope ;
+    rdfs:label "3.6m Devasthal Optical Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q24949537" ;
+    dcterms:isPartOf ex:devasthal-observatory .
+
+ex:42ft-radio-telescope-of-jodrell-bank-observatory a ex:telescope ;
+    rdfs:label "42ft radio telescope of Jodrell Bank Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q22639246" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory .
+
+ex:60-inch-telescope a ex:telescope ;
+    rdfs:label "60-inch telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q123182716",
+        "http://www.wikidata.org/entity/Q26965824" ;
+    dcterms:isPartOf ex:mount-wilson-observatory,
+        ex:palomar-mountain-observatory .
+
+ex:74-inch-reflector-at-mount-stromlo-observatory a ex:telescope ;
+    rdfs:label "74-inch Reflector at Mount Stromlo Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q124247902" ;
+    dcterms:isPartOf ex:mount-stromlo-observatory .
+
+ex:7m-radio-telescope-of-jodrell-bank-observatory a ex:telescope ;
+    rdfs:label "7m radio telescope of Jodrell Bank Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q22639237" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory .
+
+ex:anglo-australian-telescope a ex:telescope ;
+    rdfs:label "Anglo-Australian Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q2632045" ;
+    dcterms:isPartOf ex:australian-astronomical-observatory ;
+    skos:altLabel "AAT" ;
+    skos:hiddenLabel "anglo-australian" .
+
+ex:arecibo-12m-radio-telescope a ex:telescope ;
+    rdfs:label "Arecibo 12m radio telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q102326958" ;
+    dcterms:isPartOf ex:arecibo-observatory .
+
+ex:aristarchos-2.3-m-telescope a ex:telescope ;
+    rdfs:label "Aristarchos 2.3 m Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q16833663" ;
+    dcterms:isPartOf ex:chelmos-observatory ;
+    skos:hiddenLabel "aristarchos" .
+
+ex:aro-12m-radio-telescope a ex:telescope ;
+    rdfs:label "ARO 12m Radio Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q2819381" ;
+    dcterms:isPartOf ex:kitt-peak-national-observatory .
+
+ex:astrograph-for-the-southern-hemisphere a ex:telescope ;
+    rdfs:label "Astrograph for the Southern Hemisphere" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q120236283" ;
+    dcterms:isPartOf ex:leoncito-astronomical-complex ;
+    skos:altLabel "ASH" .
+
+ex:atacama-cosmology-telescope a ex:telescope ;
+    rdfs:label "Atacama Cosmology Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q753067" ;
+    dcterms:isPartOf ex:llano-de-chajnantor-observatory ;
+    skos:altLabel "ACT" .
+
+ex:atacama-large-millimeter-array a ex:telescope ;
+    rdfs:label "Atacama Large Millimeter Array" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q725364" ;
+    dcterms:isPartOf ex:event-horizon-telescope ;
+    skos:hiddenLabel "atacama" .
+
+ex:atacama-pathfinder-experiment a ex:telescope ;
+    rdfs:label "Atacama Pathfinder Experiment" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q753076" ;
+    dcterms:isPartOf ex:event-horizon-telescope .
+
+ex:avn-ghana-32m-telescope a ex:telescope ;
+    rdfs:label "AVN-Ghana 32m telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q41513441" ;
+    dcterms:isPartOf ex:ghana-satellite-earth-station .
+
+ex:berlin-exoplanet-search-telescope-ii a ex:telescope ;
+    rdfs:label "Berlin Exoplanet Search Telescope II" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q120318368" ;
+    dcterms:isPartOf ex:cerro-murphy-observatory .
+
+ex:bleien-5m-radio-telescope a ex:telescope ;
+    rdfs:label "Bleien 5m radio telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q30145256" ;
+    dcterms:isPartOf ex:bleien-radio-observatory .
+
+ex:bleien-7m-radio-telescope a ex:telescope ;
+    rdfs:label "Bleien 7m radio telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q26307429" ;
+    dcterms:isPartOf ex:bleien-radio-observatory .
+
+ex:bochum-monitoring-telescope a ex:telescope ;
+    rdfs:label "Bochum Monitoring Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q120317142" ;
+    dcterms:isPartOf ex:cerro-murphy-observatory ;
+    skos:hiddenLabel "bochum" .
+
+ex:bok-telescope a ex:telescope ;
+    rdfs:label "Bok Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q4938704" ;
+    dcterms:isPartOf ex:steward-observatory ;
+    skos:hiddenLabel "bok" .
+
+ex:boyden-refractor a ex:telescope ;
+    rdfs:label "Boyden refractor" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q124247966" ;
+    dcterms:isPartOf ex:boyden-observatory .
+
+ex:broome-county-telescope a ex:telescope ;
+    rdfs:label "Broome County Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q40797693" ;
+    dcterms:isPartOf ex:kopernik-space-center ;
+    skos:hiddenLabel "broome" .
+
+ex:calar-alto-2.2m-telescope a ex:telescope ;
+    rdfs:label "Calar Alto 2.2m Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q123915625" ;
+    dcterms:isPartOf ex:calar-alto-observatory .
+
+ex:calar-alto-3.5m-telescope a ex:telescope ;
+    rdfs:label "Calar Alto 3.5m Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q123915746" ;
+    dcterms:isPartOf ex:calar-alto-observatory .
+
+ex:cambridge-merlin-telescope a ex:telescope ;
+    rdfs:label "Cambridge MERLIN telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q26700510" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory ;
+    skos:altLabel "MERLIN" .
+
+ex:canada-france-hawaii-telescope a ex:telescope ;
+    rdfs:label "Canada-France-Hawaii Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1031946" ;
+    dcterms:isPartOf ex:mauna-kea-observatories ;
+    skos:altLabel "CFHT" .
+
+ex:copernico-telescope a ex:telescope ;
+    rdfs:label "Copernico telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q124247484" ;
+    dcterms:isPartOf ex:astronomical-observatory-of-padova ;
+    skos:hiddenLabel "copernico" .
+
+ex:danish-1.5-meter-telescope a ex:telescope ;
+    rdfs:label "Danish 1.5 meter Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q115675399" ;
+    dcterms:isPartOf ex:la-silla-observatory .
+
+ex:darnhall-telescope a ex:telescope ;
+    rdfs:label "Darnhall telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q30191851" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory ;
+    skos:hiddenLabel "darnhall" .
+
+ex:defford-telescope a ex:telescope ;
+    rdfs:label "Defford telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q30190935" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory ;
+    skos:hiddenLabel "defford" .
+
+ex:du-pont-telescope a ex:telescope ;
+    rdfs:label "Du Pont Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q42127464" ;
+    dcterms:isPartOf ex:las-campanas-observatory ;
+    skos:hiddenLabel "du pont" .
+
+ex:e.-jay-sarton-telescope a ex:telescope ;
+    rdfs:label "E. Jay Sarton Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q40797475" ;
+    dcterms:isPartOf ex:kopernik-space-center ;
+    skos:hiddenLabel "sarton" .
+
+ex:eso-1-m-schmidt-telescope a ex:telescope ;
+    rdfs:label "ESO 1-m Schmidt telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q124248046" ;
+    dcterms:isPartOf ex:la-silla-observatory .
+
+ex:eso-3.6-m-telescope a ex:telescope ;
+    rdfs:label "ESO 3.6 m Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q74784" ;
+    dcterms:isPartOf ex:la-silla-observatory .
+
+ex:extremely-large-telescope a ex:telescope ;
+    rdfs:label "Extremely Large Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q635105" ;
+    dcterms:isPartOf ex:european-southern-observatory ;
+    skos:altLabel "ELT" .
+
+ex:faulkes-telescope-south a ex:telescope ;
+    rdfs:label "Faulkes Telescope South" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q5438110" ;
+    dcterms:isPartOf ex:las-cumbres-observatory-global-telescope-network ;
+    skos:hiddenLabel "faulkes" .
+
+ex:full-disk-h-alpha-patrol-telescope a ex:telescope ;
+    rdfs:label "Full Disk H-alpha Patrol Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q33273017" ;
+    dcterms:isPartOf ex:big-bear-solar-observatory ;
+    skos:altLabel "FDHA" .
+
+ex:galileo-national-telescope a ex:telescope ;
+    rdfs:label "Galileo National Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q16269" ;
+    dcterms:isPartOf ex:roque-de-los-muchachos-observatory ;
+    skos:altLabel "GNT" ;
+    skos:hiddenLabel "galileo" .
+
+ex:gemini-north a ex:telescope ;
+    rdfs:label "Gemini North" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q6140627" ;
+    dcterms:isPartOf ex:gemini-observatory .
+
+ex:gemini-south a ex:telescope ;
+    rdfs:label "Gemini South" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q19673584" ;
+    dcterms:isPartOf ex:gemini-observatory .
+
+ex:goode-solar-telescope a ex:telescope ;
+    rdfs:label "Goode Solar Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q33272727" ;
+    dcterms:isPartOf ex:big-bear-solar-observatory ;
+    skos:hiddenLabel "goode" .
+
+ex:great-melbourne-telescope a ex:telescope ;
+    rdfs:label "Great Melbourne Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q5599558" ;
+    dcterms:isPartOf ex:melbourne-observatory,
+        ex:mount-stromlo-observatory .
+
+ex:hale-telescope a ex:telescope ;
+    rdfs:label "Hale Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q2471197" ;
+    dcterms:isPartOf ex:palomar-mountain-observatory ;
+    skos:hiddenLabel "hale" .
+
+ex:harlan-j.-smith-telescope a ex:telescope ;
+    rdfs:label "Harlan J. Smith Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q5658357" ;
+    dcterms:isPartOf ex:mcdonald-observatory ;
+    skos:hiddenLabel "harlan" .
+
+ex:hartrao-26m-radio-telescope a ex:telescope ;
+    rdfs:label "HartRAO 26m Radio Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q33093080" ;
+    dcterms:isPartOf ex:hartebeesthoek-radio-astronomy-observatory ;
+    skos:altLabel "HartRAO" .
+
+ex:harvard-great-refractor a ex:telescope ;
+    rdfs:label "Harvard Great Refractor" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q41033467" ;
+    dcterms:isPartOf ex:harvard-college-observatory .
+
+ex:heinrich-hertz-submillimeter-telescope a ex:telescope ;
+    rdfs:label "Heinrich Hertz Submillimeter Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1596453" ;
+    dcterms:isPartOf ex:mount-graham-international-observatory .
+
+ex:helen-sawyer-hogg-telescope a ex:telescope ;
+    rdfs:label "Helen Sawyer Hogg Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q120233919" ;
+    dcterms:isPartOf ex:leoncito-astronomical-complex ;
+    skos:altLabel "HSH" .
+
+ex:hexapod-telescope a ex:telescope ;
+    rdfs:label "Hexapod-Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1616676" ;
+    dcterms:isPartOf ex:cerro-murphy-observatory .
+
+ex:hiltner-2.4m-telescope a ex:telescope ;
+    rdfs:label "Hiltner 2.4m Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q41796381" ;
+    dcterms:isPartOf ex:michigan-dartmouth-mit-observatory ;
+    skos:hiddenLabel "hiltner" .
+
+ex:hobby-eberly-telescope a ex:telescope ;
+    rdfs:label "Hobby-Eberly Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q139605" ;
+    dcterms:isPartOf ex:mcdonald-observatory ;
+    skos:hiddenLabel "eberly" .
+
+ex:hooker-telescope a ex:telescope ;
+    rdfs:label "Hooker telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q24686777" ;
+    dcterms:isPartOf ex:mount-wilson-observatory ;
+    skos:hiddenLabel "hooker" .
+
+ex:horacio-ghielmetti-telescope a ex:telescope ;
+    rdfs:label "Horacio Ghielmetti Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q120237668" ;
+    dcterms:isPartOf ex:leoncito-astronomical-complex ;
+    skos:altLabel "HGT" .
+
+ex:infra-red-imaging-survey-telescope a ex:telescope ;
+    rdfs:label "Infra Red Imaging Survey Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q120316723" ;
+    dcterms:isPartOf ex:cerro-murphy-observatory ;
+    skos:altLabel "IRIS" .
+
+ex:iram-30-meter-telescope a ex:telescope ;
+    rdfs:label "IRAM 30-meter telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q139994" ;
+    dcterms:isPartOf ex:event-horizon-telescope ;
+    skos:altLabel "IRAM" .
+
+ex:isaac-newton-telescope a ex:telescope ;
+    rdfs:label "Isaac Newton Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3129922" ;
+    dcterms:isPartOf ex:roque-de-los-muchachos-observatory ;
+    skos:altLabel "INT" .
+
+ex:itapetinga-radio-telescope a ex:telescope ;
+    rdfs:label "Itapetinga Radio Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q41273317" ;
+    dcterms:isPartOf ex:pierre-kauffman-radio-observatory ;
+    skos:hiddenLabel "itapetinga" .
+
+ex:james-clerk-maxwell-telescope a ex:telescope ;
+    rdfs:label "James Clerk Maxwell Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q155466" ;
+    dcterms:isPartOf ex:event-horizon-telescope ;
+    skos:altLabel "JCMT" .
+
+ex:javalambre-auxiliary-survey-telescope a ex:telescope ;
+    rdfs:label "Javalambre Auxiliary Survey Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q112569001" ;
+    dcterms:isPartOf ex:astrophysical-observatory-of-javalambre ;
+    skos:altLabel "JAST" .
+
+ex:javalambre-survey-telescope a ex:telescope ;
+    rdfs:label "Javalambre Survey Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q112568996" ;
+    dcterms:isPartOf ex:astrophysical-observatory-of-javalambre ;
+    skos:altLabel "JST" .
+
+ex:jorge-sahade-telescope a ex:telescope ;
+    rdfs:label "Jorge Sahade Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q119573020" ;
+    dcterms:isPartOf ex:leoncito-astronomical-complex ;
+    skos:altLabel "JST" .
+
+ex:kanata-1.5-m-optical-and-near-infrared-telescope a ex:telescope ;
+    rdfs:label "KANATA 1.5-m Optical and Near-Infrared telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q124247944" ;
+    dcterms:isPartOf ex:higashi-hiroshima-observatory ;
+    skos:altLabel "KANATA" .
+
+ex:keck-i-10m a ex:telescope ;
+    rdfs:label "Keck I 10m" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q123182796" ;
+    dcterms:isPartOf ex:w.-m.-keck-observatory ;
+    skos:hiddenLabel "keck" .
+
+ex:keck-ii-10m a ex:telescope ;
+    rdfs:label "Keck II 10m" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q123182833" ;
+    dcterms:isPartOf ex:w.-m.-keck-observatory ;
+    skos:hiddenLabel "keck" .
+
+ex:knockin-telescope a ex:telescope ;
+    rdfs:label "Knockin telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q30191476" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory ;
+    skos:hiddenLabel "knockin" .
+
+ex:large-binocular-telescope a ex:telescope ;
+    rdfs:label "Large Binocular Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q845304" ;
+    dcterms:isPartOf ex:steward-observatory .
+
+ex:large-millimeter-telescope a ex:telescope ;
+    rdfs:label "Large Millimeter Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1805920" ;
+    dcterms:isPartOf ex:event-horizon-telescope .
+
+ex:leonhard-euler-telescope a ex:telescope ;
+    rdfs:label "Leonhard Euler Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3830598" ;
+    dcterms:isPartOf ex:la-silla-observatory .
+
+ex:lijiang-2.4m-telescope a ex:telescope ;
+    rdfs:label "Lijiang 2.4m Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q57642048" ;
+    dcterms:isPartOf ex:yunnan-astronomical-observatory ;
+    skos:hiddenLabel "lijiang" .
+
+ex:liverpool-telescope a ex:telescope ;
+    rdfs:label "Liverpool Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q6658589" ;
+    dcterms:isPartOf ex:roque-de-los-muchachos-observatory ;
+    skos:hiddenLabel "liverpool" .
+
+ex:lovell-telescope a ex:telescope ;
+    rdfs:label "Lovell Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q555130" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory ;
+    skos:hiddenLabel "lovell" .
+
+ex:lowell-discovery-telescope a ex:telescope ;
+    rdfs:label "Lowell Discovery Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1383460" ;
+    dcterms:isPartOf ex:lowell-observatory ;
+    skos:altLabel "LDT" ;
+    skos:hiddenLabel "lowell" .
+
+ex:mark-ii a ex:telescope ;
+    rdfs:label "Mark II" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3417035" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory ;
+    skos:hiddenLabel "mark" .
+
+ex:mark-iii a ex:telescope ;
+    rdfs:label "Mark III" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q15248045" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory .
+
+ex:mcgraw-hill-telescope a ex:telescope ;
+    rdfs:label "McGraw-Hill Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q41796402" ;
+    dcterms:isPartOf ex:michigan-dartmouth-mit-observatory ;
+    skos:hiddenLabel "mcgraw-hill" .
+
+ex:mcmath-pierce-solar-telescope a ex:telescope ;
+    rdfs:label "McMath-Pierce Solar Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q56901" ;
+    dcterms:isPartOf ex:kitt-peak-national-observatory .
+
+ex:mercator-telescope a ex:telescope ;
+    rdfs:label "Mercator Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q2386049" ;
+    dcterms:isPartOf ex:roque-de-los-muchachos-observatory ;
+    skos:hiddenLabel "mercator" .
+
+ex:metsahovi-14m-radio-telescope a ex:telescope ;
+    rdfs:label "Metsahovi 14m radio telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q30303476" ;
+    dcterms:isPartOf ex:metsähovi-radio-observatory .
+
+ex:meudon-great-refractor a ex:telescope ;
+    rdfs:label "Meudon Great Refractor" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q85785096" ;
+    dcterms:isPartOf ex:meudon-observatory .
+
+ex:nasa-infrared-telescope-facility a ex:telescope ;
+    rdfs:label "NASA Infrared Telescope Facility" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1662664" ;
+    dcterms:isPartOf ex:mauna-kea-observatories ;
+    skos:altLabel "IRTF" .
+
+ex:new-technology-telescope a ex:telescope ;
+    rdfs:label "New Technology Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1982969" ;
+    dcterms:isPartOf ex:la-silla-observatory ;
+    skos:altLabel "NTT" .
+
+ex:new-vacuum-solar-telescope a ex:telescope ;
+    rdfs:label "New Vacuum Solar Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q57642103" ;
+    dcterms:isPartOf ex:yunnan-astronomical-observatory .
+
+ex:nicholas-u.-mayall-telescope a ex:telescope ;
+    rdfs:label "Nicholas U. Mayall Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3546489" ;
+    dcterms:isPartOf ex:kitt-peak-national-observatory ;
+    skos:hiddenLabel "mayall" .
+
+ex:nobeyama-45m-radio-telescope a ex:telescope ;
+    rdfs:label "Nobeyama 45m Radio Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3342522" ;
+    dcterms:isPartOf ex:nobeyama-radio-observatory .
+
+ex:nordic-optical-telescope a ex:telescope ;
+    rdfs:label "Nordic Optical Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q980966" ;
+    dcterms:isPartOf ex:roque-de-los-muchachos-observatory ;
+    skos:altLabel "NOT" .
+
+ex:noto-32-m-radio-telescope a ex:telescope ;
+    rdfs:label "Noto 32-m radio telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q30303412" ;
+    dcterms:isPartOf ex:noto-radio-observatory .
+
+ex:ondřejov-0.65-m-telescope a ex:telescope ;
+    rdfs:label "Ondřejov 0.65-m telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q61892399" ;
+    dcterms:isPartOf ex:ondřejov-observatory .
+
+ex:ondřejov-2-m-telescope a ex:telescope ;
+    rdfs:label "Ondřejov 2-m telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q11836847" ;
+    dcterms:isPartOf ex:ondřejov-observatory .
+
+ex:ondřejov-radio-telescope a ex:telescope ;
+    rdfs:label "Ondřejov radio telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q30334246" ;
+    dcterms:isPartOf ex:ondřejov-observatory ;
+    skos:hiddenLabel "ondrejov" .
+
+ex:onsala-space-observatory-20-m-telescope a ex:telescope ;
+    rdfs:label "Onsala Space Observatory 20 m telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q26308509" ;
+    dcterms:isPartOf ex:onsala-space-observatory .
+
+ex:onsala-space-observatory-25-m-telescope a ex:telescope ;
+    rdfs:label "Onsala Space Observatory 25 m telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q26308553" ;
+    dcterms:isPartOf ex:onsala-space-observatory .
+
+ex:onsala-space-observatory-lofar-station a ex:telescope ;
+    rdfs:label "Onsala Space Observatory LOFAR station" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q26308607" ;
+    dcterms:isPartOf ex:onsala-space-observatory .
+
+ex:otto-struve-telescope a ex:telescope ;
+    rdfs:label "Otto Struve Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q2091147" ;
+    dcterms:isPartOf ex:mcdonald-observatory ;
+    skos:hiddenLabel "struve" .
+
+ex:pari-26m-radio-telescope a ex:telescope ;
+    rdfs:label "PARI 26m radio telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q50323868" ;
+    dcterms:isPartOf ex:pisgah-astronomical-research-institute .
+
+ex:parkes-radio-telescope a ex:telescope ;
+    rdfs:label "Parkes Radio Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q41804148" ;
+    dcterms:isPartOf ex:australia-telescope-national-facility ;
+    skos:hiddenLabel "parkes" .
+
+ex:pickmere-telescope a ex:telescope ;
+    rdfs:label "Pickmere telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q30190314" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory ;
+    skos:hiddenLabel "pickmere" .
+
+ex:r.w.-forrest-telescope a ex:telescope ;
+    rdfs:label "R.W. Forrest telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q41803446" ;
+    dcterms:isPartOf ex:bayfordbury-observatory .
+
+ex:rapid-eye-mount-telescope a ex:telescope ;
+    rdfs:label "Rapid Eye Mount telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q7276355" ;
+    dcterms:isPartOf ex:la-silla-observatory .
+
+ex:robotic-bochum-twin-telescopes a ex:telescope ;
+    rdfs:label "Robotic Bochum Twin Telescopes" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q120318013" ;
+    dcterms:isPartOf ex:cerro-murphy-observatory .
+
+ex:samuel-oschin-telescope a ex:telescope ;
+    rdfs:label "Samuel Oschin telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q2428910" ;
+    dcterms:isPartOf ex:palomar-mountain-observatory ;
+    skos:hiddenLabel "oschin" .
+
+ex:sardinia-radio-telescope a ex:telescope ;
+    rdfs:label "Sardinia Radio Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1161670" ;
+    dcterms:isPartOf ex:cagliari-observatory .
+
+ex:searchlight-telescope a ex:telescope ;
+    rdfs:label "Searchlight Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q58824438" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory ;
+    skos:hiddenLabel "searchlight" .
+
+ex:simeiz-rt-22 a ex:telescope ;
+    rdfs:label "Simeiz RT-22" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q42290993" ;
+    dcterms:isPartOf ex:simeiz-observatory .
+
+ex:smarts-1.3-meter-telescope a ex:telescope ;
+    rdfs:label "SMARTS 1.3-meter Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q115536729" ;
+    dcterms:isPartOf ex:cerro-tololo-inter-american-observatory .
+
+ex:smarts-consortium-0.9-meter-telescope a ex:telescope ;
+    rdfs:label "SMARTS Consortium 0.9 meter telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q124247289" ;
+    dcterms:isPartOf ex:cerro-tololo-inter-american-observatory .
+
+ex:smarts-consortium-1.5-meter-telescope a ex:telescope ;
+    rdfs:label "SMARTS Consortium 1.5-meter Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q124247281" ;
+    dcterms:isPartOf ex:cerro-tololo-inter-american-observatory .
+
+ex:solar-observatory-tower-meudon a ex:telescope ;
+    rdfs:label "Solar Observatory Tower Meudon" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q488850" ;
+    dcterms:isPartOf ex:meudon-observatory .
+
+ex:solar-submillimeter-telescope a ex:telescope ;
+    rdfs:label "Solar Submillimeter Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q18379108" ;
+    dcterms:isPartOf ex:leoncito-astronomical-complex ;
+    skos:altLabel "SST" .
+
+ex:solaris-4 a ex:telescope ;
+    rdfs:label "Solaris-4" ;
+    dcterms:identifier "" ;
+    dcterms:isPartOf ex:leoncito-astronomical-complex .
+
+ex:south-pole-telescope a ex:telescope ;
+    rdfs:label "South Pole Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1513315" ;
+    dcterms:isPartOf ex:amundsen-scott-south-pole-station .
+
+ex:southern-african-large-telescope a ex:telescope ;
+    rdfs:label "Southern African Large telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q833639" ;
+    dcterms:isPartOf ex:south-african-astronomical-observatory ;
+    skos:altLabel "SALT" .
+
+ex:southern-astrophysical-research-telescope a ex:telescope ;
+    rdfs:label "Southern Astrophysical Research Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q787525" ;
+    dcterms:isPartOf ex:cerro-tololo-inter-american-observatory ;
+    skos:altLabel "SOAR" .
+
+ex:spm-1.5-meter-johnson-telescope a ex:telescope ;
+    rdfs:label "SPM 1.5-meter Johnson telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q124247874" ;
+    dcterms:isPartOf ex:national-astronomical-observatory-of-san-pedro-mártir ;
+    skos:altLabel "SPM" .
+
+ex:subaru-telescope a ex:telescope ;
+    rdfs:label "Subaru Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q841079" ;
+    dcterms:isPartOf ex:national-astronomical-observatory-of-japan ;
+    skos:hiddenLabel "subaru" .
+
+ex:submillimeter-array a ex:telescope ;
+    rdfs:label "Submillimeter Array" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1205241" ;
+    dcterms:isPartOf ex:mauna-kea-observatories .
+
+ex:swedish-solar-telescope a ex:telescope ;
+    rdfs:label "Swedish Solar Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q925534" ;
+    dcterms:isPartOf ex:roque-de-los-muchachos-observatory .
+
+ex:swope-telescope a ex:telescope ;
+    rdfs:label "Swope Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q42128239" ;
+    dcterms:isPartOf ex:las-campanas-observatory ;
+    skos:hiddenLabel "swope" .
+
+ex:taeduk-14m-radio-telescope a ex:telescope ;
+    rdfs:label "Taeduk 14m radio telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q30828506" ;
+    dcterms:isPartOf ex:taeduk-radio-astronomy-observatory ;
+    skos:hiddenLabel "taeduk" .
+
+ex:the-evryscope a ex:telescope ;
+    rdfs:label "The Evryscope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q51748020" ;
+    dcterms:isPartOf ex:cerro-tololo-inter-american-observatory .
+
+ex:the-max-planck-gesellschaft a ex:telescope ;
+    rdfs:label "The Max Planck Gesellschaft" ;
+    dcterms:isPartOf ex:la-silla-observatory .
+
+ex:transit-telescope a ex:telescope ;
+    rdfs:label "Transit Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3546483" ;
+    dcterms:isPartOf ex:jodrell-bank-observatory .
+
+ex:trubeck-telescope a ex:telescope ;
+    rdfs:label "Trubeck Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q32183684" ;
+    dcterms:isPartOf ex:adolphson-observatory ;
+    skos:hiddenLabel "trubeck" .
+
+ex:university-of-hawaii-88-inch a ex:telescope ;
+    rdfs:label "University of Hawaii 88-inch" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q4052125" ;
+    dcterms:isPartOf ex:mauna-kea-observatories ;
+    skos:altLabel "UH88" .
+
+ex:vatican-advanced-technology-telescope a ex:telescope ;
+    rdfs:label "Vatican Advanced Technology Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1818791" ;
+    dcterms:isPartOf ex:mount-graham-international-observatory .
+
+ex:víctor-m.-blanco-telescope a ex:telescope ;
+    rdfs:label "Víctor M. Blanco Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q7944666" ;
+    dcterms:isPartOf ex:cerro-tololo-inter-american-observatory ;
+    skos:hiddenLabel "blanco" .
+
+ex:warsaw-telescope a ex:telescope ;
+    rdfs:label "Warsaw Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q42127852" ;
+    dcterms:isPartOf ex:las-campanas-observatory .
+
+ex:william-herschel-telescope a ex:telescope ;
+    rdfs:label "William Herschel Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q541505" ;
+    dcterms:isPartOf ex:roque-de-los-muchachos-observatory ;
+    skos:altLabel "WHT" ;
+    skos:hiddenLabel "herschel" .
+
+ex:wisconsin-h-alpha-mapper a ex:telescope ;
+    rdfs:label "Wisconsin H-Alpha Mapper" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q30622109" ;
+    dcterms:isPartOf ex:cerro-tololo-inter-american-observatory .
+
+ex:wiyn-telescope a ex:telescope ;
+    rdfs:label "WIYN Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q7951025" ;
+    dcterms:isPartOf ex:kitt-peak-national-observatory ;
+    skos:altLabel "WIYN" .
+
+ex:xinglong-1-m-telescope a ex:telescope ;
+    rdfs:label "Xinglong 1-m Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q57626364" ;
+    dcterms:isPartOf ex:xinglong-station .
+
+ex:xinglong-1.26-m-telescope a ex:telescope ;
+    rdfs:label "Xinglong 1.26-m Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q57625817" ;
+    dcterms:isPartOf ex:xinglong-station .
+
+ex:xinglong-2.16-m-telescope a ex:telescope ;
+    rdfs:label "Xinglong 2.16-m Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q57625624" ;
+    dcterms:isPartOf ex:xinglong-station .
+
+ex:xinglong-60-cm-telescope a ex:telescope ;
+    rdfs:label "Xinglong 60-cm Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q57626887" ;
+    dcterms:isPartOf ex:xinglong-station .
+
+ex:xinglong-80-cm-telescope a ex:telescope ;
+    rdfs:label "Xinglong 80-cm Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q57626791" ;
+    dcterms:isPartOf ex:xinglong-station .
+
+ex:xinglong-85-cm-telescope a ex:telescope ;
+    rdfs:label "Xinglong 85-cm Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q57626537" ;
+    dcterms:isPartOf ex:xinglong-station .
+
+ex:xinglong-90-cm-schmidt-telescope a ex:telescope ;
+    rdfs:label "Xinglong 90-cm Schmidt Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q57626980" ;
+    dcterms:isPartOf ex:xinglong-station .
+
+ex:yunnan-1m-telescope a ex:telescope ;
+    rdfs:label "Yunnan 1m Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q57661973" ;
+    dcterms:isPartOf ex:yunnan-astronomical-observatory .
+
+ex:yunnan-40m-radio-telescope a ex:telescope ;
+    rdfs:label "Yunnan 40m Radio Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q57642210" ;
+    dcterms:isPartOf ex:yunnan-astronomical-observatory .
+
+ex:adolphson-observatory a ex:observatory ;
+    rdfs:label "Adolphson Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q21015598" ;
+    skos:hiddenLabel "adolphson" .
+
+ex:amundsen-scott-south-pole-station a ex:observatory ;
+    rdfs:label "Amundsen-Scott South Pole Station" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q243307" ;
+    skos:altLabel "ASSPS" ;
+    skos:hiddenLabel "amundsen-scott" .
+
+ex:arecibo-observatory a ex:observatory ;
+    rdfs:label "Arecibo Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q102327045" ;
+    skos:hiddenLabel "arecibo" .
+
+ex:astronomical-observatory-of-padova a ex:observatory ;
+    rdfs:label "Astronomical Observatory of Padova" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3966414" ;
+    skos:hiddenLabel "padova" .
+
+ex:australia-telescope-national-facility a ex:observatory ;
+    rdfs:label "Australia Telescope National Facility" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q4823603" ;
+    skos:altLabel "ATNF" .
+
+ex:australian-astronomical-observatory a ex:observatory ;
+    rdfs:label "Australian Astronomical Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q2608932" ;
+    skos:altLabel "AAO" .
+
+ex:bayfordbury-observatory a ex:observatory ;
+    rdfs:label "Bayfordbury Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q4874517" ;
+    skos:hiddenLabel "bayfordbury" .
+
+ex:boyden-observatory a ex:observatory ;
+    rdfs:label "Boyden Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q895961" ;
+    skos:hiddenLabel "boyden" .
+
+ex:cagliari-observatory a ex:observatory ;
+    rdfs:label "Cagliari Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q15206735" ;
+    skos:hiddenLabel "cagliari" .
+
+ex:chelmos-observatory a ex:observatory ;
+    rdfs:label "Chelmos Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3565801" ;
+    skos:hiddenLabel "chelmos" .
+
+ex:european-southern-observatory a ex:observatory ;
+    rdfs:label "European Southern Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q151991" ;
+    skos:altLabel "ESO" .
+
+ex:ghana-satellite-earth-station a ex:observatory ;
+    rdfs:label "Ghana Satellite Earth Station" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q20854973" .
+
+ex:gunma-astronomical-observatory a ex:observatory ;
+    rdfs:label "Gunma Astronomical Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q11609606" ;
+    skos:hiddenLabel "gunma" .
+
+ex:hartebeesthoek-radio-astronomy-observatory a ex:observatory ;
+    rdfs:label "Hartebeesthoek Radio Astronomy Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q5674347" .
+
+ex:harvard-college-observatory a ex:observatory ;
+    rdfs:label "Harvard College Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q637936" .
+
+ex:harvard-smithsonian-center-for-astrophysics a ex:observatory ;
+    rdfs:label "Harvard-Smithsonian Center for Astrophysics" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1133697" .
+
+ex:higashi-hiroshima-observatory a ex:observatory ;
+    rdfs:label "Higashi-Hiroshima Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q122828351" .
+
+ex:jewett-observatory a ex:observatory ;
+    rdfs:label "Jewett Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q14713713" ;
+    skos:hiddenLabel "jewett" .
+
+ex:las-cumbres-observatory-global-telescope-network a ex:observatory ;
+    rdfs:label "Las Cumbres Observatory Global Telescope Network" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3348332" ;
+    skos:hiddenLabel "cumbres" .
+
+ex:llano-de-chajnantor-observatory a ex:observatory ;
+    rdfs:label "Llano de Chajnantor Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3178387" .
+
+ex:lowell-observatory a ex:observatory ;
+    rdfs:label "Lowell Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q466895" ;
+    skos:hiddenLabel "lowell" .
+
+ex:melbourne-observatory a ex:observatory ;
+    rdfs:label "Melbourne Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3299222" .
+
+ex:metsähovi-radio-observatory a ex:observatory ;
+    rdfs:label "Metsähovi Radio Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3847974" ;
+    skos:hiddenLabel "metsahovi" .
+
+ex:national-astronomical-observatory-of-japan a ex:observatory ;
+    rdfs:label "National Astronomical Observatory of Japan" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1327713" ;
+    skos:altLabel "NAOJ" .
+
+ex:national-astronomical-observatory-of-san-pedro-mártir a ex:observatory ;
+    rdfs:label "National Astronomical Observatory of San Pedro Mártir" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q4289239" ;
+    skos:altLabel "NAOSPM" .
+
+ex:nobeyama-radio-observatory a ex:observatory ;
+    rdfs:label "Nobeyama radio observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1994765" ;
+    skos:altLabel "NRO" ;
+    skos:hiddenLabel "nobeyama" .
+
+ex:noto-radio-observatory a ex:observatory ;
+    rdfs:label "Noto Radio Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q7063101" ;
+    skos:hiddenLabel "noto" .
+
+ex:pierre-kauffman-radio-observatory a ex:observatory ;
+    rdfs:label "Pierre Kauffman Radio Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q6094027" ;
+    skos:hiddenLabel "kauffman" .
+
+ex:pisgah-astronomical-research-institute a ex:observatory ;
+    rdfs:label "Pisgah Astronomical Research Institute" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q7198279" ;
+    skos:hiddenLabel "pisgah" .
+
+ex:simeiz-observatory a ex:observatory ;
+    rdfs:label "Simeiz Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q944482" ;
+    skos:hiddenLabel "simeiz" .
+
+ex:south-african-astronomical-observatory a ex:observatory ;
+    rdfs:label "South African Astronomical Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q227807" ;
+    skos:altLabel "SAAO" .
+
+ex:taeduk-radio-astronomy-observatory a ex:observatory ;
+    rdfs:label "Taeduk Radio Astronomy Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q7674728" ;
+    skos:hiddenLabel "taeduk" .
+
+ex:washburn-observatory a ex:observatory ;
+    rdfs:label "Washburn Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q7971453" ;
+    skos:hiddenLabel "washburn" .
+
+ex:whipple-observatory a ex:observatory ;
+    rdfs:label "Whipple Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q115633335" ;
+    skos:hiddenLabel "whipple" .
+
+ex:astrophysical-observatory-of-javalambre a ex:observatory ;
+    rdfs:label "Astrophysical Observatory of Javalambre" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q21482490" ;
+    skos:hiddenLabel "javalambre" .
+
+ex:big-bear-solar-observatory a ex:observatory ;
+    rdfs:label "Big Bear Solar Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q858519" ;
+    skos:altLabel "BBSO" .
+
+ex:bleien-radio-observatory a ex:observatory ;
+    rdfs:label "Bleien Radio Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q19962703" ;
+    skos:hiddenLabel "bleien\\" .
+
+ex:calar-alto-observatory a ex:observatory ;
+    rdfs:label "Calar Alto Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1026264" ;
+    skos:altLabel "CAO" ;
+    skos:hiddenLabel "calar" .
+
+ex:devasthal-observatory a ex:observatory ;
+    rdfs:label "Devasthal Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q15213780" ;
+    skos:hiddenLabel "devasthal" .
+
+ex:gemini-observatory a ex:observatory ;
+    rdfs:label "Gemini Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q744667" ;
+    skos:hiddenLabel "gemini" .
+
+ex:kopernik-space-center a ex:observatory ;
+    rdfs:label "Kopernik Space Center" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q6431076" ;
+    skos:hiddenLabel "kopernik" .
+
+ex:meudon-observatory a ex:observatory ;
+    rdfs:label "Meudon Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q13104410" ;
+    skos:hiddenLabel "meudon" .
+
+ex:michigan-dartmouth-mit-observatory a ex:observatory ;
+    rdfs:label "Michigan-Dartmouth-MIT Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q6715169" .
+
+ex:mizusawa-vera-observatory a ex:observatory ;
+    rdfs:label "Mizusawa VERA Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q40702981" ;
+    skos:hiddenLabel "mizusawa" .
+
+ex:mount-graham-international-observatory a ex:observatory ;
+    rdfs:label "Mount Graham International Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q612700" ;
+    skos:altLabel "MGIO" .
+
+ex:mount-stromlo-observatory a ex:observatory ;
+    rdfs:label "Mount Stromlo Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1310548" ;
+    skos:hiddenLabel "stromlo" .
+
+ex:mount-wilson-observatory a ex:observatory ;
+    rdfs:label "Mount Wilson Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q466863" ;
+    skos:altLabel "MWO" ;
+    skos:hiddenLabel "wilson" .
+
+ex:steward-observatory a ex:observatory ;
+    rdfs:label "Steward Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q2120109" ;
+    skos:hiddenLabel "steward" .
+
+ex:w.-m.-keck-observatory a ex:observatory ;
+    rdfs:label "W. M. Keck Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q210997" ;
+    skos:hiddenLabel "keck" .
+
+ex:las-campanas-observatory a ex:observatory ;
+    rdfs:label "Las Campanas Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1068067" ;
+    skos:hiddenLabel "campanas" .
+
+ex:mcdonald-observatory a ex:observatory ;
+    rdfs:label "McDonald Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1536779" ;
+    skos:hiddenLabel "mcdonald" .
+
+ex:ondřejov-observatory a ex:observatory ;
+    rdfs:label "Ondřejov Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q123153" ;
+    skos:hiddenLabel "ondrejov" .
+
+ex:onsala-space-observatory a ex:observatory ;
+    rdfs:label "Onsala Space Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q929994" ;
+    skos:altLabel "OSO" ;
+    skos:hiddenLabel "onsala" .
+
+ex:pico-dos-dias-observatory a ex:observatory ;
+    rdfs:label "Pico dos Dias Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q938369" ;
+    skos:altLabel "PDO" .
+
+ex:kitt-peak-national-observatory a ex:observatory ;
+    rdfs:label "Kitt Peak National Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q592248" ;
+    skos:altLabel "KPNO" .
+
+ex:mauna-kea-observatories a ex:observatory ;
+    rdfs:label "Mauna Kea Observatories" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q831790" ;
+    skos:altLabel "MKO" ;
+    skos:hiddenLabel "maunakea" .
+
+ex:palomar-mountain-observatory a ex:observatory ;
+    rdfs:label "Palomar Mountain Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q191684" ;
+    skos:altLabel "PMO" ;
+    skos:hiddenLabel "palomar" .
+
+ex:yunnan-astronomical-observatory a ex:observatory ;
+    rdfs:label "Yunnan Astronomical Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q752042" ;
+    skos:altLabel "YAO" ;
+    skos:hiddenLabel "yunnan" .
+
+ex:cerro-murphy-observatory a ex:observatory ;
+    rdfs:label "Cerro Murphy Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q5064847" ;
+    skos:hiddenLabel "murphy" .
+
+ex:event-horizon-telescope a ex:observatory ;
+    rdfs:label "Event Horizon Telescope" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3944788" ;
+    skos:altLabel "EHT" .
+
+ex:leoncito-astronomical-complex a ex:observatory ;
+    rdfs:label "Leoncito Astronomical Complex" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q751902" ;
+    skos:altLabel "LAC" ;
+    skos:hiddenLabel "leoncito" .
+
+ex:cerro-tololo-inter-american-observatory a ex:observatory ;
+    rdfs:label "Cerro Tololo Inter-American Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1056113" ;
+    skos:altLabel "CTIO" .
+
+ex:la-silla-observatory a ex:observatory ;
+    rdfs:label "La Silla Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q459352" .
+
+ex:roque-de-los-muchachos-observatory a ex:observatory ;
+    rdfs:label "Roque de los Muchachos Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1068376" ;
+    skos:altLabel "RMO" ;
+    skos:hiddenLabel "muchachos" .
+
+ex:xinglong-station a ex:observatory ;
+    rdfs:label "Xinglong Station" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q2037209" ;
+    skos:hiddenLabel "xinglong" .
+
+ex:jodrell-bank-observatory a ex:observatory ;
+    rdfs:label "Jodrell Bank Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q1569783" ;
+    skos:hiddenLabel "jodrell" .
+
