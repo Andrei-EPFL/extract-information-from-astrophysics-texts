@@ -4,146 +4,93 @@ import json
 import re
 import sys
 
-def create_dict():
-    dict_t = {}
-    dict_s = {}
-    dict_o = {}
-    dict_i = {}
-
-    dict_t["AAT"]    = {"full": "Anglo-Australian Telescope", "name": "Anglo-Australian"}
-    dict_t["TACTIC"] = {"full": "TeV Atmospheric Cherenkov Telescope with Imaging Camera", "name": None}
-    dict_t["IACT"]   = {"full": "Imaging Atmospheric Cherenkov Telescope", "name": None} 
-    dict_t["Tel1"]     = {"full": "Bok telescope", "name": "Bok"}
-    dict_t["FGST"]   = {"full": "Fermi Gamma-ray Space Telescope", "name": "Fermi"}
-    dict_t["Tel2"]     = {"full": "Shane telescope", "name": "Shane"}
-    dict_t["Tel3"]     = {"full": "Hale telescope", "name": "Hale"}
-    dict_t["Tel4"]     = {"full": "Keck I telescope", "name": "Keck I"}
-    dict_t["REM"]    = {"full": "REM telescope", "name": None}
-    dict_t["FACT"]   = {"full": "First G-APD Cherenkov Telescope", "name": None}
-    dict_t["Tel5"]    = {"full": "Schmidt telescope", "name": "Schmidt"}
-    dict_t["Tel6"]     = {"full": "Faulkes Telescope", "name": "Faulkes"}
-    dict_t["Tel7"]     = {"full": "Copernico Telescope", "name": "Copernico"}
-    dict_t["HST"]    = {"full": "Hubble Space Telescope", "name": "Hubble"}
-    # dict_t["NOT"]    = {"full": "Nordic Optical Telescope", "name": None}
-    dict_t["Tel8"]    = {"full": "SARA telescope", "name": "SARA"}
-    dict_t["LAT"]    = {"full": "Large Area Telescope", "name": None}
-    dict_t["MDM"]    = {"full": "MDM telescope", "name": None}
-    dict_t["Tel9"]     = {"full": "Liverpool Telescope", "name": "Liverpool"}
-    dict_t["JKT"]    = {"full": "Jacobus Kapteyn Telescope", "name": "Jacobus Kapteyn"}
-    dict_t["CDK"]    = {"full": "CDK Cassegrain telescope", "name": None}
-    dict_t["AGILE"]  = {"full": "AGILE Gamma-ray satellite", "name": None}
-    dict_t["Tel10"]     = {"full": "Magellan Telescope", "name": "Magellan"}
-    dict_t["Tel11"]     = {"full": "Baade telescope", "name":"Baade"}
-    dict_t["Tel12"]    = {"full": "Brutus telescope", "name":"Brutus"}
-    dict_t["Tel13"]    = {"full": "Leavitt telescope", "name":"Leavitt"}
-    dict_t["PGT"]    = {"full": "Payne-Gaposchkin telescope", "name":"Payne-Gaposchkin"}
-    dict_t["Tel14"]    = {"full": "Cassius telescope", "name":"Cassius"}
-    dict_t["Tel15"]    = {"full": "Paczynski telescope", "name":"Paczynski"}
-    dict_t["VLT"]    = {"full": "Very Large Telescope", "name": None}
-    dict_t["UH88"]   = {"full": "University of Hawaii 88-inch telescope", "name": "University of Hawaii 88-inch"}
-    dict_t["ENTT"]   = {"full": "ESO New Technology Telescope", "name":None}
-    dict_t["VISTA"]  = {"full": "VISTA telescope", "name":None}
-    dict_t["SALT"]   = {"full": "Southern African Large Telescope", "name":None}
-    dict_t["RATAN"]  = {"full": "RATAN-600 radio telescope", "name":None}
-
-    dict_s["NUTS"]   = {"full": "NOT Unbiased Transient Survey", "name": "Unbiased Transient Survey"}
-    dict_s["DES"]    = {"full": "Dark Energy Survey", "name": None}
-    dict_s["ASASSN"] = {"full": "All Sky Automated Survey for SuperNovae", "name": None} 
-    dict_s["SCAT"]   = {"full": "Spectral Classification of Astronomical Transients survey", "name": "Spectral Classification of Astronomical Transients"} 
-    dict_s["BTS"]   = {"full": "Bright Transient Survey", "name": None} 
-    dict_s["PSST"] = {"full": "Pan-STARRS Survey for Transients", "name": None} 
-
-    dict_i["RSS"] = {"full": "Robert Stobie Spectrograph", "name": None}
-
-    dict_o["TO"]     = {"full":"Terskol Observatory", "name": "Terskol"}
-    dict_o["LCO"]    = {"full":"Las Cumbres Observatory", "name": "Las Cumbres"}
-    dict_o["HO"]     = {"full":"Haleakala Observatory", "name": "Haleakala"}
-    dict_o["FLWO"]   = {"full":"F. L. Whipple Observatory", "name": "Whipple"}
-    dict_o["GHO"]    = {"full": "Guillermo Haro Observatory", "name": "Guillermo Haro"}
-    dict_o["OO"]     = {"full": "Ondrejov observatory", "name": "Ondrejov"}
-    dict_o["FO"]     = {"full": "Foligno Observatory", "name": "Foligno"}
-    dict_o["PO"]     = {"full": "Post Observatory", "name": "Post"}
-    dict_o["NAOC"]   = {"full": "National Astronomical Observatories of China", "name":None}
-    dict_o["LCO"]    = {"full": "Las Campinas Observatory", "name":"Las Campinas"}
-    dict_o["ORM"]     = {"full": "Observatorio del Roque de los Muchachos", "name": None}
-    dict_o["PaO"]     = {"full": "Palomar Observatory", "name": "Palomar"}
-    dict_o["CXO"]     = {"full": "Chandra X-ray Observatory", "name":"Chandra"}
-
-    return dict_s, dict_t, dict_o
+from rdflib import Graph, Literal, URIRef, Namespace
+from rdflib.namespace import SKOS, DCTERMS, RDF, RDFS
+EX = Namespace("http://example.org/")
+g_label_site = len("http://www.w3.org/2000/01/rdf-schema#label")
 
 
-def create_pattern_list():
-    pattern_list = []
-    pattern_list += ["\\b(pan)([ -]?)(starrs)([1,2]{0,1})\\b"]
-    names = ["LJT".lower()]
+#ADD: Kepler space telescope
 
-    names += ["YFOSC".lower()]
-    names += ["WFC3".lower()]
-    names += ["GALEX, faint in WISE/W1/W2, and detectable in 2MASS".lower()]
-    names += ["SuperNova Integral Field Spectrograph (SNIFS)".lower()]
+def find_entity(g, class_, atel_text, atel_text_upper):
+    dict_ = {"labels":[], "altlabels":[], "hiddenlabels":[]}
+    for i, [u_telescope, p, o] in enumerate(g.triples((None, RDF.type, class_))):
+            
+        exists_label_telescope = 0
+        for s, p, label_telescope in g.triples((u_telescope, RDFS.label, None)):
+
+            result = re.search("\\b(" + label_telescope.lower() + ")([1-2]{0,1})\\b", atel_text)
+            if result:
+                exists_label_telescope = 1
+                val_ = result.group(0)
+                dict_["labels"].append(val_)
+
+        if exists_label_telescope:        
+            continue
+
+        exists_altlabel_telescope = 0
+        for s, p, altlabel_telescope in g.triples((u_telescope, SKOS.altLabel, None)):
+
+            result = re.search("\\b(" + altlabel_telescope + ")\\b", atel_text_upper)
+            if result:
+                exists_altlabel_telescope = 1
+                val_ = result.group(0)
+                dict_["altlabels"].append(val_)
+
+        if exists_altlabel_telescope:
+            continue
+        
+        for s, p, hiddenlabel_telescope in g.triples((u_telescope, SKOS.hiddenLabel, None)):
+
+            result = re.search("\\b" + hiddenlabel_telescope.lower() + "\\b", atel_text)
+            if result:
+                val_ = result.group(0)
+                dict_["hiddenlabels"].append(val_)
+
+    return dict_
+                
+def rule_based_telescope_detector(file_atels, file_atel_telescopes):
+    g = Graph()
+    g.parse("../data/telescopes/telescope_observatory_survey.ttl", format="n3")
     
-    
-    df_i = pd.read_csv("/home/jovyan/work/rule-based-source-and-telescope-detector/data/telescopes/patterns_telescopes_surveys.csv")
-    print(df_i)
-    return names# + list(df_i["Telescopes"].values)
-
-def rule_based_telescope_detector(pattern_list, file_atels, file_atel_sources):
-    dict_s, dict_t, dict_o = create_dict()
-
     df_atels   = pd.read_csv(file_atels)
     atels_ = df_atels["number"].values
     
+    dict_data = {}
     exists_df_save = 0
     for i, atel_ in enumerate(atels_):
-        atel_text = df_atels["Text processed"][df_atels["number"]==atel_].values[0].lower()
+        print(f"{i}/{len(atels_)}")
+        atel_text_upper = df_atels["Text processed"][df_atels["number"]==atel_].values[0]
+        atel_text = atel_text_upper.lower()
+        
+        dict_telescope   = find_entity(g, EX.telescope, atel_text, atel_text_upper)
+        dict_survey      = find_entity(g, EX.survey, atel_text, atel_text_upper)
+        dict_observatory = find_entity(g, EX.observatory, atel_text, atel_text_upper)
+        # print(dict_telescope, dict_survey, dict_observatory)
 
         atel_tso = []
-        dict_data = {}
-
-        for key in dict_t.keys():    
-            exists_full = 0
-            exists_name = 0
-
-            for m in re.finditer("\\b" + dict_t[key]["full"].lower() + "\\b", atel_text):
-                source_ = m.group(0)#.replace(" ","")
-                atel_tso.append(source_)
-                exists_full = 1
-
-            if dict_t[key]["name"] and exists_full == 0:
-                for m in re.finditer("\\b" + dict_t[key]["name"].lower() + "\\b", atel_text):
-                    source_ = m.group(0)#.replace(" ","")
-                    atel_tso.append(source_)
-                    exists_name = 1
-
-            if exists_full == 0 and exists_name == 0:
-                for m in re.finditer("\\b" + key.lower() + "\\b", atel_text):
-                    source_ = m.group(0)#.replace(" ","")
-                    atel_tso.append(source_)
-
-            
+        
+        for key in dict_telescope.keys():
+            atel_tso += dict_telescope[key] + dict_survey[key] + dict_observatory[key] 
+        
+        dict_data = {"ATELNO": [atel_] * len(atel_tso), "Telescopes": atel_tso}
+        df_data = pd.DataFrame(dict_data)
                 
-        if len(atel_tso) != 0:
-            atel_tso = list(set(atel_tso))
-            
-            dict_data = {"ATELNO": [atel_] * len(atel_tso), "Telescopes": atel_tso}
-            df_data = pd.DataFrame(dict_data)
-                
-            if exists_df_save == 0:
-                df_save = df_data
-                exists_df_save = 1
-            else:
-                df_save = pd.concat([df_save, df_data], ignore_index=True)
+        if exists_df_save == 0:
+            df_save = df_data
+            exists_df_save = 1
+        else:
+            df_save = pd.concat([df_save, df_data], ignore_index=True)
     
-    df_save.to_csv(file_atel_sources)
+    df_save.to_csv(file_atel_telescopes)
 
 if __name__ == "__main__":
-    pattern_list = create_pattern_list()
     
     file_atels        = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels.csv"
     # file_atels             = sys.argv[1]
-    file_atel_telescopes = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_TELESCOPES.csv"
+    file_atel_telescopes = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_TELESCOPES_TRIPLE.csv"
     # file_atel_sources      = sys.argv[2]
     # file_allunique_sources = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/list_all_unique_sources.csv"
     # file_allunique_sources = sys.argv[3]
-    rule_based_telescope_detector(pattern_list, file_atels, file_atel_telescopes)
+    rule_based_telescope_detector(file_atels, file_atel_telescopes)
 
