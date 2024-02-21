@@ -500,10 +500,6 @@ ex:full-disk-h-alpha-patrol-telescope a ex:telescope ;
     dcterms:isPartOf ex:big-bear-solar-observatory ;
     skos:altLabel "FDHA" .
 
-ex:gaia-focused-product-release a ex:survey ;
-    rdfs:label "Gaia Focused Product Release" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q123046505" .
-
 ex:galactic-emission-mapping a ex:survey ;
     rdfs:label "Galactic Emission Mapping" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q5513164" ;
@@ -530,11 +526,6 @@ ex:gemini-south a ex:telescope ;
     rdfs:label "Gemini South" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q19673584" ;
     dcterms:isPartOf ex:gemini-observatory .
-
-ex:global-astrometric-interferometer-for-astrophysics a ex:telescope ;
-    rdfs:label "Global Astrometric Interferometer for Astrophysics" ;
-    dcterms:identifier "https://www.wikidata.org/wiki/Q767805" ;
-    skos:altLabel "GAIA" .
 
 ex:goode-solar-telescope a ex:telescope ;
     rdfs:label "Goode Solar Telescope" ;
@@ -663,6 +654,12 @@ ex:horacio-ghielmetti-telescope a ex:telescope ;
     dcterms:isPartOf ex:leoncito-astronomical-complex ;
     skos:altLabel "HGT" .
 
+ex:kepler-space-telescope a ex:telescope ;
+    rdfs:label "Kepler Space Telescope" ;
+    dcterms:identifier "https://www.wikidata.org/wiki/Q47272" ;
+    skos:hiddenLabel "kepler" ;
+    skos:altLabel "KST" .
+
 ex:hubble-space-telescope a ex:telescope ;
     rdfs:label "Hubble Space Telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q2513" ;
@@ -769,17 +766,15 @@ ex:katzman-automatic-imaging-telescope a ex:telescope ;
     dcterms:isRequiredBy ex:lick-observatory-supernova-search ;
     skos:altLabel "KAIT" .
 
-ex:keck-i-10m a ex:telescope ;
-    rdfs:label "Keck I 10m" ;
+ex:keck-i a ex:telescope ;
+    rdfs:label "Keck I" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q123182796" ;
-    dcterms:isPartOf ex:w.-m.-keck-observatory ;
-    skos:hiddenLabel "keck" .
+    dcterms:isPartOf ex:w.-m.-keck-observatory .
 
-ex:keck-ii-10m a ex:telescope ;
-    rdfs:label "Keck II 10m" ;
+ex:keck-ii a ex:telescope ;
+    rdfs:label "Keck II" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q123182833" ;
-    dcterms:isPartOf ex:w.-m.-keck-observatory ;
-    skos:hiddenLabel "keck" .
+    dcterms:isPartOf ex:w.-m.-keck-observatory .
 
 ex:kilodegree-extremely-little-telescope a ex:survey ;
     rdfs:label "Kilodegree Extremely Little Telescope" ;
@@ -1615,11 +1610,9 @@ ex:faint-images-of-the-radio-sky-at-twenty-centimeters a ex:survey ;
     dcterms:identifier "http://www.wikidata.org/entity/Q28084844" ;
     skos:altLabel "FIRST" .
 
-ex:gaia a ex:survey,
-        ex:telescope ;
+ex:gaia a ex:survey;
     rdfs:label "Gaia" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q66061041" ;
-    dcterms:isRequiredBy ex:gaia .
+    dcterms:identifier "http://www.wikidata.org/entity/Q767805" .
 
 ex:galaxy-and-mass-assembly-survey a ex:survey ;
     rdfs:label "Galaxy And Mass Assembly survey" ;
@@ -1950,8 +1943,7 @@ ex:mcdonald-observatory a ex:observatory ;
 
 ex:ond-ejov-observatory a ex:observatory ;
     rdfs:label "Ondřejov Observatory" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q123153" ;
-    skos:hiddenLabel "ondrejov" .
+    dcterms:identifier "http://www.wikidata.org/entity/Q123153" .
 
 ex:onsala-space-observatory a ex:observatory ;
     rdfs:label "Onsala Space Observatory" ;

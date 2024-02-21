@@ -11,9 +11,11 @@ g_label_site = len("http://www.w3.org/2000/01/rdf-schema#label")
 
 
 #ADD: Kepler space telescope
+#ADD: Kepler Campaign 16 field as part of the K2  
+# Extragalactic Survey (KEGS) for Transients (see http://www.mso.anu.edu.au/kegs/)
 
 def find_entity(g, class_, atel_text, atel_text_upper):
-    dict_ = {"labels":[], "altlabels":[], "hiddenlabels":[]}
+    dict_ = {"label":[], "altLabel":[], "hiddenLabel":[]}
     for i, [u_telescope, p, o] in enumerate(g.triples((None, RDF.type, class_))):
             
         exists_label_telescope = 0
@@ -23,9 +25,9 @@ def find_entity(g, class_, atel_text, atel_text_upper):
             if result:
                 exists_label_telescope = 1
                 val_ = result.group(0)
-                dict_["labels"].append(val_)
+                dict_["label"].append(val_)
 
-        if exists_label_telescope:        
+        if exists_label_telescope == 1:        
             continue
 
         exists_altlabel_telescope = 0
@@ -35,9 +37,9 @@ def find_entity(g, class_, atel_text, atel_text_upper):
             if result:
                 exists_altlabel_telescope = 1
                 val_ = result.group(0)
-                dict_["altlabels"].append(val_)
+                dict_["altLabel"].append(val_)
 
-        if exists_altlabel_telescope:
+        if exists_altlabel_telescope == 1:
             continue
         
         for s, p, hiddenlabel_telescope in g.triples((u_telescope, SKOS.hiddenLabel, None)):
@@ -45,7 +47,7 @@ def find_entity(g, class_, atel_text, atel_text_upper):
             result = re.search("\\b" + hiddenlabel_telescope.lower() + "\\b", atel_text)
             if result:
                 val_ = result.group(0)
-                dict_["hiddenlabels"].append(val_)
+                dict_["hiddenLabel"].append(val_)
 
     return dict_
                 
@@ -56,7 +58,6 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
     df_atels   = pd.read_csv(file_atels)
     atels_ = df_atels["number"].values
     
-    dict_data = {}
     exists_df_save = 0
     for i, atel_ in enumerate(atels_):
         print(f"{i}/{len(atels_)}")
@@ -69,13 +70,16 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
         # print(dict_telescope, dict_survey, dict_observatory)
 
         atel_tso = []
-        
+        type_key = []
         for key in dict_telescope.keys():
-            atel_tso += dict_telescope[key] + dict_survey[key] + dict_observatory[key] 
-        
-        dict_data = {"ATELNO": [atel_] * len(atel_tso), "Telescopes": atel_tso}
+            list_key = dict_telescope[key] + dict_survey[key] + dict_observatory[key]
+            atel_tso += list_key
+            type_key += [key]*len(list_key)
+
+        dict_data = {"ATELNO": [atel_] * len(atel_tso), "Telescopes": atel_tso, "LabelType": type_key}
         df_data = pd.DataFrame(dict_data)
-                
+        df_data.drop_duplicates(subset=['Telescopes'], inplace=True)
+        
         if exists_df_save == 0:
             df_save = df_data
             exists_df_save = 1
