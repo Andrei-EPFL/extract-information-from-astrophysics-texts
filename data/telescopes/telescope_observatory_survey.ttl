@@ -330,7 +330,7 @@ ex:catalina-sky-survey a ex:survey ;
     rdfs:label "Catalina Sky Survey" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q515838" ;
     skos:altLabel "CSS" ;
-    skos:hiddenLabel "catalina" .
+    skos:hiddenLabel "catalina sky" .
 
 ex:chandra a ex:telescope ;
     rdfs:label "Chandra" ;
@@ -1060,8 +1060,7 @@ ex:pari-26m-radio-telescope a ex:telescope ;
     dcterms:isPartOf ex:pisgah-astronomical-research-institute .
 
 ex:parkes-radio-telescope a ex:telescope ;
-    rdfs:label "Parkes Radio Telescope",
-        "Parkes radio telescope" ;
+    rdfs:label "Parkes Radio Telescope";
     dcterms:identifier "http://www.wikidata.org/entity/Q41804148" ;
     dcterms:isPartOf ex:australia-telescope-national-facility ;
     dcterms:isRequiredBy ex:hi-parkes-all-sky-survey,
@@ -1514,8 +1513,7 @@ ex:arecibo-legacy-fast-alfa a ex:survey ;
 
 ex:arecibo-observatory a ex:observatory ;
     rdfs:label "Arecibo Observatory" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q102327045" ;
-    skos:hiddenLabel "arecibo" .
+    dcterms:identifier "http://www.wikidata.org/entity/Q102327045" .
 
 ex:askap-variables-and-slow-transients a ex:survey ;
     rdfs:label "ASKAP Variables and Slow Transients" ;

@@ -25,29 +25,26 @@ def find_entity(g, class_, atel_text, atel_text_upper):
             if result:
                 exists_label_telescope = 1
                 val_ = result.group(0)
-                dict_["label"].append(val_)
-
-        if exists_label_telescope == 1:        
-            continue
+                add_ = val_[len(label_telescope):]
+                dict_["label"].append(label_telescope)
 
         exists_altlabel_telescope = 0
-        for s, p, altlabel_telescope in g.triples((u_telescope, SKOS.altLabel, None)):
+        if exists_label_telescope == 0:
+            for s, p, altlabel_telescope in g.triples((u_telescope, SKOS.altLabel, None)):
 
-            result = re.search("\\b(" + altlabel_telescope + ")\\b", atel_text_upper)
-            if result:
-                exists_altlabel_telescope = 1
-                val_ = result.group(0)
-                dict_["altLabel"].append(val_)
+                result = re.search("\\b(" + altlabel_telescope + ")\\b", atel_text_upper)
+                if result:
+                    exists_altlabel_telescope = 1
+                    val_ = result.group(0)
+                    dict_["altLabel"].append(val_)
 
-        if exists_altlabel_telescope == 1:
-            continue
-        
-        for s, p, hiddenlabel_telescope in g.triples((u_telescope, SKOS.hiddenLabel, None)):
+            if exists_altlabel_telescope == 0:
+                for s, p, hiddenlabel_telescope in g.triples((u_telescope, SKOS.hiddenLabel, None)):
 
-            result = re.search("\\b" + hiddenlabel_telescope.lower() + "\\b", atel_text)
-            if result:
-                val_ = result.group(0)
-                dict_["hiddenLabel"].append(val_)
+                    result = re.search("\\b" + hiddenlabel_telescope.lower() + "\\b", atel_text)
+                    if result:
+                        val_ = result.group(0)
+                        dict_["hiddenLabel"].append(hiddenlabel_telescope)
 
     return dict_
                 
@@ -92,7 +89,7 @@ if __name__ == "__main__":
     
     file_atels        = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels.csv"
     # file_atels             = sys.argv[1]
-    file_atel_telescopes = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_TELESCOPES_TRIPLE.csv"
+    file_atel_telescopes = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_TELESCOPES_TRIPLE_TEST.csv"
     # file_atel_sources      = sys.argv[2]
     # file_allunique_sources = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/list_all_unique_sources.csv"
     # file_allunique_sources = sys.argv[3]
