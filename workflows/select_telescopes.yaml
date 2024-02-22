@@ -51,7 +51,7 @@ steps:
       - atel-telescopes-clean:
           path: data/ATEL_TELESCOPES_TRIPLE_CLEAN.csv
       - dictionary-uri-int:
-          path: data/dictionary_uri_2_int_id.json
+          path: data/dictionary_telescope_uri_2_int_id.json
     outputs:
       - concept-telescopes:
           path: data/ATEL_TELESCOPES_AS_CONCEPTS.csv

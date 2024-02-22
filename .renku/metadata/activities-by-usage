@@ -24,6 +24,18 @@
                     "@renku_oid": "c989164b9bab490b93115c704ff52610bd165102fd554b51bed1266b321f2b55",
                     "@renku_reference": true
                   },
+                  "data/ATEL_TELESCOPES_TRIPLE.csv",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "2f795e6b1a924500a233532421551593f93eb8018c9444a8a6df681ae4a72faf",
+                    "@renku_reference": true
+                  },
+                  "data/ATEL_TELESCOPES_TRIPLE_CLEAN.csv",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "cb84fa93ff524ceba7af1efc1556cd4d8d6d63059b4b43418c6e07a06225b6a5",
+                    "@renku_reference": true
+                  },
                   "data/Processed_Atels.csv",
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
@@ -40,6 +52,12 @@
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
                     "@renku_oid": "12ced02e54284f53a84e204e817bdff1687832d491e14b8b80b8fc64da0e1341",
+                    "@renku_reference": true
+                  },
+                  "data/dictionary_telescope_uri_2_int_id.json",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "cdfbc3e0d5d746d6888c3109721478a36435c31ea090461ca79e2ed696a7e5d9",
                     "@renku_reference": true
                   },
                   "data/list_all_unique_sources.csv",
@@ -66,10 +84,28 @@
                     "@renku_oid": "c4a560ee786148a6be5cd978aa03a930b93f9063660145daa46f91bb9e715b3c",
                     "@renku_reference": true
                   },
+                  "scripts/change_structure_telescope_file.py",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "c6b2bcb5cd654dc1b089ba65d98723e7366673f63da54d1498f90f5420c04fc4",
+                    "@renku_reference": true
+                  },
+                  "scripts/clean_triple_telescopes.py",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "b9251e08e5354a309c586640847c7b36d207ff8e248541628fc6f59735871d0f",
+                    "@renku_reference": true
+                  },
                   "scripts/create_link_main_id_int_id.py",
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
                     "@renku_oid": "95e24563e93841cab3d907f981dab7d19bc48f8f6f2f4b6bb05c18c13c4b4345",
+                    "@renku_reference": true
+                  },
+                  "scripts/create_link_uri_int_id.py",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "d96cc36beb0048d2a1f8515aa13798b7498e70ea18ab4852940afaf2bbbc0153",
                     "@renku_reference": true
                   },
                   "scripts/query_info_simbad.py",
@@ -82,6 +118,12 @@
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
                     "@renku_oid": "7017411bf2ec4047a93a1c0a456c6f8964a66d64ef004a9c947efd92051febc0",
+                    "@renku_reference": true
+                  },
+                  "scripts/triple_telescopes.py",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "409ecfbd443f4e6abcb4a941f70aae1221145dfbfe3943f187b9ed87105edf1c",
                     "@renku_reference": true
                   }
                 ]

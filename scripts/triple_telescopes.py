@@ -50,7 +50,7 @@ def find_entity(g, class_, atel_text, atel_text_upper):
                 
 def rule_based_telescope_detector(file_atels, file_atel_telescopes):
     g = Graph()
-    g.parse("../data/telescopes/telescope_observatory_survey.ttl", format="n3")
+    g.parse("/home/jovyan/work/rule-based-source-and-telescope-detector/data/telescopes/telescope_observatory_survey.ttl", format="n3")
     
     df_atels   = pd.read_csv(file_atels)
     atels_ = df_atels["number"].values

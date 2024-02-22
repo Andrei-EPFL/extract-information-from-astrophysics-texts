@@ -65,6 +65,36 @@
                     "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
                     "@renku_oid": "715369c6a6d4fe6df84d003ce17b0030ae2828936d0734855edc03bea9e7f1d7",
                     "@renku_reference": true
+                  },
+                  "select-telescopes",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFileCompositePlan",
+                    "@renku_oid": "aaf552cf2f24397c558be19061812a6698dfadadbd1a2b85f360c5a4aaed2b01",
+                    "@renku_reference": true
+                  },
+                  "select-telescopes.step-four",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "d01472458b004d8fc15cbef0cb302235e706c8b91a56047f26d59d650b1d3761",
+                    "@renku_reference": true
+                  },
+                  "select-telescopes.step-one",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "312c3bd1bb292af55cc90ebee7a408a4aa5804ad9c18ee3df22b9bf1862a3463",
+                    "@renku_reference": true
+                  },
+                  "select-telescopes.step-three",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "d611c8ea9a1759a9798835c93574491d361eee0f2c1eb49f08ca47032adae70f",
+                    "@renku_reference": true
+                  },
+                  "select-telescopes.step-two",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "9fe10ba2b80272ce11a10cfc52f098f7143d9bb8e79af66345fbf837b8ec68ff",
+                    "@renku_reference": true
                   }
                 ]
               }
