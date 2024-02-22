@@ -27,7 +27,7 @@ def return_uri(g, label_type, telescope):
 
     return uri_list
     
-def rule_based_telescope_detector(file_atel_telescopes, output_):
+def clean_telescope_detector(file_atel_telescopes, output_):
     g = Graph()
     g.parse("../data/telescopes/telescope_observatory_survey.ttl", format="n3")
     
@@ -53,12 +53,14 @@ def rule_based_telescope_detector(file_atel_telescopes, output_):
     dict_data = {"ATELNO": list(df_tel["ATELNO"].values), "Telescopes": list(df_tel["Telescopes"].values), "LabelType": list(df_tel["LabelType"].values), "URI": uri_list}
     df_data = pd.DataFrame(dict_data)
     df_data.to_csv(output_)
+    
+    
 
 if __name__ == "__main__":
     
 
-    file_atel_telescopes = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_TELESCOPES_TRIPLE.csv"
-    output_ = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_TELESCOPES_TRIPLE_CLEAN.csv"
+    file_atel_telescopes = sys.argv[1]#"/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_TELESCOPES_TRIPLE.csv"
+    output_              = sys.argv[2]#"/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_TELESCOPES_TRIPLE_CLEAN.csv"
 
-    rule_based_telescope_detector(file_atel_telescopes, output_)
+    clean_telescope_detector(file_atel_telescopes, output_)
 

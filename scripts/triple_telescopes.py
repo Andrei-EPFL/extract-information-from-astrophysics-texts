@@ -87,11 +87,8 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
 
 if __name__ == "__main__":
     
-    file_atels        = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels.csv"
-    # file_atels             = sys.argv[1]
-    file_atel_telescopes = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_TELESCOPES_TRIPLE_TEST.csv"
-    # file_atel_sources      = sys.argv[2]
-    # file_allunique_sources = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/list_all_unique_sources.csv"
-    # file_allunique_sources = sys.argv[3]
+    file_atels           = sys.argv[1]
+    file_atel_telescopes = sys.argv[2]
+
     rule_based_telescope_detector(file_atels, file_atel_telescopes)
 
