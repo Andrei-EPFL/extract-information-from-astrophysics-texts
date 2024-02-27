@@ -1,5 +1,5 @@
 The ontology of telescopes/observatories and surveys is stored:
-1) in (telescope_observatory_survey.ttl)[telescope_observatory_survey.ttl];
+1) in [telescope_observatory_survey.ttl](telescope_observatory_survey.ttl);
 2) as a triple statement with predicates from:
     a) https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
     b) https://www.w3.org/TR/skos-reference/
