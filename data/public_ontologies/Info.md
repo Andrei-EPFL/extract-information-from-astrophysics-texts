@@ -33,4 +33,4 @@ The ontology of objects is stored:
 
 # Query Example
 
-Please have a look at the [Jupyter Notebook][query_example.ipynb] in this folder.
+Please have a look at the [Jupyter Notebook](query_example.ipynb) in this folder.
