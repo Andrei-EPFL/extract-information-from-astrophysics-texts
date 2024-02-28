@@ -1,10 +1,11 @@
 # Ontology of telescopes
 
-(Version 1.0, 28.02.2024)
+(Version 1.1, 28.02.2024)
 
 The ontology of telescopes/observatories and surveys is stored:
 1) in [telescope_observatory_survey.ttl](telescope_observatory_survey.ttl);
-2) as a triple statement with predicates from:
+2) as a serialized triple statement in [Notation-3](https://rdflib.readthedocs.io/en/stable/intro_to_parsing.html) format
+3) with predicates from:
     a) https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
     b) https://www.w3.org/TR/skos-reference/
 
