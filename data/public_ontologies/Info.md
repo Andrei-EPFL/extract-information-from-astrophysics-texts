@@ -1,3 +1,7 @@
+# Ontology of telescopes
+
+(Version 1.0, 28.02.2024)
+
 The ontology of telescopes/observatories and surveys is stored:
 1) in [telescope_observatory_survey.ttl](telescope_observatory_survey.ttl);
 2) as a triple statement with predicates from:
@@ -17,3 +21,11 @@ The plan is to improve this ontology by:
 
 Disclaimer: The definition of what constitutes an "Observatory" or a "Telescope" can be refined in this ontology.
 An important purpose of this ontology is to have the connections between different entities.
+
+# Astronomical Objects Ontology
+
+Direct [source](https://www.ivoa.net/rdf/object-type/2020-10-06/object-type.ttl): https://www.ivoa.net/rdf/object-type/2020-10-06/object-type.html
+
+The ontology of objects is stored:
+1) in [object-type.ttl](object-type.ttl);
+2) as a triple statement
