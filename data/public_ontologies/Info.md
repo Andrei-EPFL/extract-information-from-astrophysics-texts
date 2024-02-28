@@ -30,3 +30,7 @@ Direct [source](https://www.ivoa.net/rdf/object-type/2020-10-06/object-type.ttl)
 The ontology of objects is stored:
 1) in [object-type.ttl](object-type.ttl);
 2) as a triple statement
+
+# Query Example
+
+Please have a look at the [Jupyter Notebook][query_example.ipynb] in this folder.
