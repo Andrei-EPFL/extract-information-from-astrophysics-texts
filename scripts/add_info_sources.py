@@ -9,7 +9,7 @@ def add_info(infile, outfile, dict_file, null_file):
     with open(dict_file, "r") as fp:
         dict_names = json.load(fp)
     
-    dict_out = {"ATELNO": [], "Raw Source Name": [], "Main ID (Simbad)": [], "OTYPE (Simbad)": []}
+    dict_out = {"ATELNO": [], "Raw Source Name": [], "Main ID (Simbad/TNS)": [], "OTYPE (Simbad/TNS)": []}
     dict_null = {"ATELNO": [], "Raw Source Name": []}
     
     for i in range(0, len(df_in)):
