@@ -34,7 +34,7 @@ steps:
           path: data/list_all_unique_sources.csv
     outputs:
       - dictionary-sources:
-          path: data/dictionary_names_otypes.json
+          path: data/dictionary_query_sources_simbad.json
   step-three:
     command: python $my-script $atel-sources $dictionary-sources $atel-sources-complete $atel-sources-null
     inputs:
