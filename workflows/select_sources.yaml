@@ -36,6 +36,20 @@ steps:
       - dictionary-sources:
           path: data/dictionary_query_sources_simbad.json
   step-three:
+    command: python $my-script $dictionary-simbad $dictionary-tns $dictionary-sources
+    inputs:
+      - my-script:
+          path: scripts/combine_simbad_tns_dictionaries.py
+      - dictionary-simbad:
+          path: data/dictionary_query_sources_simbad.json
+      - dictionary-tns:
+          path: data/dictionary_query_sources_tns.json
+      - dictionary-sources:
+          path: data/dictionary_names_otypes.json
+    outputs:
+      - dictionary-sources:
+          path: data/dictionary_names_otypes.json
+  step-four:
     command: python $my-script $atel-sources $dictionary-sources $atel-sources-complete $atel-sources-null
     inputs:
       - my-script:
@@ -49,7 +63,7 @@ steps:
           path: data/ATEL_SOURCES_MAIN_ID_OTYPE.csv
       - atel-sources-null:
           path: data/ATEL_SOURCES_MAIN_ID_NULL_OTYPE.csv
-  step-four:
+  step-five:
     command: python $my-script $atel-sources-complete $dictionary-main-int
     inputs:
       - my-script:
@@ -59,7 +73,7 @@ steps:
     outputs:
       - dictionary-main-int:
           path: data/dictionary_main_id_2_int_id.json
-  step-five:
+  step-six:
     command: python $my-script $atel-sources-complete $dictionary-main-int $concept-sources
     inputs:
       - my-script:
