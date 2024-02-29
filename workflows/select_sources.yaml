@@ -44,8 +44,6 @@ steps:
           path: data/dictionary_query_sources_simbad.json
       - dictionary-tns:
           path: data/dictionary_query_sources_tns.json
-      - dictionary-sources:
-          path: data/dictionary_names_otypes.json
     outputs:
       - dictionary-sources:
           path: data/dictionary_names_otypes.json
