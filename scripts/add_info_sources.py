@@ -17,8 +17,8 @@ def add_info(infile, outfile, dict_file, null_file):
     
         raw_source_name = df_in.iloc[i]["Sources"]
         dict_out["Raw Source Name"].append(raw_source_name)
-        dict_out["Main ID (Simbad)"].append(dict_names[raw_source_name]["MAIN_ID"])
-        dict_out["OTYPE (Simbad)"].append(dict_names[raw_source_name]["OTYPES"])
+        dict_out["Main ID (Simbad/TNS)"].append(dict_names[raw_source_name]["MAIN_ID"])
+        dict_out["OTYPE (Simbad/TNS)"].append(dict_names[raw_source_name]["OTYPES"])
 
         if dict_names[raw_source_name]["MAIN_ID"] == None:
             dict_null["ATELNO"].append(df_in.iloc[i]["ATELNO"])

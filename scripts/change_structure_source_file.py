@@ -17,7 +17,7 @@ def change_structure(infile, dict_file, outfile):
     dict_out = {"PageID":[], "PageTitle":[], "ATELNO":[], "SearchScore":[]}
     for atel_ in atels:
         df_tmp = df_in[df_in["ATELNO"]==atel_]
-        sources_ = np.unique(df_tmp["Main ID (Simbad)"])
+        sources_ = np.unique(df_tmp["Main ID (Simbad/TNS)"])
         dict_out["PageTitle"] += list(sources_)
         dict_out["ATELNO"] += len(sources_) * [atel_]
         
