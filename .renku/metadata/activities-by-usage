@@ -54,6 +54,18 @@
                     "@renku_oid": "12ced02e54284f53a84e204e817bdff1687832d491e14b8b80b8fc64da0e1341",
                     "@renku_reference": true
                   },
+                  "data/dictionary_query_sources_simbad.json",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "9e707f74a2904f99822d3b69dad15951bbc25e834d494f5ba0e58dc41be4341d",
+                    "@renku_reference": true
+                  },
+                  "data/dictionary_query_sources_tns.json",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "8a946cd2b1a54cd4968803c2cfd6173397f65408db3d470f992f34b9b7193f69",
+                    "@renku_reference": true
+                  },
                   "data/dictionary_telescope_uri_2_int_id.json",
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
@@ -94,6 +106,12 @@
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
                     "@renku_oid": "b9251e08e5354a309c586640847c7b36d207ff8e248541628fc6f59735871d0f",
+                    "@renku_reference": true
+                  },
+                  "scripts/combine_simbad_tns_dictionaries.py",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "4ce1039c7f204bdba3544aeebe5c98e923f393c2b34048f0b7b65cb0571b0bd6",
                     "@renku_reference": true
                   },
                   "scripts/create_link_main_id_int_id.py",
