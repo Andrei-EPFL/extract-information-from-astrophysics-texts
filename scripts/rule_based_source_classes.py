@@ -17,7 +17,7 @@ def rule_based_class_detector(pattern_list, file_atels, file_atel_sources):
         dict_data = {}
 
         for pattern in pattern_list:    
-            for m in re.finditer(pattern.lower(), atel_text):
+            for m in re.finditer( f"\\b{pattern.lower()}\\b", atel_text):
                 source_ = m.group(0)
                 
                

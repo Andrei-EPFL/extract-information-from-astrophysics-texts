@@ -7,11 +7,21 @@ import sys
 
 def get_index(df_dict, list_new_reg, list_classes_source):
     index_classes_sources = []
+    index_new_reg = []
     for class_ in list_classes_source:
         index_classes_sources += df_dict[df_dict["Description"] == class_].index.to_list()
     
-    # df_dict.apply(lambda x: x.astype(str).str.lower())
-    print(df_dict, index_classes_sources)
+    df_low = df_dict.apply(lambda x: x.astype(str).str.lower())
+    
+    for class_ in list_new_reg:
+        index_new_reg += df_low[df_low["Description"] == class_].index.to_list()
+    
+    if len(index_new_reg)!=len(list_new_reg):
+        print(index_classes_sources, index_new_reg)
+        print(list_classes_source, list_new_reg)
+    
+    return index_classes_sources, index_new_reg
+
 
 def combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classes, simbad_node_file, outfile):
     df_atels   = pd.read_csv(file_atels)
@@ -28,6 +38,8 @@ def combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classe
         list_new_reg = []
 
         for class_reg in list_classes_regex:
+            if class_reg == "microlensing event":
+                class_reg = "(micro)lensing event"
             exists = 0
             for class_source in list_classes_source:
                 if class_reg == class_source.lower():
@@ -35,14 +47,13 @@ def combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classe
             
             if exists == 0:
                 list_new_reg.append(class_reg)
-        
-        get_index(df_dict, list_new_reg, list_classes_source)
+                exists = 0
+
+        index_classes_sources, index_new_reg = get_index(df_dict, list_new_reg, list_classes_source)
         
         dict_out["Source Class"] += list_new_reg + list_classes_source
         dict_out["ATELNO"] += [atel_] * len(list_new_reg + list_classes_source)
-        
-    
-    dict_out["Unique ID"] = [1] * len(dict_out["ATELNO"]) 
+        dict_out["Unique ID"] += index_new_reg + index_classes_sources
     
     df_out = pd.DataFrame(dict_out)
     df_out.to_csv(outfile)
