@@ -23,7 +23,7 @@ def change_structure(infile, dict_file, outfile):
         
         page_ids = []
         for source_ in sources_:
-            page_ids.append(2*dict_main_int[source_])
+            page_ids.append(3 * dict_main_int[source_] + 1)
         
         dict_out["PageID"] += page_ids
         

@@ -20,7 +20,7 @@ def change_structure(infile, dict_file, outfile):
     dict_out["PageTitle"] = df_in["Telescopes"].values
     
     for uri_ in df_in["URI"].values:
-        dict_out["PageID"].append(dict_uri_int[uri_])
+        dict_out["PageID"].append(3 * dict_uri_int[uri_])
         
     for score_ in scores_:
         dict_out[score_] = [1] * len(dict_out["ATELNO"])

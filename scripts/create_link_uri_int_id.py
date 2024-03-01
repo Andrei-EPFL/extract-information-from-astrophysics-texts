@@ -10,7 +10,7 @@ def main_id_to_int_id(infile, outfile):
         
     dict_out = {}
     for i, main_id in enumerate(main_ids):
-        dict_out[main_id] = -(2 * i + 1)
+        dict_out[main_id] = -(i)
     
     with open(outfile, "w") as fp:
         json.dump(dict_out , fp, indent=4)
