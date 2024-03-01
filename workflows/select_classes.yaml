@@ -55,6 +55,16 @@ steps:
     outputs:
       - combined-classes:
           path: data/ATEL_COMBINED_CLASSES.csv
+  step-four:
+    command: python $my-script $input-data $output-data
+    inputs:
+      - my-script:
+          path: scripts/change_structure_source_class_file.py
+      - input-data:
+          path: data/ATEL_COMBINED_CLASSES.csv
+    outputs:
+      - output-data:
+          path: data/ATEL_SOURCE_CLASSES_AS_CONCEPTS.csv
           
   # === Adding more steps ===
   # You can add as many steps as you want to your workflow by copy and pasting the step template above

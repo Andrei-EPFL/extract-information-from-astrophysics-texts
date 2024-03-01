@@ -33,7 +33,13 @@
                   "select-classes",
                   {
                     "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFileCompositePlan",
-                    "@renku_oid": "645b8df89bb5c6026e0dd4aa5153f9f592c2659c8fc3f5ed712f0134be6321bc",
+                    "@renku_oid": "a8a993ff9e771b1463f78504a91eb313079921d4d112c91464d94b5f9df2106d",
+                    "@renku_reference": true
+                  },
+                  "select-classes.step-four",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "04e78b3829d8cfcbb59071c648a08623585dee413c19d776e1ee444fb254f9bf",
                     "@renku_reference": true
                   },
                   "select-classes.step-one",

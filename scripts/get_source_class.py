@@ -21,7 +21,7 @@ def source_class(atel_sour_otype, atel_sour_conc, otype_label, outfile):
         class_list = []  
         for j in range(len(df_atel)):
             pageTitle = df_atel["PageTitle"][j]
-            print(pageTitle)
+            # print(pageTitle)
             df_aux  = df_tmp.loc[df_tmp["Main ID (Simbad/TNS)"] == pageTitle]
 
             main_id = df_aux["Main ID (Simbad/TNS)"].values[0]
