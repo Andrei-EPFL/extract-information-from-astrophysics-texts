@@ -36,6 +36,8 @@ def combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classe
             if exists == 0:
                 list_new_reg.append(class_reg)
         
+        get_index(df_dict, list_new_reg, list_classes_source)
+        
         dict_out["Source Class"] += list_new_reg + list_classes_source
         dict_out["ATELNO"] += [atel_] * len(list_new_reg + list_classes_source)
         
