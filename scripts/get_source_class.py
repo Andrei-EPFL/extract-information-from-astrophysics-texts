@@ -32,7 +32,7 @@ def source_class(atel_sour_otype, atel_sour_conc, otype_label, outfile):
                 classes = df_dict["Description"][df_dict["Id"]==otype].values
                 if len(classes) != 0:
                     class_list.append(classes[0])
-                print(atel_, main_id, otypes.split("|"), otype, classes)
+                # print(atel_, main_id, otypes.split("|"), otype, classes)
             
         dict_out["Classes"] += list(set(class_list))
         dict_out["ATELNO"] += len(list(set(class_list))) * [atel_]

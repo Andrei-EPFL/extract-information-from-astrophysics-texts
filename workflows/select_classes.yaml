@@ -40,7 +40,7 @@ steps:
       - source-classes:
           path: data/ATEL_SOURCE_CLASSES_MAIN_ID_OTYPE.csv
   step-three:
-    command: python $my-script $input-data $atel-classes $source-type $combined-classes
+    command: python $my-script $input-data $atel-classes $source-type $simbad-nodes $combined-classes
     inputs:
       - my-script:
           path: scripts/combine_source_classes.py
@@ -50,6 +50,8 @@ steps:
           path: data/ATEL_CLASSES.csv
       - source-type:
           path: data/ATEL_SOURCE_CLASSES_MAIN_ID_OTYPE.csv
+      - simbad-nodes:
+          path: data/simbad_otypes_nodes.csv
     outputs:
       - combined-classes:
           path: data/ATEL_COMBINED_CLASSES.csv

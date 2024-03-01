@@ -12,6 +12,12 @@
               {
                 "@renku_data_type": "builtins.tuple",
                 "@renku_data_value": [
+                  "/plans/038e4ca4009b4f68b87e73f5c7e079b0",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "aaa5cb871e06aea9699ee5b9e2c6287020d11d3c78eff567ffbd5a9feebae190",
+                    "@renku_reference": true
+                  },
                   "/plans/11ff56697f9f43399fea66e591bbe0b1",
                   {
                     "@renku_data_type": "renku.domain_model.workflow.plan.Plan",
@@ -64,6 +70,12 @@
                   {
                     "@renku_data_type": "renku.domain_model.workflow.plan.Plan",
                     "@renku_oid": "34408bafb8d0df5fbc3990679161719b59a1b03d19ae07ed4215f1ca0c4d16c2",
+                    "@renku_reference": true
+                  },
+                  "/plans/3e57314348f24278a1a113a602c6bf91",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFileCompositePlan",
+                    "@renku_oid": "645b8df89bb5c6026e0dd4aa5153f9f592c2659c8fc3f5ed712f0134be6321bc",
                     "@renku_reference": true
                   },
                   "/plans/416b79cfc0f7fa9cd117883bba1fe954",

@@ -5,12 +5,18 @@ import re
 import sys
 
 
-def combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classes, outfile):
+def get_index(df_dict, list_classes):
+    # for class_ in list_classes:
+    df_dict.apply(lambda x: x.astype(str).str.lower())
+    print(df_dict)
+
+def combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classes, simbad_node_file, outfile):
     df_atels   = pd.read_csv(file_atels)
     atels_ = df_atels["number"].values
     
     df_class_regex = pd.read_csv(file_atel_regex_classes)
     df_class_source_classes = pd.read_csv(file_atel_source_classes)
+    df_dict = pd.read_csv(simbad_node_file)
 
     dict_out = {"ATELNO": [], "Source Class": [], "Unique ID": []}
     for i, atel_ in enumerate(atels_):
@@ -47,8 +53,9 @@ if __name__ == "__main__":
     
     # file_atel_source_classes = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_SOURCE_CLASSES_MAIN_ID_OTYPE.csv"
     file_atel_source_classes = sys.argv[3]
-
-    outfile                  = sys.argv[4]
     
-    combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classes, outfile)
+    simbad_node_file       = sys.argv[4]
 
+    outfile                  = sys.argv[5]
+    
+    combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classes, simbad_node_file, outfile)
