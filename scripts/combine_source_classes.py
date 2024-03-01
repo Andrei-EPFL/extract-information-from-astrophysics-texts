@@ -1,0 +1,54 @@
+import pandas as pd
+import numpy as np
+import json
+import re
+import sys
+
+
+def combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classes, outfile):
+    df_atels   = pd.read_csv(file_atels)
+    atels_ = df_atels["number"].values
+    
+    df_class_regex = pd.read_csv(file_atel_regex_classes)
+    df_class_source_classes = pd.read_csv(file_atel_source_classes)
+
+    dict_out = {"ATELNO": [], "Source Class": [], "Unique ID": []}
+    for i, atel_ in enumerate(atels_):
+        list_classes_regex  = list(df_class_regex.loc[df_class_regex["ATELNO"] == atel_]["Sources"].values)
+        list_classes_source = list(df_class_source_classes.loc[df_class_source_classes["ATELNO"] == atel_]["Classes"].values)
+        list_new_reg = []
+
+        for class_reg in list_classes_regex:
+            exists = 0
+            for class_source in list_classes_source:
+                if class_reg == class_source.lower():
+                    exists = 1
+            
+            if exists == 0:
+                list_new_reg.append(class_reg)
+        
+        dict_out["Source Class"] += list_new_reg + list_classes_source
+        dict_out["ATELNO"] += [atel_] * len(list_new_reg + list_classes_source)
+        
+    
+    dict_out["Unique ID"] = [1] * len(dict_out["ATELNO"]) 
+    
+    df_out = pd.DataFrame(dict_out)
+    df_out.to_csv(outfile)
+      
+
+if __name__ == "__main__":
+
+    # file_atels               = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels.csv"
+    file_atels                 = sys.argv[1]
+    
+    # file_atel_regex_classes    = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_CLASSES.csv"
+    file_atel_regex_classes      = sys.argv[2]
+    
+    # file_atel_source_classes = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_SOURCE_CLASSES_MAIN_ID_OTYPE.csv"
+    file_atel_source_classes = sys.argv[3]
+
+    outfile                  = sys.argv[4]
+    
+    combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classes, outfile)
+

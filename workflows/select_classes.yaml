@@ -1,0 +1,63 @@
+# === Welcome to the template Renku Workflow file! ===
+# You can use this file to encode in what order your data processing steps should be run,
+# making it easier for you to run your workflow, and for others to understand it!
+
+# === How to use this template ===
+# Replace the script and data paths in the template below to match your analysis commands. 
+# Then, run `renku run my-workflow.yaml` in a terminal to execute the workflow!
+# If you are working in a notebook, run `! renku run my-workflow.yaml` in a notebook cell. 
+
+# === Docs ===
+# To learn much more about what you can do with the Renku Workflow File, see our docs:
+# https://renku.readthedocs.io/en/stable/topic-guides/workflows/workflow-file.html
+
+name: select-classes
+steps:
+  step-one:
+    command: python $my-script $input-data $simbad-nodes $atel-classes
+    inputs:
+      - my-script:
+          path: scripts/rule_based_source_classes.py
+      - input-data:
+          path: data/Processed_Atels.csv
+      - simbad-nodes:
+          path: data/simbad_otypes_nodes.csv
+    outputs:
+      - atel-classes:
+          path: data/ATEL_CLASSES.csv
+  step-two:
+    command: python $my-script $sources $source-type $simbad-nodes $source-classes
+    inputs:
+      - my-script:
+          path: scripts/get_source_class.py
+      - sources:
+          path: data/ATEL_SOURCES_AS_CONCEPTS.csv
+      - source-type:
+          path: data/ATEL_SOURCES_MAIN_ID_OTYPE.csv
+      - simbad-nodes:
+          path: data/simbad_otypes_nodes.csv
+    outputs:
+      - source-classes:
+          path: data/ATEL_SOURCE_CLASSES_MAIN_ID_OTYPE.csv
+  step-three:
+    command: python $my-script $input-data $atel-classes $source-type $combined-classes
+    inputs:
+      - my-script:
+          path: scripts/combine_source_classes.py
+      - input-data:
+          path: data/Processed_Atels.csv
+      - atel-classes:
+          path: data/ATEL_CLASSES.csv
+      - source-type:
+          path: data/ATEL_SOURCE_CLASSES_MAIN_ID_OTYPE.csv
+    outputs:
+      - combined-classes:
+          path: data/ATEL_COMBINED_CLASSES.csv
+          
+  # === Adding more steps ===
+  # You can add as many steps as you want to your workflow by copy and pasting the step template above
+  # TIP: To run just one step from a workflow, simply add the step name to the command, like this:
+  #   `renku run my-workflow.yaml make-plot`
+  # make-plot:
+    # command: python $another-script $output-data $my-plot
+    # ...

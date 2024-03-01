@@ -45,8 +45,14 @@ def source_class(atel_sour_otype, atel_sour_conc, otype_label, outfile):
 if __name__ == "__main__":
     data_path = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/"
     
-    atel_sour_conc  = f"{data_path}/ATEL_SOURCES_AS_CONCEPTS.csv" 
-    atel_sour_otype = f"{data_path}/ATEL_SOURCES_MAIN_ID_OTYPE.csv" 
-    otype_label = f"{data_path}/simbad_otypes_nodes.csv"
-    outfile   = f"{data_path}/ATEL_SOURCE_CLASSES_MAIN_ID_OTYPE.csv"
+    # atel_sour_conc  = f"{data_path}/ATEL_SOURCES_AS_CONCEPTS.csv" 
+    atel_sour_conc  = sys.argv[1] 
+    # atel_sour_otype = f"{data_path}/ATEL_SOURCES_MAIN_ID_OTYPE.csv" 
+    atel_sour_otype = sys.argv[2] 
+    # otype_label = f"{data_path}/simbad_otypes_nodes.csv"
+    otype_label = sys.argv[3]
+    
+    # outfile   = f"{data_path}/ATEL_SOURCE_CLASSES_MAIN_ID_OTYPE.csv"
+    outfile   = sys.argv[4]
+
     source_class(atel_sour_otype, atel_sour_conc, otype_label, outfile)

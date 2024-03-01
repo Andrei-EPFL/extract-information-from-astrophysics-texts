@@ -12,16 +12,34 @@
               {
                 "@renku_data_type": "builtins.tuple",
                 "@renku_data_value": [
+                  "data/ATEL_CLASSES.csv",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "88edcaf594904856af0234de49fd5f8f9686c083c14949dbbd03041bf5eee702",
+                    "@renku_reference": true
+                  },
                   "data/ATEL_SOURCES.csv",
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
                     "@renku_oid": "f7093ae3ec2d4067b9641a9d9fe05ef0b32e6fc494444a4880f641febb4397ee",
                     "@renku_reference": true
                   },
+                  "data/ATEL_SOURCES_AS_CONCEPTS.csv",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "798dde421ece410dac4ff75cb83b5a868876ed8e29614d65b673c3afa7d82172",
+                    "@renku_reference": true
+                  },
                   "data/ATEL_SOURCES_MAIN_ID_OTYPE.csv",
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
                     "@renku_oid": "c989164b9bab490b93115c704ff52610bd165102fd554b51bed1266b321f2b55",
+                    "@renku_reference": true
+                  },
+                  "data/ATEL_SOURCE_CLASSES_MAIN_ID_OTYPE.csv",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "f6166d9c3ba54e6eb7f703b7c6e959c13f2a9433dd884c8686bafe16d3966376",
                     "@renku_reference": true
                   },
                   "data/ATEL_TELESCOPES_TRIPLE.csv",
@@ -78,6 +96,12 @@
                     "@renku_oid": "53afc36d94e5459baea7fb27da4bc00b42c913eb6a8844fe9231866019ac1be2",
                     "@renku_reference": true
                   },
+                  "data/simbad_otypes_nodes.csv",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "2053c75458f54171a6243ec29cfa771545f186e4f35b4e00ba08968d36820c19",
+                    "@renku_reference": true
+                  },
                   "scripts/add_info_simbad.py",
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
@@ -114,6 +138,12 @@
                     "@renku_oid": "4ce1039c7f204bdba3544aeebe5c98e923f393c2b34048f0b7b65cb0571b0bd6",
                     "@renku_reference": true
                   },
+                  "scripts/combine_source_classes.py",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "985e923bf3304a5cb9fda43218ac83fbbdd4f16e40de44ff948cdb5726e92afc",
+                    "@renku_reference": true
+                  },
                   "scripts/create_link_main_id_int_id.py",
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
@@ -126,10 +156,22 @@
                     "@renku_oid": "d96cc36beb0048d2a1f8515aa13798b7498e70ea18ab4852940afaf2bbbc0153",
                     "@renku_reference": true
                   },
+                  "scripts/get_source_class.py",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "bce1c8e0fd9e4ed884c6142edd1791cb1c4ea18b57364c58b12e442698c68f77",
+                    "@renku_reference": true
+                  },
                   "scripts/query_info_simbad.py",
                   {
                     "@renku_data_type": "persistent.list.PersistentList",
                     "@renku_oid": "8da730c463dc4a4483bd0ac6d97e1d8f58b0cd99423149039c84ff83e28e5d3f",
+                    "@renku_reference": true
+                  },
+                  "scripts/rule_based_source_classes.py",
+                  {
+                    "@renku_data_type": "persistent.list.PersistentList",
+                    "@renku_oid": "045b3f66771547af98496d0ab9eaa96df1e149d2cb244c10b954d77e89e0b671",
                     "@renku_reference": true
                   },
                   "scripts/rule_based_sources.py",
