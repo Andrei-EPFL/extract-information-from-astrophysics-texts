@@ -7,7 +7,7 @@ import sys
 
 def get_index(df_dict, list_new_reg, list_classes_source):
     index_classes_sources = []
-    for class_ in list_classes_sources:
+    for class_ in list_classes_source:
         index_classes_sources += df_dict[df_dict["Description"] == class_].index.to_list()
     
     # df_dict.apply(lambda x: x.astype(str).str.lower())
