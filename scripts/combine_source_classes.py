@@ -5,10 +5,13 @@ import re
 import sys
 
 
-def get_index(df_dict, list_classes):
-    # for class_ in list_classes:
-    df_dict.apply(lambda x: x.astype(str).str.lower())
-    print(df_dict)
+def get_index(df_dict, list_new_reg, list_classes_source):
+    index_classes_sources = []
+    for class_ in list_classes_sources:
+        index_classes_sources += df_dict[df_dict["Description"] == class_].index.to_list()
+    
+    # df_dict.apply(lambda x: x.astype(str).str.lower())
+    print(index_classes_sources)
 
 def combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classes, simbad_node_file, outfile):
     df_atels   = pd.read_csv(file_atels)
