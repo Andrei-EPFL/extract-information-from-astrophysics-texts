@@ -1,6 +1,12 @@
 # Rule Based Source and Telescope Detector
 
 In this project, I want to develop the detector of sources and telescopes from the atels
+## Important websites
+
+[Query Simbad](https://simbad.cds.unistra.fr/simbad/sim-fid)
+[Object types Simbad](https://simbad.cds.unistra.fr/guide/otypes.htx)
+[TNS API manual](https://www.wis-tns.org/sites/default/files/api/TNS_APIs_manual.pdf)
+[IVOA object type ontology](https://www.ivoa.net/rdf/object-type/2020-10-06/object-type.html)
 
 ## Introduction
 
