@@ -1,0 +1,125 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15640: Chandra identifies M15 X-2 as the source currently in outburst in M15 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:10 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15639">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15641">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15640%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Chandra identifies M15 X-2 as the source currently in outburst in M15</h1></CENTER>
+<P ALIGN=CENTER>ATel #15640; <EM> <STRONG><A HREF="mailto:jeroen@space.mit.edu">J. Homan (Eureka Scientific), M. van den Berg (Harvard/CfA), C. Heinke (University of Alberta), D. Pooley (Trinity University, Eureka Scientific)</A></STRONG><BR> on <STRONG>2 Oct 2022; 07:27 UT</STRONG><BR><EM>Credential Certification: Jeroen Homan (jeroen@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Globular Cluster, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>X-ray emission from the globular cluster M15 has increased by a factor of 3 over the average, since late August 2022 (ATel #<A href=https://www.astronomerstelegram.org/?read=15586>15586</A>). M15 hosts two persistent X-ray binaries (AC 211 and M15 X-2; White & Angelini 2001, ApJ, 561, 101) and at least one transient X-ray source (M15 X-3; Heinke et al. 2009, ApJ, 692, 584). Observations with Swift/XRT on September 3 yielded an X-ray position close to M15 X-2 (2.3 arcsec offset) and AC 211 (2.6 arcsec offset), but the large error radius (2.4 arcsec, 90% confidence) meant that the source of the outburst could not be identified unambiguously (ATel #<A href=https://www.astronomerstelegram.org/?read=15589>15589</A>). NICER observations of the current outburst revealed a type-I X-ray burst (ATel #<A href=https://www.astronomerstelegram.org/?read=15593>15593</A>), which suggests that M15 X-2 is the source of the outburst, since AC 211 has never shown such bursts before. On the other hand, radio observations of M15 on September 6 only detected a single source, consistent with AC 211 (ATel #<A href=https://www.astronomerstelegram.org/?read=15604>15604</A>), suggesting that AC 211 might be the source of the X-ray outburst.  
+ 
+<p> 
+ 
+To investigate the source of the current X-ray outburst we observed M15 with Chandra/ACIS-S for 9.3 ks, starting on September 27 at 05:06 UTC. Since NICER observations indicated that the source was still bright, the High Energy Transmission Grating was inserted to reduce the effects of pile-up. Two sources are detected in the zeroth order image, with positions consistent with those of AC 211 and M15 X-2. The broader point-spread-function wings of M15 X-2 suggest that this source is the brighter of the two, but the effects of pile-up result in a lower peak-count rate in the center of the point-spread-function. Inspection of the first order HEG spectra, which are not affected by pile-up, shows that M15 X-2 has a ~3.3 times higher count rate than AC 211. We therefore conclude that M15 X-2 is the source that is currently in outburst.  
+ 
+<p> 
+ 
+We thank the Chandra staff for their help in executing this observation.  
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15640 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15640> Chandra identifies M15 X-2 as the source currently in outburst in M15 </a></TD>
+<TR  valign=top><TD class="rnum" > 15604 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15604> e-MERLIN radio observations of M15 </a></TD>
+<TR  valign=top><TD class="rnum" > 15593 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15593> NICER detects a type I X-ray burst from the M15 field </a></TD>
+<TR  valign=top><TD class="rnum" > 15589 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15589> Swift confirms outburst of transient in M15 </a></TD>
+<TR  valign=top><TD class="rnum" > 15586 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15586> MAXI/GSC detection of a new X-ray outburst from M15 </a></TD>
+<TR  valign=top><TD class="rnum" > 5490 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5490> Chandra observation of the globular cluster M15: X-2 is the source of the current activity </a></TD>
+<TR  valign=top><TD class="rnum" > 5396 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5396> Swift/XRT associates X-ray brightening episode in M15 to a source in its core </a></TD>
+<TR  valign=top><TD class="rnum" > 5327 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5327> MAXI/GSC detection of an outburst of an X-ray source in  M15 following a bright X-ray burst </a></TD>
+<TR  valign=top><TD class="rnum" > 3393 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3393> Chandra HRC confirms that M15 X-2 is the currently flaring source in M15  </a></TD>
+<TR  valign=top><TD class="rnum" > 3378 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3378> EVLA observations suggest that M15 X-2 is the currently flaring source in M15  </a></TD>
+<TR  valign=top><TD class="rnum" > 3363 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3363> Swift/XRT measurement of position and X-ray spectrum of M15 X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 3356 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3356> MAXI/GSC detection of X-ray activities in the globular cluster M15 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

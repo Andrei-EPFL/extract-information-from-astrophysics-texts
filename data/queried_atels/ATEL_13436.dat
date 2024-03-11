@@ -1,0 +1,120 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13436: ZTF Bright Transient Survey classifications with Apache Point Observatory </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:00 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13435">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13437">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13436%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ZTF Bright Transient Survey classifications with Apache Point Observatory</h1></CENTER>
+<P ALIGN=CENTER>ATel #13436; <EM> <STRONG><A HREF="mailto:melissalynngraham@gmail.com">B. Sipocz, M. L. Graham, K. J. Bell, E. C. Bellm, Z. Golkhou (UW), C. Fremling, A. Dahiwale, Y. Sharma, S. R. Kulkarni, R. Walters, N. Blagorodnova, J. D. Neill (Caltech), A. A. Miller (Northwestern), K. Taggart, D. A. Perley (LJMU), A. Goobar (OKC), on behalf of the Zwicky Transient Facility collaboration</A></STRONG><BR> on <STRONG>1 Feb 2020; 03:05 UT</STRONG><BR><EM>Credential Certification: Melissa Lynn Graham (melissalynngraham@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+The Zwicky Transient Facility (ZTF; ATel #<A href=https://www.astronomerstelegram.org/?read=11266>11266</A>) Bright Transient Survey (BTS; ATel #<A href=https://www.astronomerstelegram.org/?read=11688>11688</A>; see also Fremling et al. 2019, arXiv:1910.12973) reports spectral classifications obtained with the Dual Imaging Spectrograph (range 340-1000nm, spectral resolution R~1000) mounted on the 3.5m telescope at Apache Point Observatory, and reduced with PyDIS (Davenport et al. 2016,<A href="http://doi.org/10.5281/zenodo.58753"> http://doi.org/10.5281/zenodo.58753 </A> ). Classifications were done with SNID (Blondin & Tonry, 2007, ApJ, 666, 1024) or GELATO (Harutyunyan et al., 2008, A&A, 488, 383). All of the following classifications have been reported to the TNS and the spectra are publicly available. 
+</p> 
+ 
+<pre> 
+    ZTF Name | IAU Name |  RA (J2000) |  Dec (J2000) | Disc. date |   Disc. name | Disc. mag | Spec. Date | Redshift |   Class | Notes    
+------------ | -------- | ----------- | ------------ | ---------- | ------------ | --------- | ---------- | -------- | ------- | ----- 
+ZTF20aaeujsk |  2020aqo | 08:41:57.51 | -17:54:45.04 | 2020-01-11 | ZTF20aaeujsk |     19.07 | 2020-01-23 |    0.067 |    SNIa |  
+ZTF20aabqisb |   2020kq | 17:06:03.67 | +70:46:31.22 | 2020-01-02 | ZTF20aabqisb |     19.15 | 2020-01-23 |   0.0513 |    SNIa | [2] 
+ZTF20aabbvcx |   2020oz | 00:49:56.27 | +15:43:29.77 | 2020-01-08 | ZTF20aabbvcx |     18.78 | 2020-01-31 |    0.077 |    SNIa | [2] 
+ZTF20aadxrvb |   2020rc | 11:50:34.08 | -04:20:22.69 | 2020-01-05 | ZTF20aadxrvb |     19.01 | 2020-01-31 |    0.081 |   SNIIn |  
+ZTF20aadfyjl |   2020hz | 05:31:10.51 | +01:43:09.02 | 2020-01-05 | ZTF20aadfyjl |     18.73 | 2020-01-31 |    0.049 |     SNI | [2,3] 
+</pre> 
+ 
+<p> 
+[1] First reported to TNS by ALeRCE.<br> 
+[2] First reported to TNS by AMPEL.<br> 
+[3] The spectrum matches both SN Ia and Ic templates and has significant contribution from the host. 
+ 
+<p> 
+ZTF is a project led by PI S. R. Kulkarni at Caltech (see ATEL #<A href=https://www.astronomerstelegram.org/?read=11266>11266</A>), and includes IPAC; WIS, Israel; OKC, Sweden; JSI/UMd, USA; UW,USA; DESY, Germany; NRC, Taiwan; UW Milwaukee, USA and LANL USA. ZTF acknowledges the generous support of the NSF under AST MSIP Grant No 1440341. Alert distribution service provided by the DiRAC Institute at the University of Washington. Alert filtering is being undertaken by the GROWTH marshal system, supported by NSF PIRE grant 1545949. 
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

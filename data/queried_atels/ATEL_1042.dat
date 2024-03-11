@@ -1,0 +1,125 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1042: Suzaku Observations of XTE J1856+053 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:32 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1041">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1043">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1042%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Suzaku Observations of XTE J1856+053</h1></CENTER>
+<P ALIGN=CENTER>ATel #1042; <EM> <STRONG><A HREF="mailto:ecackett@umich.edu">E. Cackett, J. Miller (Michigan), T. Dotani (ISAS/JAXA), Y. Fukazawa (Hiroshima Univ.), L. Gallo (St Andrews), A. Kubota (RIKENN/Shibaura Inst. of Tech.), G. Miniutti (Cambridge), S Naik (ISAS/JAXA), S. Nakamura (RIKEN/Tokyo Sci. Univ.), T. Tamagawa (RIKEN/Tokyo Sci. Univ.), Y. Ueda (Kyoto Univ.), K. Yamaoka (Aoyama Gakuin Univ.), and the Suzaku team </A></STRONG><BR> on <STRONG>3 Apr 2007; 14:36 UT</STRONG><BR><EM>Credential Certification:  Edward Cackett (ecackett@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1062">1062</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+We report on Suzaku observations of the black-hole transient XTE J1856+053 which recently went into outburst (see ATEL #<A href=https://www.astronomerstelegram.org/?read=1024>1024</A>, #<A href=https://www.astronomerstelegram.org/?read=1026>1026</A>, #<A href=https://www.astronomerstelegram.org/?read=1038>1038</A>).<br><br>  
+  
+Suzaku performed a ~25 ks observation of this source starting on March 19th, with the XIS operated in normal mode with a 1/4 window and the aim point at the HXD nominal position.<br><br>  
+  
+We fit the extracted spectra from the XIS0, XIS1 and XIS3 simultaneously in XSPEC.  The source is well fit by a dominant disk blackbody with a weak power-law tail.  From our initial fits, we find, N_H = (3.3 Â± 0.1)E22 cm-2, T_in = 0.77 Â± 0.01 keV.  The power-law is not well constrained in the XIS band. The spectrum is consistent with a high/soft state. We note that the column density we find is consistent with the galactic column towards XTE J1856+053.  The 0.5-10 keV source flux is (1.2 +/- 0.2)E-9 ergs cm^-2 s^-1.<br><br>  
+  
+There is no clear evidence for any iron emission or absorption features in the spectrum as has been seen in the high/soft state of other black hole transients.  Further detailed analysis of this data will be presented in a forthcoming paper. 
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16131 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16131> MAXI/GSC detection of a new X-ray outburst from XTE J1856+053 </a></TD>
+<TR  valign=top><TD class="rnum" > 13511 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13511> MAXI/GSC detection of a new outburst from the black hole candidate XTE J1856+053 </a></TD>
+<TR  valign=top><TD class="rnum" > 7591 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7591> S.E. Motta (Oxford), A. Sanna (UNICA), D. Altamirano (Southampton), A. Rushton (Oxford, Southampton), R. Fender (Oxford) </a></TD>
+<TR  valign=top><TD class="rnum" > 7579 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7579> MAXI/GSC detection of a successive X-ray outburst from the black hole candidate XTE J1856+053 </a></TD>
+<TR  valign=top><TD class="rnum" > 7338 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7338> Radio non-detection of XTEJ1856+053 </a></TD>
+<TR  valign=top><TD class="rnum" > 7278 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7278> Swift XRT confirms the new outburst of the X-ray transient XTE J1856+053 </a></TD>
+<TR  valign=top><TD class="rnum" > 7233 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7233> MAXI/GSC detection of a new X-ray outburst from the black hole candidate XTE J1856+053 </a></TD>
+<TR  valign=top><TD class="rnum" > 7228 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7228> ASAS-SN Discovery of A Probable Supernova in SDSS J085940.13+151113.6 </a></TD>
+<TR  valign=top><TD class="rnum" > 1093 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1093> XTE J1856+053 observed by Swift/BAT </a></TD>
+<TR  valign=top><TD class="rnum" > 1072 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1072> The near-infrared counterpart to XTE J1856+053 </a></TD>
+<TR  valign=top><TD class="rnum" > 1062 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1062> XMM-Newton observation of XTE J1856+053 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1042 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1042> Suzaku Observations of XTE J1856+053 </a></TD>
+<TR  valign=top><TD class="rnum" > 1038 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1038> RXTE/PCA observations of the black hole binary candidate XTE J1856+053 </a></TD>
+<TR  valign=top><TD class="rnum" > 1026 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1026> Swift/XRT localisation of XTE J1856+053 </a></TD>
+<TR  valign=top><TD class="rnum" > 1024 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1024> New Outburst of X-ray Transient XTE J1856+053 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,115 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1353: Extremely Bright X-ray Transient Likely in NGC 2770 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:42 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1352">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1354">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1353%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Extremely Bright X-ray Transient Likely in NGC 2770</h1></CENTER>
+<P ALIGN=CENTER>ATel #1353; <EM> <STRONG><A HREF="mailto:eberger@astro.princeton.edu">Edo Berger and Alicia Soderberg (Princeton University)</A></STRONG><BR> on <STRONG>10 Jan 2008; 13:52 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification:  Alicia M. Soderberg (ams@astro.caltech.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1356">1356</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1368">1368</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+Follow-up observations of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2007uy>SN2007uy</a> with the Swift/XRT reveal a new transient source about 95 arcsec away from the SN position at RA=09:09:30.7, Dec=+33:08:19 (J2000).  This position coincides with the outskirts of the host galaxy of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2007uy>SN2007uy</a> (NGC 2770).  The object was not detected in the previous observation of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2007uy>SN2007uy</a> (ATEL #<A href=https://www.astronomerstelegram.org/?read=1350>1350</A>) and is detected only in the first 1 ksec of the new observation.  During that time the light curve is FRED-like with a rise time of about 50 sec and a decay to the background level by about 600 sec.  The source is not detected in the subsequent 4 ksec of data that intermittently cover 5-24 ksec after the flare.  The average count rate is about 1 cps, which at the distance of NGC2770 (d=27 Mpc) corresponds to a luminosity of about 4x10^42 erg/s.  This is in excess of 10^4 times the Eddington luminosity of a solar mass object.  No coincident object is detected in the simultaneous Swift/UVOT data or in archival DSS and 2MASS images.    
+  
+Alternatively, this may be a foreground bright stellar flare (with L_X/L_bol=10^-3), but this would require a solar-type star at a distance of only 25 pc or an M dwarf at 2 pc, both of which would be detectable in optical and near-IR images.  An extreme stellar flare with L_X=L_bol would require distances of about 500 and 50 pc, respectively.    
+  
+Given the high luminosity at the distance of NGC 2770, the light curve shape, and the integrated energy of about 10^45 erg, we hypothesize that this object may be a weak X-ray Flash, perhaps analogous to GRB980425/<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/1998bw>SN1998bw</a>.  
+  
+Deep optical and near-IR observations to search for a counterpart are encouraged.  Radio observations are in progress.
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 1368 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1368> Chandra Detection of the Type Ibc SNe 2007uy and 2008D in NGC 2770 </a></TD>
+<TR  valign=top><TD class="rnum" > 1356 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1356> Swift UVOT Observations of the X-ray transient in NGC 2770 </a></TD>
+<TR  valign=top><TD class="rnum" > 1355 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1355> A Giant X-ray Flare in NGC 2770 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1353 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1353> Extremely Bright X-ray Transient Likely in NGC 2770 </a></TD>
+<TR  valign=top><TD class="rnum" > 1350 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1350> Discovery of Radio Emission from SN 2007uy </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

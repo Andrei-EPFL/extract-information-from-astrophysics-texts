@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14512: A NuSTAR Observation of the black hole candidate XTE J1859+226 at a low Eddington fraction </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:34 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14511">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14513">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14512%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">A NuSTAR Observation of the black hole candidate XTE J1859+226 at a low Eddington fraction</h1></CENTER>
+<P ALIGN=CENTER>ATel #14512; <EM> <STRONG><A HREF="mailto:pdraghis@umich.edu">Paul A. Draghis (University of Michigan), Jon M. Miller (University of Michigan), Mayura Balakrishnan (University of Michigan), Mark Reynolds (University of Michigan), Abigail Stevens (University of Michigan), Bailey Tetarenko (University of Michigan), Nicolas Trueba (University of Michigan), Abderahmen Zoghbi (University of Michigan)</A></STRONG><BR> on <STRONG>5 Apr 2021; 22:01 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Paul Draghis (pdraghis@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The black hole LMXB system XTE J1859+226 was observed to brighten in optical in February 2021 using ZTF (ATel #<A href=https://www.astronomerstelegram.org/?read=14372>14372</A>) and in X-rays using Swift (ATel #<A href=https://www.astronomerstelegram.org/?read=14375>14375</A>). We observed the source using NuSTAR on 2021 February 13 under ObsID 90701305002 for a net exposure of 41 ks, with an average count rate of 0.1 counts/second when combining the two FPM NuSTAR sensors. <p> 
+<p> 
+The light curve shows no variability on the time scale of the observation. Spectra were extracted from circular regions with 60 arcsecond radii centered at the position of the source with similar sized background regions. The spectra are dominated by the background flux above 20 keV, so all spectral analysis was performed in the 3-20 keV band. The spectra were binned to have a minimum of 20 counts per bin. All uncertainties reported represent the 90% confidence ranges for each parameter. <p> 
+<p> 
+Fitting the spectra with a power law produces a good fit, with chi2/dof = 79.30/85 (0.93), returning a value of the photon index of the power law Gamma = 1.84 +/- 0.12. The fit shows evidence of residual emission in the 6-7 keV range, which can be linked to reflection from the accretion disk. Reflection can be used to determine the geometry of the flow and the inner radius of the accretion disk, especially at low Eddington fractions. We explored whether the data supports a Gaussian emission line. Adding a Gaussian component to the power law model and fitting for its position, width, and normalization returns as best fit parameters a line centered at 6.7 +0.2/-0.3 keV with a FWHM of 0.2 +0.8/-0.2 keV and an equivalent width of 270 +/- 230 eV, without changing the power law index. The addition of the Gaussian component improves the fit, producing a chi2/dof = 73.21/82 (0.89). The change in chi2 of 6.09 at the cost of three extra parameters gives an improvement at the level of 1.6 sigma. This line is consistent with both the Fe K line and with He-like Fe XXV. We note additional residual emission in the 8-9 keV range which, when fitted with a second Gaussian component, produces a chi2/dof = 65.32/79 (0.83). The line center of this second Gaussian component is at 8.4 +/- 0.2 keV and the FWHM is 0.5 +0.7/-0.5 keV, with an equivalent width of 370 +/-310 eV.<p> 
+<p> 
+The 1-10 keV flux of XTE J1859+226 at the time of this observation was 1.23 E-12 erg/cm^2/s and the 0.3-8 keV flux of 1.56 E-12 erg/cm^2/s was three orders of magnitude larger than the quiescent flux of this source (1.5 E-15 erg/cm^2/s) predicted by Tomsick et al. 2003. For the parameter estimates from literature of the distance to XTE J1859+226 and the mass of the central black hole, the Eddington fraction of the source during the observation was in the range of 0.03 - 0.30 %. Tomsick et al. 2009 found that at a similarly low Eddington fraction (0.14%), the black hole GX 339-4 shows evidence of an accretion disk truncated at more than 35 R_g, suggesting that at low luminosity the inner part of the disk is not present, unlike during high luminosity phases. While additional fits with reflection models suggest the possibility of an accretion disk truncated at large distances, for XTE J1859+226, the data are unable to significantly distinguish between a disk truncated at the ISCO or at larger radii.<p> 
+<p> 
+We thank Fiona Harrison and the NuSTAR planning team for executing this observation.<p> 
+<p> 
+ 
+References:<p> 
+<p> 
+Tomsick, J. A., Corbel, S., Fender, R., et al. 2003, ApJL, 597, L133;<p> 
+Tomsick, J. A., Yamaoka, K., Corbel, S., et al. 2009, ApJL, 707, L87. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 14512 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14512> A NuSTAR Observation of the black hole candidate XTE J1859+226 at a low Eddington fraction </a></TD>
+<TR  valign=top><TD class="rnum" > 14484 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14484> Detection of Low Frequency QPO in GX 339-4 with NuSTAR </a></TD>
+<TR  valign=top><TD class="rnum" > 14415 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14415> Optical fading of black hole LMXB XTE J1859+226 during its current mini-outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 14375 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14375> Swift detects X-rays from XTE J1859+226; continued optical brightening. </a></TD>
+<TR  valign=top><TD class="rnum" > 14372 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14372> ZTF detects an optical brightening of XTE J1859+226 </a></TD>
+<TR  valign=top><TD class="rnum" > 2845 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2845> Optical re-brightening of the black hole binary XTE J1859+226 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

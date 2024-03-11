@@ -1,0 +1,115 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13781: Low-frequency detection of FRB180916 with the uGMRT </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:11 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13780">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13782">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13781%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Low-frequency detection of FRB180916 with the uGMRT</h1></CENTER>
+<P ALIGN=CENTER>ATel #13781; <EM> <STRONG><A HREF="mailto:vishalg@berkeley.edu">Ketan R Sand (University of Delhi), Vishal Gajjar (UC Berkeley), Maura Pilia (INAF-OACagliari), Sanjay Kudale (NCRA-TIFR), Bhal Chandra Joshi (NCRA-TIFR), Vandana S Jagtap (Maharashtra Institute of Technology, Pune), Alak Ray (HBSCE-TIFR), Avinash Deshpande (IUCAA), Biplab Bijay (NCRA-TIFR), Biprateep Dey (University of Pittsburgh), Boris Kalita ( CEA, Paris-Saclay), Debades Bandyopadhyay (SINP, Kolkata), Debashish Jena (deceased), Dipankar Bhattacharya (IUCAA), Gaurav Waratkar (IIT Mumbai), Gururaj Wagle (HBSCE-TIFR), Jaikhomba Singha (IIT Roorkie), Manjari Bagchi (IMSc , Chennai), Mayuresh P. Surnis (JBCA, Manchester), Sajad Bhat (SINP, Kolkata), Satyam Mishra (NISER, Bhubhaneswar), Sushan Konar (NCRA-TIFR), Yogesh Maan (ASTRON-NIRA)</A></STRONG><BR> on <STRONG>4 Jun 2020; 19:56 UT</STRONG><BR><EM>Credential Certification: Vishal Gajjar (vishalg@berkeley.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Transient, Fast Radio Burst</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The FRB 180916.J0158+65 is one of the only known periodically active Fast Radio Bursts (FRBs) with a 16.35 days period [Amiri et al. (2020), arXiv:2001.10275]. Green Bank Telescope [Chawla et al. (2020), arXiv:2004.02862] and Sardinia Radio Telescope [Pilia et al (2020), arXiv:2003.12748] recently reported lower-frequency detection of FRB 180916 across 300 - 400 MHz and 296 - 360 MHz, respectively. We observed FRB 180916 during one of its predicted active windows for a total of 9 hours across 300 - 500 MHz (Band 3) with the upgraded Giant Metrewave Radio Telescope (uGMRT) using the Director's Discretionary Time. The observations were split into two windows; 2020 March 23 06:31:19 UTC for 5 hours and 2020 March 24 06:17:57 UTC for 4 hours. We used 20 antenna phased array beam and coherently dedispersed baseband voltages in realtime around a fiducial DM of 349 pc-cm^-3 for each of 2048 sub-bands. After flagging radio frequency interferences, an incoherent search across these sub-bands was performed using a GPU accelerated pipeline named SPANDAK (Gajjar et al. 2018 ApJ, 863, 2) across DM range of  0 to 500 pc-cm^-3. This pipeline is primarily setup and actively being used to search for FRBs and RRATs with the ongoing uGMRT pulsar survey at similar frequencies. 
+</p> 
+Here, we report the detection of 4 bursts from the FRB 180916.J0158+65 across 300 to 500 MHz with the uGMRT. 
+</p> 
+These are the first widest instantaneous bandwidth detections of these bursts (or any FRB) at lowest radio frequencies. Attached preliminary detection plots show a wide variety of spectral structures which will be investigated further due to the excellent wide-bandwidth capabilities of uGMRT. Some of the properties of these bursts, obtained from standard radiometer equation and preliminary analysis based on the detection properties, are shown in a table below. We found that the peak flux density of these bursts varies between 0.1 to 1.7 Jy (upper limits) with widths ranging from 5 to 11 milliseconds (upper limits). Further analysis and detailed spectro-temporal properties will be reported in future publication (K Sand et al. 2020 in prep). 
+</p> 
+With these observations, we confirm periodic activity and the low-frequency emission of FRB 180916 across a wider instantaneous bandwidth. We encourage more observations across different wavebands during active windows in upcoming months to further investigate spectral coverage of FRB emission mechanism. We thank the observatory Director to grant us time and all of the GMRT staff for their help with these observations. GMRT is run by the National Centre for Radio Astrophysics of the Tata Institute of Fundamental Research. 
+</p> 
+<pre><span class="inner-pre" style="font-size: 11px"> 
+| Burst |   Time of arrival(UTC) | Fluence (Jy ms) | SNR   | Width (ms) | 
+|-----------------------------------------------------------------------| 
+| B1	| 23 March, 10:07:02.778 |        	8.89 |95.51  |  5.24  	| 
+| B2	| 23 March, 10:53:34.901 |      	15.11 |114.75 | 10.49  	| 
+| B3	| 24 March, 08:28:40.842 |        	1.53 |11.6   | 10.49  	| 
+| B4	| 24 March, 09:31:23.901 |        	3.51 |26.65  | 10.49  	| 
+</span></pre> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://seti.berkeley.edu/FRB180916/FRB180916_uGMRT_detections.pdf">Detection Plots</A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

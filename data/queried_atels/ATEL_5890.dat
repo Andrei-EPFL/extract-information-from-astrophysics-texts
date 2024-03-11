@@ -1,0 +1,173 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5890: GMRT discovery of a 1.69 ms radio pulsar associated with XSS J12270-4859 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:05 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5889">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5891">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5890%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">GMRT discovery of a 1.69 ms radio pulsar associated with XSS J12270-4859</h1></CENTER>
+<P ALIGN=CENTER>ATel #5890; <EM> <STRONG><A HREF="mailto:jroy@ncra.tifr.res.in">J. Roy (NCRA-TIFR), B. Bhattacharyya (NCRA-TIFR), P. S. Ray (NRL)</A></STRONG><BR> on <STRONG>15 Feb 2014; 17:02 UT</STRONG><BR><EM>Credential Certification: Paul S. Ray (paul.ray@nrl.navy.mil)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Binary, Neutron Star, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Following the reported state change observed in the low-mass X-ray 
+binary XSS J12270-4859 (ATel #<A href=https://www.astronomerstelegram.org/?read=5647>5647</A>; Bassa et al. 2014, 
+arXiv:1402.0765), we were granted Director's Discretionary Time to 
+search for radio pulsations using the GMRT. We observed at 607 MHz 
+with the GMRT coherent phased-array mode utilizing 70% of the array 
+resulting in a beam width of 30 arcsec. We recorded 3 scans, each of 
+1-hour beginning on 2014 Feb 12 at 20:46:15 UTC, producing filter-bank 
+outputs of 512 x 0.0651 MHz sampled at 61.44 microsec. There were 5-10 
+minute gaps between the scans for phase calibrations.</p> 
+ 
+<p>We searched the data in 6 half-hour intervals using the acceleration 
+search code in PRESTO (by S. Ransom) with the newly commissioned 
+512-core NCRA IBM cluster over a dispersion range of 0-500 pc/cm^3. 
+In the first interval, we discovered a highly-accelerated 1.69 ms 
+pulsar that is only strongly visible in the first portion of the 
+observation. The significance of the detection in the first 700 
+seconds is >19 sigma. During this interval, the measured flux density 
+is 0.7 mJy at 607 MHz. For a typical spectral index of -1.7, this is 
+consistent with the Parkes non-detection (upper limit of 0.2 mJy at 
+1.4 GHz) reported by Bassa et al. 2014. This GMRT discovery of 
+millisecond radio pulsations from XSS J12270-4859 confirms that the 
+system has transitioned from a low-mass X-ray binary state to a 
+millisecond pulsar state.</p> 
+ 
+<p>The observed dispersion measure is 43.5 pc/cm^3. The NE2001 distance 
+estimate is 1.4 kpc, consistent with the lower end of the 1.4-3.6 kpc 
+range inferred from optical studies by de Martino et al. (2013, A&A 
+550, A89).</p> 
+ 
+<p>We searched the other 5 30-minute intervals and found only one 
+marginal detection in the 4th interval at a similar period and DM. In 
+that interval, the acceleration was observed to be of opposite sign, 
+indicating that this pulsar is in a short period orbit, as expected 
+from the 6.913(2) hour orbital period measured in the optical by Bassa 
+et al. 2014. 
+ 
+We don't have enough information to fit a full orbital solution, but 
+assuming the optical orbital period, the observed accelerations are 
+consistent with a minimum companion mass of about 0.7 solar masses.</p> 
+ 
+<p>Previously, we had observed the 2FGL J1227.7-4953, which is 
+positionally coincident with XSS J12270-4859, using the GMRT at 322 
+MHz on 2012 July 23 at 10:20:25 UTC in search for millisecond 
+pulsations. In that observations, pulsations were not seen, which is 
+consistent with the system being in an accreting state prior to the 
+state change in 2012 December.</p> 
+ 
+<p>Further GMRT observations have been proposed to measure the full 
+orbital parameters of the binary.</p> 
+ 
+<p>We thank the staff of the GMRT who have made these observations 
+possible. GMRT is run by the National Centre for Radio Astrophysics of 
+the Tata Institute of Fundamental Research. We acknowledge the NCRA 
+HPC facility. This work was partially supported by the Fermi Guest 
+Observer Program (Proposal #061103).</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13765 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13765> SRG/eROSITA detection of a bright flare of the millisecond pulsar PSR J1023+0038 </a></TD>
+<TR  valign=top><TD class="rnum" > 6162 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6162> Optical observations of J1023+0038 </a></TD>
+<TR  valign=top><TD class="rnum" > 6103 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6103> NIR Imaging of the Transitional Pulsar Binary J1023+0038 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5890 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5890> GMRT discovery of a 1.69 ms radio pulsar associated with XSS J12270-4859 </a></TD>
+<TR  valign=top><TD class="rnum" > 5868 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5868> PSR J1023+0038: phase-resolved optical spectroscopy and continued X-ray activity </a></TD>
+<TR  valign=top><TD class="rnum" > 5747 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5747> Spectroscopic and photometric observations confirm XSS J12270-4859 in a low state </a></TD>
+<TR  valign=top><TD class="rnum" > 5658 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5658> XSS J12270-4859: Correction to ATel #5651 </a></TD>
+<TR  valign=top><TD class="rnum" > 5652 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5652> Fermi/LAT and Swift/XRT observations of XSS J12270-4859/2FGL J1227.7-4853 </a></TD>
+<TR  valign=top><TD class="rnum" > 5651 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5651> Spectroscopic observations of the peculiar low-mass X-ray binary XSS J12270-4859 </a></TD>
+<TR  valign=top><TD class="rnum" > 5647 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5647> A possible state transition in the low-mass X-ray binary XSS J12270-4859 </a></TD>
+<TR  valign=top><TD class="rnum" > 5534 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5534>  Swift observation of the transitional pulsar PSR J1023+0038 </a></TD>
+<TR  valign=top><TD class="rnum" > 5516 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5516> X-Ray and UV/Optical Variability of the Missing Link Binary Pulsar PSR J1023+0038 </a></TD>
+<TR  valign=top><TD class="rnum" > 5515 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5515> Enhanced X-ray emission of the binary millisecond pulsar J1023+0038 </a></TD>
+<TR  valign=top><TD class="rnum" > 5514 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5514> Optical Observations of the Binary MSP J1023+0038 in a New Accreting State </a></TD>
+<TR  valign=top><TD class="rnum" > 5513 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5513> State-change in the &quot;transition&quot; binary millisecond pulsar J1023+0038 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

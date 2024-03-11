@@ -1,0 +1,127 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11342: SOAR/Goodman spectroscopy of the possible optical counterpart to Swift J1658.2-4242 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11341">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11343">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11342%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">SOAR/Goodman spectroscopy of the possible optical counterpart to Swift J1658.2-4242</h1></CENTER>
+<P ALIGN=CENTER>ATel #11342; <EM> <STRONG><A HREF="mailto:bahramian@pa.msu.edu">A. Bahramian, C. Britt, J. Strader (MSU)</A></STRONG><BR> on <STRONG>23 Feb 2018; 18:08 UT</STRONG><BR><EM>Credential Certification: Arash Bahramian (bahramian@pa.msu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Binary, Black Hole</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11358">11358</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Swift J1658.2-4242 is a new transient discovered by Swift (GCN #<A href=http://gcn.nasa.gov/circulars/22416>22416</A> and #<A href=http://gcn.nasa.gov/circulars/22417>22417</A>). NuSTAR observation of this indicates presence of a broad iron line and quasi-periodic oscillations (ATel #<A href=https://www.astronomerstelegram.org/?read=11321>11321</A>) and Radio observations by ATCA show a strong radio counterpart with a flat radio spectral slope (ATel #<A href=https://www.astronomerstelegram.org/?read=11322>11322</A>). These all suggest Swift J1658.2-4242 is likely to be a black hole X-ray binary. 
+</p> 
+Within the small (< 0.5") error circle of the ATCA position, there is a single optical source in archival imaging. The published mean magnitudes of this source are  r=20.07 and i=18.65, from VPHAS+ DR2 (Drew et al 2014, MNRAS, 440, 2036). We observed this source on UT 2018 Feb 22.4 with the Goodman Spectrograph on the SOAR telescope.  
+</p> 
+We note that no new source beyond this archival source was present in acquisition images taken with a long-pass filter. This non-standard filter makes it challenging to determine whether the source has brightened compared to the archival data.  
+Comparison with field stars suggests that any such brightening is < 1.5 mag, but a smaller change in its magnitude is not ruled out. 
+</p> 
+Our 1200-sec SOAR spectrum, covering the region of 4800 to 8800 A, is consistent with a normal mid to late K star, with an approximate Teff of 4000 to 4600 K. The most prominent absorption lines are those of the Ca triplet, and given a barycentric radial velocity of about -20 km/s. We see no evidence for H or He emission in any lines covered by our spectrum, nor evidence of a disk-like continuum. The reddening estimated from an SED fit to the spectrum is E(B-V)=1.4+/-0.1 mag. 
+</p> 
+We separately considered archival H and K photometry for this optical source as observed in the VVV survey DR2 (Minniti et al 2010, New Ast, 15, 433). Comparing these magnitudes to Padova solar metallicity isochrones for an age of 10 Gyr, the H-K vs. K color-magnitude diagram suggests E(B-V) = 1.3 for an assumed distance of 8 kpc and E(B-V) = 1.4 for a distance of 3 kpc (the minimum distance indicated by the radio/X-ray emission; ATel #<A href=https://www.astronomerstelegram.org/?read=11322>11322</A>). The resulting absolute magnitude of the optical source would imply classification as a red giant for any distance > 4 kpc; at 3 kpc the source could also be a subgiant.  
+</p> 
+Hence, if this source is the counterpart to the X-ray binary, it is likely to be an evolved star. However, the absence of accretion signatures in the spectrum, and the lack of evidence for a brighter optical counterpart, suggest that this optical source may well not be the counterpart to Swift J1658.2-4242. Deeper imaging could help determine whether there is another possible counterpart to the X-ray source.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12072 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12072> The Low-mass X-ray binary  Swift J1658.2-4242 returned to quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 11375 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11375> Swift J1658.2-4242 as observed by AstroSat LAXPC </a></TD>
+<TR  valign=top><TD class="rnum" > 11358 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11358> On the optical counterpart of Swift J1658.2-4242 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11342 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11342> SOAR/Goodman spectroscopy of the possible optical counterpart to Swift J1658.2-4242 </a></TD>
+<TR  valign=top><TD class="rnum" > 11336 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11336> INTEGRAL observation of the on-going outburst from Swift J1658.2-4242  </a></TD>
+<TR  valign=top><TD class="rnum" > 11334 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11334> Swift J1658.2-4242 - new counterparts around the reported ATCA position </a></TD>
+<TR  valign=top><TD class="rnum" > 11322 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11322> ATCA radio detection of the new X-ray transient Swift J1658.2-4242 </a></TD>
+<TR  valign=top><TD class="rnum" > 11321 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11321> NuSTAR observation of Swift J1658.2-4242 </a></TD>
+<TR  valign=top><TD class="rnum" > 11318 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11318> Continued INTEGRAL observations of Swift J1658.2-4242: brighter and softer? </a></TD>
+<TR  valign=top><TD class="rnum" > 11311 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11311> Swift J1658.2-4242: Possible pulsar periodicity detected </a></TD>
+<TR  valign=top><TD class="rnum" > 11310 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11310> Swift J1658.2-4242: Swift BAT and XRT refined analysis </a></TD>
+<TR  valign=top><TD class="rnum" > 11307 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11307> Improved position and possible optical counterpart for the new X-ray transient Swift J1658.2-4242 </a></TD>
+<TR  valign=top><TD class="rnum" > 11306 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11306> INTEGRAL observations of the new X-ray transient Swift J1658.2-4242 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

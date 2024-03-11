@@ -1,0 +1,158 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6991: MAXI/GSC detection of a new outburst from 4U 1630-472 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:39 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6990">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6992">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6991%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC detection of a new outburst from 4U 1630-472</h1></CENTER>
+<P ALIGN=CENTER>ATel #6991; <EM> <STRONG><A HREF="mailto:nakahira@crab.riken.jp">T. Takagi, M. Serino (RIKEN), S. Nakahira (JAXA), M. Shidatsu (Kyoto U.), S. Ueno, H. Tomida, M. Kimura, M. Ishikawa, Y. E. Nakagawa (JAXA), T. Mihara, M. Sugizaki, M. Morii, J. Sugimoto,  A. Yoshikawa, M. Matsuoka (RIKEN), N. Kawai, T. Yoshii, Y. Tachibana (Tokyo Tech), A. Yoshida, T. Sakamoto, Y. Kawakubo, H. Ohtsuki (AGU), H. Tsunemi, D. Uchida (Osaka U.), H. Negoro (Nihon U.), M. Nakajima, K. Fukushima, T. Onodera, K. Suzuki, T. Namba, M. Fujita, F. Honda (Nihon U.), Y. Ueda, T. Kawamuro, T. Hori (Kyoto U.), Y. Tsuboi, A. Kawagoe (Chuo U.), M. Yamauchi, Y. Morooka, D. Itoh (Miyazaki U.), K. Yamaoka (Nagoya U.)</A></STRONG><BR> on <STRONG>26 Jan 2015; 11:16 UT</STRONG><BR><EM>Credential Certification: Satoshi NAKAHIRA (nakahira@crab.riken.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=7159">7159</a>,   <A HREF="https://www.astronomerstelegram.org/?read=8189">8189</a>,   <A HREF="https://www.astronomerstelegram.org/?read=9427">9427</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The MAXI/GSC nova alert system triggered an X-ray transient  
+at 2015 January 25 20:25UT. We obtained the source position at<br> 
+(R.A., Dec) = (248.254 deg, -47.561 deg) = (16 33 00, -47 33 39) (J2000) <br> 
+with a position uncertainty of ~0.31 deg.  
+This position is consistent with that of the black hole candidate 4U 1630-472. 
+The X-ray flux has increased since January 25, and averaged 2-10 keV flux 
+from January 25 through 26.3 is 90&plusmn;12 mCrab.<br> 
+<br> 
+X-ray outbursts from 4U1630-472 were also detected in 2009 December (#2363) 
+and 2011 December (#3830).  Since the end of the previous outburst in 2013 December,  
+no obvious X-ray source has been detected in this region until 2015 January 24, meanwhile. <br> 
+Follow-up observations are encouraged.<br> 
+<br> 
+The latest source flux can be checked at the following page; <br><A href="http://maxi.riken.jp/top/index.php?cid=1&jname=J1634-473"> http://maxi.riken.jp/top/index.php?cid=1&jname=J1634-473 </A> </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13623 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13623> The X-ray transient 4U 1630-47 transitioned from the hard to soft spectral state </a></TD>
+<TR  valign=top><TD class="rnum" > 13592 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13592> Radio detection of 4U1630-47 during March 2020 outburst with MeerKAT </a></TD>
+<TR  valign=top><TD class="rnum" > 13572 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13572> Swift-BAT detection of bursts from XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 13564 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13564> INTEGRAL/GPS detections of a new outburst from 4U 1630-47 and XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 12576 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12576> MAXI/GSC detection of an ongoing X-ray outburst from SAX J1747.0-2853 or a new X-ray transient MAXI J1746-290 </a></TD>
+<TR  valign=top><TD class="rnum" > 12048 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12048> INTEGRAL detects a new outburst from the NS LMXB SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" > 11771 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11771> NICER Observation of Strong Wind Absorption in the Soft Outburst of 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 11722 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11722> A new outburst of 4U 1630-472 and its very soft X-ray spectra  </a></TD>
+<TR  valign=top><TD class="rnum" > 9515 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9515> AstroSat/LAXPC observed  4U 1630-472 on very first day of a new outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 9462 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9462> Initial Swift observations of the Aug 2016 outburst of the Black Hole Candidate 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 9427 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9427> MAXI/GSC detection of a new X-ray outburst of 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 8189 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8189> Swift/XRT imaging finds no new transient near MAXI reported burst position </a></TD>
+<TR  valign=top><TD class="rnum" > 8058 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8058> INTEGRAL finds renewed X-ray activity of the Neutron star X-ray transient SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" > 7159 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7159> INTEGRAL detection of 4U 1630-472 in outburst </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 6991 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6991> MAXI/GSC detection of a new outburst from 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 5041 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5041> MAXI/GSC detection of an X-ray outburst probably from SAX J1747.0-2853 and Swift followup observation of the Galactic center region </a></TD>
+<TR  valign=top><TD class="rnum" > 4992 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4992> MAXI/GSC detection of a hard X-ray re-brightening from the BHC 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 4840 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4840> Transient X-ray burster KS 1741-293 active again </a></TD>
+<TR  valign=top><TD class="rnum" > 4077 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4077> Swift detects an increase in the hard X-ray emission from the BHC 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 4075 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4075> MAXI/GSC detection of a rapid X-ray spectral change in the black hole candidate 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 3945 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3945> INTEGRAL detects the hard X-ray brightening of 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 3930 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3930> INTEGRAL Bulge monitoring program detects several active transients with JEM-X </a></TD>
+<TR  valign=top><TD class="rnum" > 3842 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3842> MAXI/GSC detects a quasi-regular outburst and a possible soft state transition in H 1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 3830 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3830> MAXI/GSC detection of an outburst from a black hole candidate 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 3654 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3654> X-ray re-brightening detected from the neutron star transient XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 3604 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3604> The neutron star transient XTE J1701-407 has returned to quiescence after a 3-year long outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 3170 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3170> INTEGRAL/IBIS observations of the Galactic center region at the epoch of the short   Fermi/LAT flare    </a></TD>
+<TR  valign=top><TD class="rnum" > 3163 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3163> Swift/XRT detects SAX J1747.0-2853 (=MAXI J1745-288) in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 3123 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3123> MAXI/GSC detects an X-ray outburst from the Galactic center region, GRO J1744-28/MAXI J1745-288 </a></TD>
+<TR  valign=top><TD class="rnum" > 2814 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2814> A photospheric radius-expansion burst observed from XTE J1701-407 by INTEGRAL: an update on distance </a></TD>
+<TR  valign=top><TD class="rnum" > 2794 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2794> Evidence for Hard State Activity from the Black Hole Transient 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 2390 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2390> Retraction of ATel #2374 (flaring activity from 3C 111) </a></TD>
+<TR  valign=top><TD class="rnum" > 2370 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2370> ATCA non detection of 4U 1630-47 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2365 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2365> RXTE observes further brightening of 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 2363 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2363> MAXI/GSC detection of an increase in X-ray intensity from 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 1795 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1795> A Chandra Position for the Neutron Star X-ray Transient XTE J1701-407  </a></TD>
+<TR  valign=top><TD class="rnum" > 1791 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1791> XTE J1701-407 INTEGRAL and Swift observations </a></TD>
+<TR  valign=top><TD class="rnum" > 1621 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1621> Improved X-ray position for XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1618 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1618> The cooling tail of a long X-ray burst from XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1616 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1616> Swift Detects Likely X-ray Burst from XTE J1701-407  </a></TD>
+<TR  valign=top><TD class="rnum" > 1572 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1572> Swift/XRT follow-up observation of the new X-ray source XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1569 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1569> New Source Discovered by RXTE PCA Scans: XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

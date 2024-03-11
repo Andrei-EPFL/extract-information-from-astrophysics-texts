@@ -1,0 +1,169 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12824: MASTER OT J080207.73+352847.7 discovery - optical afterglow of very bright GRB190530A </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:41 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12823">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12825">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12824%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MASTER OT J080207.73+352847.7 discovery - optical afterglow of very bright GRB190530A</h1></CENTER>
+<P ALIGN=CENTER>ATel #12824; <EM> <STRONG><A HREF="mailto:tiurina@sai.msu.ru">D. Vlasenko, V. Lipunov (Lomonosov MSU), D. Svinkin (Ioffe Institute), J. Greiner (MPG, Germany), O. Gress, I. Gorbunov, A. Kuznetsov, E. Gorbovskoy, P. Balanutsa, N. Tiurina, V. Kornilov, V. Vladimirov,  D. Zimnukhov, F. Balakin, A. Chasovnikov, V. Topolev, V. Senik, V. Grinshpun, T. Pogrosheva, D. Kuvshinov (Lomonosov MSU), V. Yurkov, A. Gabovich, Yu. Sergienko, D. Kobcev (BSPU), N. M. Budnev, O. Ershova (API ISU), A. Tlatov, D. Dormidontov, A. V. Parhomenko (KSS of the Pulkovo Observatory), R. Rebolo, M. Serra, N. Lodieu, G. Israelian, L. Suarez-Andres (The Instituto de Astrofisica de Canarias), D. Buckley (SAAO), R. Podesta, C. Lopez, C. Francile, F. Podesta (OOAFA, SJNU), H. Levato (ICATE, SJNU), V. Shumkov</A></STRONG><BR> on <STRONG>31 May 2019; 12:42 UT</STRONG><BR><EM>Credential Certification: Nataly Tyurina (tiurina@sai.msu.ru)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Gamma Ray, Request for Observations, Gamma-Ray Burst, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12830">12830</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P> <b>MASTER</b> Global Robotic Net (Lipunov et al., 2010, Advances in Astronomy,vol.2010, 30L) <br> 
+observed extremaly bright (3.7062e-04 erg/cm^2, Ttrig=2019-05-30 10:19:08.9UT, Bissaldi et al. GCN #<A href=http://gcn.nasa.gov/circulars/24692>24692</A>) <br> 
+ 
+<b>Fermi GRB 190530A</b> (GBM team GCN #<A href=http://gcn.nasa.gov/circulars/24676>24676</A>, BALROG Biltzinger et al.GCN #<A href=http://gcn.nasa.gov/circulars/24677>24677</A>, LAT Longo et al. GCN #<A href=http://gcn.nasa.gov/circulars/24679>24679</A> and IPN localization; 
+gamma-ray transient also detected by AGILE 8s later Lecarelli et al. GCN #<A href=http://gcn.nasa.gov/circulars/24678>24678</A>, Verrecchia et al. GCN #<A href=http://gcn.nasa.gov/circulars/24683>24683</A>)<br> 
+by MASTER-Amur, MASTER-Tunka, MASTER-SAAO, MASTER-Kislovodsk, MASTER-Tavrida, MASTER-IAC 
+(Lipunov et al. GCN #<A href=http://gcn.nasa.gov/circulars/24680>24680</A>, GCN #<A href=http://gcn.nasa.gov/circulars/24693>24693</A>). 
+<P> 
+ 
+MASTER auto-detection system discovered <b> GRB optical counterpart </b> <br> 
+ 
+<b> MASTER OT J080207.73+352847.7  </b> 
+= <a href="https://wis-tns.weizmann.ac.il/object/2019gdw"><a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019gdw>AT 2019gdw</a> </a> <br> 
+ at  
+(RA,Dec2000)=08h 02m 07.73s +35d 28m 47.7s ( Lipunov et al. GCN #<A href=http://gcn.nasa.gov/circulars/24680>24680</A>) <br> 
+ with m_OT=16.7 ( W=0.2B+0.8R calibrated by thousands USNO-B1 stars) at 2019-05-30 18:12:10UT. 
+<P> 
+ 
+<b>MASTER-Amur</b> robotic telescope automatically was pointed to the Fermi GRB190530A  
+<b>BALROG localization</b> at 2019-05-30 14:34:09 
+(error-box altitude = 13 deg., sun_alt=-17deg. 
+very cloudy weather at sunset) with  
+automatic photometry m_OT ~ 14.8 <br> 
+ 
+<b>MASTER-Tunka</b> robotic telescope automatically was pointed to the GRB190530A 
+at 2019-05-30 14:43:13UT (error_box_alt=26deg., sun_alt=-10deg.), 
+automatic photometry m_OT ~ 16.5 <br> 
+ 
+<b>MASTER-SAAO</b> robotic telescope automatically was pointed to the GRB190530A 
+at 2019-05-30 16:34:41UT (very cloudy all horizont, error-box_alt=13.5 and go down, sun_alt=-11)  
+mlim=14.5 <br> 
+ 
+<b>MASTER-Kislovodsk</b> robotic telescope automatically was pointed to the GRB190530A 
+at 2019-05-30 18:12:10 (sun altitute= -16deg., alert_altitute=23deg.) 
+automatic photometry m_OT~16.7 <br> 
+ 
+<b>MASTER-Tavrida</b> robotic telescope automatically was pointed to the GRB190530A 
+at 2019-05-30 2019-05-30 18:12:17 
+(sun altitute= -8deg., alert_altitute=34deg.) 
+automatic photometry m_OT~16.7<br> 
+ 
+<b>MASTER-IAC</b>  robotic telescope automatically was pointed to the GRB190530A 
+at 2019-05-30  20:50:32UT 
+(sun altitute=-11 deg., alert_altitute=36 deg.) 
+automatic photometry m_OT~17.4
+<P> 
+ 
+The covered map by MASTER and OT position are available at 
+https://master.sai.msu.ru/site/master2/event.php?id=1034468  
+<P> 
+ 
+The <b>optical counterpart</b> was also detected by OSN (Kann et al. GCN #<A href=http://gcn.nasa.gov/circulars/24684>24684</A>), NOT (Heintz et al. GCN #<A href=http://gcn.nasa.gov/circulars/24686>24686</A>), OAJ (Izzo et al. GCN #<A href=http://gcn.nasa.gov/circulars/24687>24687</A>), GWAC-F30 (Xin et al. GCN #<A href=http://gcn.nasa.gov/circulars/24688>24688</A>), COATLI (Watson  et al. GCN #<A href=http://gcn.nasa.gov/circulars/24690>24690</A>).
+<P> 
+ 
+The <b>X-ray counterpart</b> was detected by Swift (Melandri et al. GCN #<A href=http://gcn.nasa.gov/circulars/24689>24689</A>). 
+<P> 
+ 
+<b>Specroscopy</b>:  NOT (Heintz et al. GCN #<A href=http://gcn.nasa.gov/circulars/24686>24686</A>) infered an upper limit on the redshift of <b> z < 2.2 </b>
+<P> 
+ 
+Deep  
+
+<P> 
+<center><a href="http://observ.pereplet.ru/MASTER_OT.html">List of Optical Transients discovered by MASTER</a></center> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://observ.pereplet.ru">MASTER Global Robotic Net</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12830 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12830> Photometry of the optical afterglow of GRB 190530A </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12824 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12824> MASTER OT J080207.73+352847.7 discovery - optical afterglow of very bright GRB190530A </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,127 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5540: Swift J045558.9-702001, a new HMXB in the LMC </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5539">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5541">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5540%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift J045558.9-702001, a new HMXB in the LMC</h1></CENTER>
+<P ALIGN=CENTER>ATel #5540; <EM> <STRONG><A HREF="mailto:rsturm@mpe.mpg.de">G. Vasilopoulos, R. Sturm, F. Haberl, P. Maggi (MPE, Germany), A. Udalski (Warsaw University Astronomical Observatory, Poland)</A></STRONG><BR> on <STRONG>4 Nov 2013; 11:15 UT</STRONG><BR><EM>Credential Certification: Richard Sturm (rsturm@mpe.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report a new high-mass X-ray binary (HMXB), found in a Swift observation performed on 2013 October 11 as part of the monitoring of the nova LMC2012 (ObsId: 00049549004). The Swift/XRT count rate was 0.023&plusmn;0.008 cts s<sup>-1</sup>, corresponding to a flux of 1.6&times;10<sup>-12</sup> erg cm<sup>-2</sup> s<sup>-1</sup> (0.3-10 keV) and an unabsorbed luminosity of 5.1&times;10<sup>35</sup> erg s<sup>-1</sup> for LMC distance (50 kpc).  
+ 
+<br><br> 
+To study the temporal variability and derive the spectral properties of the source,  
+we analysed all the available Swift archival observations that covered its position.  
+The source was detected at a similar flux level in a total of 59 Swift observations,  
+57 of which were performed within a time period of 100 days. To improve its position, we requested an on-axis Swift/XRT observation that was performed on 2013 October 22 (ObsId: 00033009001).  
+We estimate a refined X-ray position of RA=04:55:58.9 and DEC=-70:20:01 (J2000, 1&sigma; uncertainty: 2.2")  by calculating the weighted mean of the detections with the best statistics. Thus the source is named Swift J045558.9-702001.  
+<br><br> 
+Because of the low statistics, we assume a constant spectral shape, described by an absorbed power law 
+and fit all spectra simultaneously with C-statistic (542 counts in total). 
+The column density  (N<sub>H</sub>) was modeled by the sum of two components. The first one accounts for the Galactic absorption and was fixed to a value of N<sub>H</sub>=9.17&times;10<sup>20</sup> cm<sup>-2</sup> taken from the Dickey & Lockman HI map (Dickey & Lockman, 1990, ARAA, 28, 215). The second one is accounting for both the LMC and the intrinsic absorption of the source, and was set free (with half solar metalicity).    
+The N<sub>H</sub> for the second component is consistent with 0 (<3&times;10<sup>20</sup>cm<sup>-2</sup>, 3&sigma; confidence level). 
+The spectrum is hard, with a best-fit photon index of &Gamma;=0.55&plusmn;0.14, 
+which is typical for a neutron-star HMXB system (Haberl et al. 2008, A&A 489,327-348). 
+We derive a mean luminosity of 3.8&times;10<sup>35</sup> erg s<sup>-1</sup> [flux: 1.26(0.46)&times;10<sup>-12</sup> erg s<sup>-1</sup>], a maximum luminosity of 7.3&times;10<sup>35</sup> erg s<sup>-1</sup> [flux: 2.45(+1.0-1.5)&times;10<sup>-12</sup> erg s<sup>-1</sup>], and a total variability of ~5.5.  
+<br><br> 
+ 
+The likely optical counterpart (2MASS J04555883-7019599) is found at RA=04:55:58.840 and DEC=-70:19:59.98 at an angular separation of 1.5".  
+It has been classified as B 1-2 star (Massey et al. 2002, ApJS, 141, 81) and is suggested to be the emission-line star [L63] 42 by Howarth (2013, A&amp;A 555, 141). 
+The OGLE III and OGLE IV counterparts are  LMC129.6 23 and LMC530.18 23149, respectively.  
+The light curve (see <A href="http://ogle.astrouw.edu.pl/ogle4/xrom/swift_j0456.0-7020.html">OGLE-IV real time monitoring of X-ray variables</A>) reveals low level variability (~0.1 mag). We found no evidence for periodicity by the analysis of the OGLE data.  
+<br><br> 
+ 
+ 
+Given the nature of the proposed counterpart and X-ray spectral index we conclude that the newly detected source is a Be/X-ray binary in the LMC, most likely showing persistent X-ray emission.  
+<br><br> 
+We thank the Swift team for accepting and scheduling the target of opportunity observation. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

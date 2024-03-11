@@ -1,0 +1,123 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #9988: MAXI/GSC detection of the outburst onset from Be/X-ray binary pulsar V 0332+53 (X0331+53) </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:13 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=9987">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=9989">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.9988%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC detection of the outburst onset from Be/X-ray binary pulsar V 0332+53 (X0331+53)</h1></CENTER>
+<P ALIGN=CENTER>ATel #9988; <EM> <STRONG><A HREF="mailto:nakajima.motoki@nihon-u.ac.jp">M. Nakajima, T. Kawase (Nihon U.), S. Ueno, H. Tomida, S. Nakahira, M. Ishikawa, Y. Sugawara (JAXA), T. Mihara, M. Sugizaki, M. Serino, W. Iwakiri, M. Shidatsu, J. Sugimoto, T. Takagi, M. Matsuoka (RIKEN), N. Kawai, N. Isobe, S. Sugita, T. Yoshii, Y. Tachibana, Y. Ono, T. Fujiwara, S. Harita, Y. Muraki (Tokyo Tech), T. Masumitsu, K. Tanaka, H. Negoro (Nihon U.), A. Yoshida, T. Sakamoto, Y. Kawakubo, Y. Kitaoka (AGU), H. Tsunemi, R. Shomura (Osaka U.), Y. Ueda, T. Kawamuro, T. Hori, S. Oda, A. Tanimoto (Kyoto U.), Y. Tsuboi, Y. Nakamura, R. Sasaki (Chuo U.), M. Yamauchi, K. Furuya (Miyazaki U.), K. Yamaoka (Nagoya U.) report on behalf of the MAXI team     </A></STRONG><BR> on <STRONG>23 Jan 2017; 15:42 UT</STRONG><BR><EM>Credential Certification: Motoki Nakajima (nakajima.motoki@nihon-u.ac.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The MAXI/GSC nova-alert system (Negoro et al. 2016) detected an X-ray brightening from the Be/X-ray binary pulsar V 0332+53 (X0331+53) on 2017 January  21 (MJD 57774).  The 4-10 keV flux of 6 hour binned data reached 0.045 +- 0.017 ph/s/cm<sup>2</sup> (36 +- 14 mCrab) on 2017 January 21.12 (MJD 57774.12).  The trigger date corresponds to the orbital phase of ~0.21 which is derived from the following orbital parameters, P<sub>orb</sub>=33.850 d, T<sub>0</sub>=57157.88(MJD) (Doroshenko et al. 2016).  Swift/BAT also detected the current X-ray outburst.  The 15-50 keV flux reached 0.0112 +- 0.0017 ct/cm<sup>2</sup>/sec (51 +- 8 mCrab) on January 22 (MJD 57775).  Although the MAXI/GSC data did not observe the outburst onset due to the source was in the out of FOV, the Swift/BAT data clearly exhibited that the current outburst started from the orbital phase of ~0.1.  Comparing with the onset phase of the previous normal outbursts (~0.9 orbital phase; Atel#<A href=https://www.astronomerstelegram.org/?read=9447>9447</A>,#<A href=https://www.astronomerstelegram.org/?read=9596>9596</A>), it is turned out that the current outburst started later than the previous ones.  The 15-50 keV flux increase rate is ~0.001 ct/cm<sup>2</sup>/sec/day, which is 1/3 times smaller than that of the previous normal outbursts.  Above observational results somewhat differ from the characteristics of the normal outbursts observed from this source.  We encourage multi wave-length observations to monitor the current event. <br> 
+<br> 
+The latest source flux can be checked at the following pages;<br>  
+<a href="http://maxi.riken.jp/top/index.php?cid=1&jname=J0334+531">MAXI(http://maxi.riken.jp/top/index.php?cid=1&jname=J0334+531)</a>,<br> 
+<a href="http://swift.gsfc.nasa.gov/results/transients/V0332p53/">Swift/BAT(http://swift.gsfc.nasa.gov/results/transients/V0332p53/)</a>,<br> 
+<a href="http://gammaray.msfc.nasa.gov/gbm/science/pulsars/lightcurves/v0332.html">Fermi/GBM(http://gammaray.msfc.nasa.gov/gbm/science/pulsars/lightcurves/v0332.html)</a>, and<br> 
+<a href="http://integral.esac.esa.int/bexrbmonitor/webpage_oneplot.php">the BeXRB monitor page(http://integral.esac.esa.int/bexrbmonitor/webpage_oneplot.php)</a>. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 9988 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=9988> MAXI/GSC detection of the outburst onset from Be/X-ray binary pulsar V 0332+53 (X0331+53) </a></TD>
+<TR  valign=top><TD class="rnum" > 9618 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9618> Optical Observations of BQ Cam (V 0332+53) During Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 9596 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9596> MAXI/GSC detection of renewed activity from Be/X-ray binary pulsar V 0332+53 (X0331+53) </a></TD>
+<TR  valign=top><TD class="rnum" > 9447 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9447> MAXI/GSC detection of an X-ray brightening from V 0332+53 </a></TD>
+<TR  valign=top><TD class="rnum" > 7822 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7822> V 0332+53 sets out slowly this time, will it ride fast? </a></TD>
+<TR  valign=top><TD class="rnum" > 7685 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7685> MAXI/GSC detection of an X-ray brightening from V 0332+53 </a></TD>
+<TR  valign=top><TD class="rnum" > 7682 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7682> Renewed optical activity of  the Be/X-ray binary V 0332+53/BQCam </a></TD>
+<TR  valign=top><TD class="rnum" > 2427 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2427> MAXI/GSC detects X-ray rebrightening of the recurrent transient V0332+53 </a></TD>
+<TR  valign=top><TD class="rnum" > 2381 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2381> Recent light maximum of BQ Cam  </a></TD>
+<TR  valign=top><TD class="rnum" > 2369 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2369> V0332+53: Renewed activity detected by MAXI/GSC </a></TD>
+<TR  valign=top><TD class="rnum" > 2319 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2319> Swift/BAT detects renewed activity from V0332+53 </a></TD>
+<TR  valign=top><TD class="rnum" > 1807 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1807> Optical photometric observations of the Be/X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 245 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=245> Optical Brightening of Be/X-ray Binary BQ Cam/V0332+53. </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

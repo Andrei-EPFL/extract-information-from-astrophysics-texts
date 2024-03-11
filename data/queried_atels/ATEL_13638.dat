@@ -1,0 +1,133 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13638: ATCA Detection of a radio flare in the blazar PKS 0903-57 currently exhibiting a hard gamma-ray flare </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:06 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13637">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13639">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13638%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ATCA Detection of a radio flare in the blazar PKS 0903-57 currently exhibiting a hard gamma-ray flare</h1></CENTER>
+<P ALIGN=CENTER>ATel #13638; <EM> <STRONG><A HREF="mailto:Roopesh.Ojha@gmail.com">Jamie Stevens (CSIRO Astronomy and Space Science), Philip G. Edwards (CSIRO Astronomy and Space Science), Roopesh Ojha (NASA/GSFC/UMBC/CRESST), and Matthias Kadler (Uni. of Wuerzburg)</A></STRONG><BR> on <STRONG>15 Apr 2020; 20:55 UT</STRONG><BR><EM>Credential Certification: Roopesh Ojha (Roopesh.Ojha@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Millimeter, Gamma Ray, >GeV, TeV, VHE, AGN, Blazar, Quasar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the Fermi-LAT detection of the strongest recorded gamma-ray flare in the blazar PKS 0903-57 with several high energy photons likely associated with it (ATel#<A href=https://www.astronomerstelegram.org/?read=13604>13604</A>; ATel#<A href=https://www.astronomerstelegram.org/?read=13599>13599</A>) the Australia Telescope Compact Array (ATCA) observed this radio source on 2020 April 02. Intense gamma-ray activity was also reported by AGILE (ATel#<A href=https://www.astronomerstelegram.org/?read=13602>13602</A>). H.E.S.S has made a significant detection (ATel#<A href=https://www.astronomerstelegram.org/?read=13632>13632</A>) of this object. 
+<p> 
+The ATCA observed bands centered at 5.5, 9.0, 17, 19, 38, and 40 GHz, each with a bandwidth of 2 GHz. The array was in the H168 antenna configuration at the time of the observations, which results in a resolution about a third lower than the highest angular resolution possible with ATCA. A snapshot of ~10 minutes duration was made at 
+each frequency. Primary flux-density calibration was performed against similar scans on PKS 1934-638 at all frequencies. 
+<p> 
+The resulting flux densities for PKS 0903-57 were 1.64 Jy at 5.5 GHz, 1.54 Jy at 9 GHz, 1.45 Jy at 17 GHz, 1.42 Jy at 19 GHz, 1.43 at 38 GHz, and 1.49 at 40 GHz. The (one-sigma) errors in these values are estimated to be 4% for frequencies below 30 GHz, 11% for frequencies above 30 GHz, and these are dominated by systematic effects. The 
+source is core dominated, but there is evidence of structure on the longest ATCA baselines. 
+<p> 
+PKS 0903-57 is periodically observed by ATCA. The most recent previous observations at each band and the corresponding flux densities were 1.14 Jy at 5.5 GHz (2015 Nov 23), 0.93 Jy at 9 GHz (2015 Nov 23), 1.37 Jy at 17 GHz (2019 May 08), 1.35 Jy at 19 GHz (2019 May 08), 1.05 at 38 GHz (2016 May 31), and 1.05 at 40 GHz (2016 May 31). Other, older, archival data are at similar lower levels in all bands. 
+<p> 
+Hence, the observations reported here represent the highest recorded radio fluxes in all observed bands. The spectral index alpha = -0.13, between 5.5 and 9.0 GHz, -0.10 between 9 and 17/19 GHz, and 0.02 between 17/19 and 38/40 GHz (where flux density is proportional to observing frequency raised to the power +alpha). Further observations are planned to follow the spectral evolution over the coming weeks. 
+<p> 
+The Australia Telescope Compact Array is part of the Australia Telescope National Facility which is funded by the Australian Government for operation as a National Facility managed by CSIRO.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15666 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15666> Fermi-LAT detection of enhanced gamma-ray activity from the FSRQ PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 15135 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15135> SRG/eROSITA observations of PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 15094 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15094> Swift observations of long X-ray flaring activity from the blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 15086 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15086> AGILE detects a gamma-ray rebrightening of the blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 15058 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15058> Swift follow-up of the flaring blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 15057 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15057> Fermi-LAT detection of renewed gamma-ray activity from PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13643 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13643> DAMPE detection of GeV gamma-ray flares from blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13638 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13638> ATCA Detection of a radio flare in the blazar PKS 0903-57 currently exhibiting a hard gamma-ray flare </a></TD>
+<TR  valign=top><TD class="rnum" > 13632 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13632> Detection of Very-High-Energy Gamma-rays from PKS 0903-57 by H.E.S.S. </a></TD>
+<TR  valign=top><TD class="rnum" > 13604 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13604> Fermi-LAT discovery of VHE emission from blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13602 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13602> AGILE detection of enhanced gamma-ray activity from the blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13599 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13599> Fermi-LAT detection of renewed gamma-ray activity from PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13521 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13521> Fermi-LAT detection of continuing gamma-ray activity from the FSRQ PKS 0346-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 12693 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12693> Fermi-LAT detection of renewed gamma-ray activity from the blazars PKS 0346-27 and PKS 2246+208 </a></TD>
+<TR  valign=top><TD class="rnum" > 12479 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12479> Extremely bright optical state of the flaring blazar PKS 0346-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 11644 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11644> Fermi LAT detection of renewed and strong GeV gamma-ray flares from blazars PKS 0903-57 and PKS 0346-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 11251 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11251> Fermi-LAT detection of strong gamma-ray activity from the FSRQ PKS 0346-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 7704 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7704> Fermi LAT Detection of a Gamma-ray Flare from the active galaxy PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

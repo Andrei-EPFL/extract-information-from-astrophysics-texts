@@ -1,0 +1,158 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13594: Detection of MAXI J0637-430 by the Regolith X-Ray Imaging Spectrometer (REXIS) Onboard OSIRIS-REx </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:05 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13593">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13595">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13594%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Detection of MAXI J0637-430 by the Regolith X-Ray Imaging Spectrometer (REXIS) Onboard OSIRIS-REx</h1></CENTER>
+<P ALIGN=CENTER>ATel #13594; <EM> <STRONG><A HREF="mailto:ballen@cfa.harvard.edu">B. Allen, J. Grindlay, D. Hoak, J. Hong, D. Guevel (Center for Astrophysics / Harvard &amp; Smithsonian), M. Lambert, R. P. Binzel, R. Masterson, A. Cummings (MIT), L. Lim (GSFC), D. Lauretta, B. Boynton (University of Arizona)</A></STRONG><BR> on <STRONG>28 Mar 2020; 07:41 UT</STRONG><BR><EM>Credential Certification: Branden Allen (ballen@cfa.harvard.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P> 
+	<p> 
+	At 11:00 UT on November 11, 2019 MAXI J0637-430 (Negoro et al., ATEL #<A href=https://www.astronomerstelegram.org/?read=13256>13256</A>) was serendipitously detected by 
+	the REgolith X-Ray Imaging Spectrometer (REXIS) onboard the Origins, Spectral Interpretation, 
+	Resource Identification, Security-Regolith Explorer (OSIRIS-REx) asteroid sample return mission 
+	while conducting observations of the near earth asteroid (101995) Bennu.  The REXIS instrument is a 
+	coded aperture X-Ray telescope with a detector plane consisting of 2 &times; 2 array of 
+	CCDID-41 CCDs (modified Suzaku CCDs) sensitive between 0.3 and 10 keV (further instrument 
+	details may be found in 
+	<a href='https://ui.adsabs.harvard.edu/abs/2018SSRv..214...48M/abstract'>Masterson et al. 2018</a> and  
+	<a href='https://ui.adsabs.harvard.edu/abs/2013SPIE.8840E..0MA/abstract'>Allen et al. 2013</a>). 
+	</p> 
+ 
+	<p> 
+	The REXIS observations were carried out between November 11, 2019 and November 25, 2019 while in 
+	orbit around Bennu with a mean orbital radius and period of 1.5 km  and 30 hours, respectively. 
+	Between these dates MAXI J0637-430 was visible for approximately 4 hours per orbit off the limb 
+	of the asteroid within the partially coded field of view. 
+	</p> 
+ 
+	<ul style="list-style-type:disclosure-closed"> 
+	<li> 
+	Integration over all REXIS observations following the outburst yields a detection with a SNR of 14. 
+	</li> 
+	<li> 
+	During the course of observation, the source flux reduced by a factor of 2 in the 0.5 - 4 keV 
+	energy band.   
+	<li> 
+	The calculated centroid is (J2000): 
+	(RA / DEC)= (06:36:12.46 / -42:52:56.29) 
+	<br> with an estimated 95% error circle of 5'. The Swift-XRT reported 90% error circle (Kennea, 
+	et al. ATEL #<A href=https://www.astronomerstelegram.org/?read=13257>13257</A>) is coincident 
+	with this detection region and the position derived from the Swift-UVOT lies 2.34' away from REXIS centroid.  
+	</li> 
+	</ul> 
+ 
+	This material is based upon work supported by the National Aeronautics and Space Administration 
+	under Contract NNM10AA11C issued through the New Frontiers Program.  The computations in this 
+	ATEL were run on the FASRC Cannon cluster supported by the FAS Division of Science Research 
+	Computing Group at Harvard University.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13800 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13800> MAXI J0637-430 Not Detected by Swift in X-rays </a></TD>
+<TR  valign=top><TD class="rnum" > 13779 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13779> Fading of MAXI J0637-430 towards quiescence </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13594 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13594> Detection of MAXI J0637-430 by the Regolith X-Ray Imaging Spectrometer (REXIS) Onboard OSIRIS-REx </a></TD>
+<TR  valign=top><TD class="rnum" > 13454 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13454> XB-NEWS detects a new optical rise during the current outburst of MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13427 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13427> Transition of MAXI J0637-430 to the Hard State Seen with NICER </a></TD>
+<TR  valign=top><TD class="rnum" > 13296 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13296> AstroSat observation of the newly discovered transient X-ray binary source: MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13295 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13295> Swift X-ray, UV and optical observations of  MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13292 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13292> Near-infrared observation of MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13291 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13291> Optical polarimetry of the soft-state low-mass X-ray binary MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13278 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13278> Optical Observations of MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13276 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13276> Optical observations of the black hole X-ray transient candidate MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13275 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13275> ATCA radio detection of the new X-ray transient MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13270 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13270> A NuSTAR Observation of MAXI J0637-430: A New X-ray Transient and Likely Black Hole X-ray Binary </a></TD>
+<TR  valign=top><TD class="rnum" > 13260 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13260> Optical spectroscopy of MAXI J0637-430 confirms a new low-mass X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 13257 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13257> MAXI J0637-430: Swift localization, optical counterpart </a></TD>
+<TR  valign=top><TD class="rnum" > 13256 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13256> MAXI/GSC detection of a soft X-ray transient MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

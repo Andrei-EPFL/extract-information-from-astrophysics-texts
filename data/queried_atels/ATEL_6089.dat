@@ -1,0 +1,116 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6089: PESSTO spectroscopic classification of optical transients </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:11 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6088">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6090">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6089%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">PESSTO spectroscopic classification of optical transients</h1></CENTER>
+<P ALIGN=CENTER>ATel #6089; <EM> <STRONG><A HREF="mailto:s.smartt@qub.ac.uk">J. Polshaw (QUB), S. Benitez (MPA), M. Nicholl, S. J. Smartt (QUB), M. Fraser (IoA), N. Elias-Rosa (INAF - Padova/ICE-IEEC/CSIC Barcelona), J. Anderson (ESO Chile), S. Benetti, A. Pastorello (INAF - Padova), C. Inserra, K. Smith, D. Young (QUB), M. Sullivan (Southampton), S. Taubenberger (MPA), S. Valenti (LCOGT), O. Yaron, A. Gal-Yam, (Weizmann), C. Knapic, R. Smareglia, M. Molinaro (Trieste), I. Manulis (Weizmann), C. Baltay, N. Ellman, E. Hadjiyska, R. McKinnon, D. Rabinowitz, E. S. Walker (Yale University), U. Feindt, M. Kowalski (Universitat Bonn), P. Nugent (LBL Berkeley)</A></STRONG><BR> on <STRONG>22 Apr 2014; 15:15 UT</STRONG><BR>Distributed as an Instant Email Notice Supernovae<BR><EM>Credential Certification: Stephen Smartt (s.smartt@qub.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+PESSTO, the Public ESO Spectroscopic Survey for Transient Objects (see Valenti et al., ATel #<A href=https://www.astronomerstelegram.org/?read=4037>4037</A>;<A href="http://www.pessto.org"> http://www.pessto.org </A>  ), reports the following supernova classifications. Targets were supplied by the La Silla-Quest survey (see Baltay et al.  2013, PASP, 125, 683)  and the IAU Transient Objects Confirmation Page list. All observations were performed on the ESO New Technology Telescope at La Silla on 2014 Apr 21, using EFOSC2 and Grism 13 (3985-9315A, 18A resolution). Classifications were done using SNID (Blondin & Tonry, 2007, ApJ, 666, 1024)  and GELATO (Harutyunyan et al., 2008, A&A, 488, 383). Classification spectra can be obtained from<A href="http://www.pessto.org"> http://www.pessto.org </A>  (via WISeREP). 
+</p> 
+ 
+<pre> 
+Name                     | RA (J2000)  | Dec (J2000) | Disc. Date | Disc. Source | Disc Mag | z     | Type    | Phase   
+LSQ14aqz                 | 10:34:48.43 | +21:39:42.0 | 20140329   | LSQ          | 17.9     | 0.0044| Ibc     | >100 d (1) 
+LSQ14azn                 | 11:56:19.96 | -19:17:27.3 | 20140326   | LSQ          | 19.3     | 0.08  | Ia      | + 7-10 d  (2)  
+LSQ14ayn                 | 13:04:05.20 | -13:29:22.0 | 20140324   | LSQ          | 20.0     | 0.08  | Ia      | + 5-7 d   
+LSQ14aqn                 | 15:37:36.47 | -02:49:36.9 | 20140329   | LSQ          | 20.0     | 0.09  | Ia      | + 2 weeks (3) 
+LSQ14bcr                 | 16:19:38.28 | -03:07:50.5 | 20140402   | LSQ          | 20.4     | 0.07  | Ia      | ~max    
+</pre> 
+ 
+<p> 
+(1) SNID finds good matches to several stripped-envelope SNe in the nebular phase (100-200 days after max). Host is NGC 3287 (~22 Mpc).<br> 
+(2) SNID finds good matches to both normal and 91T-like SNe Ia at this phase.<br> 
+(3) SNID finds good matches to both normal and 91T-like SNe Ia at this phase.<br> 
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://www.pessto.org"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

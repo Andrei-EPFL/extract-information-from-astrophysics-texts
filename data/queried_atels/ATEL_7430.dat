@@ -1,0 +1,120 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7430: A hard-to-soft state transition is going on in neutron star transient EXO 1745-248 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:52 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7429">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7431">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7430%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">A hard-to-soft state transition is going on in neutron star transient EXO 1745-248</h1></CENTER>
+<P ALIGN=CENTER>ATel #7430; <EM> <STRONG><A HREF="mailto:wenfei@shao.ac.cn">Zhen Yan, Jie Lin, Wenfei Yu, Wenda Zhang, Hui Zhang (Shanghai Astronomical Observatory)</A></STRONG><BR> on <STRONG>22 Apr 2015; 07:16 UT</STRONG><BR><EM>Credential Certification: Wenfei Yu (wenfei@shao.ac.cn)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>A new outburst has been detected in the globular cluster Terzan 5 (ATel #<A href=https://www.astronomerstelegram.org/?read=7240>7240</A>), which was identified as an outburst of the neutron star transient EXO 1745-248 (ATel #<A href=https://www.astronomerstelegram.org/?read=7242>7242</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=7262>7262</A>). The X-ray count rate from Swift/BAT (15-50 keV) has started to decrease since MJD 57129 (2015-04-17). A sudden count rate decrease by a factor of six is seen in the period between MJD 57131 (2015-04-19) and 57133 (2015-04-21), while the hardness ratio between 15-50 keV and 2-10 keV decreased by a factor of 10. </p> 
+ 
+<p>Our detailed analysis of the 0.5-10 keV X-ray spectrum from Swift/XRT on 2015-04-13 21:13:59 UT shows the spectrum can be fit well with a powerlaw model with an index of 0.94+-0.06, which is consistent with that at the beginning of this outburst (ATel #<A href=https://www.astronomerstelegram.org/?read=7242>7242</A>). The fractional root mean square (RMS) in 0.1-10 Hz was 0.37+-0.02. But the X-ray spectrum on 2015-04-20 05:16:59 UT can only be fit well by including a blackbody component. Using a blackbody plus a powerlaw model, we obtained the temperature of the blackbody was about 1.4+-0.1 keV, and the powerlaw index was about 1.6+-0.1. Using a disk black body plus black body model, we obtained the temperatures as 1.3+-0.2  and 2.2+-0.2 for the disk black body and black body, respectively. The fractional RMS in 0.1-10 Hz was 0.09+-0.01, significantly lower than that measured a week ago. The corresponding unabsorbed X-ray luminosity (0.5-10 keV) was about 8e37 ergs/s at a distance of 5.9 kpc (Valenti et al. 2007), which reached nearly 50% of Eddington luminosity for a 1.4 solar mass neutron star. We conclude that this source is probably on the way to transit to the soft state. </p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15953 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15953> Chandra verifies the current transient outburst in the globular cluster Terzan 5 is from Terzan 5 X-3, aka Swift J174805.3-244637 </a></TD>
+<TR  valign=top><TD class="rnum" > 15922 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15922> NICER detection of two X-ray bursts in the follow-up observations of Terzan 5 X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 15921 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15921> INTEGRAL observations of Terzan 5 X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 15919 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15919> MAXI J1747-249 is Swift J174805.3-244637 (AKA Terzan 5 X-3) </a></TD>
+<TR  valign=top><TD class="rnum" > 15917 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15917> MAXI/GSC detection of a new X-ray outburst from Terzan 5 or a new X-ray transient MAXI J1747-249  </a></TD>
+<TR  valign=top><TD class="rnum" > 7470 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7470> Optical identification of the X-ray burster EXO 1745-248 in Terzan 5 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7430 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7430> A hard-to-soft state transition is going on in neutron star transient EXO 1745-248 </a></TD>
+<TR  valign=top><TD class="rnum" > 7262 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7262> VLA observations identify the currently active source in Terzan 5 as the neutron star transient EXO 1745-248 </a></TD>
+<TR  valign=top><TD class="rnum" > 7247 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7247> Swift refined location points to the neutron star transient EXO 1745-248 as the source currently active in Terzan 5 </a></TD>
+<TR  valign=top><TD class="rnum" > 7242 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7242> Swift/XRT follow up of the X-ray transient in the globular cluster Terzan 5 </a></TD>
+<TR  valign=top><TD class="rnum" > 7240 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7240> Swift/BAT detects an outburst from an X-ray transient in the globular cluster Terzan 5 </a></TD>
+<TR  valign=top><TD class="rnum" > 4302 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4302> Chandra Identification of the 2012 Transient in Terzan 5  </a></TD>
+<TR  valign=top><TD class="rnum" > 3743 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3743> Chandra Identification of the 2011 Transient in Terzan 5: Same as the 2000 Transient </a></TD>
+<TR  valign=top><TD class="rnum" > 2974 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2974> Chandra Identification of the Transient in Terzan 5: Not the 2000 Transient. </a></TD>
+<TR  valign=top><TD class="rnum" > 101 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=101> A new X-ray outburst of XB 1745-25 in the globular cluster Terzan 5 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

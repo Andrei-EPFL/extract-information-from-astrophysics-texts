@@ -1,0 +1,115 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2354: Swift-XRT detection of x-ray pulsations from IGR J18173-2509 and SWIFT J2138.8+5544 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:13 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2353">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2355">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2354%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift-XRT detection of x-ray pulsations from IGR J18173-2509 and SWIFT J2138.8+5544</h1></CENTER>
+<P ALIGN=CENTER>ATel #2354; <EM> <STRONG><A HREF="mailto:nichelli@mporzio.astro.it">E. Nichelli, G. L. Israel (INAF OA Roma), A. Moretti, S. Campana (INAF OA Brera), S. Bernabei (INAF OA Bologna), E. Mason (ESO Chile), D. GÃ¶tz (Irfu/SAp/CEA Saclay), L. Stella (INAF OA Roma) on behalf of a larger collaboration</A></STRONG><BR> on <STRONG>17 Dec 2009; 16:13 UT</STRONG><BR><EM>Credential Certification:  GianLuca Israel (gianluca@mporzio.astro.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Binary, Cataclysmic Variable</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3205">3205</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+As part of a systematic search for periodicities in the Swift-XRT public light curves (energy range 0.5-10 keV) performed with the ad hoc developed software Swift Automatic Timing ANAlysis of Serendipitous Sources at Brera And Roma Astronomical Observatories (SATANASS @ BAR), we discovered two new X-ray pulsators. A periodic signal at about 830.70 +/- 0.02 s (uncertainties are at 1 sigma c.l.; power spectrum detection significance of > 5 sigma) was detected in the X-ray flux of IGR J18173-2509, an INTEGRAL source recently classified as a Cataclysmic Variable (CV) through optical spectroscopy (Masetti et al. 2009, A&A, 495, 121). The source was observed by Swift-XRT between 2008 March 5th and 8th, for a total effective exposure time of 13700 s, at a level of 0.08 count/s. The analysis of Chandra archival observation carried out on May 2008 (5000s of effective exposure time) including the position of IGR J18173-2509, showed a strong signal at about 1660s, suggesting that the true period of the source is the latter, twice that detected in Swift. The 1660s modulation was double peaked and energy dependent, with a pulsed fraction (semi-amplitude of the modulation divided by the mean source count rate) of about 50-percent for the (dominant) second harmonic. The source flux has been already reported in literature by Landi et al. (2008, ATel #<A href=https://www.astronomerstelegram.org/?read=1437>1437</A>) and Tomsick et al. (2009, ApJ, 701, 811) at a level of 1.3 x 10<sup>-11</sup> erg cm<sup>-2</sup> s<sup>-1</sup> (2 - 10keV) and 8.5 x 10<sup>-12</sup> erg cm<sup>-2</sup> s<sup>-1</sup> (0.3 - 10keV), respectively. For the estimated distance of 330 pc (Masetti et al. 2009) this translates to a luminosity Lx = (1 - 1.6) x 10<sup>32</sup> erg s<sup>-2</sup>.<br>  
+<br>  
+We also detected 990 s period pulsations (significance of 9 sigma) from a serendipitous source, named SWIFT J2138.8+5544 which was found in the field of view of GRB 050422. Swift-XRT took 11 pointings of the source between 2005 April 22nd and 2005 May 6th, for a total effective exposure time of about 200 ks. The source was observed at a level of about 0.007 count/s. The signal had a barycentric period of 989.167 +/- 0.001 s (1 sigma c.l.) and had a nearly-sinusoidal shape with an 85-percent pulsed fraction. The spectrum was well fitted by two absorbed black bodies with kT_1 = 2.0 +/- 0.1  (1 sigma c.l.) keV and kT_2 = 0.29 +/- 0.08 keV (1 sigma c.l.), NH = 6 x 10<sup>21</sup> cm<sup>-2</sup> and a flux of 1.6x 10<sup>-12</sup> erg cm<sup>-2</sup> s<sup>-1</sup>. The galactic coordinates (l = 98.1 b = 2.4) imply a position nearly on the galactic plane, far away from the galactic centre, and a distance ranging from 1 kpc to 10 kpc, translating to a luminosity from 0.02 to 2 x 10<sup>34</sup> erg s<sup>-1</sup>. The 2.4arcsec accurate Swift XRT resulted in the identification of two optical candidate counterparts, the brightest (R.A. = 21 38 49.91 Dec. = +55 44 05.6, V = 18, K = 14.9) being listed in the IPHAS catalog (Witham et al. 2008, MNRAS, 384, 1277) as an Halpha emitter. We carried out low-resolution spectroscopy for both candidates using the 1.52 m telescope at Loiano Observatory. Data were acquired on 2009 October 26th with an exposure of 3600 s, a spectral coverage between 3400 and 8500 A and a dispersion of 4 A/pix. No relevant spectral  features were found for the faintest object, while the brightest one showed several H and He emission lines, making its association with the SWIFT J2138.8+5544 very likely.<br>  
+Based on these results, the most likely interpretation is that SWIFT J2138.8+5544 be a CV.
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://www.mporzio.astro.it/gianluca/resultss.html">First Results from SATANASS @ BAR</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 3205 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3205> Swift discovery of 328s coherent pulsations from the HMXB IGR J17200-3116 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2354 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2354> Swift-XRT detection of x-ray pulsations from IGR J18173-2509 and SWIFT J2138.8+5544 </a></TD>
+<TR  valign=top><TD class="rnum" > 1800 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1800> Optical spectroscopic followup of XMMSL1 J164303.7+653253 in the error box of IGR J16426+6536 </a></TD>
+<TR  valign=top><TD class="rnum" > 1620 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1620> Identification of the nature of sources IGR J17404-3655 and IGR J18173-2509 </a></TD>
+<TR  valign=top><TD class="rnum" > 1539 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1539> Swift/XRT follow-up of unidentified INTEGRAL sources (4) </a></TD>
+<TR  valign=top><TD class="rnum" > 1437 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1437> A Swift/XRT follow-up observation of the INTEGRAL source IGR J18173-2509 </a></TD>
+<TR  valign=top><TD class="rnum" > 1397 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1397> XMM-Newton slew-survey counterparts to the INTEGRAL sources  IGR J18173-2509 and  IGR J16426+6536  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

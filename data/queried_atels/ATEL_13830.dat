@@ -1,0 +1,126 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13830: NICER detection of pulsations from RX J0529.8-6556 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:13 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13829">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13831">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13830%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NICER detection of pulsations from RX J0529.8-6556</h1></CENTER>
+<P ALIGN=CENTER>ATel #13830; <EM> <STRONG><A HREF="mailto:georgios.vasilopoulos@yale.edu">G. Vasilopoulos (Yale U.), G. K. Jaisawal (DTU Space), H. Treiber (Yale U., Amherst), P. S. Ray (NRL), F. Haberl (MPE), C. Bailyn (Yale U.), K. Gendreau (NASA/GSFC)</A></STRONG><BR> on <STRONG>23 Jun 2020; 14:25 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Georgios Vasilopoulos (georgios.vasilopoulos@yale.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Request for Observations, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the SRG/eROSITA discovery of a strong outburst from the LMC Be/X-ray binary RX J0529.8-6556 (Haberl et al., ATEL #<A href=https://www.astronomerstelegram.org/?read=13828>13828</A>) we triggered NICER ToO observations to search for pulsations and obtain high-quality spectra. NICER observations started on 2020 June 12, and a total of ~10 ks were obtained within &bsim;1.5 days (MJD 59012.6-59014.1). NICER quick look data were filtered to obtain higher S/N using standard tools and options. The average NICER count rate was 9.2 c/s (0.3-10 keV), and preliminary background estimates yield a background contribution of &bsim;10&percnt;. 
+ 
+</p> 
+ 
+Pulsations are visible by eye in the NICER lightcurve. We searched for pulsations in the barycentric corrected data using epoch folding technique. The epoch folding periodogram revealed multiple peaks between 0.014 and 0.015 Hz that were caused by observing gaps. The strongest signal was derived for a period of 68.68&plusmn;0.01 s.  
+This value is consistent with the value of 69.5&plusmn;2.5 s derived by archival ROSAT data and reported by <a href="https://ui.adsabs.harvard.edu/abs/1997A%26A...318..490H/abstract">Haberl et al. 1997</a>.  
+However, analysis of an XMM-Newton observation performed on 2000 October 7 (MJD 51824) had revealed a pulse period of 69.232&plusmn;0.002 s (<a href="https://ui.adsabs.harvard.edu/abs/2003A%26A...406..471H/abstract">Haberl et al. 2003</a>). Thus the new measurement by NICER indicates a secular spin up rate of about -8.8&times;10<SUP>-10</SUP> s/s over the last 20 years (not accounting for any orbital Doppler effect).  
+ 
+The pulse profile obtained by NICER data is double peaked with a strong main peak and a weaker secondary peak separated by &bsim;0.375 in phase. Compared to archival ROSAT and XMM-Newton data, the pulse profile is more complex, and the pulsed fraction has decreased. However, the overall shape is consistent within uncertainties. The pulsed fraction, defined as PF= (F<SUB>Max</SUB> - F<SUB>Min</SUB>)/(F<SUB>Max</SUB> + F<SUB>Min</SUB>), was  found to be 0.52&plusmn;0.02 by using  32 phase bins for the pulse profile (0.3-10.0 keV).  
+ 
+</p> 
+ 
+The 0.3-10.0 keV spectrum can be fitted by an absorbed power-law model with a photon index of 0.89&plusmn;0.03 and an absorption column density of 
+2.8&plusmn;0.5&times;10<SUP>20</SUP> cm<SUP>-2</SUP> , yielding an X-ray flux of 
+4.1&times;10<SUP>-11</SUP> erg cm<SUP>-2</SUP> s<SUP>-1</SUP> and 
+an absorption corrected L<SUB>X</SUB> of 1.2&times;10<SUP>37</SUP> erg s<SUP>-1</SUP> (distance of 50 kpc). The residuals of the best fit X-ray spectrum shows some structure that resembles a soft-excess. This could be attributed to diffuse emission from the LMC or contamination from nearby sources. However, any soft X-ray spectral component that is used to improve the fit, does not account for more than 10&percnt; of the total flux. 
+ 
+</p> 
+ 
+Acknowledgements: We thank the NICER team for promptly scheduling our ToO observations. 
+NICER is a 0.2-12 keV X-ray telescope operating on the International Space Station. The NICER mission and portions of the NICER science team activities are funded by NASA. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 13830 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13830> NICER detection of pulsations from RX J0529.8-6556 </a></TD>
+<TR  valign=top><TD class="rnum" > 13828 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13828> SRG/eROSITA discovery of a strong outburst from the Be/X-ray binary RX J0529.8-6556 in the LMC </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,161 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #4299: PESSTO spectroscopic classification of optical transients </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:15 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=4298">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=4300">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.4299%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">PESSTO spectroscopic classification of optical transients</h1></CENTER>
+<P ALIGN=CENTER>ATel #4299; <EM> <STRONG><A HREF="mailto:mfraser02@qub.ac.uk">S. J. Smartt, C. Inserra, M. Fraser, D. Wright, D. R. Young (Queens University Belfast), A. Pastorello, S. Valenti  (INAF-Osservatorio Astronomico di Padova), S. Taubenberger (MPA), M. Sullivan (University of Oxford), A. Gal-Yam,  O. Yaron (Weizmann Institute for Science), G. Pignata (Universidad de Chile), S. Howerton (Arkansas City, KS, USA),  C. Baltay, N. Ellman, E. Hadjiyska, R. McKinnon, D. Rabinowitz (Yale University), U. Feindt, M. Kowalski (Universitat  Bonn), P. Nugent (LBL Berkeley) </A></STRONG><BR> on <STRONG>8 Aug 2012; 15:03 UT</STRONG><BR>Distributed as an Instant Email Notice Supernovae<BR><EM>Credential Certification: Morgan Fraser (mfraser02@qub.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Star, Supernovae, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=4329">4329</a>,   <A HREF="https://www.astronomerstelegram.org/?read=4346">4346</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+PESSTO, the Public ESO Spectroscopic Survey for Transient Objects (see Valenti et al., ATel #<A href=https://www.astronomerstelegram.org/?read=4037>4037</A>;<A href="http://www.pessto.org"> http://www.pessto.org </A>  ),  
+reports the following supernova classifications. Targets were supplied by the La Silla-Quest survey (see Hadjiyska et al.,  
+ATel #<A href=https://www.astronomerstelegram.org/?read=3812>3812</A>), the Chilean Automatic Supernova Search (http://www.das.uchile.cl/proyectoCHASE/) and the Catalina Real-time  
+Transient Survey (http://crts.caltech.edu/). All observations were performed on the ESO New Technology Telescope at La Silla  
+on 2012 August 7, using EFOSC2 and Grism 13 (3985-9315A, 18A resolution).  Classifications were done with SNID (Blondin &  
+Tonry, 2007, ApJ, 666, 1024) and GELATO (Harutyunyan et al., 2008, A&A, 488, 383). Classification spectra can be obtained  
+from<A href="http://www.pessto.org"> http://www.pessto.org </A>  (via WISeREP).  
+</p> 
+ 
+Name            	    | RA (J2000)  | Dec (J2000) | Disc. Date | Disc. source | Disc. Mag | Redshift | Type    	| Phase  	| Notes <br> 
+LSQ12drz         		| 16:48:17.42 | +19:17:23.3 | 20120723	 | LSQ			| 19.1		| 0.137	   | SN Ia   	| +9d    	| Normal, match to 92A <br> 
+LSQ12eeq           	| 20:52:49.01 | -16:33:36.4 | 20120728   | LSQ			| 19.0      | -		   | stellar 	| -	     	|  <br> 
+PSNJ21253403-4016432   | 21:25:34.02 | -40:16:43.3 | 20120625	 | CHASE        | 15.5      | 0.017	   | SN Ia   	| +33d   	| Normal, match to 03du <br> 
+PSNJ20032484-5557192   | 20:03:24.84 | -55:57:19.2 | 20120627   | CHASE        | 14.5 	    | 0.015    | SN Ia   	| +35d   	| Normal, match to 94ae <br> 
+LSQ12ecb               | 22:31:10.75 | -24:53:15.0 | 20120726   | LSQ			| 18.2 		| 0.089		   | Galaxy	| -		 	| <br> 
+LSQ12ecu               | 23:46:09.17 | -19:21:27.4 | 20120730	 | LSQ		    | 18.8		| 0.006	   | HII region | -		 	| <br> 
+SNhunt144              | 21:12:08.91 | -47:03:14.0 | 20120806	 | CRTS		    | 16.8		| 0.028	   | SN Ia    	| -5d    	| Normal, match to 02bo  <br> 
+LSQ12dyw               | 23:29:24.82 | -07:23:20.4 | 20120717	 | LSQ			| 19.4	    | 0.09?    | SN Ic-pec? | pre-max? 	| See note (1) <br>  
+LSQ12ecp               | 01:27:01.66 | -17:21:55.8 | 20120730	 | LSQ          | 18.0      | 0.077    | SN Ia      | +18    	| Normal, match to 03du <br> 
+LSQ12dlf               | 01:50:29.78 | -21:48:45.4 | 20120710   | LSQ          | 18.8      | 0.23?    | SN Ic-pec? | max?   	| See note (2)  <br> 
+LSQ12dvr 				| 02:38:16.32 | -02:26:19.0 | 20120723   | LSQ          | 17.6      | -        | stellar    | -      	| <br> 
+ 
+<p> 
+(1) LSQ12dyw rises by 0.8 mag over two weeks, and has a blue continuum in our EFOSC2 spectrum. A narrow, low  
+signal-to-noise, emission feature at 7168A could be Halpha, which would place the transient at a redshift of z=0.09. 
+Apart from this, the spectrum displays shallow, unidentified absorption features. A nearly featureless blue  
+continuum at +2 weeks is similar to what is seen in ultra-luminous Type I SNe (Quimby et al., 2011, Nature 474,  
+487). We note, however, that at z~0.09 the absolute magnitude of the SN is only -19.5, and so the SN may still be 
+pre-maximum. 
+</p> 
+ 
+<p> 
+(2) LSQ12dlf has a blue continuum, with apparent broad absorption features. The host galaxy is extremely faint, and  
+is not detected in the La Silla Quest reference stacks. At a redshift of 0.23 (estimated from the best match to a 
+Type Ic spectrum via SNID), the transient would an absolute magnitude of -21.5. This high luminosity, coupled with 
+a blue colour, a slow rise time and a faint host is reminiscent of the family of ultra-luminous Type I SNe  
+(Quimby et al., 2011). If this is the case, then we suggest that it may soon undergo a transition to resemble  
+a Type Ic SN (Pastorello et al. 2011, ApJ, 724, 16) 
+</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 6288 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6288> Palomar spectroscopic observations of CRTS optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 4595 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4595> 47 Supernova Candidates from CRTS </a></TD>
+<TR  valign=top><TD class="rnum" > 4512 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4512> Classification of CSS121015:004244+132827 </a></TD>
+<TR  valign=top><TD class="rnum" > 4498 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4498> Classification of CRTS optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 4463 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4463> Thirty Recent SN Candidates from CRTS </a></TD>
+<TR  valign=top><TD class="rnum" > 4346 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4346> Swift observation of LSQ12dyw </a></TD>
+<TR  valign=top><TD class="rnum" > 4329 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4329> Further spectral classification of PESSTO blue transients  </a></TD>
+<TR  valign=top><TD class="rnum" > 4313 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4313> PESSTO spectroscopic classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 4299 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=4299> PESSTO spectroscopic classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 3931 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3931> Radio observations of PS1-12fo (=CSS120121) </a></TD>
+<TR  valign=top><TD class="rnum" > 3925 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3925> Swift observation of PS1-12fo (=CSS120121) </a></TD>
+<TR  valign=top><TD class="rnum" > 3918 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3918> PS1-12fo (=CSS120121):  luminous Ic supernova at z=0.175 in the PS1 3Pi survey </a></TD>
+<TR  valign=top><TD class="rnum" > 3883 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3883> CSS111230:143658+163057: a Luminous Type Ic SN at z=0.245 </a></TD>
+<TR  valign=top><TD class="rnum" > 3873 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3873> 33 SN Candidates from CRTS </a></TD>
+<TR  valign=top><TD class="rnum" > 3343 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3343> Three blue optical transients from CRTS </a></TD>
+<TR  valign=top><TD class="rnum" > 3126 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3126> Confirmed and Candidate SNe from CRTS </a></TD>
+<TR  valign=top><TD class="rnum" > 2508 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2508> Erratum: The redshift of CSS100313:112547-084941 </a></TD>
+<TR  valign=top><TD class="rnum" > 2490 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2490> Supernova Candidates and Classifications from CRTS </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

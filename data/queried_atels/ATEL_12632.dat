@@ -1,0 +1,142 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12632: A Neil Gehrels Swift Observatory Snapshot of the Black Hole Candidate XTE J1908+094 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:35 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12631">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12633">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12632%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">A Neil Gehrels Swift Observatory Snapshot of the Black Hole Candidate XTE J1908+094</h1></CENTER>
+<P ALIGN=CENTER>ATel #12632; <EM> <STRONG><A HREF="mailto:jonmm@umich.edu">J. M. Miller, M. Reynolds, B. Tetarenko, S. Ali, M. Balakrishnan, J. Chen, D. Vozza  (University of Michigan)</A></STRONG><BR> on <STRONG>5 Apr 2019; 21:53 UT</STRONG><BR><EM>Credential Certification: Jon Miller (jonmm@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12652">12652</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14912">14912</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>XTE J1908+094 is a black hole candidate and recurrent transient. During its 2013 outburst, complex, relativistic radio jets were resolved with the VLBA and EVN (Rushton et al. 2017).  A preliminary black hole spin measurement of a = 0.75 +/- 0.09 was obtained based on modeling of BeppoSAX spectra (Miller et al. 2009; also see in't Zand et al. 2002); subsequent studies during the 2013 outburst did not achieve the sensitivity required to update this measurement (Tao et al. 2015, Zhang et al. 2015).<br> 
+<br> 
+Following the detection of a new outburst in ATEL #<A href=https://www.astronomerstelegram.org/?read=12628>12628</A> (Rodriguez et al. 2019), we requested a snapshot with the Neil Gehrels Swift Observatory to confirm the outburst in soft X-rays.  The field was observed starting on 2019-04-04 at 06:34:41 UT, with a net exposure of 986s.  A very strong source is detected at the known position of XTE J1908+094.<br> 
+<br> 
+In this "photon counting" mode observation, there is significant pile-up and the core of the event distribution is black.  We extracted a spectrum from an annulus (18-90 arcseconds), and grouped the data according to the optimal binning scheme of Kaastra & Bleeker (2016) 
+via the HEASOFT ftool "ftgrouppha".  The 1-10 keV spectrum can be fit acceptably (chi^2/dof = 50.7/50) with an absorbed power-law; however, this requires an implausible, steep index (Gamma = 4.7 +/- 0.1) and an equivalent neutral hydrogen column density that is several times higher than expected (N_H = 4.6 +/- 0.2 E+22 cm^-2; whereas N_H ~ 1.8 E+22 is expected via Dickey & Lockman 1990).   
+If this is astrophysical, it may indicate dust along the line of sight.  When the expected value is used, a power-law fit becomes unacceptable (chi^2/dof = 535/51).<br>   
+<br> 
+Fits to the spectrum with an absorbed disk blackbody (Mitsuda et al. 1984) model are not as good (chi^2/dof = 98/50), but yield more plausible parameter values (kT = 0.69 +/- 0.03 keV, N_H = 2.8 +/- 0.1 E+22 cm^-2).  Mixed models, with either a disk blackbody and a power-law, or a Comptonized disk blackbody, still require a very steep power-law index and a column density significantly above predictions. Finally adopting a mixed model, tbabs*(diskbb+powerlaw), and enforcing an upper-limit of Gamma = 3 on the power-law index, a good fit (chi^2/dof = 51/49) is achieved with broadly plausible parameters: N_H = 3.5 +/- 0.1 E+22 cm^-2, kT = 0.49 +/- 0.03, K_dbb = 4421 (+2700, -1600), Gamma = 3, K_pow = 0.75 +/- 0.09.<br> 
+<br> 
+This model gives an absorbed flux of 6.9 E-10 erg/cm^2/s in the 1-10 keV band, and an unabsorbed flux of 3.4 E-9 erg/cm^2/s in the same band.  The distance to XTE J1908+094 is unconstrained though it might be measured via proper motion measurements in radio in the future.  Assuming a distance of 8 kpc, the unabsorbed flux implies a luminosity of 2.6 E+37 erg/s, or an Eddington fraction of 0.02 for a 10 Msun black hole. The spectral parameters that we have measured are broadly consistent with these estimates of luminosity and Eddington fraction.<br>  
+<br> 
+We thank the Neil Gehrels Swift Observatory for executing this observation.<br> 
+<br> 
+References<br> 
+<br> 
+Dickey, J., Lockman, F., 1990, ARA&A, 28, 215<br> 
+in't Zand, J., Miller, J. M., Oosterbroek, T., et al., 2002, A&A, 394, 553<br> 
+Kaastra, J., & Bleeker, J., et al., 2016, A&A, 587, 151<br> 
+Miller, J. M., Reynolds, C. S., Fabian, A. C., et al., 2009, ApJ, 697, 900<br> 
+Mitsuda, K., Inoue, H., Koyama, K., et al., 1984, PASJ, 36, 741<br> 
+Rodriguez, J., Mereminskiy, I., Grebenev, S., et al., 2019, ATEL 12628<br> 
+Rushton, A., Miller-Jones, J., Curran, P., et al., 2017, MNRAS, 468, 2788<br> 
+Tao, L., Tomsick, J., Walton, J., 2015, ApJ, 811, 51<br> 
+Zhang, L., Chen, L., Qu, J., et al., 2015, ApJ, 813, 90<br> 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14920 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14920> Swift observations identified the X-ray transient MAXI J1909+094 as 4U 1907+09 </a></TD>
+<TR  valign=top><TD class="rnum" > 14912 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14912> MAXI/GSC detection of renewed activity from XTE J1908+094/MAXI J1909+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 12652 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12652> NICER Observations of the new outburst from XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12632 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12632> A Neil Gehrels Swift Observatory Snapshot of the Black Hole Candidate XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 12630 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12630> AMI-LA 15.5 GHz observation of the Black Hole candidate XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 12628 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12628> INTEGRAL detects renewed activity from the microquasar XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 5575 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5575> Optically thin synchrotron emission from XTE J1908+094 observed by the ATCA </a></TD>
+<TR  valign=top><TD class="rnum" > 5551 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5551> AMI detection of a flare from BHC XTE1908+094 at 2cm </a></TD>
+<TR  valign=top><TD class="rnum" > 5549 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5549> MAXI/GSC detection of a hard-to-soft state transition of XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 5532 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5532> AMI detection of 2 cm radio emission from the XRB BHC J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 5530 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5530> VLA detection of radio emission from the new outburst of XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 5529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5529> Swift Observations of the current outburst of XTE J1908+094  </a></TD>
+<TR  valign=top><TD class="rnum" > 5523 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5523> Swift/BAT detects a new outburst from the HXMB/BHC XTE J1908+094  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

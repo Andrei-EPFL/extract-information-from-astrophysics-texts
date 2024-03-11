@@ -1,0 +1,170 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2036: Light curve oscillations and flux decline in the Be/X-ray binary Swift J1626.6-5156 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:03 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2035">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2037">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2036%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Light curve oscillations and flux decline in the Be/X-ray binary Swift J1626.6-5156</h1></CENTER>
+<P ALIGN=CENTER>ATel #2036; <EM> <STRONG><A HREF="mailto:katja@milkyway.gsfc.nasa.gov">M. E. DeCesar (University of Maryland), K. Pottschmidt (CRESST/GSFC/UMBC), J. Wilms (Dr. Karl Remeis-Observatory, Bamberg/ECAP, Erlangen) </A></STRONG><BR> on <STRONG>28 Apr 2009; 16:31 UT</STRONG><BR><EM>Credential Certification:  Katja Pottschmidt (katja@milkyway.gsfc.nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=2040">2040</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14498">14498</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+We report on the long-term light curve periodicity and recent decline  
+in flux of the Be/X-ray binary Swift J1626.6-5156 (Palmer et al., ATel  
+#<A href=https://www.astronomerstelegram.org/?read=678>678</A>). The compact object is a X-ray pulsar, with spin period ~15.37s  
+(Markwardt & Swank, ATel #<A href=https://www.astronomerstelegram.org/?read=679>679</A>). The source has been monitored by RXTE  
+since late December 2005, and the light curve can be viewed through the link given below.  
+On ~JD 2453910, or late June 2006, the source began to show  
+quasi-periodic behavior in its X-ray flux. We have used a Lomb-Scargle  
+periodogram with false alarm probability 0.01 (corresponding to a  
+power threshold of 9.9) to find two dominant periodicities in the  
+light curve. The section of the light curve from ~JD 2454000-2454350  
+(2006 September-2007 September) has a period of ~47 days, with a peak  
+power density of 19.5. The next section of the light curve, from JD  
+2454359-2454790 (2007 September-2008 November) has a period of ~72.5  
+days, or ~3/2 the initial period, again with a power density of 19.5.  
+The count rate during this time varied from ~4-20 c/s. On JD 2454791  
+(2008 November 11), the oscillatory behavior ceased, and the X-ray  
+count rate dropped to ~1 count/s.  
+  
+ 
+
+<P>  
+  
+We speculate that the neutron star may orbit the Be star every ~23  
+days. During the early part of the oscillatory stage, the wind from  
+the Be star takes 2 orbital periods to replenish the circumstellar  
+disk, and in the later part it takes 3 orbital periods.  We are  
+working on an orbital solution to determine how accurate such a  
+hypothesis may be.  
+  
+ 
+
+<P>  
+  
+We have obtained Swift data of the source before and after its fall to  
+the current low luminosity state. These data include UVOT images in  
+all 6 filters for photometry. We encourage spectral observations at  
+optical wavelengths to determine the current state of the Be star's  
+disk.  
+  
+ 
+
+<P>  
+  
+The 4-22 keV RXTE/PCA spectrum of the source during the oscillatory  
+stage, built from the combination of observations with average count rate > 10 c/s, can  
+be roughly described by an unabsorbed cut-off power law with spectral  
+index 1.38 Â± 0.07 plus a Gaussian emission line at 6.48 Â± 0.02  
+keV. Fitting the spectrum of the low state with a simple, unabsorbed  
+power law plus a Gaussian emission line at 6.34 Â± 0.13 keV yields a  
+spectral index of 2.02 Â± 0.10. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="ftp://heasarc.gsfc.nasa.gov/xte/data/archive/MissionLongData/SWIFTJ1626.6-51_rates.gif">RXTE-PCA long-term light curve</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14498 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14498> MAXI/GSC detection of (quasi-)periodic outbursts in 2014-2015 and the current status of Swift J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 14489 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14489> The H-alpha measurement of Swift J1626.6-5156 with the Southern African Large Telescope (SALT) </a></TD>
+<TR  valign=top><TD class="rnum" > 14462 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14462> SRG/ART-XC and NuSTAR observations of the Be X-ray pulsar Swift J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 14457 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14457> NICER follow-up of the Be X-ray pulsar Swift J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 14454 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14454> MAXI/GSC detection of a new outburst from the Be X-ray pulsar Swift J1626.6-5156 after 15 years </a></TD>
+<TR  valign=top><TD class="rnum" > 3362 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3362> MAXI J1543-564: Swift/XRT confirmation of transition to soft state  </a></TD>
+<TR  valign=top><TD class="rnum" > 3300 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3300> SWIFT J1626.6-5156 is a Be/X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 2040 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2040> Addition to ATel #2306, &quot;Light curve oscillations and flux decline in the Be/X-ray binary Swift J1626.6-5156&quot;  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2036 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2036> Light curve oscillations and flux decline in the Be/X-ray binary Swift J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 962 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=962> INTEGRAL observation of SWIFT J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 739 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=739> Confirmation of counterpart to SWIFT J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 713 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=713> SWIFT J1626.6-5156 is not a high mass X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 688 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=688> Swift XRT observations of SWIFT J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 687 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=687> More RXTE PCA observations of SWIFT J1626.6-5156: a peculiar pulsating object </a></TD>
+<TR  valign=top><TD class="rnum" > 679 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=679> RXTE PCA observations of SWIFT J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 678 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=678> Swift-BAT discovery of a transient pulsar SWIFT J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

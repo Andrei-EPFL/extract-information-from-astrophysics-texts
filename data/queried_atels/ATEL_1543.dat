@@ -1,0 +1,115 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1543: Swift Observations of the Luminous Transient in NGC 300 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:48 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1542">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1544">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1543%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift Observations of the Luminous Transient in NGC 300</h1></CENTER>
+<P ALIGN=CENTER>ATel #1543; <EM> <STRONG><A HREF="mailto:alicia@astro.princeton.edu">Edo Berger, Alicia Soderberg (Princeton University)</A></STRONG><BR> on <STRONG>21 May 2008; 03:17 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification:  Alicia M. Soderberg (ams@astro.caltech.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1596">1596</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+We obtained a target-of-opportunity observation of the luminous transient in NGC 300 (IAUC #<a href="http://cfa-www.harvard.edu/iauc/08900/08946.html"> <a href="http://cfa-www.harvard.edu/iauc/08900/08946.html"> 8946 </a> </a>) using the Swift satellite X-ray telescope and UV/optical telescope.  The observations commenced on 2008 May 20.01 UT for a total of 6 ksec with XRT and 5.7 ksec with UVOT.  We do not detect X-ray emission at the position of the transient to a limit of 1.5e-3 cps, corresponding to a flux limit of F_X < 5e-14 erg/s/cm^2 (assuming a kT=1 keV thermal bremsstrahlung model).  At the distance of NGC 300 (1.9 Mpc) this corresponds to a limit of L_X < 2e37 erg/s.  
+  
+Similarly, we do not detect any clear source in the UVOT/UVW2 image, but we note that the location of the transient is contaminated by light from nearby sources.  We place a conservative limit of UVW2 < 20 mag (<5e-17 erg/s/cm^2/A).  In the context of a blackbody spectrum with R~14 mag we expect the UVW2 flux to be about 5 magnitudes brighter, indicating significant extinction along the line-of-sight or local to the source. An extinction of A_V ~ 1 mag would reproduce a thermal spectrum, increasing the  
+reported absolute magnitude of the transient (IAUC #<a href="http://cfa-www.harvard.edu/iauc/08900/08946.html"> <a href="http://cfa-www.harvard.edu/iauc/08900/08946.html"> 8946 </a> </a>) by about a magnitude.  
+  
+We thank the Swift ToO committee for approving these observations and note that our monitoring continues at optical and radio (Very Large Array) wavelengths.  
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11441 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11441> Spectroscopic classification of AT2018aes as a supernova impostor </a></TD>
+<TR  valign=top><TD class="rnum" > 2406 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2406> Late time Spitzer detection of the 2008 optical transient in NGC 300 </a></TD>
+<TR  valign=top><TD class="rnum" > 1596 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1596> Dusty Massive Stars: the Origin of the Luminous Optical Transient in M85 </a></TD>
+<TR  valign=top><TD class="rnum" > 1550 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1550> Bright Infrared Progenitor of Luminous Transient in NGC300 implies Explosion of a Massive Star  </a></TD>
+<TR  valign=top><TD class="rnum" > 1544 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1544> Limits on the Progenitor of the NGC 300 Luminous Transient from Pre-eruption HST Data </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1543 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1543> Swift Observations of the Luminous Transient in NGC 300 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

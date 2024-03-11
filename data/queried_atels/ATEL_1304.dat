@@ -1,0 +1,177 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1304: RXTE Observations of GRO J1008-57 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:40 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1303">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1305">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1304%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">RXTE Observations of GRO J1008-57</h1></CENTER>
+<P ALIGN=CENTER>ATel #1304; <EM> <STRONG><A HREF="mailto:joern.wilms@sternwarte.uni-erlangen.de">J. Wilms (Dr. Karl Remeis-Observatory Bamberg), K. Pottschmidt (CRESST-UMBC/GSFC), C. Graemer (Remeis-Observatory), S. Roth (Remeis-Observatory), V. McBride (Southampton), P. Kretschmar (ESAC-ESA), I. Kreykenbohm (ISDC / IAA Tuebingen), S. Suchy (CASS, UCSD), R. E. Rothschild (CASS, UCSD), I. Caballero (IAA Tuebingen), G. Schoenherr (AIP), R. Staubert (IAA Tuebingen)</A></STRONG><BR> on <STRONG>24 Nov 2007; 21:47 UT</STRONG><BR><EM>Credential Certification:  Joern Wilms (j.wilms@sternwarte.uni-erlangen.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Request for Observations, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1619">1619</a>,   <A HREF="https://www.astronomerstelegram.org/?read=4577">4577</a>,   <A HREF="https://www.astronomerstelegram.org/?read=4759">4759</a>,   <A HREF="https://www.astronomerstelegram.org/?read=7490">7490</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+Following the Swift/BAT announcement of a new strong outburst of the  
+Be transient GRO J1008-57 (Krimm et al., ATEL #<A href=https://www.astronomerstelegram.org/?read=1298>1298</A>), the source was  
+observed twice with RXTE, on 2007 November 22, 01:20UT (MJD 54426.001)  
+for 560 seconds, and on 2007 November 23, 19:23UT (MJD 54427.808), for  
+2850 seconds.  
+  
+<p>Between the observations, the 2-10 keV flux rose from  
+2.09Ã10<sup>-9</sup> erg cm<sup>-2</sup> s<sup>-1</sup>  
+(104mCrab) to 2.47Ã10<sup>-9</sup> erg cm<sup>-2</sup>  
+s<sup>-1</sup> (125mCrab). The source was detected out to 70keV with  
+the HEXTE-B detector, with a 15-50 keV source flux of  
+3.45Ã10<sup>-9</sup> erg cm<sup>-2</sup> s<sup>-1</sup>  
+(280mCrab) in the second observation.  
+  
+<p>GRO J1008-57 shows strong pulsations with a period of 93.75Â±0.20  
+seconds on 2007 November 23. This result indicates that the pulse  
+period has remained constant since the previous outbursts reported by  
+Shrader et al. (1999, ApJ 512, 920-928) and by Coe et al. (2007, MNRAS  
+378, 1427-1433). The pulse profile is consistent with that seen during  
+previous outbursts, i.e., a double pulse in the 2-20keV PCA band and a  
+single pulse profile in the HEXTE band.  
+  
+<p>The source spectrum softened slightly between the two  
+observations. In the second observation, the phase averaged joint  
+PCA-HEXTE data can be described by an absorbed  
+(N<sub>H</sub>=(4.6Â±0.3)Ã10<sup>22</sup> cm<sup>-2</sup>)  
+and exponentially cutoff power law (photon index 1.06Â±0.03,  
+folding energy 19.9Â±0.8keV, 90% confidence intervals). A weak  
+iron line is present with an equivalent width of 47eV. The less than  
+optimal reduced &#935;<sup>2</sup> of 2.3 (91dof) is mainly due to  
+residuals around 5keV.  
+  
+<p>RXTE and Swift will continue to monitor GRO J1008-57 with pointed  
+observations. Measurements in other wavebands are encouraged. 
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13750 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13750> MAXI/GSC observation of the onset of a giant outburst from Be/X-ray binary pulsar GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13749 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13749> NICER observations of GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13544 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13544> MAXI/GSC observation of flaring activity from Be/X-ray binary pulsar GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13480 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13480> MAXI/GSC observations of X-ray outbursts from Be/X-ray binary pulsars, IGR J19294+1816, GRO J1008-57 and 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" > 11244 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11244> MAXI/GSC observation of X-ray brightening from Be/X-ray binary pulsar GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 10902 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10902> MAXI/GSC detection of an onset of apastron outburst from Be/X-ray binary pulsar GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 10529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10529> MAXI/GSC detection of enhanced X-ray activity from GRO J1008-57 after its type I outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 9512 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9512> MAXI/GSC detection of the X-ray outbursts from Be/X-ray binary pulsars, 4U 0115+63 and GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 8547 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8547> New type I outburst of GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 7490 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7490> MAXI/GSC detection of outburst onset from GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 6917 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6917> Bright apastron outburst of GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 6823 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6823> INTEGRAL detection of the multi-peaked emission from the Be/X-ray binary pulsar GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 6819 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6819> Re-brightening of GRO J1008-57 detected by MAXI/GSC: Third outburst in a single orbit </a></TD>
+<TR  valign=top><TD class="rnum" > 6664 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6664> INTEGRAL observations of GRO J1008-57 in outburst  provide  hint of a cyclotron absorption line at ~ 79 keV </a></TD>
+<TR  valign=top><TD class="rnum" > 6656 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6656> Swift-XRT spectrum of the first detected double-peaked outburst of GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 6630 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6630> MAXI/GSC observation of an unexpected X-ray outburst from the Be/X-ray binary pulsar GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 6465 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6465> MAXI/GSC observation of an outburst from the Be/X-ray binary pulsar GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 5705 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5705> MAXI/GSC detection an onset of outburst from Be/X-ray binary pulsar, GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 5004 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5004> Renewed activity of GRO J1008-57 after its giant outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 4759 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4759>  Discovery of cyclotron-line feature at 76 keV from Be/X-ray binary pulsar, GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 4577 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4577> Swift observation during the current type II outburst of GRO J1008-57  </a></TD>
+<TR  valign=top><TD class="rnum" > 4573 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4573> Swift/BAT detects continued brightening of Be/X-ray binary pulsar, GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 4564 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4564> Improved orbital ephemeris of GRO J1008-57  </a></TD>
+<TR  valign=top><TD class="rnum" > 4561 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4561> MAXI/GSC detection of an unexpected brightening from Be/X-ray binary pulsar, GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 4355 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4355> Unexpected flaring activity of the Be/X-ray binary GRO J1008-57  </a></TD>
+<TR  valign=top><TD class="rnum" > 4319 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4319> A new outburst of the Be/X-ray binary GRO J1008-57 detected by Fermi/GBM  </a></TD>
+<TR  valign=top><TD class="rnum" > 3805 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3805> A new outburst of the Be/X-ray binary GRO J1008-57 detected by Fermi/GBM </a></TD>
+<TR  valign=top><TD class="rnum" > 3796 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3796> MAXI/GSC detected a new outburst of the Be/X-ray binary pulsar GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 3254 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3254> Renewed activity from the Be/X-ray binary GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 2769 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2769> MAXI/GSC detects an outburst from a Be/X-ray binary GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 2313 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2313> New Outburst of the Transient Be/X-ray Pulsar GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 1995 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1995> INTEGRAL observations of GRO J1008-57 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1949 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1949> INTEGRAL detects 1A 1118-615 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1619 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1619> GRO J1008-57 entering a new outburst at hard X-rays </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1304 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1304> RXTE Observations of GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 1298 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1298> Swift/BAT detects a strong outburst from GRO J1008-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 940 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=940> Detection of Additional Periodicities in RXTE ASM Light Curves </a></TD>
+<TR  valign=top><TD class="rnum" > 653 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=653> Radio observation of the X-ray pulsar GRO J1008-57 during outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 647 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=647> New outburst of the transient X-ray pulsar GRO J1008-57 detected by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 413 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=413> GRO J1008-57 Brightening </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

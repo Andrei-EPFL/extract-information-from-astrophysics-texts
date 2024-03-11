@@ -1,0 +1,133 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11341: Finding X-ray counterparts for unidentified sources in the 105 months BAT survey - 2 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11340">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11342">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11341%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Finding X-ray counterparts for unidentified sources in the 105 months BAT survey - 2</h1></CENTER>
+<P ALIGN=CENTER>ATel #11341; <EM> <STRONG><A HREF="mailto:malizia@iasfbo.inaf.it">Stephen. J.B., Bassani L., Malizia A., Masetti N. (INAF-OAS Bologna), Ubertini P. (INAF-IAPS Roma)</A></STRONG><BR> on <STRONG>23 Feb 2018; 15:40 UT</STRONG><BR><EM>Credential Certification: Angela Malizia (malizia@iasfbo.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, AGN</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11787">11787</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We provide X-ray counterparts for unidentified Swift/BAT sources in the 105 month catalogue (Oh et al. 2018, ApJS in press). 
+They were found by cross-correlating the list of U1,U2 and U3 sources with the ROSAT Bright (RASSBSC, Voges et al. 1999, A&A, 349, 389) and XMM-Newton Slew (XMMSlew, Saxton et al. 2008, A&A, 480, 611) catalogues and optically identified  as reported in  Atel #<A href=https://www.astronomerstelegram.org/?read=11340>11340</A>. 
+For U3 sources, we find 15 associations listed below. 
+For SWIFT J1105.4+0200 two possible X-ray counterparts were found; XRT data indicate that both are viable associations as both are detected above 3 keV.<br> 
+For 2 sources we retrieved and analysed 6dFGS spectra: 2MASS J19095128+4058466 is classified as an AGN candidate in Simbad while XMMSL2 J190921.2+011225 
+is most likely of galactic origin being located close to the galactic plane and displaying WISE colours which are not typical of an AGN.<br> 
+<p> 
+<table table border=â2â align="center"> 
+  <tbody> 
+    <tr align=center><th><b>    Swift Name      </b></th><th><b>RA  (J2000)</b></th><th><b>Dec  (J2000)</b></th><th><b>Err</b></th><th><b>dist/BAT err</b></th><th><b>CAT</b></th><th><b>Counterpart</b></th><th><b>z/class</b></th></tr> 
+<tr align=center><td>J0516.5-5179</td><td>05 16 38.60</td><td>-51 46 43.5</td><td>9"</td><td>1.8'/5.9'</td><td>R</td><td>2MASX J05163823-5146496</td><td>0.2220/Sey1</td></tr> 
+<tr align=center><td>J0656.0-6560</td><td>06 56 31.10</td><td>-65 33 44.5</td><td>11"</td><td>3.9'/4.6'</td><td>R</td><td>FR265</td><td>0.0295/Sey1</td></tr> 
+<tr align=center><td>J0722.6+3051</td><td>07 22 17.40</td><td>+30 30 52.0</td><td>11"</td><td> 4.1'/6.3'</td><td>R</td><td>2MASX J07221754+3030497</td><td>0.1000/Sey1.5</td></tr> 
+<tr align=center><td>J0836.7+4442</td><td>08 36 58.30</td><td>+44 26 12.5</td><td>8"</td><td> 3.2'/5.9'</td><td>R</td><td>QSO B0833+4436</td><td>0.2544/Sey1</td></tr> 
+<tr align=center><td>J1046.7+5469</td><td>10 47 05.40</td><td>+54 44 12.0</td><td>7"</td><td> 4.0'/5.7'</td><td>R</td><td>2MASS J10470514+5444060</td><td>0.2148/QSO</td></tr> 
+<tr align=center><td>J1105.4+0200A</td><td>11 05 40.70</td><td>+02 02 45.0</td><td>14"</td><td> 5.0'/5.6'</td><td>R</td><td>2dFGRS TGN435Z100</td><td>0.10559/BL Lac</td></tr>  
+<tr align=center><td>J1105.4+0200B</td><td>11 05 28.60</td><td>+02 05 26.0</td><td>12"</td><td> 5.1'/5.6'</td><td>R</td><td>RX J1105.4+0205</td><td>0.2470/Sey2</td></tr> 
+<tr align=center><td>J1153.9+5848</td><td>11 53 23.40</td><td>+58 31 59.0</td><td>19"</td><td> 4.7'/4.9'</td><td>R</td><td>6C 115049+584806</td><td>0.20237/Sey1.5</td></tr> 
+<tr align=center><td>J1254.9+1165</td><td>12 54 38.50</td><td>+11 41 05.0</td><td>11"</td><td> 4.4'/4.7'</td><td>R</td><td>QSO B1252+119</td><td>0.8724/FSRQ</td></tr> 
+<tr align=center><td>J1521.6+3204</td><td>15 21 36.80</td><td>+32 06 41.0</td><td>15"</td><td> 4.1'/5.1'</td><td>R</td><td>2MASX J15213500+3206384</td><td>0.1117/Sey1</td></tr> 
+<tr align=center><td>J1609.9-6371</td><td>16 10 17.30</td><td>-63 42 34.5</td><td>18"</td><td> 2.8'/5.4'</td><td>R</td><td>6dFGS J161018.8-634238</td><td>0.2094/Sey1.5</td></tr> 
+<tr align=center><td>J1909.4-6245</td><td>19 09 37.00</td><td>-62 28 53.0</td><td>12"</td><td> 2.6'/4.9'</td><td>R</td><td>ESO 104-41</td><td>0.0850/Sey1</td></tr> 
+<tr align=center><td>J1909.5+4097</td><td>19 09 51.50</td><td>+40 58 45.0</td><td>8"</td><td> 3.9'/5.7'</td><td>R</td><td>2MASS J19095128+4058466</td><td>- / AGN cand</td></tr> 
+<tr align=center><td>J2055.4+0228</td><td>20 55 22.80</td><td>+02 21 18.5</td><td>10"</td><td> 4.'5/6.1'</td><td>R</td><td>2MASX J20552225+0221162</td><td>0.0136/NLS1</td></tr> 
+<tr align=center><td>J0205.5-0255</td><td>02 05 19.80</td><td>-02 33 08.0</td><td>8"</td><td> 2.1'/5.1'</td><td>X</td><td>6dFGS J020520.0-023306</td><td>0.0283/Sey1.9</td></tr> 
+<tr align=center><td>J1909.3+0124</td><td>19 09 21.08</td><td>+01 12 24.5</td><td>8"</td><td> 2.3'/4.4'</td><td>X</td><td>XMMSL2 J190921.2+011225</td><td>- / -</td></tr> 
+</tbody> 
+</table></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11787 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11787> Optical Identification of Swift J1909.3+0115 as a Cataclysmic Variable </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11341 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11341> Finding X-ray counterparts for unidentified sources in the 105 months BAT survey - 2 </a></TD>
+<TR  valign=top><TD class="rnum" > 11340 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11340> Finding X-ray counterparts for unidentified sources in the 105 months BAT survey - 1 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

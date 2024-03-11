@@ -1,0 +1,144 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1050: Fifth set of INTEGRAL observations of GX339-4: preliminary spectral fit results </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:32 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1049">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1051">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1050%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Fifth set of INTEGRAL observations of GX339-4: preliminary spectral fit results</h1></CENTER>
+<P ALIGN=CENTER>ATel #1050; <EM> <STRONG><A HREF="mailto:Erik.Kuulkers@sciops.esa.int">M. D. Caballero-Garcia (LAEFF/INTA), J. Miller (Univ. of Michigan), E. Kuulkers (ESA/ESAC), M. Diaz Trigo (ESA/ESAC), on behalf of a larger collaboration</A></STRONG><BR> on <STRONG>5 Apr 2007; 22:06 UT</STRONG><BR><EM>Credential Certification:  Erik Kuulkers (ekuulker@rssd.esa.int)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Binary, Black Hole, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1074">1074</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+We present the results of preliminary spectral fits to the fifth period of 150 ksec   
+public INTEGRAL ToO observations of GX 339-4 (see ATels #<A href=https://www.astronomerstelegram.org/?read=980>980</A>, #<A href=https://www.astronomerstelegram.org/?read=986>986</A>, #<A href=https://www.astronomerstelegram.org/?read=1000>1000</A>, #<A href=https://www.astronomerstelegram.org/?read=1012>1012</A>,   
+#<A href=https://www.astronomerstelegram.org/?read=1029>1029</A>, #<A href=https://www.astronomerstelegram.org/?read=1032>1032</A>, #<A href=https://www.astronomerstelegram.org/?read=1048>1048</A>), obtained between UT 2007, Mar 29, 04:40 and Mar 31, 01:42. We made joint   
+spectral fits to spectra obtained with the JEM-X (5-20 keV) and IBIS/ISGRI (23-100 keV)   
+instruments. The spectrum continued to soften, as observed in the previous   
+observation (ATel #<A href=https://www.astronomerstelegram.org/?read=1032>1032</A>), with a contribution of the disk compared to the power-law   
+emission (see below) of about 74%.  
+  
+A phenomenological model consisting of an absorbed multi-color disk with   
+T_in = 0.98 Â± 0.08 keV plus a power-law with a photon index of 2.6 Â± 0.2 fits the   
+spectrum fairly (chi-square per degrees of freedom, d.o.f., of 48/25). We find that, when   
+using a cut-off power-law rather than a power-law, it does not improve the fit (chi-square   
+per d.o.f of 51/23), and we do not find any break energy between 20 and 100 keV compatible   
+with the data. We note that a fit with a compTT model gives slightly worse results   
+(chi-square per d.o.f. of 54/24). The situation resembles that of our second and  
+fourth INTEGRAL observations (ATels #<A href=https://www.astronomerstelegram.org/?read=1012>1012</A> and #<A href=https://www.astronomerstelegram.org/?read=1032>1032</A>): approximately same   
+photon index and no evidence for a break at high energies,   
+with characteristics typical of a high state.  
+  
+The unabsorbed total luminosity in the 5-100 keV range, assuming a distance of   
+8.5 kpc, is about 1 E+37 erg/s. This corresponds to a decrease of about 50% in luminosity   
+with respect to that observed in our fourth observation (ATel #<A href=https://www.astronomerstelegram.org/?read=1032>1032</A>).  
+  
+We also examined the JEM-X and ISGRI light curves with a time binning of 1000 sec,   
+in the 3-6, 6-10, 10-15, 15-35, 20-40, 40-60, 60-100, 100-200 keV energy ranges.   
+No strong variability or trends were seen.  
+  
+PostScript figures of the preliminary spectral fit results, as well as the JEM-X   
+and IBIS/ISGRI light curves, can be found at   
+<a href='http://isdc.unige.ch/~kuulkers/GX339-4/'>http://isdc.unige.ch/~kuulkers/GX339-4/</a>.  
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 1109 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1109> Flare at OIR wavelengths in GX 339-4 </a></TD>
+<TR  valign=top><TD class="rnum" > 1074 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1074> Recurrent black hole transient GX 339-4 in transition to the hard state </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1050 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1050> Fifth set of INTEGRAL observations of GX339-4: preliminary spectral fit results </a></TD>
+<TR  valign=top><TD class="rnum" > 1048 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1048> IGR J17394-4638: a new X-ray transient detected by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 1032 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1032> Fourth set of INTEGRAL observations of GX339-4: preliminary spectral fit results </a></TD>
+<TR  valign=top><TD class="rnum" > 1029 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1029> Third set of INTEGRAL observations of GX339-4: preliminary spectral fit results </a></TD>
+<TR  valign=top><TD class="rnum" > 1012 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1012> Second set of INTEGRAL observations of GX339-4: preliminary spectral fit results  </a></TD>
+<TR  valign=top><TD class="rnum" > 1000 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1000> INTEGRAL observations of GX339-4: preliminary spectral fit results </a></TD>
+<TR  valign=top><TD class="rnum" > 987 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=987> IGR J16558-4150: a new hard X-ray transient detected by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 986 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=986> INTEGRAL TOO observations of GX 339-4 </a></TD>
+<TR  valign=top><TD class="rnum" > 980 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=980> INTEGRAL Campaign on GX 339-4 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

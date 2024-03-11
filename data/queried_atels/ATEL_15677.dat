@@ -1,0 +1,132 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15677: MAXI/GSC refined analysis of the bright X-ray afterglow of GRB 221009A/Swift J1913.1+1946  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:11 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15676">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15678">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15677%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC refined analysis of the bright X-ray afterglow of GRB 221009A/Swift J1913.1+1946 </h1></CENTER>
+<P ALIGN=CENTER>ATel #15677; <EM> <STRONG><A HREF="mailto:negoro.hitoshi@nihon-u.ac.jp">K. Kobayashi, H. Negoro, M. Nakajima, M. Tanaka, Y. Soejima (Nihon U.),  T. Mihara, T. Kawamuro, S. Yamada, T. Tamagawa, M. Matsuoka (RIKEN),  T. Sakamoto, M. Serino, S. Sugita, H. Hiramatsu, A. Yoshida (AGU),  Y. Tsuboi, W. Iwakiri, J. Kohara (Chuo U.), M. Shidatsu, M. Iwasaki (Ehime U.), N. Kawai, M. Niwano, R. Hosokawa, Y. Imai, N. Ito, Y. Takamatsu (Tokyo Tech),  S. Nakahira,  S. Ueno, H. Tomida, M. Ishikawa,  T. Kurihara (JAXA),  Y. Ueda, S. Ogawa, K. Setoguchi, T. Yoshitake, K. Inaba (Kyoto U.),  M. Yamauchi, T. Sato, R. Hatsuda, R. Fukuoka, Y. Hagiwara, Y. Umeki (Miyazaki U.),  K. Yamaoka (Nagoya U.), Y. Kawakubo (LSU), and M. Sugizaki (NAOC)</A></STRONG><BR> on <STRONG>14 Oct 2022; 14:26 UT</STRONG><BR><EM>Credential Certification: Hitoshi Negoro (negoro@phys.cst.nihon-u.ac.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We reported the MAXI/GSC detection of the bright X-ray emission from GRB 221009A/Swift J1913.1+1946 (GCN 32632/ATel #<A href=https://www.astronomerstelegram.org/?read=15650>15650</A>)  
+at 13:58 (T0+2.5 ks, where T0 is the Fermi GBM trigger time, GCN 32642), 15:31 (T0+8.0 ks), and 17:04 (T+13.6 ks)  (ATel #<A href=https://www.astronomerstelegram.org/?read=15651>15651</A>).<br> 
+<br> 
+Fitting GSC energy spectra at these scans with an absorbed power-law model gives a photon index of 1.93 +/- 0.09, 2.1 +/- 0.3, and 2.1 +/- 0.5, respectively. All the errors quoted are at the 90% confidence level. Here we fixed the column densities at 6.75e21 cm^-2  at z = 0.151 and 5.4e21 cm^-2 at z = 0 obtained with the Swift XRT (GCN 32651). Unabsorbed 2-10 keV fluxes are (6.1 +/- 0.3)e-8 erg cm^-2 s^-1, (1.1 +/- 0.1)e-8 erg cm^-2 s^-1, and (0.7 +/- 0.1)e-8 erg cm^-2 s^-1, respectively.<br> 
+<br> 
+ 
+We also note that the source was not detected in the transit at 12:25 UT on October 9 (T0-3.1 ks) with an upper limit of 20 mCrab.<br> 
+<br> 
+ 
+We crosspost this report to the ATel and the GCN because we initially regarded this event as a galactic transient, and posted the preliminary results only to the ATel. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://maxi.riken.jp/pubdata/v7lrkn/J1913+198/index.html">MAXI light curves of GRB 221009A/Swift J1913.1+1946</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15712 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15712> Detection of the emerging supernova spectrum from the afterglow of GRB221009A </a></TD>
+<TR  valign=top><TD class="rnum" > 15703 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15703> Insight-HXMT observation on the prompt emission and afterglow of GRB 221009A </a></TD>
+<TR  valign=top><TD class="rnum" > 15685 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15685> GRB221009A/Swift J1913.1+1946: RT-22 Simeiz observations </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15677 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15677> MAXI/GSC refined analysis of the bright X-ray afterglow of GRB 221009A/Swift J1913.1+1946  </a></TD>
+<TR  valign=top><TD class="rnum" > 15675 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15675> Swift J1913.1+1946/GRB 221009A: Galactic sources of &gt; 100 TeV-photon in spatial coincidence with the 250-TeV photon-like air shower reported by Carpet-2 </a></TD>
+<TR  valign=top><TD class="rnum" > 15671 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15671> GRB221009A/Swift J1913.1+1946: RATAN-600 measurements </a></TD>
+<TR  valign=top><TD class="rnum" > 15669 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15669> Swift J1913.1+1946/GRB 221009A: detection of a 250-TeV photon-like air shower by Carpet-2 </a></TD>
+<TR  valign=top><TD class="rnum" > 15668 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15668> BVRI photometry of the GRB 220019A afterglow </a></TD>
+<TR  valign=top><TD class="rnum" > 15665 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15665> GRB 221009A: NuSTAR Detection </a></TD>
+<TR  valign=top><TD class="rnum" > 15664 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15664> GRB 221009A: NICER follow-up observations </a></TD>
+<TR  valign=top><TD class="rnum" > 15663 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15663> GRB221009A: INTEGRAL detection of Hard X-ray emission up to 38 hours after trigger </a></TD>
+<TR  valign=top><TD class="rnum" > 15662 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15662> GRB 221009A/Swift J1913.1+1946: AGILE-GRID detection </a></TD>
+<TR  valign=top><TD class="rnum" > 15661 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15661> Swift/XRT discovery of multiple dust-scattering X-ray rings around GRB 221009A </a></TD>
+<TR  valign=top><TD class="rnum" > 15660 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15660> Insight-HXMT observation of GRB221009A/Swift J1913.1+1946 </a></TD>
+<TR  valign=top><TD class="rnum" > 15656 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15656> GRB 221009A: Fermi-LAT refined analysis </a></TD>
+<TR  valign=top><TD class="rnum" > 15655 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15655> GRB221009A/Swift J1913.1+1946: ATA follow-up observations </a></TD>
+<TR  valign=top><TD class="rnum" > 15653 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15653> AMI-LA observations of the candidate gamma-ray burst GRB221009A/Swift J1913.1+1946 </a></TD>
+<TR  valign=top><TD class="rnum" > 15651 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15651> MAXI/GSC detection of the new X-ray transient Swift J1913.1+1946 </a></TD>
+<TR  valign=top><TD class="rnum" > 15650 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15650> Swift J1913.1+1946 a new bright hard X-ray and optical transient </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

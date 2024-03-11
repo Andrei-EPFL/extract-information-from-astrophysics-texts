@@ -1,0 +1,133 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12264: Observed X-ray properties of MAXI J1810-222 and the possible nature of the source </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:23 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12263">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12265">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12264%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Observed X-ray properties of MAXI J1810-222 and the possible nature of the source</h1></CENTER>
+<P ALIGN=CENTER>ATel #12264; <EM> <STRONG><A HREF="mailto:negoro.hitoshi@nihon-u.ac.jp">W. Maruyama, H. Negoro (Nihon U.), T. Mihara, S. Nakahira (RIKEN),  N. Kawai (Tokyo Tech), M. Serino (AGU), M. Nakajima, A. Sakamaki, M. Aoki, K. Kobayashi (Nihon U.),   F. Yatabe, Y. Takao, M. Matsuoka (RIKEN),   T. Sakamoto, S. Sugita, Y. Kawakubo, T. Hashimoto, A. Yoshida (AGU),   M. Sugizaki, Y. Tachibana, K. Morita, T. Oeda, K. Shiraishi (Tokyo Tech),   S. Ueno, H. Tomida, M. Ishikawa, Y. Sugawara, N. Isobe, R. Shimomukai, T. Midooka (JAXA),   Y. Ueda, A. Tanimoto, T. Morita, S. Yamada, S. Ogawa (Kyoto U.),   Y. Tsuboi, W. Iwakiri, R. Sasaki, H. Kawai, T. Sato (Chuo U.),   H. Tsunemi, T. Yoneyama, K. Asakura, S. Ide (Osaka U.),   M. Yamauchi, K. Hidaka, S. Iwahori (Miyazaki U.),  T. Kawamuro (NAOJ),  K. Yamaoka (Nagoya U.), M. Shidatsu (Ehime U.) report on behalf of the MAXI team:</A></STRONG><BR> on <STRONG>4 Dec 2018; 13:44 UT</STRONG><BR><EM>Credential Certification: Hitoshi Negoro (negoro@phys.cst.nihon-u.ac.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Black Hole, Neutron Star, Transient, Magnetar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12283">12283</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12398">12398</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12496">12496</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12521">12521</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12910">12910</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13540">13540</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We further report analysis results using MAXI/GSC data of the newly discovered soft X-ray transient MAXI J1810-222 (Negoro et al. ATel #<A href=https://www.astronomerstelegram.org/?read=12254>12254</A>).<br> 
+<br> 
+Longterm GSC light curves show that the 2-4 keV X-ray flux has gradually increased since the beginning of November (~ MJD 58425) except for the period from November 18 to 27 when MAXI could not observe the region, and that the 4-10 keV X-ray flux shows slight excess of 0.0034 +/- 0.0023 c/cm^2/s (~ 3 mCrab) only from MJD 58420 to 58430. On December 2 (MJD 58454), the 2-4 keV and 4-10 keV fluxes changed from  0.027 +/- 0.004 c/cm^2/s (on December 1) to 0.014 +/- 0.004 c/cm^2/s, and from 0.002 +/- 0.004 c/cm^2/s to 0.007 +/- 0.004 c/cm^2/s, respectively, which may indicate the source is undergoing some transition. <br> 
+<br> 
+ 
+The time averaged energy spectrum obtained on November 29-31 is well represented by a blackbody model with a temperature of 0.36 (+0.10, -0.08) keV, or by an absorbed blackbody model with a temperate of 0.34 (+0.09, -0.08) keV and a fixed column density to the direction of 6.36e-21 atoms/cm^2 obtained at HEASARC (https://heasarc.gsfc.nasa.gov/cgi-bin/Tools/w3nh/w3nh.pl). The flux and unabsorbed flux of the above models are 2.2e-10 erg/cm^2/s in the 2-10 keV band in both case, and 1.29e-9 and 0.92e-9 erg/cm^2/s, respectively, in the 0.8-60 keV band. The size of the emission region, the blackbody radius, is hardly constrained, but the best-fit parameters show the radii of 80 (d/10 kpc) km and 100 (d/10kpc) km for the models, respectively. Optically thin thermal plasma models with kT ~ 0.7-0.8 keV also represent the observed spectrum. The 90% upper-limit of the 4-20 keV flux is 1.5e-11 erg/cm^2/s if we assume the power-law model with a photon index of 1.<br> 
+<br> 
+ 
+We also obtained the refined position of the source using 15 scan data from 22:15 on November 30 to 20:34 on December 1: <br> 
+(R.A., Dec) = (272.634 deg, -22.309 deg) = (18 10 32, -22 18 32) (J2000) <br> 
+with a statistical 90% C.L. elliptical error region with long and short radii of 0.27 deg and 0.21 deg, respectively. The roll angle of the long axis from the north direction is 101.0 deg counterclockwise. There is an additional systematic uncertainty of 0.1 deg (90% containment radius).<br> 
+<br> 
+ 
+Similar soft X-ray spectra were obtained in Aql X-1 with a luminosity of less than 5e35 erg/s at 0.8-100 keV (Sakurai et al. 2014, PASJ, 66, 10, also see MAXI J1807+132, Shidatsu et al. 2017, ApJ, 850, 115). If this is the case, the source distance becomes less than 1.9 kpc. A (massive) black hole binary in the soft state at a distance of, say, ~10 kpc might also be possible. However, in both cases, a hard power-law or tail component must be present, which is not confirmed, yet. Some magnetars also exhibit such a soft thermal component with kT ~ 0.5 keV (e.g., Enoto et al. 2017, ApJS, 231, 8, and references therein). In such case, the source distance must be ~1 kpc from the blackbody radius, and a hard-tail is also expected. Finally, we note that these is a possibility of a new type of X-ray star because MAXI has not detected such a long-lived, soft X-ray transient without seeing a hard state.<br> 
+<br> 
+Followup observations especially in the hard X-ray band to detect a hard tail are encouraged to reveal the nature of the source.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16154 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16154> Swift/XRT and ATCA observations reveal MAXI J1810-222 has returned to the hard X-ray spectral state </a></TD>
+<TR  valign=top><TD class="rnum" > 16136 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16136> ASKAP observations of the black-hole X-ray candidate MAXI J1810-222 </a></TD>
+<TR  valign=top><TD class="rnum" > 16129 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16129> Radio flaring from MAXI J1810-222 during possible X-ray state transition </a></TD>
+<TR  valign=top><TD class="rnum" > 16026 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16026> X-ray and radio observations of MAXI J1810-222 suggest the source is now in a hard intermediate state </a></TD>
+<TR  valign=top><TD class="rnum" > 16025 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16025> MeerKAT radio detection of MAXI J1820-222 following its hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 16016 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16016> Swift observations of MAXI J1810-222 </a></TD>
+<TR  valign=top><TD class="rnum" > 13540 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13540> INTEGRAL detection of hard X-ray activity from MAXI J1810-222 </a></TD>
+<TR  valign=top><TD class="rnum" > 12910 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12910> Rebrightening and X-ray spectral hardening of MAXI J1810-222 </a></TD>
+<TR  valign=top><TD class="rnum" > 12521 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12521> MeerKAT observes no radio emission from the X-ray transient MAXI J1810-222 </a></TD>
+<TR  valign=top><TD class="rnum" > 12496 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12496> MAXI/GSC detection of X-ray rebrightening of the X-ray transient MAXI J1810-222 </a></TD>
+<TR  valign=top><TD class="rnum" > 12487 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12487> MAXI J1810-222: Swift/XRT localization, possible optical counterpart with GAIA distance </a></TD>
+<TR  valign=top><TD class="rnum" > 12398 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12398> NuSTAR Observation of MAXI J1810-222 </a></TD>
+<TR  valign=top><TD class="rnum" > 12283 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12283> NuSTAR detection and localization of MAXI J1810-222 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12264 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12264> Observed X-ray properties of MAXI J1810-222 and the possible nature of the source </a></TD>
+<TR  valign=top><TD class="rnum" > 12254 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12254> MAXI/GSC detection of a new soft X-ray transient MAXI J1810-222 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

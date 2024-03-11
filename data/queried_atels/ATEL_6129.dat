@@ -1,0 +1,151 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6129: INTEGRAL-detection of the ongoing outburst of the BeXRB KS 1947+300 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:13 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6128">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6130">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6129%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">INTEGRAL-detection of the ongoing outburst of the BeXRB KS 1947+300</h1></CENTER>
+<P ALIGN=CENTER>ATel #6129; <EM> <STRONG><A HREF="mailto:matthias.kuehnel@sternwarte.uni-erlangen.de">M. Kuehnel, (Remeis-Observatory &amp; ECAP/Univ. Erlangen, Germany), C. Ferrigno, V. Esposito (ISDC/Univ. Geneva, Switzerland), V. Grinberg (MIT, USA), F. Fuerst (Caltech-SRL, USA), K. Pottschmidt (CRESST/UMBC/NASA-GSFC, USA), R. Ballhausen, I. Kreykenbohm, and J. Wilms (Remeis-Observatory &amp; ECAP/Univ. Erlangen, Germany)</A></STRONG><BR> on <STRONG>8 May 2014; 21:21 UT</STRONG><BR><EM>Credential Certification: Matthias Kuehnel (matthias.kuehnel@sternwarte.uni-erlangen.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=6265">6265</a>,   <A HREF="https://www.astronomerstelegram.org/?read=6439">6439</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The Be X-ray binary pulsar KS 1947+300 is currently showing 
+activity as reported by Finger et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=6123>6123</A>). The source 
+was visible in the INTEGRAL field-of-view (MJD 56781.0 to 56783.6) 
+during the Cyg X-1 observation.<br> 
+<br> 
+NuSTAR observations of the previous outburst of this source in 2013 
+(Fuerst et al., 2014, ApJ 784, L40) showed that its spectrum could 
+be described by a cut-off power-law and a cyclotron resonance 
+scattering feature centered at 12 keV. We used the same spectral 
+model and found the following best-fit parameters with their 90% 
+confidence intervals (chi square=31.8 with 19 dof, setting a 3% 
+systematic uncertainty in the data):<br> 
+Gamma = 1.06(&plusmn;0.12)<br> 
+E<sub>fold</sub> = 31.0(&plusmn;4) keV<br> 
+E<sub>centroid</sub> = 16.7(+3.4)(-2.5) keV<br> 
+Width = 2.5 keV (fixed to the NuSTAR result)<br> 
+Depth = 0.191(+0.197)(-0.185).<br> 
+The source flux (3-60 keV) is 1.29(+0.16)(-0.14) &times; 10<sup>-9</sup> erg/s/cm<sup>2</sup> 
+and absorption could not be detected due to the limited spectral 
+range. We notice that the cyclotron line detection is marginal in 
+this observation, characterized by a low flux.<br> 
+<br> 
+The time averaged folding energy E<sub>fold</sub> found in the NuSTAR data 
+(the source flux was between 6.49 and 9.08 &times; 10<sup>-9</sup> erg/s/cm<sup>2</sup> 
+in the 1 to 60 keV regime) was between 22 and 24 keV, while the 
+photon index varied between 0.93 and 0.98. The variation of these 
+parameters over pulse phase was much stronger. Shortly after pulse 
+phase 0.2, the folding energy reached 35(&plusmn;5) keV, while the photon 
+index increased to 1.1(&plusmn;0.05). These pulse phase specific values 
+match the time averaged parameters we have presented above at a 
+much lower luminosity level.<br> 
+<br> 
+The current activity of KS 1947+300, which seems to be weaker 
+than the previous outburst, might be a unique opportunity to 
+study any luminosity dependencies of its X-ray spectrum.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16171 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16171> Low-luminosity accretion in Cep X-4 during the transition to quiescence observed by NuSTAR </a></TD>
+<TR  valign=top><TD class="rnum" > 16088 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16088> MAXI/GSC detection of an X-ray outburst from the Be/X-ray binary pulsar Cep X-4 (Ginga 2138+56) </a></TD>
+<TR  valign=top><TD class="rnum" > 11791 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11791> MAXI/GSC detection of X-ray outburst from Be/X-ray binary pulsar Cep X-4 </a></TD>
+<TR  valign=top><TD class="rnum" > 11780 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11780> Fermi/GBM is Detecting Pulsations from Cep X-4 </a></TD>
+<TR  valign=top><TD class="rnum" > 6439 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6439> Another episode of probably moderate optical/X-ray activity from the Be/X-ray binary KS 1947+300   </a></TD>
+<TR  valign=top><TD class="rnum" > 6265 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6265> Evidence of the presence of a Be circumstelar disk in the  Be/X-ray binaries KS 1947+ 300 and Cep X-4 </a></TD>
+<TR  valign=top><TD class="rnum" > 6243 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6243> Swift observations of Cep X-4 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 6212 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6212> MAXI/GSC detection an onset of outburst from the Be/X-ray binary pulsar Cep X-4 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 6129 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6129> INTEGRAL-detection of the ongoing outburst of the BeXRB KS 1947+300 </a></TD>
+<TR  valign=top><TD class="rnum" > 6123 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6123> Renewed Activity from KS 1947+300 </a></TD>
+<TR  valign=top><TD class="rnum" > 5441 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5441> Swift confirms KS 1947+300 is in X-ray outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 5438 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5438> MAXI/GSC detection of a renewed X-ray activity of the Be transient X-ray pulsar KS 1947+300 </a></TD>
+<TR  valign=top><TD class="rnum" > 1972 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1972> Cep X-4 Flux Rising </a></TD>
+<TR  valign=top><TD class="rnum" > 1956 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1956> Outburst of Be/X-ray Transient pulsar Cep X-4 Detected with Fermi/GBM </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

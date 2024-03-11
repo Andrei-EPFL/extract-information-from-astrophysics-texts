@@ -1,0 +1,175 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6425: Fermi and Swift Observations of High Activity in the FSRQ PKS 0502+049 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:22 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6424">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6426">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6425%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Fermi and Swift Observations of High Activity in the FSRQ PKS 0502+049</h1></CENTER>
+<P ALIGN=CENTER>ATel #6425; <EM> <STRONG><A HREF="mailto:Roopesh.Ojha@gmail.com">R. Ojha (NASA/GSFC/UMBC/CRESST), B. Carpenter (CUA/NASA/GSFC), J. Becerra (NASA/GSFC/UMCP/CRESST), F. Krauss (Remeis Observatory &amp; ECAP, FAU Erlangen/Univ. Wuerzburg), D. Gasparini (ASDC/INAF) on behalf of the Fermi LAT Collaboration.</A></STRONG><BR> on <STRONG>28 Aug 2014; 13:22 UT</STRONG><BR><EM>Credential Certification: Roopesh Ojha (Roopesh.Ojha@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, Gamma Ray, >GeV, AGN, Black Hole, Blazar, Quasar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=6457">6457</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The Large Area Telescope (LAT), one of the two instruments on the 
+Fermi Gamma-ray Space Telescope, has observed increased gamma-ray flux 
+from a source positionally consistent with the flat spectrum radio 
+quasar PKS 0502+049. Preliminary analysis indicates that on August 
+22, 23, and 25 the daily averaged flux (E>100MeV) was (0.9+/-0.2), 
+(0.7+/-0.2), and (1.0+/-0.3) x 10^-6 ph cm^-2 s^-1 (statistical 
+uncertainty only) which is up to 34 times its average daily flux from 
+the 2FGL catalog (Nolan et al. 2012 ApJS, 199, 31). This source last flared in 2013 March (ATel#<A href=https://www.astronomerstelegram.org/?read=4858>4858</A>). 
+<p> 
+Two follow-up target of opportunity Swift observations were made on 
+August 23 and August 24 for 2.8 and 2.9 ks, respectively. XRT data 
+were taken in Photon Counting mode. The X-ray spectrum (0.5-10 keV) 
+can be fit by an absorbed power law model with an HI column density 
+set to the Galactic value of 8.76x10^20 cm^-2 (Kalberla et al. 2005, 
+A&A, 440, 775) using the abundances of Wilms et al. (2000, ApJ, 542, 
+914) and the cross sections of Verner et al. (1996, ApJ, 465, 
+487). The unabsorbed fluxes were (4.7+-0.8)x10^-12 and 
+(4.8+-0.8)x10^-12 erg cm^-2 s^-1; while the photon indexes were 
+1.5+-0.2 and 1.5+-0.2, respectively. These fluxes are about 2.5 times 
+that observed during the last high state (2013 March; ATel#<A href=https://www.astronomerstelegram.org/?read=4858>4858</A>) and about 7 
+times that observed during a quiescent state (ATel#<A href=https://www.astronomerstelegram.org/?read=4905>4905</A>). 
+<p> 
+Simultaneous Swift/UVOT observations are shown below. Across all 
+filters the source has brightened between the two epochs with both 
+epochs being much brighter (1 to 1.5 magnitudes) than a U-band 
+observation during the last LAT flare and during a quiescent state 
+(ATel#<A href=https://www.astronomerstelegram.org/?read=4905>4905</A>). 
+<p> 
+Filter &nbsp 2014-Aug-23 &nbsp 2014-Aug-24 <br> 
+V &nbsp &nbsp &nbsp 16.47+/-0.18 &nbsp 16.20+/-0.06 <br> 
+B &nbsp &nbsp &nbsp 17.00+/-0.11 &nbsp 16.58+/-0.06 <br> 
+U &nbsp &nbsp &nbsp 16.40+/-0.10 &nbsp 15.94+/-0.06 <br> 
+W1 &nbsp &nbsp 16.62+/-0.11 &nbsp 16.10+/-0.07 <br> 
+M2 &nbsp &nbsp 16.76+/-0.19 &nbsp 16.40+/-0.07 <br> 
+W2 &nbsp &nbsp 16.89+/-0.10 &nbsp 16.59+/-0.07 <br> 
+ 
+<p> 
+Because Fermi operates in an all-sky scanning mode, regular gamma-ray 
+monitoring of this source will continue. This source is being added to 
+the "LAT Monitored Sources" and consequently a preliminary estimation 
+of the daily gamma-ray flux observed by Fermi LAT will be publicly 
+available 
+(link:http://fermi.gsfc.nasa.gov/ssc/data/access/lat/msl_lc/). We 
+encourage further multifrequency observations of this source. For this 
+source the Fermi LAT contact person is Roopesh Ojha 
+(Roopesh.Ojha@gmail.com). 
+<p> 
+We would like to thank the Swift Team for making these observations 
+possible, in particular C. J. Mountford as the Swift Observatory Duty 
+Scientist. 
+<p> 
+The Fermi LAT is a pair conversion telescope designed to cover the 
+energy band from 20 MeV to greater than 300 GeV. It is the product of 
+an international collaboration between NASA and DOE in the U.S. and 
+many scientific institutions across France, Italy, Japan and Sweden.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 10861 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10861> VLA Radio Observations of the blazar TXS 0506+056 associated with the IceCube-170922A neutrino event </a></TD>
+<TR  valign=top><TD class="rnum" > 10845 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10845> Joint Swift XRT and NuSTAR Observations of TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10844 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10844> Kanata optical imaging and polarimetric follow-ups for possible IceCube counterpart TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10840 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10840> VLT/X-Shooter spectrum of the blazar TXS 0506+056 (located inside the IceCube-170922A error box) </a></TD>
+<TR  valign=top><TD class="rnum" > 10838 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10838> MAXI/GSC observations of IceCube-170922A and TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10830 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10830> SALT-HRS observation of the blazar TXS 0506+056 associated with IceCube-170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10817 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10817> First-time detection of VHE gamma rays by MAGIC from a direction consistent with the recent EHE neutrino event IceCube-170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10801 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10801> AGILE confirmation of gamma-ray activity from the IceCube-170922A error region </a></TD>
+<TR  valign=top><TD class="rnum" > 10791 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10791> Fermi-LAT detection of increased gamma-ray activity of TXS 0506+056, located inside the IceCube-170922A error region. </a></TD>
+<TR  valign=top><TD class="rnum" > 7329 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7329> The Ongoing NIR Flare of PKS0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 7279 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7279> SMARTS Reports O/IR Flare of Blazar PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 6457 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6457> AGILE detects enhanced gamma-ray emission from the FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 6425 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6425> Fermi and Swift Observations of High Activity in the FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 4905 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4905> Swift detection of an X-ray flare from the flaring blazar PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 4870 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4870> NIR flare of FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 4868 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4868> Elevated radio fluxes in flaring FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 4858 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4858> Fermi LAT detection of a new gamma-ray flare from FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 3573 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3573> Fermi LAT detection of a GeV flare from MG1 J050533+0415 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

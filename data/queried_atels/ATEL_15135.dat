@@ -1,0 +1,153 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15135: SRG/eROSITA observations of PKS 0903-57 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15134">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15136">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15135%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">SRG/eROSITA observations of PKS 0903-57</h1></CENTER>
+<P ALIGN=CENTER>ATel #15135; <EM> <STRONG><A HREF="mailto:steven.haemmerich@fau.de">S. Haemmerich (Remeis-Observatory/ECAP, FAU Erlangen), A. Gokus (Remeis-Observatory/ECAP, FAU Erlangen &amp; Uni Wuerzburg), I. Kreykenbohm (Remeis-Observatory/ECAP, FAU Erlangen), P. Weber (Remeis-Observatory/ECAP, FAU Erlangen), J. Wilms (Remeis-Observatory/ECAP, FAU Erlangen),  A. Zainab (Remeis-Observatory/ECAP, FAU Erlangen)</A></STRONG><BR> on <STRONG>23 Dec 2021; 16:27 UT</STRONG><BR><EM>Credential Certification: Andrea Gokus (andrea.gokus@fau.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, AGN, Blazar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>On 2021 November 19 and 20, the blazar PKS 0903-57 was reported to exhibit enhanced gamma-ray activity (Ciprini et al., ATel #<A href=https://www.astronomerstelegram.org/?read=15057>15057</A>). The source seems to have been in an enhanced state since October 2021. In the past, five flares have been reported by the Fermi/LAT collaboration. Swift follow-up observations (Mereu et al., ATel #<A href=https://www.astronomerstelegram.org/?read=15058>15058</A>) revealed that the blazar also showed increased flux in the X-ray regime. Between 2021 December 03 and 05 AGILE again reported increased activity in the gamma rays (C. Pittori et al.,ATel #<A href=https://www.astronomerstelegram.org/?read=15086>15086</A>). The source was followed up by Swift between 2021 November 28 and December 06. These findings suggest a long-term X-ray flaring of the source.</p> 
+ 
+<p>Here we report on the recent observations of PKS 0903-57 by the eROSITA telescope (Predehl et al. 2021, A&A 647, A1) onboard the Russian/German Spectrum-X-Gamma mission (Sunyaev et al. 2021, arxiv:2104.1326). The position of the source (RA = 09:04:53.70, DEC = -57:35:05.86) has been scanned multiple times during the ongoing all-sky survey.</p> 
+ 
+<p>The most recent observation took place between 2021 December 14 19:15 UTC and 2021 December 17 03:15 UTC. The total exposure was 448s, in which 360 counts were detected.</br> 
+Describing the X-ray spectrum by an absorbed power-law model, with the equivalent neutral hydrogen column density fixed to N_H=2.6x10^21 cm^-2 (HI4PI Collaboration, N. Ben Bekhti, et al., 2016, A&A 594, A116) we find a best fit photon index of 1.7 +/- 0.2 and an absorbed 0.3-10 keV flux of (6.5 +/- 0.6) x 10^-12 erg/cm^2/s (all following values use the same band). The count rate was (0.80 +/- 0.05) counts/s.</p> 
+ 
+<p>The four previous eROSITA observations yielded the following results:</p> 
+ 
+<p>2019 December 09-11: </br> 
+Flux: (2.1 +/- 0.4) x 10^-12 erg/cm^2/s</br> 
+Count rate: (0.33 +/- 0.04) counts/s</br> 
+photon index: 2.1+/-0.4</p> 
+ 
+<p>2020 June 07-09: </br> 
+Flux: (3.1 +/- 0.4) x 10^-12 erg/cm^2/s</br> 
+Count rate: (0.39 +/- 0.03) counts/s</br> 
+photon index: 1.72+/-0.27</p> 
+ 
+<p>2020 December 11-13: </br> 
+Flux: (4.2 +/- 0.7) x 10^-12 erg/cm^2/s</br> 
+Count rate: (0.31 +/- 0.03) counts/s</br> 
+photon index: 1.6+/-0.4</p> 
+ 
+<p>2021 June 12-14:</br> 
+Flux: (5.3 +/- 0.9) x 10^-12 erg/cm^2/s</br> 
+Count rate: (0.39 +/- 0.04) counts/s</br> 
+photon index: 1.6+/-0.4</p> 
+ 
+<p>The eROSITA measurements in combination with the Swift results suggest that the blazar has increased in X-ray flux significantly over the past two years, therefore supporting the suggestion that the blazar is in an X-ray flaring state. The results also suggest that the spectral shape has changed, as the spectrum seems to become harder before the reported flaring activity. However, the values agree with each other within the uncertainties to some extent.</p> 
+ 
+<p>Further monitoring of the source, especially with X-ray facilities, is encouraged to study the long term behavior of PKS 0903-57.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15666 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15666> Fermi-LAT detection of enhanced gamma-ray activity from the FSRQ PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15135 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15135> SRG/eROSITA observations of PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 15094 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15094> Swift observations of long X-ray flaring activity from the blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 15086 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15086> AGILE detects a gamma-ray rebrightening of the blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 15058 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15058> Swift follow-up of the flaring blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 15057 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15057> Fermi-LAT detection of renewed gamma-ray activity from PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13643 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13643> DAMPE detection of GeV gamma-ray flares from blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13638 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13638> ATCA Detection of a radio flare in the blazar PKS 0903-57 currently exhibiting a hard gamma-ray flare </a></TD>
+<TR  valign=top><TD class="rnum" > 13632 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13632> Detection of Very-High-Energy Gamma-rays from PKS 0903-57 by H.E.S.S. </a></TD>
+<TR  valign=top><TD class="rnum" > 13604 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13604> Fermi-LAT discovery of VHE emission from blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13602 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13602> AGILE detection of enhanced gamma-ray activity from the blazar PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13599 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13599> Fermi-LAT detection of renewed gamma-ray activity from PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 13521 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13521> Fermi-LAT detection of continuing gamma-ray activity from the FSRQ PKS 0346-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 12693 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12693> Fermi-LAT detection of renewed gamma-ray activity from the blazars PKS 0346-27 and PKS 2246+208 </a></TD>
+<TR  valign=top><TD class="rnum" > 12479 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12479> Extremely bright optical state of the flaring blazar PKS 0346-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 11644 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11644> Fermi LAT detection of renewed and strong GeV gamma-ray flares from blazars PKS 0903-57 and PKS 0346-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 11251 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11251> Fermi-LAT detection of strong gamma-ray activity from the FSRQ PKS 0346-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 7704 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7704> Fermi LAT Detection of a Gamma-ray Flare from the active galaxy PKS 0903-57 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,143 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6243: Swift observations of Cep X-4 in outburst </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:16 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6242">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6244">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6243%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift observations of Cep X-4 in outburst</h1></CENTER>
+<P ALIGN=CENTER>ATel #6243; <EM> <STRONG><A HREF="mailto:pae9@leicester.ac.uk">P. A. Evans (U. Leicester), A. P. Beardmore (U. Leicester), H. A. Krimm (CRESST/GSFC/USRA) and A. Y. Lien (GSFC/CRESST/UMBC) on behalf of the Swift team</A></STRONG><BR> on <STRONG>17 Jun 2014; 15:59 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Phil Evans (pae9@star.le.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=6265">6265</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11791">11791</a>,   <A HREF="https://www.astronomerstelegram.org/?read=16171">16171</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P> 
+<p> 
+At 06:37:31 UT on 2014 June 17 Swift-BAT triggered on a source consistent with the location of V490 Cep (= Cep X-4 = Ginga 2138+56) 
+which the MAXI team reported to be in outburst in ATEL #<A href=https://www.astronomerstelegram.org/?read=6212>6212</A>. 
+This trigger was reported in GCN Circ. 16413. The refined BAT position is RA, Dec = 324.784, 56.949 which is equivalent to:<br> 
+&nbsp;&nbsp;RA(J2000)  =  21h 39m 08.2s <br> 
+&nbsp;&nbsp;Dec(J2000) = +56d 56&prime;56.9&prime;&prime; <br> 
+with an uncertainty of 4.1 arcmin, (radius, 90% confidence). 
+The partial coding was 89%.</p> 
+ 
+<p>XRT finds a single X-ray source in the BAT error circle, with an enhanced XRT position of RA,Dec= 324.87743, 56.98608 which is equivalent to:<br> 
+&nbsp;&nbsp;RA (J2000)  = 21h 39m 30.58s<br> 
+&nbsp;&nbsp;Dec (J2000) = +56d 59&prime; 09.9&prime;&prime;<br> 
+with an uncertainty of 1.7 arcsec (radius, 90% confidence). This is 1 arcsec away from the catalogued position of V490 Cep in SIMBAD.</p> 
+ 
+<p>This source has been regularly monitored by the BAT Transient Monitor 
+(Krimm et al., 2013, ApJSS 209,14) and has been seen to be steadily rising, with an average flux at present of 80 mCrab. The observation 
+which triggered BAT was that with the highest significance detection of 
+this source by the BAT during the current outburst.</p> 
+ 
+<p>The time-averaged BAT spectrum from T+0.00 to T+303.04 sec is best fit by a simple power-law model.  The power law index of the time-averaged spectrum is 3.52 &plusmn; 0.63.  The fluence in the 15&#8212;150 keV band is 3.9 (&plusmn; 1.1) &times; 10<sup>-7</sup> erg cm<sup>-2</sup></p> 
+ 
+<p>The Windowed Timing mode XRT spectrum can be modelled with an absorbed power-law, with a photon index of 1.01 (&plusmn; 0.05) and an absorption column of 1.32 (+0.10, -0.09) &times; 10<sup>22</sup> cm<sup>-2</sup>. The mean 0.3&#8212;10 keV count-rate is ~15 ct/sec, which is consistent with the MAXI-GSC count-rate of 0.11 ct/sec reported in ATEL #<A href=https://www.astronomerstelegram.org/?read=6212>6212</A>, assuming the WT mode spectrum.</p> 
+ 
+<p>The X-ray data show clear signs of modulation, with a period of 66.58 &plusmn; 0.22 s (90% confidence). Compared to the measurements reported in Wilson, Finger & Scott (1999, ApJ, 511, 367), this implies a spin-down rate of 1.3&times; 10<sup>-13</sup> Hz/s; a factor of 3 higher than measured in that paper between 1993 and 1997.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16189 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16189> Spectroscopy and photometry of V490 Cep (Cep X-4) in June 2023 X-ray outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 16171 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16171> Low-luminosity accretion in Cep X-4 during the transition to quiescence observed by NuSTAR </a></TD>
+<TR  valign=top><TD class="rnum" > 16088 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16088> MAXI/GSC detection of an X-ray outburst from the Be/X-ray binary pulsar Cep X-4 (Ginga 2138+56) </a></TD>
+<TR  valign=top><TD class="rnum" > 11791 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11791> MAXI/GSC detection of X-ray outburst from Be/X-ray binary pulsar Cep X-4 </a></TD>
+<TR  valign=top><TD class="rnum" > 11780 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11780> Fermi/GBM is Detecting Pulsations from Cep X-4 </a></TD>
+<TR  valign=top><TD class="rnum" > 6439 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6439> Another episode of probably moderate optical/X-ray activity from the Be/X-ray binary KS 1947+300   </a></TD>
+<TR  valign=top><TD class="rnum" > 6265 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6265> Evidence of the presence of a Be circumstelar disk in the  Be/X-ray binaries KS 1947+ 300 and Cep X-4 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 6243 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6243> Swift observations of Cep X-4 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 6212 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6212> MAXI/GSC detection an onset of outburst from the Be/X-ray binary pulsar Cep X-4 </a></TD>
+<TR  valign=top><TD class="rnum" > 6129 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6129> INTEGRAL-detection of the ongoing outburst of the BeXRB KS 1947+300 </a></TD>
+<TR  valign=top><TD class="rnum" > 6123 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6123> Renewed Activity from KS 1947+300 </a></TD>
+<TR  valign=top><TD class="rnum" > 5441 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5441> Swift confirms KS 1947+300 is in X-ray outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 5438 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5438> MAXI/GSC detection of a renewed X-ray activity of the Be transient X-ray pulsar KS 1947+300 </a></TD>
+<TR  valign=top><TD class="rnum" > 1972 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1972> Cep X-4 Flux Rising </a></TD>
+<TR  valign=top><TD class="rnum" > 1956 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1956> Outburst of Be/X-ray Transient pulsar Cep X-4 Detected with Fermi/GBM </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

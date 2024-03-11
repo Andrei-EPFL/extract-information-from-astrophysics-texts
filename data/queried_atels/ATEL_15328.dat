@@ -1,0 +1,130 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15328: Swift XRT follow-up observations of the flat spectrum radio quasar 3C 345 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:00 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15327">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15329">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15328%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift XRT follow-up observations of the flat spectrum radio quasar 3C 345</h1></CENTER>
+<P ALIGN=CENTER>ATel #15328; <EM> <STRONG><A HREF="mailto:federica.giacchino@roma2.infn.it">Federica Giacchino (INFN Roma Tor Vergata &amp; SSDC), Stefano Ciprini (INFN Roma Tov Vergata &amp; SSDC), on behalf of the Fermi Large Area Telescope Collaboration, Francesco Verrecchia (INAF OAR and SSDC)</A></STRONG><BR> on <STRONG>13 Apr 2022; 19:26 UT</STRONG><BR><EM>Credential Certification: Federica Giacchino (federica.giacchino@roma2.infn.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, AGN, Black Hole, Blazar, Quasar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15341">15341</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the flaring activity observed (ATel#<A href=https://www.astronomerstelegram.org/?read=15313>15313</A>) from a gamma-ray source positionally consistent with the flat spectrum radio quasar 3C 345 (4FGL J1642.9+3948, (Abdollahi et al. 2020, ApJS 247, 33), with radio coordinates (J2000.0), R.A.: 250.745041 deg, Dec.: 39.810276 deg (Johnston et al. 1995, AJ, 110, 880) and redshift of z=0.5928 (Marziani et al. 1996, ApJS, 104, 37) we requested a high-urgency Swift target of opportunity multiple observation. 
+<p> 
+Swift XRT data were taken in photon counting mode for a net exposure of about 6 ksec split in three observations performed on 2022 April 6 (six days after the Fermi LAT flare announced in ATel#<A href=https://www.astronomerstelegram.org/?read=15313>15313</A>, also observed by AGILE in ATel#<A href=https://www.astronomerstelegram.org/?read=15314>15314</A>) for 2.5 ksec exposure, and on  April 8 for 1.7 ksec and April 10 for 1 ksec exposures.  For these three single observations the XRT X-ray spectrum of 3C 345 can be fit by an absorbed power law with the HI column density fixed to the Galactic value of N_HI = 8.88 x 10^19 cm^-2 (Kalberla et al. 2005, A&A, 440, 775), and a power-law variable photon spectral index respectively of 1.41+/-0.09 for April 6, 2.07+/-0.23 for April 8, and 1.52+/-0.18 for April 10 observations.  
+<p> 
+The unabsorbed X-ray flux in the 0.3-10 keV energy band respectively are (5.9+/-0.6) x 10^-12 erg cm^-2 s^-1 for April 6, (2.4+/-0.8) x 10^-12 erg cm^-2 s^-1 for April 8, and (6.6+/-1.2) x 10^-12 erg cm^-2 s^-1 for April 10 observations. The flux levels of April 6 and 10, 2022 are comparable to previous high X-ray states detected by XRT for the source and reported in Berton et al. 2018, A&A, 614, A148, who included results from 33 XRT observations in the period from November 2008 to June 2016. Instead the flux level of April 8, 2022 is smaller. 
+<p> 
+Simultaneous Swift-UVOT observations are performed during these three pointings. The observed magnitudes in April 6 are: V =16.35+/-0.06, B=16.71+/-0.04, U=15.93+/-0.04, UVW1=15.89+/-0.05,  UVM2=15.86+/-0.04, UVW2=15.01+/-0.04. On April 8 are: B=17.24+/-0.07, U=16.54+/-0.07, UVW1=16.40+/-0.08, UVW2=16.37+/-0.23. On April 10 are: V=17.26+/-0.16, B=17.39+/-0.09, U=16.69+/-0.05, UVW1=16.37+/-0.06, UVM2=16.28+/-0.09, UVW2=16.53+/-0.08. The optical V,B,U magnitudes of 3C 345 are comparable or slightly brighter than the highest optical magnitude ever observed for 3C 345, and comparable to those during October 2009 gamma-ray flare of 3C 345 (ATel#<A href=https://www.astronomerstelegram.org/?read=2226>2226</A>) as reported in Berton et al., 2018, A&A, 614, A148.  
+<p> 
+These preliminary results and the previously known radio-to-X-ray source properties suggest 3C 345 is now an identified gamma-ray blazar. In consideration of the ongoing activity of this source, confirmed also by the Swift observations, we encourage further multiwavelength observations. For this source the Fermi LAT contact persons are F. Schinzel (fschinze[at]nrao.edu) and F. Giacchino (federica.giacchino[at]roma2.infn.it). 
+<p> 
+We would like to thank the Swift Team for making these observations possible, in particular B. Sbarufatti as the Swift Observatory Duty Scientist.  
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16309 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16309> Fast NIR Flare and Historical light maximum of the blazar 3C345 </a></TD>
+<TR  valign=top><TD class="rnum" > 16306 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16306> The recent flare of the blazar 3C 345 reached an exceptional optical magnitude at R=15.2 </a></TD>
+<TR  valign=top><TD class="rnum" > 16305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16305> Optical outburst of the blazar 3C 345 with an exceptionally high polarization degree </a></TD>
+<TR  valign=top><TD class="rnum" > 16274 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16274> Fermi-LAT detection of renewed gamma-ray activity from the FSRQ 3C 345 </a></TD>
+<TR  valign=top><TD class="rnum" > 15637 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15637> FSRQ 3C 345: Upper limits from a neutrino search with IceCube </a></TD>
+<TR  valign=top><TD class="rnum" > 15613 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15613> Fermi-LAT detection of enhanced gamma-ray activity from the FSRQ 3C 345 </a></TD>
+<TR  valign=top><TD class="rnum" > 15341 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15341> The Quasar 3C 345 reaches a high state of brightness also in the optical range </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15328 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15328> Swift XRT follow-up observations of the flat spectrum radio quasar 3C 345 </a></TD>
+<TR  valign=top><TD class="rnum" > 15314 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15314> AGILE confirmation of the gamma-ray flaring activity from the FSRQ 3C 345 </a></TD>
+<TR  valign=top><TD class="rnum" > 15313 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15313> Fermi LAT detection of increasing gamma-ray activity of radio quasar 3C 345 </a></TD>
+<TR  valign=top><TD class="rnum" > 15244 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15244> Flat-Spectrum Radio-Quasar 3C345: most powerful optical outburst since 2018 May </a></TD>
+<TR  valign=top><TD class="rnum" > 10456 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10456> Optical follow-up of the gamma-ray flare from the FSRQ 3C 345 </a></TD>
+<TR  valign=top><TD class="rnum" > 10453 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10453> Fermi LAT detection of a bright GeV gamma-ray flare from the FSRQ 3C 345 </a></TD>
+<TR  valign=top><TD class="rnum" > 2226 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2226> Fermi LAT detection of a GeV flare from the vicinity of Fermi bright source 0FGLJ1641.4+3939 </a></TD>
+<TR  valign=top><TD class="rnum" > 2222 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2222> Optical outburst and mm activity of 3C 345 observed by the GASP </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

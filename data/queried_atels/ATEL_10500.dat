@@ -1,0 +1,170 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10500: Swift and ATLAS observations of ASASSN-17fy/SN2017dwq </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:29 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10499">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10501">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10500%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift and ATLAS observations of ASASSN-17fy/SN2017dwq</h1></CENTER>
+<P ALIGN=CENTER>ATel #10500; <EM> <STRONG><A HREF="mailto:kirx@noa.gr">K. Sokolovsky (IAASARS NOA/ASC Lebedev/SAI MSU), L. Wyrzykowski, A. Hamanowicz, M. Gromadzki (Warsaw Observatory), P. Chandra (NCRA), J. Tonry, B. Stalder, L. Denneau, A. Heinze, H. Weiland (IfA, Univ. of Hawaii), A. Rest (STScI), K. W. Smith, S. J. Smartt, D. Young (QUB)</A></STRONG><BR> on <STRONG>16 Jun 2017; 20:25 UT</STRONG><BR><EM>Credential Certification: Kirill Sokolovsky (kirx@scan.sai.msu.ru)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, Supernovae, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+ASASSN-17fy was discovered on 2017-05-04 near the emission-line  
+galaxy 6dFGS gJ090332.4-212002 (ATel #<A href=https://www.astronomerstelegram.org/?read=10358>10358</A>) that is also  
+associated with a faint (6.3 mJy at 1.4 GHz) radio source  
+NVSS 090332-212002. Spectroscopic observations with NOT  
+classified the object as a young Type IIn supernova at z=0.018  
+(ATel #<A href=https://www.astronomerstelegram.org/?read=10391>10391</A>). SALT spectroscopy on 2017-05-19 revealed spectral  
+features resembling SN Type Ib/c and confirming the redshift  
+(ATel #<A href=https://www.astronomerstelegram.org/?read=10424>10424</A>).  
+</p> 
+<p> 
+The transient position suggested by ATLAS, SALT and Swift/UVOT  
+imaging is 09:03:32.49 -21:20:02.83 J2000 which is 6.2" off  
+the position currently reported by the Transient Name Server  
+(but 0.3" from the one reported in the discovery ATel #<A href=https://www.astronomerstelegram.org/?read=10358>10358</A>). 
+Forced photometry on ATLAS imaging shows that the transient has  
+been slowly rising for 40 days. It has a first detection  
+(o = 18.3 +/-0.2) on 2017-04-16 (JD2457859.8) and  
+a non-detection 4 days before (o < 19.2). The lightcurve now  
+looks close to peak at o = 16.3, corresponding to M_r ~ -18.6.  
+The ATLAS o magnitudes are measured through an r+i combined filter  
+and defined in the AB system.  
+</p> 
+<p> 
+Swift observed ASASSN-17fy for 4.3ks on 2017-05-23 (JD2457897.2).  
+The XRT detected no X-ray source at the position of the transient  
+with an upper limit of 0.0005 cts/s. Assuming power law emission  
+with the photon index of 2 and HI column density of 1.0x10^21 cm^-2  
+this translates to the unabsorbed 0.3-10 keV flux limit  
+of 2.3x10^-14 ergs/cm^2/s. 
+</p> 
+<p> 
+An ultraviolet source is detected by UVOT at the position of  
+the transient. The measured AB magnitudes include the host galaxy  
+light falling within the 5" diameter aperture. This likely explains  
+the discrepancy with the ATLAS photometry, which have  
+the host subtracted:</p><pre> 
+Band  Mag.  Err. 
+ W2  18.87  0.04 
+ M2  18.65  0.04 
+ W1  17.92  0.04 
+ U   16.85  0.04 
+ B   16.05  0.03 
+ V   15.46  0.04 
+</pre><p> 
+Taking into account the Galactic reddening of E(B-V)=0.140  
+(Schlafly et al. 2011 ApJ, 737, 103) these magnitudes suggest  
+a black-body emission with the temperature ~ 8300 K, consistent  
+with the transient being a supernova. 
+</p> 
+<p> 
+We thank Brad Cenko and the Swift team for this ToO observation.  
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11305> Spectroscopic classification of ASASSN-18bq by NUTS (NOT Un-biased Transient Survey) </a></TD>
+<TR  valign=top><TD class="rnum" > 10823 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10823> Spectroscopic observation of ASASSN-17nb and CSS170922:172546+342249 by NUTS (NOT Un-biased Transient Survey) </a></TD>
+<TR  valign=top><TD class="rnum" > 10554 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10554> Spectroscopic observations of ASASSN-17io and ATLAS17hpt (SN 2017faf) by NUTS (NOT Un-biased Transient Survey) </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10500 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10500> Swift and ATLAS observations of ASASSN-17fy/SN2017dwq </a></TD>
+<TR  valign=top><TD class="rnum" > 10424 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10424> SALT Spectroscopic classification of nuclear transients ASASSN-17fy and ASASSN-17dv/Gaia17bgr </a></TD>
+<TR  valign=top><TD class="rnum" > 10391 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10391> Spectroscopic classification of ASASSN-17fy, ASASSN-17gd, and ASASSN-17ge by NUTS (NOT Un-biased Transient Survey) </a></TD>
+<TR  valign=top><TD class="rnum" > 10365 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10365> FLOYDS Classification of ASASSN-17fs/AT 2017dry as a Type Ia Supernova </a></TD>
+<TR  valign=top><TD class="rnum" > 10358 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10358> ASASSN-17fs and ASASSN-17fy: Discovery of Two Probable Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 10344 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10344> Spectroscopic observation of SN2017dht and ASASSN-17fr by NUTS (NOT Un-biased Transient Survey) </a></TD>
+<TR  valign=top><TD class="rnum" > 10298 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10298> Spectroscopic classification of ASASSN-17fe, ASASSN-17fd by NUTS (NOT Un-biased Transient Survey) </a></TD>
+<TR  valign=top><TD class="rnum" > 10240 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10240> Spectral classification of optical transients with du Pont telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 10226 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10226> ASASSN-17dv and ASASSN-17ed: Discovery of Two Probable Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 9836 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9836> Spectroscopic observation of SN 2016ieq and SN 2016isg by NUTS (NOT Un-biased Transient Survey) </a></TD>
+<TR  valign=top><TD class="rnum" > 8979 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8979> ASASSN-16eq: Discovery of A Probable Supernova in UGC 11898 </a></TD>
+<TR  valign=top><TD class="rnum" > 8944 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8944> ASASSN-16ek: Discovery of A Probable Supernova in a Bright, Uncatalogued Spiral Galaxy </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

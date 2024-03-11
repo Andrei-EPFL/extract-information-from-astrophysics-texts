@@ -1,0 +1,112 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15771: MAXI/GSC observation of the possible long-term periodicity from the high-mass X-ray binary 4U 1210-64 (1ES 1210-646) </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:14 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15770">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15772">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15771%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC observation of the possible long-term periodicity from the high-mass X-ray binary 4U 1210-64 (1ES 1210-646)</h1></CENTER>
+<P ALIGN=CENTER>ATel #15771; <EM> <STRONG><A HREF="mailto:nakajima.motoki@nihon-u.ac.jp">M. Nakajima (Nihon U.), T. Mihara (RIKEN), H. Negoro, K. Kobayashi, M. Tanaka, Y. Soejima (Nihon U.), T. Kawamuro, S. Yamada, T. Tamagawa, M. Matsuoka (RIKEN), T. Sakamoto, M. Serino, S. Sugita, H. Hiramatsu, H. Nishikawa, A. Yoshida (AGU), Y. Tsuboi, W. Iwakiri, J. Kohara, S. Urabe, S. Nawa, N. Nemoto (Chuo U.), M. Shidatsu, M. Iwasaki (Ehime U.), N. Kawai, M. Niwano, R. Hosokawa, Y. Imai, N. Ito, Y. Takamatsu (Tokyo Tech), S. Nakahira, S. Ueno, H. Tomida, M. Ishikawa, T. Kurihara (JAXA), Y. Ueda, S. Ogawa, K. Setoguchi, T. Yoshitake, K. Inaba (Kyoto U.), M. Yamauchi, T. Sato, R. Hatsuda, R. Fukuoka, Y. Hagiwara, Y. Umeki (Miyazaki U.), K. Yamaoka (Nagoya U.), Y. Kawakubo (LSU), M. Sugizaki (NAOC)</A></STRONG><BR> on <STRONG>22 Nov 2022; 04:27 UT</STRONG><BR><EM>Credential Certification: Motoki Nakajima (nakajima.motoki@nihon-u.ac.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>4U 1210-64 (1ES 1210-646) is the peculiar X-ray binary discovered by the UHURU satellite (Forman et al. 1978).  Since its first detection, the nature of the source had not been clear for 30 years.  After the discovery of the 6.7 days periodicity observed by the RXTE/ASM in 2008 (Corbet et al. 2008; ATel#<A href=https://www.astronomerstelegram.org/?read=1861>1861</A>), the properties of the binary system were revealed by several X-ray observations (Masetti et al. 2010, Coley et al. 2014 and references therein).  One of the intriguing results of this source is that source has exhibited two flux states (Coley et al. 2014, figure 1).  These distinct states were examined by all RXTE/ASM data, Swift/BAT(MJD 55152-56141), and MAXI/GSC data (MJD 55061-56394).  Following the previous works, we have investigated further temporal behavior of the flux states with the combined data spanning the past 27 years observed by the RXTE/ASM and the MAXI/GSC.<br> 
+<br>  
+The 5-12 keV long-term light curve can be found at the following address, <br><A href="http://maxi.riken.jp/figure/4U1210/4u1210_asm_gsc_125dbin.png"> http://maxi.riken.jp/figure/4U1210/4u1210_asm_gsc_125dbin.png </A>  .<br> 
+The flux transition between the two distinct states continues and it seems to have a periodicity.  We fit the long-term (ASM+MAXI) 5-12 keV light curve with the sum of the 1st - 5th order sine functions.  The derived period is 5083<sup>+30</sup><sub>-74</sub> days, which is comparable to the doubled duration of the quiescent phase reported by Coley et al. (2014).  In addition, we also confirmed that the eclipse of 6.71 days periodicity is derived from the MAXI/GSC data observed from MJD 58400 to 59898.  Same as the previous works, no eclipse events were observed at the quiescent phase from MJD 56200 to 58400. <br> 
+<br> 
+Multi-wavelength observations are encouraged to reveal the nature of the binary system.  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://maxi.riken.jp/figure/4U1210/4u1210_asm_gsc_125dbin.png"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15771 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15771> MAXI/GSC observation of the possible long-term periodicity from the high-mass X-ray binary 4U 1210-64 (1ES 1210-646) </a></TD>
+<TR  valign=top><TD class="rnum" > 1861 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1861> The Orbital Period of 4U 1210-64 </a></TD>
+<TR  valign=top><TD class="rnum" > 1253 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1253> Identification of two INTEGRAL sources with SWIFT/XRT  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

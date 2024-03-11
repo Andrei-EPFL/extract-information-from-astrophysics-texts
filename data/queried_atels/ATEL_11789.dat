@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11789: Optical Linear Spectropolarimetry of AT2018cow/ATLAS18qqn: Spherical Cow or Not? </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:09 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11788">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11790">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11789%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Optical Linear Spectropolarimetry of AT2018cow/ATLAS18qqn: Spherical Cow or Not?</h1></CENTER>
+<P ALIGN=CENTER>ATel #11789; <EM> <STRONG><A HREF="mailto:dleonard@mail.sdsu.edu">P. S. Smith (Steward Observatory), D. C. Leonard (San Diego State University), C. Bilinski (Steward Observatory), J. L. Hoffman (U. Denver), L. Dessart (U. Nice), Nathan Smith, P. Milne (Steward Observatory), G. G. Williams (MMT)</A></STRONG><BR> on <STRONG>27 Jun 2018; 19:42 UT</STRONG><BR><EM>Credential Certification: D. C. Leonard (dleonard@mail.sdsu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Gamma-Ray Burst, Supernovae, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We obtained optical linear spectropolarimetry of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cow>AT2018cow</a>/ATLAS18qqn (Smartt et al., ATel #<A href=https://www.astronomerstelegram.org/?read=11727>11727</A>) on four successive nights with the Bok 2.3 m telescope on Kitt Peak (+ SPOL CCD Imaging/Spectropolarimeter; range 400 - 755 nm, resolution 2.5 nm), as part of the Supernova Spectropolarimetry Project (SNSPOL;<A href="http://grb.mmto.arizona.edu/~ggwilli/snspol/"> http://grb.mmto.arizona.edu/~ggwilli/snspol/ </A>  ).  We measure the following median values of the polarization ("p") and polarization angle ("t") across the 430 - 740 nm spectral range: 
+</p> 
+ 
+<pre> 
+Epoch  UT Date        p(%)  t(deg) 
+1      2018-06-21.36  0.75  147    
+2      2018-06-22.35  1.04  124    
+3      2018-06-23.32  0.38  120    
+4      2018-06-24.33  0.33  121   
+</pre> 
+ 
+<p> 
+From multiple observations obtained on the same night, we estimate a 1-sigma uncertainty in p of ~0.1%; the resulting uncertainty in t is approximately 5 degrees for the first two epochs and ~10 degrees for the final two epochs.  The polarization at all epochs presents a smooth variation with wavelength to within statistical uncertainties (~0.5% per resolution element).  The first two epochs are noteworthy for a marked increase in polarization redward of ~630 nm, with both epochs' polarization rising to values approaching ~2% at 755 nm, the long-wavelength limit of our observations.  This rise is absent in the third and fourth epochs, which present a flat polarization level across the entire spectral range. 
+</p> 
+ 
+<p> 
+It is possible that some (constant) component of the observed polarization at all epochs is due to linear dichroism (directional extinction) produced by interstellar dust grains along the line-of-sight in either the Milky Way or CGCG 137-068, the presumed host galaxy of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cow>AT2018cow</a>.  To test for Milky Way interstellar polarization, we observed the distant Galactic star BD+22 2949 (~5 arcmin from the line-of-sight to <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cow>AT2018cow</a>), and measure its polarization to be p = 0.37%, t = 115 degrees.  The similarity of this value to our final observations of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cow>AT2018cow</a> (i.e., "Epochs 3 & 4") raises the possibility that much of those epochs' observed polarization is indeed not intrinsic to the object, but is instead produced by interstellar Galactic dust.  However, the temporal polarization (and, polarization angle) changes that are seen between individual epochs, as well as the unusual polarization behavior exhibited at red wavelengths during the first two epochs, imply an intrinsic polarization component to <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cow>AT2018cow</a> at least during the first two epochs. 
+</p> 
+ 
+<p> 
+The standard interpretation of an intrinsic continuum polarization signal is that it stems from a departure from symmetry of the object's electron-scattering atmosphere in the plane of the sky (e.g., Hoflich 1991, A & A, 246, 481); however, this alone would produce a near-constant polarization level across the spectrum, in contrast to the wavelength-dependent signal we observe at our first 2 epochs.  Other mechanisms, such as occultation by clumps in the outer ejecta or scattering by circumstellar dust ("light echoes," e.g., Nagao et al. 2018, arXiv:1805.11865) or other material in the vicinity, may be at play in the case of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cow>AT2018cow</a>. 
+</p> 
+ 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

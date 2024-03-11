@@ -1,0 +1,142 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #837: Flare in 1A 1246-588 is an Eddington-limited type I X-ray burst </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:25 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=836">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=838">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel..837%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Flare in 1A 1246-588 is an Eddington-limited type I X-ray burst</h1></CENTER>
+<P ALIGN=CENTER>ATel #837; <EM> <STRONG><A HREF="mailto:Erik.Kuulkers@sciops.esa.int">E. Kuulkers (ESAC/ESA, Spain) &amp;  A. M. Levine (MIT, USA)</A></STRONG><BR> on <STRONG>14 Jun 2006; 08:20 UT</STRONG><BR><EM>Credential Certification:  Erik Kuulkers (ekuulker@rssd.esa.int)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3482">3482</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13305">13305</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+Prompted by the announcement of a strong flare seen on 2006 May 26  
+in the low-mass X-ray binary and X-ray burster 1A 1246-588 (ATel #<A href=https://www.astronomerstelegram.org/?read=830>830</A>)   
+we further analyzed the RXTE/ASM data. The X-ray emission during the flare is  
+significantly harder than the X-ray emission before and after the flare.  
+During the decay of the flare the X-ray emission softens. The decay of the flare   
+can be described by an exponential with a decay time of a few minutes.  
+  
+<p>  
+The X-ray emission during the first, third and fourth dwell (see ATel #<A href=https://www.astronomerstelegram.org/?read=830>830</A>)  
+is consistent with being due to black-body emission. In the  
+second dwell, i.e., at the peak, the emission clearly deviates from that  
+expected from pure black-body emission. Assuming that during all  
+dwells the emission is black-body like, we derive temperatures of about  
+1.8, 2.8, 1.85 and 1.65 keV, during the four dwells, respectively,  
+with typical statistical errors of about 0.1 keV. This also  
+suggests that during the decay the X-ray emitting object cools.  
+  
+<p>  
+We further remark that the raw dwell light curve at the peak of the flare has a  
+flat top that suggests a limiting flux was reached, presumably the  
+Eddington limit. Also, the peak flux (1.9 Crab, 1.5-12 keV, ATel #<A href=https://www.astronomerstelegram.org/?read=830>830</A>;  
+see also Piro et al. 1997, IAUC #<a href="http://cfa-www.harvard.edu/iauc/06500/06538.html"> 6538 </a>) corresponds to a  
+luminosity of a few times 10^38 erg/s, if the source is at a distance  
+of 5 kpc (see Bassa et al. 2006, A&A 446, L17), and is thus consistent  
+with the source emitting at the Eddington limit.  
+  
+<p>  
+The above described findings are characteristic for type I X-ray  
+bursts. It thus suggest the flare to be such an event, where during  
+maximum the Eddington limit was reached. We finally note that, in  
+general, spectra obtained during the photospheric radius-expansion  
+phase of Eddington-limited type I X-ray bursts usually deviate from a  
+precise black-body form. This may indicate such a phase being present  
+during the second dwell, at the peak of the flare. 
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13305> MAXI/GSC detection of large X-ray burst from 1A 1246-588 </a></TD>
+<TR  valign=top><TD class="rnum" > 3482 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3482> MAXI/GSC detection of an X-ray burst from 1A 1246-588 </a></TD>
+<TR  valign=top><TD class="rnum" > 875 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=875> Swift XRT observation of an X-ray burst of 1A 1246-588 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 837 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=837> Flare in 1A 1246-588 is an Eddington-limited type I X-ray burst </a></TD>
+<TR  valign=top><TD class="rnum" > 830 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=830> Unusual Strong Hard Flare or Burst in 1A 1246-588 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

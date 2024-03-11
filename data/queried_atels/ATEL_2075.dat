@@ -1,0 +1,119 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2075: Swift detection of a flare from IGR J16328-4726.  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:04 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2074">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2076">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2075%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift detection of a flare from IGR J16328-4726. </h1></CENTER>
+<P ALIGN=CENTER>ATel #2075; <EM> <STRONG><A HREF="mailto:kennea@astro.psu.edu">D. Grupe (PSU), J. Kennea (PSU), P. Evans (U. Leicester), P. Romano (INAF-IASF Palermo), C. Markwardt (CRESST/GSFC/UMD), M. Chester (PSU) </A></STRONG><BR> on <STRONG>10 Jun 2009; 15:31 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification:  Jamie A. Kennea (kennea@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=2588">2588</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+At 07:54:27 UT on 2009 June 10, the Swift Burst Alert Telescope (BAT) triggered on a transient source coincident with the INTEGRAL source IGR J16328-4726 (Bird et al., 2007). The BAT on-board calculated location is RA, Dec 248.176, -47.391 which is<br>  
+Â Â  Â RA(J2000) = 16h 32m 42s<br>  
+Â Â  Â Dec(J2000) = -47d 23' 28"<br>  
+with an uncertainty of 3 arcmin (radius, 90% containment, including systematic uncertainty). The peak count rate was ~1273 counts/sec (15-350 keV), at ~183 sec after the trigger.<br>  
+<br>  
+The XRT began observing the field of IGR 16328-4726 at 08:00:52.5 UT, 385.3 seconds after the BAT trigger. Using 2754 s of XRT Photon Counting mode data and 6 UVOT images, we find an astrometrically corrected X-ray position (using the XRT-UVOT alignment and matching to the USNO-B1 catalogue): RA, Dec = 248.1579, -47.3951 which is equivalent to:<br>  
+Â Â  Â RA (J2000): 16 32 37.88<br>  
+Â Â  Â Dec (J2000): -47 23 42.4<br>  
+with an uncertainty of 1.7 arcsec (90% confidence). Position enhancement is described by Goad et al. (2007, A&A, 476, 1401) and Evans et al. (2009, MNRAS, in press, arXiv:0812.3662). The XRT light curve for the first orbit of observations shows that the source brightness is steadily decaying.<br>  
+<br>  
+The X-ray spectrum of the first orbit of data can be fit by an absorbed power law model with Gamma = 0.56 +0.75/-0.68 and an absorption column density N<sub>H</sub>=(8.1 +5.7/-4.9) x 10<sup>22</sup> cm<sup>-2</sup>, which is shows some evidence for absorption in excess of the expected galactic value of 1.54 x 10<sup>22</sup>Â cm<sup>-2</sup>.<br>  
+<br>  
+We note that the high absorption makes the detection of an optical counterpart with UVOT unlikely. Within the XRT error circle we find no USNO-B1 counterparts. We do find one 2MASS counterpart candidate: RA, Dec (J2000)= 16 32 37.91, -47 23 40.9 (J=14.631, H=12.423, K=11.275 mag).<br>
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 2588 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2588> A 10 Day Period in IGR J16328-4726 from Swift/BAT Observations </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2075 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2075> Swift detection of a flare from IGR J16328-4726.  </a></TD>
+<TR  valign=top><TD class="rnum" > 649 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=649> Swift/BAT Discovery of the Orbital Period of IGR J16320-4751 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

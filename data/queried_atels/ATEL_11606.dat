@@ -1,0 +1,120 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11606: Upper limits on radio afterglow emission and previous outbursts for the very bright FRB180309 from observations with the Lovell Telescope </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:03 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11605">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11607">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11606%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Upper limits on radio afterglow emission and previous outbursts for the very bright FRB180309 from observations with the Lovell Telescope</h1></CENTER>
+<P ALIGN=CENTER>ATel #11606; <EM> <STRONG><A HREF="mailto:mitchell.mickaliger@manchester.ac.uk">Mitchell B. Mickaliger (University of Manchester), Fabian Jankowski (University of Manchester), Kaustubh Rajwade (University of Manchester), Karel Adamek (Oxford University), Wes Armour (Oxford University), Cees Bassa (ASTRON), Rene P. Breton (University of Manchester), Manisha Caleb (University of Manchester), Laura Driessen (University of Manchester), Aris Karastergiou (Oxford University), Michael Kramer (MPIfR, University of Manchester), Vincent Morello (University of Manchester), Sotiris Sanidas (University of Manchester), Ben Stappers (University of Manchester), Charles Walker (University of Manchester)</A></STRONG><BR> on <STRONG>4 May 2018; 11:25 UT</STRONG><BR><EM>Credential Certification: Mitchell Mickaliger (mitchell.mickaliger@manchester.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Fast Radio Burst</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+As part of a search programme for fast radio transients that is running at the Lovell Telescope at Jodrell Bank Observatory, we have followed up the very bright FRB180309 (ATel #<A href=https://www.astronomerstelegram.org/?read=11387>11387</A>). Follow-up observations started less than 7 hours after the event, on 2018-03-09 at 09:34:51 UTC, pointing at the reported position centered at RA = 21:24:43.8, Dec = -33:58:44.5 (J2000), close to PSR J2124-3358. Two hours of data were recorded. The observations were conducted using the L-band receiver, with the Apollo backend sampling a bandwidth of 336 MHz, centred at 1564 MHz, with 0.5 MHz channel bandwidth. 8-bit filterbank files were produced with a sampling time of 256 us. 
+</p> 
+ 
+<p> 
+We analysed the data using two single-pulse search pipelines. One pipeline is based on the Heimdall algorithm (Barsdell et al. 2011). For the second pipeline, we used algorithms from Astro-Accelerate (https://github.com/AstroAccelerateOrg/astro-accelerate) that is part of the ongoing development of highly optimized fast transient search software for upcoming facilities like MeerKAT and the Square Kilometre Array. Our preliminary analyses using both pipelines show no events above a signal-to-noise ratio (S/N) of 8 for widths between 0.256 - 655.36 ms (0.256 - 500 ms for AA) and dispersion measures (DMs) 0 - 5000 pc cm^-3 (0 - 750 pc cm^-3 for AA). The non-detection places an upper-limit on potential radio afterglow emission of 0.6 Jy ms for events of 1 ms duration. The limit takes into account the fraction of data corrupted by radio-frequency interference (RFI) and the contribution to the system temperature from ground spill-over caused by the low elevation of the field for the telescope. 
+</p> 
+ 
+<p> 
+Additionally, we reprocessed about 4 hours of archival data of the field that were obtained during regular observations as part of the Jodrell Bank pulsar timing programme of PSR J2124-3358. These typically 15 minute long observations span the period from 2013-11-22 to a few days before the event (2018-03-05). Again, our preliminary analyses indicate no single-pulse events above a S/N of 8 (0.256 <= width <= 655.36 ms, 0 <= DM <= 5000 pc cm^-3), placing an upper-limit on previous outbursts of 0.6 Jy ms for events of 1 ms duration. This includes the same additional contributions as above.</p> 
+ 
+<p> 
+Follow-up observations of the field and further data analysis are ongoing. Part of this research was made possible by the ERC funded MeerTRAP project (grant no. 694745). 
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 11606 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11606> Upper limits on radio afterglow emission and previous outbursts for the very bright FRB180309 from observations with the Lovell Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 11387 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11387> INTEGRAL gamma-ray upper limits on FRB180309 </a></TD>
+<TR  valign=top><TD class="rnum" > 11385 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11385> Real-time detection of an extremely high signal-to-noise ratio fast radio burst during observations of PSR J2124-3358 </a></TD>
+<TR  valign=top><TD class="rnum" > 11046 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11046> Real-time detection of a low-latitude Fast Radio Burst during observations of PSR J1545-4550 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

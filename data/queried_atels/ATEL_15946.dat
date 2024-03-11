@@ -1,0 +1,120 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15946: NuSTAR+Swift observations and possible dimming of the new X-ray transient MAXI J1834-021 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:19 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15945">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15947">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15946%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NuSTAR+Swift observations and possible dimming of the new X-ray transient MAXI J1834-021</h1></CENTER>
+<P ALIGN=CENTER>ATel #15946; <EM> <STRONG><A HREF="mailto:marino@ice.csic.es">Alessio Marino (ICE-CSIC, IEEC Barcelona), Alice Borghese (IAC Tenerife), Francesco Coti Zelati, Nanda Rea (ICE-CSIC, IEEC Barcelona), Andrea Sanna (Univ. Cagliari)</A></STRONG><BR> on <STRONG>15 Mar 2023; 10:32 UT</STRONG><BR><EM>Credential Certification: Alessio Marino (marino@ice.csic.es)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15951">15951</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>MAXI J1834-021 is a newly discovered X-ray transient (Negoro et al., Atel #<A href=https://www.astronomerstelegram.org/?read=15929>15929</A>; Kennea et al., #<A href=https://www.astronomerstelegram.org/?read=15932>15932</A>) the nature of which has yet to be identified. On March 7th 2023, Swift/XRT caught the source at a flux of about ~2e-10 erg/s/cm^2 in the 0.3-10 keV band. Following its discovery, the source has been the object of a number of multi-wavelength follow-up observations (Bright et al., Atel #<A href=https://www.astronomerstelegram.org/?read=15939>15939</A>, Saikia et al., #<A href=https://www.astronomerstelegram.org/?read=15940>15940</A>).  
+<p> 
+We observed the source simultaneously with NuSTAR (28 ks) and Swift/XRT (WT mode, 3.2 ks) on March 10th. Visual inspection of the light curves did not reveal any peculiar feature, such as type-I X-ray bursts or flares. The NuSTAR power density spectrum, extracted using a time bin size of 0.2 ms, is remarkably flat over the frequency range 0.01-1000 Hz and compatible with Poisson noise. We conducted preliminary acceleration searches for periodic signals over the frequency range 1-1000 Hz using the PRESTO (Ransom et al. 2002, AJ, 124, 1788) and Stingray (Huppenkothen et al. 2019, ApJ, 881, 39) software packages, without finding any plausible candidate. 
+<p> 
+The broadband Swift/XRT (0.7-10 keV) + NuSTAR (3-60 keV) spectrum can be well described (chi^2/d.o.f.=1337/1126) using a simple absorbed power-law model (tbabs*powerlaw in Xspec). As best-fit parameters, we found an absorption column density of N_H=(0.7+/-0.3)e22 cm^-2 and a power-law photon index of Gamma = 1.86+/-0.01. As a more physically motivated model, we also tried an absorbed Comptonization model (tbabs*nthcomp in Xspec), finding a good fit (chi^2/d.o.f.=1356/1125) and similar best-fit values for N_H and Gamma. Due to the lack of a clear spectral cut-off, however, we could not constrain the value of the electron temperature kTe (we set a 3-sigma lower limit of 300 keV). This preliminary analysis did not show any significant trace of a soft X-ray thermal component (i.e., from an accretion disc and/or a boundary layer) or reflection features such as the Fe K line at 6.4-6.7 keV. The absorbed X-ray flux is (3.1+/-0.3)e-10 erg/s/cm^2 in the 0.7-60 keV band. For a tentative distance of 8 kpc, we estimate an unabsorbed bolometric X-ray luminosity of the order of 3e36 erg/s.  
+<p> 
+Due to the lack of distinctive X-ray features, such as pulsations or type-I X-ray bursts, an unambiguous identification of the nature of the source is still not possible. We notice that the observed broadband spectral characteristics could be consistent with MAXI J1834-021 being a low-mass X-ray binary (either harbouring a black hole or a neutron star) in a hard state. However, the radio non-detection at 15.5 GHz (Atel #<A href=https://www.astronomerstelegram.org/?read=15939>15939</A>) and the lack of X-ray variability seem hard to reconcile with this scenario. Otherwise, the system could be a high mass X-ray binary, a scenario hinted in Atel #<A href=https://www.astronomerstelegram.org/?read=15940>15940</A> if the bright Gaia source (G~15.8) within the Swift/XRT position circle is actually the optical counterpart of the system. 
+<p> 
+A second Swift/XRT observation (WT mode, 2.9 ks) was performed on March 13th. We noticed a drop in count-rate of a factor ~2 with respect to the previous observation. It is unclear whether such a trend could hint at the beginning of the outburst decay. An X-ray monitoring campaign of the source is ongoing. Follow-up multiâwavelength observations are encouraged. 
+<p> 
+We thank the NuSTAR PI, Fiona Harrison, for approving the DDT request, and the NuSTAR SOC for carrying out the observation. We also thank Brad Cenko and the Swift duty scientists and science planners for making the Swift Target of Opportunity observations possible. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15951 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15951> NICER observations of MAXI J1834-021: possibly a distant black hole low-mass X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15946 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15946> NuSTAR+Swift observations and possible dimming of the new X-ray transient MAXI J1834-021 </a></TD>
+<TR  valign=top><TD class="rnum" > 15940 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15940>  Searching for an optical counterpart of MAXI J1834-021 </a></TD>
+<TR  valign=top><TD class="rnum" > 15939 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15939> An upper limit on 15.5 GHz radio emission from MAXI J1834-021 </a></TD>
+<TR  valign=top><TD class="rnum" > 15932 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15932> MAXI J1834-021: Swift/XRT detection and localization </a></TD>
+<TR  valign=top><TD class="rnum" > 15929 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15929> MAXI/GSC detection of a new X-ray nova MAXI J1834-021 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

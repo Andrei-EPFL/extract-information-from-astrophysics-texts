@@ -1,0 +1,110 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13064: FAST Detects Multiple Bursts in L-band from FRB 121102  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:48 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13063">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13065">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13064%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">FAST Detects Multiple Bursts in L-band from FRB 121102 </h1></CENTER>
+<P ALIGN=CENTER>ATel #13064; <EM> <STRONG><A HREF="mailto:dili@nao.cas.cn">Di Li (NAOC), Xinxin Zhang (NAOC), Lei Qian (NAOC), Weiwei Zhu (NAOC), Ran Duan (NAOC), Dan Werthimer (Berkeley), Vishal Gajjar (Berkeley), Yan Zhu (NAOC), Jeff Cobb (Berkeley), Youling Yue (NAOC), Chengjin Jin (NAOC), Bing Zhang (UNLV), Christian Gouiffes (CEA), Shen Wang (NAOC), Laura Spitler (MPIfR), Mary Cruces (MPIfR), Jason Hessels (University of Amsterdam), Andrew Seymour (Arecibo), Eric Korpela (Berkeley), Jingtao Luo, HengQian Gan (NAOC), Peng Jiang (NAOC), Hui Li (NAOC), Qi Li (NAOC), HongFei Liu (NAOC), Chenchen Miao (NAOC), Chenhui Niu (NAOC), GaoFeng Pan (NAOC), Zhichen Pan (NAOC), Bo Peng (NAOC), JingHai Sun (NAOC), Ningyu Tang (NAOC), QiMing Wang (NAOC), Pei Wang (NAOC), Xin Pei (XAO), Jun Yan (NAOC),  Rui Yao(NAOC), DongJun Yu (NAOC), Mao Yuan (NAOC), Haiyan Zhang (NAOC), Lei Zhang (NAOC), ShuXin Zhang (NAOC), and and FAST Collaboration (NAOC)</A></STRONG><BR> on <STRONG>2 Sep 2019; 01:32 UT</STRONG><BR><EM>Credential Certification: Di Li (dili@nao.cas.cn)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Fast Radio Burst</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13073">13073</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13075">13075</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13090">13090</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13098">13098</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13235">13235</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Tracking observations of FRB 121102 were carried out with the newly commissioned Five-hundred-meter Aperture Spherical radio Telescope (FAST). We used the FAST L-band Array of 19-beams (FLAN), which has a FWHM of ~2.95' for individual beams and a ~26' footprint. The source was placed in the central beam, while all 19 beams were recorded.  The bursts were firstly identified by the FRB backend on August 29th (UT), whichÂ performs real time signal processing of 19-beams data and automatic candidate selection/triggering. The subsequent single pulse search using multiple pipelines have turned up many tens of pulses with significant SNR in observations carried out so far, on the 29th, 30th, and 31st (UT). While careful cross-check are being carried out, the majority of these detections are expected to be credible. FAST has been targeting FRB 121102 since April of this year. In addition to the regular on-going FRB follow-up programs, the current observations was also motivated by timely and valuable alerts from our colleagues in the INTEGRAL team, Arecibo team, Max-Plank Institute for Radio Astronomy, Berkeley, and Cornell University. Given the significance of this source and its now apparent active state, FAST is executing more observations under the auspice of engineering testing time and multiple approved PI-led programs, which targeted FRB 121102. We encourage more ToO observations with other facilities. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://crafts.bao.ac.cn">FAST pulsar survey results</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13235 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13235> Detection of Multiple Radio Bursts from FRB 121102 using the Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 13098 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13098> MeerKAT detections of FRB 121102 at L-band </a></TD>
+<TR  valign=top><TD class="rnum" > 13090 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13090> Detection of A Fast Radio Burst from FRB 121102 with the Haoping 40m Radio Telescope, China  </a></TD>
+<TR  valign=top><TD class="rnum" > 13075 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13075> UKIRT NIR upper limit on FRB121102 </a></TD>
+<TR  valign=top><TD class="rnum" > 13073 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13073> INTEGRAL and radio joint programme of FRB121102 during a renewed activity </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13064 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13064> FAST Detects Multiple Bursts in L-band from FRB 121102  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

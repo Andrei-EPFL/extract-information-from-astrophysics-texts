@@ -1,0 +1,134 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11846: Liverpool Telescope Spectroscopy of the Nova Eruption from V392 Persei as it exits Sun constraint </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:10 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11845">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11847">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11846%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Liverpool Telescope Spectroscopy of the Nova Eruption from V392 Persei as it exits Sun constraint</h1></CENTER>
+<P ALIGN=CENTER>ATel #11846; <EM> <STRONG><A HREF="mailto:M.J.Darnley@ljmu.ac.uk">M. J. Darnley (LJMU)</A></STRONG><BR> on <STRONG>13 Jul 2018; 13:07 UT</STRONG><BR><EM>Credential Certification: Matt Darnley (M.J.Darnley@ljmu.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Cataclysmic Variable, Nova</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11872">11872</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11905">11905</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11926">11926</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12951">12951</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13381">13381</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Here we report the first post-Sun constraint Liverpool Telescope spectrum of the 2018 classical nova eruption from the known dwarf nova V392 Per (see, ATel #<A href=https://www.astronomerstelegram.org/?read=11588>11588</A>, #<A href=https://www.astronomerstelegram.org/?read=11590>11590</A>, #<A href=https://www.astronomerstelegram.org/?read=11594>11594</A>, #<A href=https://www.astronomerstelegram.org/?read=11601>11601</A>, #<A href=https://www.astronomerstelegram.org/?read=11605>11605</A>, #<A href=https://www.astronomerstelegram.org/?read=11617>11617</A>, and #<A href=https://www.astronomerstelegram.org/?read=11647>11647</A> for further details; also see <a href="http://www.cbat.eps.harvard.edu/unconf/followups/J04432130+4721280.html">CBAT</a>, <a href="http://www.astrosurf.com/aras/Aras_DataBase/Novae/2018_NovaPer2018.htm">ARAS</a>, and <a href="http://iopscience.iop.org/article/10.3847/2515-5172/aac26c/meta">Darnley & Starrfield 2018</a>). 
+<p> 
+The spectrum was collected with the FRODOSpec (<a href="http://adsabs.harvard.edu/abs/2012AN....333..101B">Barnsley et al. 2012</a> instrument on the LT on 2018 July 13.21 UT.  We utilised the low resolution mode (R=2600, blue arm 3900-5700&#8491; - R=2200, red arm 5800-9400&#8491;) of FRODOSpec, with an integration time of 3&times;180s for both arms.  
+<p> 
+The spectrum was collected at a high airmass (>2), may have suffered from acquisition issues, and there was some thin cirrus around. As such, the throughput in the blue arm of the spectrum was very poor, therefore we only report on the red arm (in which the S/N was also low). 
+<p> 
+Only three emission lines are visible in the red arm, H&alpha;, and He I (6678 and 7065&#8491;). The profile of all three lines are similar, but they are all remarkably different from those reported in ATel #<A href=https://www.astronomerstelegram.org/?read=11601>11601</A>. 
+<p> 
+The line profiles show a narrow (~50 km/s) and bright emission spike at approximately the rest wavelength of each line, bracketed on either side by fainter but broad emission bumps. For H&alpha;, the blueward and redward bumps are shifted by ~&plusmn;1750 km/s and have a FWHM of ~1600 km/s.  The blueward bump is ~2/3 the height of the redward bump (which is ~half the height of the central narrow peak). 
+<p> 
+As V392 Per exits the Sun, follow-up observations, particularly spectroscopy, are strongly encouraged. The first of a series of <i>Swift</i> observations are planned to begin on 2018 July 20.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16496 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16496> He II Emission Line Became the Most Intense Line in the Optical Spectrum of Nova V1405 Cas </a></TD>
+<TR  valign=top><TD class="rnum" > 16089 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16089> Strong [FeVII] emission persists in optical spectra of nova V1405 Cas </a></TD>
+<TR  valign=top><TD class="rnum" > 15934 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15934> Additional Infrared Coronal Lines in the Nova V1405 Cassiopeiae </a></TD>
+<TR  valign=top><TD class="rnum" > 15796 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15796> Nova Cas 2021 (=V1405 Cas) is a neon nova </a></TD>
+<TR  valign=top><TD class="rnum" > 15093 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15093> High ionization conditions finally emerge as Nova Cas 2021 (V1405 Cas) ends the plateau and embraces a steady decline </a></TD>
+<TR  valign=top><TD class="rnum" > 14746 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14746> V1674 Her is a Neon Nova </a></TD>
+<TR  valign=top><TD class="rnum" > 14614 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14614> Large brightness increase of V1405 Cas (Nova Cas 2021) to naked-eye visibility </a></TD>
+<TR  valign=top><TD class="rnum" > 14476 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14476> Echelle spectroscopy and BVRI photometry of the rapidly evolving PNV J23244760+6111140 </a></TD>
+<TR  valign=top><TD class="rnum" > 13381 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13381> V392 Per ends the nova outburst much brighter than preceding quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 12951 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12951> Liverpool Telescope and Swift Observations of V392 Persei </a></TD>
+<TR  valign=top><TD class="rnum" > 11926 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11926> V392 Per turning into a Neon Nova, with marked changes in the three-component line profiles </a></TD>
+<TR  valign=top><TD class="rnum" > 11905 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11905> Swift observations of the 2018 nova eruption from V392 Persei </a></TD>
+<TR  valign=top><TD class="rnum" > 11872 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11872> V392 Persei entering the post-nova eruption nebula phase </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11846 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11846> Liverpool Telescope Spectroscopy of the Nova Eruption from V392 Persei as it exits Sun constraint </a></TD>
+<TR  valign=top><TD class="rnum" > 11647 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11647> Early VLA and AMI-LA Radio Detections of the Nova V392 Per </a></TD>
+<TR  valign=top><TD class="rnum" > 11617 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11617> Follow-up spectroscopy and photometry of Dwarf Nova V392 Per </a></TD>
+<TR  valign=top><TD class="rnum" > 11605 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11605> High-resolution optical spectroscopy of Nova V392 Per </a></TD>
+<TR  valign=top><TD class="rnum" > 11601 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11601> Liverpool Telescope Spectroscopy of the Nova Eruption from V392 Persei </a></TD>
+<TR  valign=top><TD class="rnum" > 11594 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11594> Optical Photometry of the Nova Outburst TCP J04432130+4721280 (V392 Per) </a></TD>
+<TR  valign=top><TD class="rnum" > 11590 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11590> Bright gamma-ray emission from TCP J04432130+4721280 (V392 Per) detected by Fermi-LAT </a></TD>
+<TR  valign=top><TD class="rnum" > 11588 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11588> Optical Spectroscopy of TCP J04432130+4721280  (V392 Per) Confirms a Nova Eruption </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

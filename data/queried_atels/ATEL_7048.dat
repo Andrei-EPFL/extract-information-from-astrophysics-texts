@@ -1,0 +1,157 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7048: Swift J004249.5+411212, a new X-ray transient in M 31 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:41 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7047">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7049">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7048%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift J004249.5+411212, a new X-ray transient in M 31</h1></CENTER>
+<P ALIGN=CENTER>ATel #7048; <EM> <STRONG><A HREF="mailto:wnp@mpe.mpg.de">C. Delvaux, P. Schady, W. Pietsch, F. Haberl, J. Greiner (MPE)</A></STRONG><BR> on <STRONG>11 Feb 2015; 11:48 UT</STRONG><BR><EM>Credential Certification: Wolfgang Pietsch (wnp@mpe.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=7054">7054</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>In recent monitoring observations of the Andromeda Galaxy with the X-Ray 
+Telescope (XRT) onboard the Swift satellite from 2015-01-25 to 2015-02-10, 
+we find a new X-ray transient (Swift J004249.5+411212) at RA=00:42:49.50 
+Dec=+41:12:12.3 (J2000, ePOS=3.5"), at 4.10' of the center of Andromeda Galaxy. 
+There is no X-ray source present at this position in previous M 31 X-ray 
+catalogues. 
+<br> 
+The following table gives the observation ID, the exposure time, the date 
+and start time of the observations, count rates and and 
+2-sigma statistical uncertainties: 
+<br> 
+<pre> 
+ObsID        Exp      Date           Time        Count rate 
+             [ks]                    (MJD)       (/s) 
+00031283028  4038     2015-01-17     57039.46      &lt;0.003 
+00031283029  3912     2015-01-25     57047.31	 0.004&plusmn;0.001 
+00031283030  4110     2015-02-02     57055.24	 0.009&plusmn;0.002 
+00080007001  12374    2015-02-06     57059.97	 0.007&plusmn;0.001 
+00080007002  3586     2015-02-08     57061.02	 0.008&plusmn;0.002 
+00031283031  3219     2015-02-10     57063.55      &lt;0.002 
+</pre> 
+ 
+<br> 
+ 
+By fitting an absorbed power law to the 54 photons detected in ObsID 
+00080007001, 
+we estimate an N<sub>H</sub>=8.7&plusmn;5.8 
+&times;10<sup>20</sup>cm<sup>-2</sup> and &Gamma;=1.7&plusmn;0.2, as well 
+as an average flux of 3.5 &times; 10<sup>-13</sup>erg cm<sup>-2</sup> 
+s<sup>-1</sup> in the 0.3-5.0 keV band. 
+<br> 
+ 
+For a source in M 31 (780 kpc distance), this corresponds to an unabsorbed 
+luminosity of 3.2 &times; 10<sup>38</sup>erg s<sup>-1</sup> in the 0.3-5.0 keV band. 
+Such a luminosity could be consistent with a LMXB transient containing a neutron star or a black hole. 
+<br> 
+ 
+In a stack of all UVOT/uvm2 filter observations on 2015-02-06 we do not 
+detect any counterpart candidate within the X-ray position down to a 
+2-sigma limit of m2_AB>23.1. 
+<br> 
+The last observations suggest that the outburst has reached its maximum 
+brightness and has faded down to the detection threshold of Swift/XRT after 16 days. 
+<br> 
+We strongly encourage further multi-wavelength observations of Swift 
+J004249.5+411212, in particular deeper optical imaging and radio 
+observations, to identify the counterpart of this new X-ray transient. 
+<br> 
+ 
+We would like to thank the Swift Team for making these observations 
+possible, in particular N. Gehrels, the duty scientists, as well as the 
+science planners. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 7054 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7054> Swift J004249.5+411212: Correction to ATEL #7048 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7048 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7048> Swift J004249.5+411212, a new X-ray transient in M 31 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,128 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #894: Swift/BAT detects a hard X-ray burst from AXP CXOU J164710.2-455216 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:27 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=893">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=895">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel..894%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/BAT detects a hard X-ray burst from AXP CXOU J164710.2-455216</h1></CENTER>
+<P ALIGN=CENTER>ATel #894; <EM> <STRONG><A HREF="mailto:krimm@milkyway.gsfc.nasa.gov">H. Krimm (GSFC/USRA), S. Barthelmy (GSFC), S. Campana (INAF-OAB),J. Cummings (GSFC/UMBC), G. Israel (INAF-OAR), D. Palmer (LANL), A. Parsons (GSFC) on behalf of the Swift-BAT team</A></STRONG><BR> on <STRONG>22 Sep 2006; 01:44 UT</STRONG><BR><EM>Credential Certification:  Hans A. Krimm (krimm@milkyway.gsfc.nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=901">901</a>,   <A HREF="https://www.astronomerstelegram.org/?read=902">902</a>,   <A HREF="https://www.astronomerstelegram.org/?read=903">903</a>,   <A HREF="https://www.astronomerstelegram.org/?read=932">932</a>,   <A HREF="https://www.astronomerstelegram.org/?read=953">953</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+The Burst Alert Telescope (BAT) on Swift has detected a faint outburst from  
+the anomalous X-ray pulsar (magnetar) CXOU J164710.2-455216 in the cluster  
+Westerlund 1 (Campana et al, ATEL #<A href=https://www.astronomerstelegram.org/?read=893>893</A>).  This pulse was 20 msec long starting at 01:34:52 UTC  
+Sep. 21, 2006 and shows a FRED profile.    The best fit position is  
+RA, Dec 251.749, -45.918 (J2000), +/- 3 arcmin  (radius, sys+stat,  
+90% containment).  The Chandra position of the AXP is just outside the  
+error circle, at 3.3 arc minutes from the best position.  
+<p>  
+The transient event is detectable in the 12-60 keV band at 0.084 cts/cm2.  
+Fitting to a simple power law gives a fluence in the 15-150 keV band of  
+1.1 +/- 0.6 X 10^-7 erg/cm2 and a power law index 3.5 +/- 0.5.  All the  
+quoted errors are at the 90% confidence level.  
+  
+ 
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 989 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=989> Swift/Chandra  refined timing solution for the bursting transient Anomalous X-ray Pulsar CXO J164710.2-455216 </a></TD>
+<TR  valign=top><TD class="rnum" > 953 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=953> INTEGRAL hard X-ray observations of the outburst of the AXP CXOU J164710.2-455216 </a></TD>
+<TR  valign=top><TD class="rnum" > 932 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=932> Swift/XMM-Newton detection of a large glitch in the bursting transient Anomalous X-ray Pulsar CXO J164710.2-455216 </a></TD>
+<TR  valign=top><TD class="rnum" > 929 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=929> The Spin-Down Rate of the Anomalous X-ray Pulsar CXO J164710.2-455216 </a></TD>
+<TR  valign=top><TD class="rnum" > 910 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=910> Near-IR observations of the anomalous X-ray pulsar CXO J164710.2-455216 </a></TD>
+<TR  valign=top><TD class="rnum" > 903 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=903> Parkes radio observations of the AXP CXO J167410.2-455216 </a></TD>
+<TR  valign=top><TD class="rnum" > 902 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=902> XMM Observations of AXP CXO J167410.2-455216 Four Days Prior to Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 901 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=901> Chandra Target of Opportunity Observations of CXO J164710.2-455216 </a></TD>
+<TR  valign=top><TD class="rnum" > 896 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=896> Update on the Swift observation of the AXP CXO J164710.2-455216 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 894 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=894> Swift/BAT detects a hard X-ray burst from AXP CXOU J164710.2-455216 </a></TD>
+<TR  valign=top><TD class="rnum" > 893 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=893> Swift observation of the AXP CXO J164710.2-455216 after a burst </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

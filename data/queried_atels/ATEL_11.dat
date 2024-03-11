@@ -1,0 +1,151 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11: Discovery of quasi-periodic oscillations in the new X-ray pulsar XTE J1858+034 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 16:55 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel...11%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Discovery of quasi-periodic oscillations in the new X-ray pulsar XTE J1858+034</h1></CENTER>
+<P ALIGN=CENTER>ATel #11; <EM> <STRONG><A HREF="mailto:bpaul@tifrvax.tifr.res.in">B. Paul (Tata Institute of Fundamental Research)</A></STRONG><BR> on <STRONG>19 Mar 1998; 16:59 UT</STRONG><BR><EM>Credential Certification:  B. Paul (bpaul@tifrvax.tifr.res.in)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+<title>Discovery of quasi-periodic oscillations in the X-ray pulsar XTE J1858+034</title>
+<h1>Discovery of quasi-periodic oscillations in the new X-ray pulsar XTE J1858+034</h1>
+<h3><a href="mailto:bpaul@tifrvax.tifr.res.in">B. Paul</a><br>
+<a href="http://www.tifr.res.in/~space/">Department of Astronomy and Astrophysics</a><br>
+<a href="http://www.tifr.res.in/">Tata Institute of Fundamental Research</a><br>
+Homi Bhabha Road, Mumbai 400 005, India</h3>
+
+We have discovered low frequency quasi-periodic oscillations (QPO)
+at a frequency of 0.11 Hz in the newly discovered 221 s X-ray pulsar
+XTE J1858+034 (IAUC
+<a href="http://heasarc.gsfc.nasa.gov/docs/xte/whatsnew/xte_iauc.html#6826">6826</a>,
+<a href="http://heasarc.gsfc.nasa.gov/docs/xte/whatsnew/xte_iauc.html#6828">6828</a>).
+We have used public archival data of four observations of this source
+made with the PCA detectors of the RXTE during 1998, February 20 and 24.
+The QPO feature in the
+<a href="http://www.tifr.res.in/~bpaul/tel/pds.gif">power density spectrum</a>
+(PDS) is centered at 0.11 &#177 0.01 Hz and the rms variability at the
+QPO frequency is ~6.5%. Apart from the gaussian QPO feature, the PDS, in the
+frequency range of 0.006-0.6 Hz is power-law type with an index of
+-0.95. The 
+<a href="http://www.tifr.res.in/~bpaul/tel/spec.gif">energy spectrum</a>
+in 2-60 keV range has been analyzed for one of the observations and it is found to be very hard and has the following components :<br>
+a) black body component of temperature 3.5 &#177 0.2 keV,<br>
+b) iron fluroscence line at 6.60 &#177 0.07 keV of equivalent width 200 &#177 40ev, <br>
+c) power-law component with photon spectral index of 1.56 &#177 0.10 and<br> 
+d) an ionized absorber.<br>
+Total incident flux in the 1.3 - 100 keV observation band of 
+the PCA detectors, is 9 &#215 10<sup>-10</sup>
+erg cm<sup>-2</sup> s<sup>-1</sup>.
+<p>
+This is the fifth X-ray pulsar after Cen X-3,
+EXO 2030+375, 4U 1626-67 and GRO J1744-28 in which QPOs have been detected.
+Assuming that the QPOs are produced as a result of some inhomogeneity at
+the magnetospheric boundary with the disk rotating at the Keplerian
+frequency (f<sub>K</sub>), the
+Keplerian frequency f<sub>K</sub> is derived to be  0.11 Hz . For a
+neutron star of mass 1.4 M<sub>Sun</sub>, this indicates that the magnetosphere
+radius r<sub>M</sub> is  7.3 &#215 10<sup>8</sup> cm.
+From the X-ray luminosity of this pulsar for an assumed distance of
+r<sub>kpc</sub>,
+the magnetic field of this pulsar is estimated to be
+about  ~10<sup>12</sup> r<sub>kpc</sub> Gauss, where
+r<sub>kpc</sub> is the distance of the pulsar expressed in kiloparsec. 
+<p>
+The Keplerian frequency of the disk
+at the magnetospheric radius is ~ 0.2 Hz in three of these five pulsars
+in which QPOs are observed. These are Cen X-3, EXO 23030+375 and 4U 1626-67.
+In the bursting pulsar GRO J1744-28 the magnetic field strength is estimated
+to be much smaller which is consistent with a smaller magnetosphere
+with Keplerian frequency of the disk at magnetosphere being 40 Hz. This
+new pulsar with lowest f<sub>K</sub> appears to be the one having a largest magnetosphere.
+
+</P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

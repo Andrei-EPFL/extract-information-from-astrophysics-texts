@@ -1,0 +1,152 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15109: Swift monitoring of the BL Lac object PKS 0735+178 during a bright state </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:53 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15108">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15110">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15109%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift monitoring of the BL Lac object PKS 0735+178 during a bright state</h1></CENTER>
+<P ALIGN=CENTER>ATel #15109; <EM> <STRONG><A HREF="mailto:dammando@ira.inaf.it">Filippo D&#39;Ammando (INAF-IRA Bologna)</A></STRONG><BR> on <STRONG>14 Dec 2021; 08:07 UT</STRONG><BR><EM>Credential Certification: Filippo D'Ammando (dammando@ira.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, AGN, Black Hole, Blazar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15112">15112</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15113">15113</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15130">15130</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15132">15132</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15136">15136</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15143">15143</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15290">15290</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+Following the recent strong activity observed in optical (ATel #<A href=https://www.astronomerstelegram.org/?read=15021>15021</A>) and gamma-rays (ATel #<A href=https://www.astronomerstelegram.org/?read=15099>15099</A>) from the BL Lac object PKS 0735+178, located in the vicinity of the IC211208A best-fit position, although outside the 90% uncertainty region reported by IceCube for this event, Swift target of opportunity observations were performed on 2021 December 10 (see preliminary results in ATel #<A href=https://www.astronomerstelegram.org/?read=15102>15102</A>), 12, and 13.  
+</p> 
+<p> 
+Swift/XRT data were taken during 2021 December 10, 12, and 13 in Photon Counting mode for a net exposure of about 2.2, 1.0, and 2.7 ksec, respectively. Preliminary analysis has been performed fitting the 0.3-10 keV X-ray spectrum with an absorbed power-law with the Galactic absorption corresponding to a hydrogen column density of n_H = 3.67 x 10^20 cm^-2 (Ben Bekhti N. et al., 2016, A&A, 594, A116) and a photon index of 2.66 +/- 0.13, 2.51 +/- 0.22, and 2.57 +/- 0.20, respectively. The corresponding unabsorbed 0.3-10 keV flux is (8.7 +/- 0.6)e-12, (5.6 +/- 0.8)e-12, and (3.1 +/- 0.4)e-12 erg cm^-2 s^-1 for 2021 December 10, 12, and 13, respectively. 
+</p> 
+<p>  
+As a comparison, the XRT spectra collected during 2006-2012 can be well fitted by an absorbed power-law with a photon index that varies between 1.2 and 2.2. The corresponding unabsorbed 0.3-10 keV flux estimated during 2006-2012 ranges between (0.8-5.6)e-12 erg cm^-2 s^-1, indicating an increase of flux (up to a factor of 10) and a softening of the X-ray spectrum during 2021 December with respect to past Swift observations, with a decreasing flux from December 10 to 13. The X-ray fluxes observed by Swift/XRT during 2021 December are also significantly higher than the value observed by SRG/eROSITA during 2021 October 22-26 (ATel #<A href=https://www.astronomerstelegram.org/?read=15108>15108</A>).  
+</p> 
+<p> 
+Simultaneous Swift/UVOT observations were performed on 2021 December 10, 12, and 13. UVOT found PKS 0735+178 significantly brighter in optical and UV bands with respect to previous UVOT observations, e.g. the Swift observations performed at the time of the lowest (2010 November 2) and highest (2011 October 13) X-ray flux estimated during 2006-2012 (see Table below). The peak of the activity in optical and UV has been observed on 2021 December 10, in agreement with the behaviour observed in X-rays. 
+</p> 
+<p> 
+The observed magnitudes are: 
+</p> 
+<p> 
+<table border="1">  
+<thead><tr><th>Band</th> <th>2010-11-02</th> <th>2011-10-13</th> <th>2021-12-10</th> <th>2021-12-12</th> <th>2021-12-13</th>  </tr>  
+<tr><th>B</th>  <th> 16.95 +/- 0.06 </th>  <th> 16.89 +/- 0.08 </th> <th> 14.88 +/- 0.05 </th> <th> 15.40 +/- 0.05 </th>   <th>  15.32 +/- 0.05 </th> </tr>   
+<tr><th>U</th>  <th> 16.28 +/- 0.06 </th>  <th> 16.02 +/- 0.07 </th> <th> 13.93 +/- 0.05 </th> <th> 14.54 +/- 0.05 </th>   <th>  14.44 +/- 0.05 </th> </tr> 
+<tr><th>W1</th> <th> 16.35 +/- 0.07 </th>  <th> 16.21 +/- 0.05 </th> <th> 13.87 +/- 0.06 </th> <th> 14.48 +/- 0.06 </th> <th> 14.38 +/- 0.06 </th> </tr>  
+<tr><th>M2</th> <th> 16.50 +/- 0.07 </th>  <th> 16.29 +/- 0.08 </th> <th> 13.87 +/- 0.06 </th> <th> 14.50 +/- 0.06 </th>   <th>  14.41 +/- 0.06 </th> </tr>  
+<tr><th>W2</th> <th> 16.64 +/- 0.06 </th>  <th> 16.51 +/- 0.08 </th> <th> 13.98 +/- 0.05 </th> <th> 14.63 +/- 0.06 </th>   <th>  14.51 +/- 0.06 </th> </tr>  
+</table> 
+</p> 
+<p> 
+In consideration of the ongoing activity of this source, confirmed also by the Swift observations, we encourage further multi-wavelength observations. Additional Swift observations are planned. 
+</p> 
+<p> 
+We would like to thank the Swift Team, the Swift ODS, and the PI for making these observations possible.  
+</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15290 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15290> Search for neutrino counterpart to the blazar PKS0735+178 potentially associated with IceCube-211208A and Baikal-GVD-211208A with the KM3NeT neutrino detectors. </a></TD>
+<TR  valign=top><TD class="rnum" > 15148 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15148> NIR followup of the Blazar PKS 0735+178 </a></TD>
+<TR  valign=top><TD class="rnum" > 15143 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15143> Baksan Underground Scintillation Telescope observation of a GeV neutrino candidate event at the time of a gamma-ray flare of the blazar PKS 0735+17, a possible source of coinciding IceCube and Baikal high-energy neutrinos </a></TD>
+<TR  valign=top><TD class="rnum" > 15136 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15136> Optical and near-infrared observations of PKS 0735+178 </a></TD>
+<TR  valign=top><TD class="rnum" > 15132 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15132> Optical view of neutrino emitter candidate PKS 0735 +178 </a></TD>
+<TR  valign=top><TD class="rnum" > 15130 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15130> Re-brightening of the BL Lac object PKS 0735+178 observed by Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 15129 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15129> Fermi-LAT observations of flaring activity from PKS 0346-27 and PKS 0735+17 </a></TD>
+<TR  valign=top><TD class="rnum" > 15113 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15113> NuSTAR observations of the blazar PKS 0735+178 </a></TD>
+<TR  valign=top><TD class="rnum" > 15112 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15112> Baikal-GVD observation of a high-energy neutrino candidate event from the blazar PKS 0735+17 at the day of the IceCube-211208A neutrino alert from the same direction </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15109 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15109> Swift monitoring of the BL Lac object PKS 0735+178 during a bright state </a></TD>
+<TR  valign=top><TD class="rnum" > 15108 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15108> SRG/eROSITA observation of PKS 0735+17 </a></TD>
+<TR  valign=top><TD class="rnum" > 15106 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15106> Search for counterpart to IceCube-211208A with ANTARES </a></TD>
+<TR  valign=top><TD class="rnum" > 15105 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15105> TELAMON, Metsahovi, Medicina, OVRO and RATAN-600 programs find a long-term radio flare in PKS0735+17 coincident with IceCube-211208A </a></TD>
+<TR  valign=top><TD class="rnum" > 15102 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15102> Swift-XRT observations of the blazar PKS 0735+178 in a flaring state </a></TD>
+<TR  valign=top><TD class="rnum" > 15100 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15100>  Significant optical decay and brightening in blazar PKS 0735+17 coincident with IceCube-211208A </a></TD>
+<TR  valign=top><TD class="rnum" > 15099 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15099> Fermi-LAT Gamma-ray Observations of IceCube-211208A </a></TD>
+<TR  valign=top><TD class="rnum" > 15098 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15098> MASTER OT J073807.40+174219.2 brightening during IceCube-211208A observations </a></TD>
+<TR  valign=top><TD class="rnum" > 15021 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15021> BL Lac object PKS 0735+17 is bright in optical </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

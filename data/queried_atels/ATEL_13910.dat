@@ -1,0 +1,142 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13910: The gamma-ray flaring blazar TXS 0025+197 observed below R=16 in optical </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:15 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13909">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13911">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13910%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">The gamma-ray flaring blazar TXS 0025+197 observed below R=16 in optical</h1></CENTER>
+<P ALIGN=CENTER>ATel #13910; <EM> <STRONG><A HREF="mailto:giacomo.bonnoli@unisi.it">Alessandro Marchini (Astronomical Observatory, Department of Physical Sciences, Earth and Environment (DSFTA), University of Siena - Italy), Giacomo Bonnoli, Lorenzo Bellizzi, Stefano Menchiari, Vincenzo Millucci, Riccardo Paoletti, Leonardo Stiaccini, Stefano Truzzi, Sofia Ventura, Carolin Wunderlich (DSFTA, University of Siena - Italy), Massimo Conti, Massimo Damiani, Claudio Vallerani (Astronomical Observatory, University of Siena - Italy).</A></STRONG><BR> on <STRONG>31 Jul 2020; 11:55 UT</STRONG><BR><EM>Credential Certification: Giacomo Bonnoli (giacomo.bonnoli@unisi.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Gamma Ray, Request for Observations, AGN, Blazar, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We observed on July the 30th the Flat Spectrum Radio Quasar TXS 0025+197 (RA: 
+00 27 29.8 Dec: +20 00 27 J2000.0) at redshift z=1.55 (Alam et al., 2015, 
+ApJS, 219, 12) from the Astronomical Observatory of the University of Siena. We had already visited this source (see ATels #<A href=https://www.astronomerstelegram.org/?read=13038>13038</A>,#<A href=https://www.astronomerstelegram.org/?read=13370>13370</A>) in the framework of our program dedicated to blazars that, being either established or potential emitters of very high energy (VHE, E > 30 GeV) gamma rays, are 
+potential targets for the MAGIC Telescopes. Our observation was triggered by recent ATel #<A href=https://www.astronomerstelegram.org/?read=13860>13860</A> posted on 2020 July, the 10th, by Isabella Mereu on behalf of the Fermi Large Area Telescope Collaboration, reporting renewed gamma-ray activity from this blazar.  
+Our observations consist of 9 x 300 s exposures in the Johnson-Cousins R, taken in 2x2 binning  with clear sky in dark conditions. After dark current subtraction and flat field  correction the images for each visit  were averaged and aperture photometry was performed on the average frame by means of the MaximDL software package. Reference and check stars in the field of view were selected from the APASS9 (Henden et al., 2016) catalogue. The reference R magnitudes were derived from those reported in the same APASS9 catalogue after conversion between the two different photometric systems, following a formula taken from Munari U., "Classical and Recurrent Novae", JAAVSO, 40 (2012). The results of our observations of this source (including also the ones already reported in our 
+ previous ATels #<A href=https://www.astronomerstelegram.org/?read=13038>13038</A>,#<A href=https://www.astronomerstelegram.org/?read=13370>13370</A>) are reported in the following table: 
+</BR> 
+</BR> 
+Civil Date (UT)  Rmag(dRmag) </BR> 
+2019 Aug 16.11  17.06(0.03) </BR> 
+2019 Aug 17.04  16.76(0.03) </BR> 
+2019 Aug 19.13  16.78(0.04) </BR> 
+2019 Nov 30.73  16.25(0.02) </BR> 
+2019 Dec 10.72  17.05(0.06) </BR> 
+2019 Dec 21.72  16.86(0.05) </BR> 
+2019 Dec 23.74  16.73(0.02) </BR> 
+</BR> 
+2020 Jul 30.10 15.98(0.02) </BR> 
+</BR> 
+</BR> 
+ 
+Quoted uncertainty is statistical only. The magnitude R=15.98(0.02) measured duting last visit is unprecedented in our sampling, and around 35 times brighter than the reference value R=19.9 derived from the SIMBAD Astronomical Database publicly available at<A href="http://simbad.u-strasbg.fr/simbad"> http://simbad.u-strasbg.fr/simbad </A>   (see our ATel #<A href=https://www.astronomerstelegram.org/?read=13038>13038</A> for details). We will continue monitoring the source in the following nights. Multi-wavelength follow-up is encouraged. </BR> 
+ </BR> 
+Any enquiry on these observations can be addressed either to Alessandro Marchini (alessandro.marchini@unisi.it) or to Giacomo Bonnoli (giacomo.bonnoli@unisi.it). </BR> 
+ </BR> 
+We acknowledge excellent scientific cooperation with, and valuable support 
+ from, the WEBT Collaboration, the Tuorla Observatory and the MAGIC 
+ Collaboration. </BR></BR> 
+A brief description of our instrumental setup is available at the official webpage of the Astronomical Observatory of the University of Siena (see link below). </BR></P>
+<P ALIGN=CENTER><EM><A HREF="https://www.dsfta.unisi.it/en/research/labs/astronomical-observatory">Astronomical Observatory of the University of Siena - Official Webpage</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 13910 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13910> The gamma-ray flaring blazar TXS 0025+197 observed below R=16 in optical </a></TD>
+<TR  valign=top><TD class="rnum" > 13860 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13860> Fermi-LAT detection of renewed gamma-ray activity from the FSRQ TXS 0025+197 </a></TD>
+<TR  valign=top><TD class="rnum" > 13370 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13370> Optical evolution of the flaring blazar TXS 0025+197 </a></TD>
+<TR  valign=top><TD class="rnum" > 13045 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13045> The NIR flare  of the Blazar TXS0025+197 </a></TD>
+<TR  valign=top><TD class="rnum" > 13038 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13038> Optical brightening of the flaring blazar TXS 0025+197 </a></TD>
+<TR  valign=top><TD class="rnum" > 13032 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13032> Fermi LAT detection of a GeV flare from the FSRQ TXS 0025+197 </a></TD>
+<TR  valign=top><TD class="rnum" > 12193 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12193> Radio spectra-polarimetric properties of TXS 0025+197 (J0028+2000) </a></TD>
+<TR  valign=top><TD class="rnum" > 12120 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12120> Swift/BAT detection of  a 13 crab hard X-ray flare from the FSRQ SDSS J002829.81+200026.7 </a></TD>
+<TR  valign=top><TD class="rnum" > 12094 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12094> Swift detection of the rapidly flaring FSRQ SDSSJ002829.81+200026.7 </a></TD>
+<TR  valign=top><TD class="rnum" > 12084 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12084> Fermi LAT detection of a GeV flare from the FSRQ SDSS J002829.81+200026.7 </a></TD>
+<TR  valign=top><TD class="rnum" > 12082 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12082> ASAS-SN Discovery of an Unprecedented, Factor ~100, Very Rapid Brightening of the QSO SDSS J002829.81+200026.7 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

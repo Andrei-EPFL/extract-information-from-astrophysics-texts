@@ -1,0 +1,147 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12173: Gaia18dcu: a three-magnitude brightness increase from a 50,000K stellar object </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:21 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12172">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12174">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12173%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Gaia18dcu: a three-magnitude brightness increase from a 50,000K stellar object</h1></CENTER>
+<P ALIGN=CENTER>ATel #12173; <EM> <STRONG><A HREF="mailto:mccollum@american.edu">B. Mccollum (American Univ.), S. Laine (Caltech/IPAC), F. C. Bruhweiler (American Univ.)</A></STRONG><BR> on <STRONG>6 Nov 2018; 00:58 UT</STRONG><BR><EM>Credential Certification: Bruce McCollum (mccollub@cua.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Infra-Red, Optical, Ultra-Violet, A Comment, Transient, Variables</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P> 
+We call attention to the unusual host object of a blue transient, Gaia18dcu, in the Kepler field.  
+<br> 
+<br> 
+The object is noteworthy in having a very hot quiescent SED which we find dominates not only the UV but also the visible bandpasses, a quiescent Lbol of at least ~11x Lsun over several years, and a strong H-alpha excess in at least one quiescent epoch.  
+ 
+<br> 
+<br> 
+ 
+Gaia reports that it has shown a historical variability of ~0.5 magnitude and a G magnitude of ~20.5.  It showed an increase of ~3.5 magnitudes in the outburst detected by Gaia.  Variability of ~0.5 magnitude is also seen in two catalog r band values. 
+ 
+<br> 
+<br> 
+ 
+We performed SED fitting using catalog data.  We used data from the Pan-STARRS Release 1, the Kepler INT Survey (Greiss et al. 2012, AJ, 144, 24), Gaia catalog photometry, and the GALEX NUV Survey (Olmedo et al. 2015, ApJ, 813, 100).   It was detected by NEOWISE-R.  We obtained additional measurements from archival GALEX FUV and Spitzer IRAC images.    
+<br> 
+<br> 
+We fitted the visible-UV SED to a single-object blackbody.  The Av was allowed to vary as a free parameter from 0.30 to 10, with the lower limit set by the 3-D extinction map of Green et al. (2018; MNRAS, 478, 651). The Teff was varied from 1000 K to 100,000 K in 100 K increments.  Only a very poor fit could be obtained for the combined UV-visible-IR SED, but a good fit using UV and optical data, so we excluded IR data from the fitting except as upper limits.  Comparison with the blackbody SED suggests an IR excess.  Also, there is evidence of variability by a factor of several in across two epochs in the Spitzer and WISE IR photometry. 
+<br> 
+<br> 
+The best fit was obtained for a blackbody of 50,000 +/- 2000 K with Av = 1.81 +/- 024.  The fact that the Av value is much larger than expected from interstellar extinction supports the presence of an IR excess from dust.  
+<br> 
+<br> 
+The SED and best-fit blackbody may be viewed at  
+<br> 
+<br><A href="http://spider.ipac.caltech.edu/staff/seppo/gaia-figures/Gaia18dcu_SED.png"> http://spider.ipac.caltech.edu/staff/seppo/gaia-figures/Gaia18dcu_SED.png </A>  
+<br> 
+<br> 
+and 
+<br> 
+<br><A href="http://spider.ipac.caltech.edu/staff/seppo/gaia-figures/Gaia18dcu_SED_fit.png"> http://spider.ipac.caltech.edu/staff/seppo/gaia-figures/Gaia18dcu_SED_fit.png </A>  
+<br> 
+<br> 
+The nearest X-ray or gamma ray source cataloged is 12.8 arcmin +/- 15 arcsec distant.  Nondetection by the RASS survey places a very approximate X-ray upper limit of ~10x the GALEX FUV flux, consistent with a ~50,000 K blackbody. 
+<br> 
+<br> 
+Based on the blackbody SED, we estimate a bolometric luminosity of 11x Lsun to 85x  Lsun, where the uncertainty is reflects the Gaia distance uncertainty (1289 to 7355 pc). 
+<br> 
+<br> 
+The Lbol is a few orders of magnitude less than expected of a 50,000 K stellar source. This along with the H-alpha excess suggests that the optical-UV emission is dominated by an accretion disk.   
+<br> 
+<br> 
+Gaia18dcu is not in the 2MASS catalog, but from the catalog image we placed an upper limit of  Ks ~18 +/- 0.5.  This is roughly two magnitudes fainter than the absolute magnitude of a main sequence late M star at ~1200 pc.  Thus any cool object in the system is probably not earlier than spectral type M unless it is well beyond the Gaia ~7300 pc one-sigma maximum distance. 
+<br> 
+<br> 
+We suggest that Gaia18dcu might be a previously unknown interacting binary.  Spectroscopy of this object is encouraged.   
+<br> 
+<br> 
+This research has used the VizieR catalogue access too, CDS, Strasbourg, France.  We acknowledge the Pan-STARRS1 Survey (PS1) and the PS1 public science archive. This publication makes use of VOSA, developed under the Spanish Virtual Observatory project supported from the Spanish MINECO through grant AyA2017-84089. This publication makes use of data products from the Two Micron All Sky Survey. We acknowledge ESA Gaia, DPAC and the Photometric Science Alerts Team (http://gsaweb.ast.cam.ac.uk/alerts).  This publication makes use of data products from the Near-Earth Object Wide-field Infrared Survey Explorer (NEOWISE), which is a project of JPL/Caltech.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

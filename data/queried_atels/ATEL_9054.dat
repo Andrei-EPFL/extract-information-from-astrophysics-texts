@@ -1,0 +1,138 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #9054: Glitch event observed in the pulsar PSR J1740-3015 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:44 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=9053">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=9055">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.9054%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Glitch event observed in the pulsar PSR J1740-3015</h1></CENTER>
+<P ALIGN=CENTER>ATel #9054; <EM> <STRONG><A HREF="mailto:fjankowski@swin.edu.au">Fabian Jankowski (Swinburne University of Technology), Matthew Bailes (Swinburne University of Technology), Ewan Barr (Swinburne University of Technology), Timothy Bateman (University of Sydney), Shivani Bhandari (Swinburne University of Technology), Manisha Caleb (ANU), Duncan Campbell-Wilson (University of Sydney), Wael Farah (Swinburne University of Technology), Chris Flynn (Swinburne University of Technology), Anne Green (University of Sydney), Richard Hunstead (University of Sydney), Andrew Jameson (Swinburne University of Technology), Evan Keane (SKA Organisation), Vivek Venkatraman Krishnan (Swinburne University of Technology), Aditya Parthasarathy (Swinburne University of Technology), Willem van Straten (Swinburne University of Technology)</A></STRONG><BR> on <STRONG>16 May 2016; 02:01 UT</STRONG><BR><EM>Credential Certification: Fabian Jankowski (fjankowski@swin.edu.au)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Neutron Star, Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+As part of the UTMOST project at the recently refurbished Molonglo Observatory 
+Synthesis radio Telescope (MOST) near Canberra, Australia, we carry out a 
+pulsar timing programme in which we observe a large number of pulsars with up 
+to daily cadence. 
+</p> 
+ 
+<p> 
+We detected a glitch event in the timing data of the pulsar J1740-3015. Our 
+preliminary analysis shows a change in its rotation frequency on MJD 57499.371 
++- 0.004 (2016-04-21 08:54 UTC) by 
+<b>delta F0/F0 = (227.29 +- 0.03) E-9</b>. 
+The change in spin frequency is accompanied by a change in spin-down rate of 
+<b>delta F1/F1 = (2.19 +- 0.04) E-3</b>. 
+</p> 
+ 
+<p> 
+This link shows a plot of the best maximum likelihood fit of our glitch model 
+to our timing data: <a href="http://astronomy.swin.edu.au/~fjankows/pub/2016-05-13_ATel_J1740-3015_big_glitch_fit.pdf">best fit of glitch model to post-fit residuals</a>. 
+</p> 
+ 
+<p> 
+We will continue to observe the pulsar and we encourage other observers to help 
+monitor the pulsar's glitch recovery. 
+</p> 
+ 
+<p> 
+In addition to the glitch discussed above we also report a smaller glitch, 
+which happened on MJD 57346.0 +- 0.6 (2015-11-20 UTC) and has the following 
+parameters: 
+<b>delta F0/F0 = (1.94 +- 0.02) E-9</b>. 
+It can be successfully fit by a change in spin frequency alone, for the change 
+in spin-down rate we estimate a 3-sigma upper limit of 
+<b>|delta F1/F1| <= 0.07 E-3</b>. 
+</p> 
+ 
+<p> 
+A plot of the small glitch can be found here: <a href="http://astronomy.swin.edu.au/~fjankows/pub/2016-05-13_ATel_J1740-3015_small_glitch_fit.pdf">small glitch fit to post-fit residuals</a>. 
+</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

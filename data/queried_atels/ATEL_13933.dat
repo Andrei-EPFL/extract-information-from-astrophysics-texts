@@ -1,0 +1,171 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13933: Fermi-LAT detection of a gamma-ray flare of the blazar BL Lacertae coincident with an optical flare </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:16 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13932">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13934">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13933%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Fermi-LAT detection of a gamma-ray flare of the blazar BL Lacertae coincident with an optical flare</h1></CENTER>
+<P ALIGN=CENTER>ATel #13933; <EM> <STRONG><A HREF="mailto:simone.garrappa@desy.de">C. C. Cheung (NRL), on behalf of the Fermi Large Area Telescope Collaboration</A></STRONG><BR> on <STRONG>10 Aug 2020; 18:05 UT</STRONG><BR><EM>Credential Certification: Teddy Cheung (Teddy.Cheung@nrl.navy.mil)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Gamma Ray, >GeV, AGN, Blazar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13956">13956</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13958">13958</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13963">13963</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13964">13964</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14032">14032</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14065">14065</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14072">14072</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14081">14081</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14318">14318</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14334">14334</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14356">14356</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The Large Area Telescope (LAT), one of the two instruments on the Fermi Gamma-ray Space Telescope, has observed recent increasing gamma-ray activity from BL Lacertae (4FGL J2202.7+4216; The Fermi-LAT collaboration 2020, ApJS, 247, 33). Preliminary analysis indicates that BL Lacertae was detected on 2020 August 9, in a bright state with a daily averaged gamma-ray flux (E>100MeV) of (1.5+/-0.2) x 10^-6 photons cm^-2 s^-1 (statistical uncertainty only) and a corresponding photon index of 2.0 +/- 0.1, significantly smaller than the photon index reported in the 4FGL catalog of 2.23 +/- 0.01.  The gamma-ray flare on August 9 is coincident with the optical maximum reported on the same day in ATel #<A href=https://www.astronomerstelegram.org/?read=13930>13930</A>.  
+<p> 
+Previous flaring activity in gamma-rays was reported in May 2019 (ATel #<A href=https://www.astronomerstelegram.org/?read=12718>12718</A>) when the source also reached a daily flux level (E > 100MeV) of (1.5 +/- 0.2) x 10^-6 photons cm^-2 s^-1.  
+<p> 
+Because Fermi normally operates in an all-sky scanning mode, regular gamma-ray monitoring of this source will continue. The source is included in the "LAT Monitored Sources" and consequently, a preliminary estimation of the daily gamma-ray flux observed by Fermi-LAT is publicly available ( https://fermi.gsfc.nasa.gov/ssc/data/access/lat/msl_lc/source/BL_Lac ). We encourage multifrequency observations of this source. For this source, the Fermi-LAT contact person is Simone Garrappa (simone.garrappa at desy.de).  
+<p> 
+The Fermi-LAT is a pair conversion telescope designed to cover the energy band from 20 MeV to greater than 300 GeV. It is the product of an international collaboration between NASA and DOE in the U.S. and many scientific institutions across France, Italy, Japan and Sweden.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15705 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15705> Medicina 32m radio telescope observations of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 15688 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15688> Fermi-LAT detection of renewed gamma-ray activity from BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 14839 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14839> AGILE detection of enhanced gamma-ray activity from the blazar BL Lac </a></TD>
+<TR  valign=top><TD class="rnum" > 14826 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14826> Detection of flaring very-high-energy gamma-ray emission from BL Lacertae with the MAGIC telescopes </a></TD>
+<TR  valign=top><TD class="rnum" > 14820 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14820> BL Lac reaches a new optical all-time maximum </a></TD>
+<TR  valign=top><TD class="rnum" > 14783 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14783> Detection of very-high-energy gamma-ray emission from BL Lac with the LST-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 14782 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14782> AGILE confirmation of the gamma-ray flaring activity from the blazar BL Lac </a></TD>
+<TR  valign=top><TD class="rnum" > 14777 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14777> Fermi-LAT detection of continued enhanced gamma-ray activity from BL Lac </a></TD>
+<TR  valign=top><TD class="rnum" > 14774 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14774> Swift XRT/UVOT follow-up of the recent optical activity of blazar BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 14773 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14773> Continued Optical Activity in the Blazar BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 14751 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14751> BL Lac again in optical high state </a></TD>
+<TR  valign=top><TD class="rnum" > 14583 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14583> Fermi-LAT detection of enhanced gamma-ray activity from BL Lac </a></TD>
+<TR  valign=top><TD class="rnum" > 14548 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14548> Strong increase of the optical brightness of BL Lac observed at the Hans-Haffner-Sternwarte </a></TD>
+<TR  valign=top><TD class="rnum" > 14467 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14467> New peak of brightness of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 14356 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14356> The optical and near-infrared follow-up observations of flaring blazar BL Lacertae using Kanata Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 14350 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14350> Swift follow-up observations of BL Lacertae during a new flaring activity </a></TD>
+<TR  valign=top><TD class="rnum" > 14343 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14343> Optical follow-up observations of the flaring blazar BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 14342 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14342> NICER follow-up observations of the flaring blazar BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 14334 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14334> Multicolor-optical observation of the flaring blazar BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 14330 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14330> Fermi-LAT gamma-ray flare in BL Lacertae contemporaneous with optical flaring activity </a></TD>
+<TR  valign=top><TD class="rnum" > 14329 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14329> Erratum to ATel #14328 </a></TD>
+<TR  valign=top><TD class="rnum" > 14328 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14328> The flaring blazar BL Lacertae observed below R=11.5, a new record for its optical brightness </a></TD>
+<TR  valign=top><TD class="rnum" > 14318 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14318> The optical state of the flaring blazar BL Lacertae approaches again the historical brightness of the 2020 outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 14096 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14096> NuSTAR and NICER follow-up observations of the flaring blazar BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 14081 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14081> Kanata optical and near-infrared observations of BL Lacertae in the bright state </a></TD>
+<TR  valign=top><TD class="rnum" > 14072 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14072> Fermi-LAT detection of record gamma-ray flare in BL Lacertae contemporaneous with record X-ray flare </a></TD>
+<TR  valign=top><TD class="rnum" > 14069 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14069> Swift detection of record X-ray flare of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 14065 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14065> Swift follow-up of BL Lacertae during a bright state </a></TD>
+<TR  valign=top><TD class="rnum" > 14032 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14032>  Detection of a bright very-high-energy gamma-ray flare from BL Lac with the MAGIC telescopes </a></TD>
+<TR  valign=top><TD class="rnum" > 13964 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13964> Fermi-LAT detection of record gamma-ray flare in BL Lacertae contemporaneous with record optical flaring </a></TD>
+<TR  valign=top><TD class="rnum" > 13963 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13963>  MAGIC detection of very-high-energy gamma-ray flaring activity from BL Lacertae during the current historical optical and high-energy gamma-ray flare </a></TD>
+<TR  valign=top><TD class="rnum" > 13958 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13958> Decadal optical outbreak of BL Lac as observed at the Hans-Haffner-Sternwarte </a></TD>
+<TR  valign=top><TD class="rnum" > 13956 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13956> ATOM observations of continuing record flares of BL Lac objects BL Lacertae and PKS 0447-439 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13933 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13933> Fermi-LAT detection of a gamma-ray flare of the blazar BL Lacertae coincident with an optical flare </a></TD>
+<TR  valign=top><TD class="rnum" > 13930 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13930> The blazar  BL Lac reaches historical maximum </a></TD>
+<TR  valign=top><TD class="rnum" > 13906 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13906> ATOM observations of flares in gamma-blazars PKS 0447-439 and PKS 1406-076 </a></TD>
+<TR  valign=top><TD class="rnum" > 13887 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13887> MASTER optical activity detection of PKS B1406-076 </a></TD>
+<TR  valign=top><TD class="rnum" > 13882 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13882> Fermi-LAT detection of a bright gamma-ray flare from the blazar PKS B1406-076 </a></TD>
+<TR  valign=top><TD class="rnum" > 12724 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12724> MAGIC detection of an increased activity from BL Lacertae at very-high-energy gamma rays </a></TD>
+<TR  valign=top><TD class="rnum" > 12722 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12722> Enhancement of optical flux from the active blazar BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 12718 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12718> Fermi-LAT detection of increasing gamma-ray activity of the blazar BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 7687 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7687> AGILE detection of enhanced gamma-ray activity from BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 5601 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5601> Optical follow-up of ongoing flaring of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 5599 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5599> Near-infrared outburst of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 5598 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5598> Swift confirms BL Lacertae in an historic high state in the Optical/UV </a></TD>
+<TR  valign=top><TD class="rnum" > 5597 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5597> Historical optical maximum of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 4973 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4973> Radio outburst of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 4565 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4565> Rapid millimeter and centimeter band flux density increase in the gamma-ray blazar BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 4557 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4557> Gamma-Ray Blazar BL Lacertae at historic high brightness in millimeter, X-ray and far-infrared bands </a></TD>
+<TR  valign=top><TD class="rnum" > 4349 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4349> Gamma-ray blazar BL Lacertae: the highest recorded cm/mm radio flux over the past 30 years </a></TD>
+<TR  valign=top><TD class="rnum" > 4277 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4277> Near-infrared brightening of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 4271 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4271> Optical and radio brightening of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 4155 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4155> Elevated Optical Luminosity for Gamma-ray Blazar BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 4031 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4031> Optical activity of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 4028 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4028> Fermi-LAT detection of increasing of gamma-ray activity of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 3462 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3462> Fermi LAT detection of gamma-ray spectrum hardening in BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 3459 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3459> VERITAS Detection of a Bright VHE Gamma-Ray Flare from BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 3380 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3380> Broad-band radio behaviour of flaring BL Lac (J2202+4216)   </a></TD>
+<TR  valign=top><TD class="rnum" > 3377 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3377> Swift observations of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 3375 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3375> NIR Flaring of BL Lac </a></TD>
+<TR  valign=top><TD class="rnum" > 3371 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3371> Fast optical brightening of BL Lacertae </a></TD>
+<TR  valign=top><TD class="rnum" > 3368 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3368> Fermi LAT detection of increasing gamma-ray activity of BL Lac </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

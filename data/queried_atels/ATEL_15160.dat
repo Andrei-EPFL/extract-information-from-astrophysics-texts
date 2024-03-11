@@ -1,0 +1,110 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15160: Radio detection of the tidal disruption event AT2021yte </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:55 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15159">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15161">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15160%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Radio detection of the tidal disruption event AT2021yte</h1></CENTER>
+<P ALIGN=CENTER>ATel #15160; <EM> <STRONG><A HREF="mailto:adelle.goodwin@curtin.edu.au">Adelle J. Goodwin (ICRAR - Curtin), James C. A. Miller-Jones (ICRAR - Curtin), Kate D. Alexander (Northwestern U.), and Sjoert van Velzen (Leiden U.), on behalf of a larger collaboration</A></STRONG><BR> on <STRONG>12 Jan 2022; 02:52 UT</STRONG><BR><EM>Credential Certification: Adelle Goodwin (adelle.goodwin@curtin.edu.au)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Transient, Tidal Disruption Event</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15164">15164</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We report new radio observations of the tidal disruption event (TDE) <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021yte>AT2021yte</a> taken as part of our VLA Large Program dedicated to TDEs. <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021yte>AT2021yte</a> was first discovered as ZTF21acafvhf on 2021 September 12, an optical flare from the host galaxy SDSS J065504.74+123802.8 (TNS Astronomical Transient Report No. 123252 by ALeRCE). It was later classified as a TDE with broad hydrogen and He II emission lines at a redshift of z=0.053 by ZTF (TNS Classification Report No. 11136). </p> 
+ 
+<p>We observed <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021yte>AT2021yte</a> with NSF's Karl G. Jansky Very Large Array (VLA), on 2021 December 21 UT. The data were reduced in CASA using standard procedures. We detected radio emission consistent with the optical position, with a flux density of  184+/-4 uJy at 15 GHz. Further radio observations to constrain the broadband spectrum of the source have been scheduled with the VLA. We encourage additional multi-wavelength follow up of this interesting source.</p> 
+ 
+<p>Our VLA Large Program (20B-377) began in December 2020 and will continue until 2023. We plan to target new publicly-reported TDEs discovered at z &lt; 0.1, to determine the prevalence of radio emission in TDEs. We will report new results from this program to the community via ATels, TNS AstroNotes, and on our program website (<a href="https://sites.northwestern.edu/radiotdes/">https://sites.northwestern.edu/radiotdes/</a>). For collaboration, or to suggest new targets, please contact the program PI (Kate Alexander, <a href=âmailto:kate.alexander@northwestern.eduâ>kate.alexander@northwestern.edu</a>) or one of the program co-Is.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15164 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15164> SGR/eROSITA non-detection of the tidal disruption event AT2021yte </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15160 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15160> Radio detection of the tidal disruption event AT2021yte </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

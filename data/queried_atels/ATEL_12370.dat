@@ -1,0 +1,118 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12370: FRB181228: AstroSat CZTI upper limits </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:27 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12369">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12371">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12370%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">FRB181228: AstroSat CZTI upper limits</h1></CENTER>
+<P ALIGN=CENTER>ATel #12370; <EM> <STRONG><A HREF="mailto:varunb@iitb.ac.in">A. Anumarlapudi (IITB), E. Aarthy (PRL), V. Bhalerao (IITB), D. Bhattacharya (IUCAA), A. R. Rao (TIFR), S. Vadawale (PRL)</A></STRONG><BR> on <STRONG>9 Jan 2019; 10:19 UT</STRONG><BR><EM>Credential Certification: Varun Bhalerao (varunb@iitb.ac.in)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Fast Radio Burst</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We have carried a search for X-ray candidates in Astrosat CZTI data in a 20 sec window around the de-dispersed arrival time of the event FRB181228 (UTC 2018-12-28-13:48:50.1, Farah W. et al, ATel #<A href=https://www.astronomerstelegram.org/?read=12335>12335</A> ). CZTI is a coded aperture mask instrument that has considerable effective area for about 29% of the entire sky, but is also sensitive to brighter transients from the entire sky. At the time of FRB emission, Astrosat's nominal pointing is (RA=53.47916667, DEC=-27.924), approximately 35.5 deg away from the transient. The FRB direction was not occulted by earth in Astrosat's frame.  
+ 
+CZTI data were de-trended to remove orbit-wise background variation. We then searched data from three of the four independent, identical quadrants to look for coincident spikes in the count rates. We ignored the data from quadrant A as it was saturated by detector noise in this interval. Searches were undertaken by binning the data in 0.01s, 0.1s, and 1s respectively. Statistical fluctuations in count rates were estimated by using data from 10 neighbouring orbits. We selected confidence levels such that the probability of a false trigger in this 20s window is 10^-3. We do not find any evidence for any hard X-ray transient in this window, in the CZTI energy range of 20-200 keV. 
+ 
+We convert our count rates into flux by assuming that the source spectrum is a power law with alpha = -1.0. We then iterate over alpha such that the source spectrum is consistent with observed radio flux and then use this power law index to calculate the flux limits. We use a detailed mass model of the satellite to calculate the instrument response in the direction of FRB181228. We get the following upper limits for source flux corresponding to power law index of -1.37 in the 20-200 keV band:  
+ 
+0.01 s: flux limit= 1.2e-7 ergs/cm^2/s  
+0.1  s: flux limit= 2.0e-7 ergs/cm^2/s  
+1.0  s: flux limit= 2.7e-7 ergs/cm^2/s 
+ 
+CZTI is built by a TIFR-led consortium of institutes across India, including VSSC, ISAC, IUCAA, SAC and PRL. The Indian Space Research Organisation funded, managed and facilitated the project. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 12370 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12370> FRB181228: AstroSat CZTI upper limits </a></TD>
+<TR  valign=top><TD class="rnum" > 12343 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12343> SALT spectroscopy of a SN Ia in LEDA 499631, a galaxy inside the error region for FRB181228 </a></TD>
+<TR  valign=top><TD class="rnum" > 12338 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12338> MASTER PSN Discovery During FRB181228 Error Line Inspection  </a></TD>
+<TR  valign=top><TD class="rnum" > 12335 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12335> Detection of FRB181228 at the Molonglo Radio Telescope </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

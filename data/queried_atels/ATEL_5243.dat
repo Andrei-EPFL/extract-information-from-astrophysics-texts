@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5243: Swift XRT and UVOT detection of SN2013ej </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:45 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5242">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5244">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5243%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift XRT and UVOT detection of SN2013ej</h1></CENTER>
+<P ALIGN=CENTER>ATel #5243; <EM> <STRONG><A HREF="mailto:schakraborti@fas.harvard.edu">R. Margutti, S. Chakraborti (Harvard University), P. J. Brown (Mitchell Institute, Texas A&amp;M), K. Sokolovsky (ASC Lebedev/SAI MSU)</A></STRONG><BR> on <STRONG>1 Aug 2013; 19:53 UT</STRONG><BR><EM>Credential Certification: Sayan Chakraborti (schakraborti@fas.harvard.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, X-ray, Supernovae</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=5264">5264</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2013ej>SN2013ej</a> (PSN J01364816+1545310, CBET #<a href="http://www.cbat.eps.harvard.edu/iau/cbet/003600/CBET003606.txt">3606</a>) is a young and nearby type IIP supernova (Atel #<A href=https://www.astronomerstelegram.org/?read=5228>5228</A>, #<A href=https://www.astronomerstelegram.org/?read=5229>5229</A>, #<A href=https://www.astronomerstelegram.org/?read=5230>5230</A>, #<A href=https://www.astronomerstelegram.org/?read=5237>5237</A>) that exploded in M74 at a distance of ~9 Mpc (from NED). 
+ 
+We obtained Swift (Gehrels et al., 2004 ApJ, 611, 1005) X-ray Telescope (XRT, Burrows et al., 2005 SSRv, 120, 165) observations starting from 2013 July 30 until 2013 July 31, for a total exposure of 15 ks. The X-ray counterpart of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2013ej>SN2013ej</a> is 45" away from an ULX source M74 X-1 which is clearly visible at XRT images and 15" from an X-ray source J013649.2+154527 observed by Chandra (Colbert et al. 2004 ApJ, 602, 231). 
+ 
+An X-ray source is detected at a position consistent with <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2013ej>SN2013ej</a>, with significance of 5.2 sigma. We measure a 0.3-10 keV count-rate of (2.7 +/- 0.5)d-3 cps. The Galactic absorption in the direction of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2013ej>SN2013ej</a> is 4.6e20 cm-2 (Roming et al. 2005 SSRv, 120, 95). Assuming a simple power-law spectral model with photon index Gamma=2 the measured count-rate translates into an unabsorbed flux of ~1.1d-13 erg/s/cm2 (0.3-10 keV), corresponding to a luminosity L~1.1d39 erg/s. All the reported errors are only statistical. 
+ 
+Simultaneous observations were also obtained with the UltraViolet/Optical Telescope (UVOT; Roming et al. 2005).  Preliminary analysis shows the brightness in the uvm2 filter [166-268nm] fades from 12.00+/- 0.03 at MJD 56504.0 to 12.23 +/- 0.03 at MJD 56505.0.  These magnitudes are on the UVOT Vega photometric system (Breeveld et al. 2011 AIPC, 1358, 373) and have not been corrected for extinction.  The other UVOT filters are near or above their saturation limit and this could affect the measurements. 
+ 
+Further observations at all wavelengths are encouraged. We thank the Swift team for scheduling these ToO observations. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 5466 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5466> Early Photometry of the Type IIP supernova SN 2013ej </a></TD>
+<TR  valign=top><TD class="rnum" > 5275 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5275> SN 2013ej is a Highly Polarized Type II-Plateau Supernova </a></TD>
+<TR  valign=top><TD class="rnum" > 5264 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5264> Medicina-Noto VLBI observation of SN2013ej </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5243 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5243> Swift XRT and UVOT detection of SN2013ej </a></TD>
+<TR  valign=top><TD class="rnum" > 5237 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5237> Pre-explosion ASAS-SN V-Band Upper-Limits on SN 2013ej (PSN J01364816+1545310) </a></TD>
+<TR  valign=top><TD class="rnum" > 5230 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5230> Possible Spitzer Counterpart of PSN J01364816+1545310 </a></TD>
+<TR  valign=top><TD class="rnum" > 5229 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5229> The Probable Progenitor of PSN J01364816+1545310 in M74 </a></TD>
+<TR  valign=top><TD class="rnum" > 5228 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5228> Spectroscopic classification for PSN J01364816+1545310 in M74 with FLOYDS at Faulkes Telescope South </a></TD>
+<TR  valign=top><TD class="rnum" > 4033 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4033> Early-Time Polarization of the Type II-Plateau Supernova SN 2012aw </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

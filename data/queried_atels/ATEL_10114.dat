@@ -1,0 +1,156 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10114: Increasing X-ray/UV flux from Swift J1753.5-0127 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:17 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10113">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10115">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10114%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Increasing X-ray/UV flux from Swift J1753.5-0127</h1></CENTER>
+<P ALIGN=CENTER>ATel #10114; <EM> <STRONG><A HREF="mailto:jtomsick@ssl.berkeley.edu">John A. Tomsick (SSL/UCB), Aarran Shaw (U. Alberta), Poshak Gandhi (U. Southampton), Farid Rahoui (Harvard Univ.), and Tolga Dincer (Yale Univ.)</A></STRONG><BR> on <STRONG>23 Feb 2017; 01:21 UT</STRONG><BR><EM>Credential Certification: John A. Tomsick (jtomsick@ssl.berkeley.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Optical, Ultra-Violet, X-ray, Binary, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=10118">10118</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10288">10288</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10325">10325</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10562">10562</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10664">10664</a>,   <A HREF="https://www.astronomerstelegram.org/?read=16262">16262</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Swift J1753.5-0127 is a black hole transient that was recently reported to be back in outburst in X-rays, UV, optical, and radio (ATELs #<A href=https://www.astronomerstelegram.org/?read=10075>10075</A>, #<A href=https://www.astronomerstelegram.org/?read=10081>10081</A>, #<A href=https://www.astronomerstelegram.org/?read=10097>10097</A>, #<A href=https://www.astronomerstelegram.org/?read=10110>10110</A>).  As part of a larger multi-wavelength program, a Swift observation (ObsID 00030090118) occurred on 2017 Feb. 22 from 9.4 to 12.8 h UT.  The XRT exposure time was 4.4 ks, and measurements were made with all six UVOT filters. 
+</p> 
+The XRT was in Photon Counting mode and the count rate was 0.97+/-0.01 c/s.  As this rate is high enough to cause photon pile-up, we extracted a source spectrum from an annular region, cutting out the core of the PSF.  The 0.3-10 keV spectrum is well-described (reduced-chi2 = 1.1 for 121 dof) by an absorbed power-law with nH = (2.8+/-0.4)e21 cm-2 (using Wilms et al. 2000 abundances), Gamma = 1.51+/-0.07, and a 0.3-10 keV unabsorbed flux of (7.4+/-0.3)e-11 erg/cm2/s.  The uncertainties are 90% confidence.  The UVOT magnitudes (in the Vega system) are V = 17.03+/-0.07+/-0.01, B = 17.53+/-0.05+/-0.02, U = 16.74+/-0.04+/-0.02, UW1 = 17.07+/-0.05+/-0.03, UM2 = 17.67+/-0.07+/-0.03, and UW2 = 17.50+/-0.04+/-0.03, where the first and second error values are statistical and systematic 1-sigma uncertainties. 
+</p> 
+The previous two Swift observations occurred on Feb. 16 and 19, and 0.3-10 keV unabsorbed X-ray fluxes of 6e-11 and (5.8+/-0.5)e-11 erg/cm2/s were reported (ATELs #<A href=https://www.astronomerstelegram.org/?read=10081>10081</A> and #<A href=https://www.astronomerstelegram.org/?read=10097>10097</A>).  Thus, between these observations and the Feb. 22 observation, the X-ray flux increased by about 25%.  On Feb. 16, U = 16.85+/-0.05+/-0.02 (ATEL #<A href=https://www.astronomerstelegram.org/?read=10081>10081</A>), and on Feb. 19, UW1 = 17.17+/-0.05+/-0.03 (ATEL #<A href=https://www.astronomerstelegram.org/?read=10097>10097</A>).  While the error regions overlap with those of the Feb. 22 measurements, the magnitudes suggest a small brightening in the UV between Feb. 16/19 and Feb. 22. 
+</p> 
+These measurements suggest that the flux is slowly increasing, but it is still unclear whether the current activity will develop into a larger outburst and how long this outburst will last.  In the radio/X-ray correlation plot, Swift J1753.5-0127 was on the outlier track during its previous outburst (e.g., Corbel et al. 2013, MNRAS, 428, 2500; Rushton et al. 2016, MNRAS, 463, 628), but it currently appears to be close to the standard track (see radio fluxes reported in ATEL #<A href=https://www.astronomerstelegram.org/?read=10110>10110</A>).  Further X-ray and radio monitoring would help to understand the current behavior. 
+</p> 
+While we were fortunate to be able to thank Neil Gehrels many times in the past for approving Swift observations, we thank Brad Cenko for approving the Swift TOO request and the Swift duty scientists for carrying out the observations.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16447 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16447> Optical and X-ray decay of Swift J1753.5-0127 observed with LCO and Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 16427 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16427> Is Swift J1753.5-0127 already heading to quiescence? </a></TD>
+<TR  valign=top><TD class="rnum" > 16318 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16318> Swift J1753.5-0127 reaches a constant optical flux, similar to its previous outburst, while the X-ray count rate slightly decreases </a></TD>
+<TR  valign=top><TD class="rnum" > 16314 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16314> Optical spectroscopy and optical-NIR photometry of the black hole transient SWIFT J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 16308 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16308> Swift J1753.5-0127 detected in hard X-rays with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 16283 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16283> MAXI/GSC detection of new outbursts from Swift J1753.5-0127 and RX J1709.5-2639 (XTE J1709-267) </a></TD>
+<TR  valign=top><TD class="rnum" > 16281 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16281> First MeerKAT radio detection of the new outburst of Swift J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 16272 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16272> First X-ray detection of the new outburst of Swift J1753.5-0127 and continuing optical brightening </a></TD>
+<TR  valign=top><TD class="rnum" > 16262 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16262> New optical outburst of the black-hole low-mass X-ray binary Swift J1753.5-0127 detected with XB-NEWS; X-ray non-detection with Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 16132 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16132> IceCube-230707A : MAXI upper limit and NICER follow-up observation of Swift J1753.5-0127  </a></TD>
+<TR  valign=top><TD class="rnum" > 14047 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14047> MAXI/GSC detection of a new outburst from RX J1709.5-2639 (XTE J1709-267) </a></TD>
+<TR  valign=top><TD class="rnum" > 10664 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10664> Optical spectroscopy and photometry of the black hole transient SWIFT J1753.5-0127 at the faintest ever recorded level. </a></TD>
+<TR  valign=top><TD class="rnum" > 10562 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10562> The black hole candidate Swift J1753.5-0127 is back in quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 10325 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10325> The optical flux of Swift J1753.5-0127 strikes back  </a></TD>
+<TR  valign=top><TD class="rnum" > 10288 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10288> A drop in X-ray/UV/Optical flux from Swift J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 10118 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10118> Optical timing observations of Swift J1753.5-0127 during its Feb 2017 rejuvenation </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10114 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10114> Increasing X-ray/UV flux from Swift J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 10110 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10110> Radio detections of the brightening black hole candidate Swift J1753.5-0127 made with the Arcminute Microkelvin Imager Large Array </a></TD>
+<TR  valign=top><TD class="rnum" > 10097 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10097> Swift J1753.5-0127 flux is steady </a></TD>
+<TR  valign=top><TD class="rnum" > 10081 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10081> X-ray/UV re-brightening of Swift J1753.5-0127 observed with Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 10075 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10075> Optical brightening of Swift J1753.5-0127 observed with the Faulkes Telescope North </a></TD>
+<TR  valign=top><TD class="rnum" > 9765 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9765> A Deep Radio Limit on the 2016 Decay of Swift J1753.5-0127 from the Very Large Array </a></TD>
+<TR  valign=top><TD class="rnum" > 9758 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9758> Optical/UV follow-up observations of Swift J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 9741 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9741> Detection of a very red source at the position of SWIFT J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 9739 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9739> Follow-up optical observations of Swift J1753.5-0127 as it fades into quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 9735 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9735> Swift J1753.5-0127 no longer detected by Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 9708 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9708> Swift J1753.5-0127 is heading to quiescence after an 11-year outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 8782 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8782> Swift J1753.5-0127 has returned to the hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 7697 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7697> SWIFT J1753.5-0127 shows the lowest optical flux since 2005 </a></TD>
+<TR  valign=top><TD class="rnum" > 5307 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5307> Appearance of the broad emission lines in the optical spectrum of the black hole transient Swift J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 4056 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4056> X-ray spectral softening of Swift J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 2225 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2225> SWIFT J1753.5-0127 observed in XMM-Newton slew. </a></TD>
+<TR  valign=top><TD class="rnum" > 1130 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1130> A 3.2 hr candidate orbital period for SWIFT J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 1066 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1066> A cooling accretion disk in the black hole candidate SWIFT J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 574 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=574> INTEGRAL High-Energy Detection of SWIFT J1753.5-0127  </a></TD>
+<TR  valign=top><TD class="rnum" > 566 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=566> Optical and infrared monitoring of SWIFT J1753.3-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 562 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=562> Optical/X-ray Variability in Swift 1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 558 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=558> Swift J1753.5-012: probable radio counterpart </a></TD>
+<TR  valign=top><TD class="rnum" > 554 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=554> Optical photometry of Swift J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 553 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=553> Swift-UVOT observations of X-ray transient Swift J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 551 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=551>  Optical Spectroscopy of SWIFT J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 550 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=550> RXTE observations of Swift J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 549 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=549> Optical Couterpart of SWIFT J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 547 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=547> Swift XRT position for SWIFT J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" > 546 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=546> BAT detection of a new gamma ray source SWIFT J1753.5-0127 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

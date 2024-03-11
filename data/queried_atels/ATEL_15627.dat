@@ -1,0 +1,155 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15627: Strong changes in the X-ray behavior of XTE J1701-462 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:09 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15626">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15628">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15627%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Strong changes in the X-ray behavior of XTE J1701-462</h1></CENTER>
+<P ALIGN=CENTER>ATel #15627; <EM> <STRONG><A HREF="mailto:jeroen@space.mit.edu">J. Homan (Eureka Scientific), D. Altamirano (Univ. of Southampton), A. Sanna (Univ. of Cagliari), D. Lin (Northeastern Univ.), S. E. Motta (INAF-OAB),  G. K. Jaisawal (DTU Space), K. Gendreau (NASA/GSFC), Z. Arzoumanian (NASA/GSFC), D. Chakrabarty, M. Ng (MIT), on behalf of the NICER team</A></STRONG><BR> on <STRONG>24 Sep 2022; 20:46 UT</STRONG><BR><EM>Credential Certification: Jeroen Homan (jeroen@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15654">15654</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15726">15726</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>NICER has monitored the current outburst of XTE J1701-462 (ATel #<A href=https://www.astronomerstelegram.org/?read=15592>15592</A>, #<A href=https://www.astronomerstelegram.org/?read=15594>15594</A>, #<A href=https://www.astronomerstelegram.org/?read=15616>15616</A>, #<A href=https://www.astronomerstelegram.org/?read=15621>15621</A>) on a daily basis since September 8. Following our report on the initial NICER observations (ATel #<A href=https://www.astronomerstelegram.org/?read=15605>15605</A>), the source kept gradually increasing in brightness, with the 0.5-12 keV count rate increasing from ~590 cts/s on September 8 to ~1650 ct/s early on September 20. After this peak in count rate, the source started to show strong dips in the light curve, down to count rates as low as ~920 cts/s. A 0.5-12 keV light curve can be seen in the figure linked below. Strong dipping was also observed around the peak of the 2006/2007 outburst of XTE J1701-462, when it showed so-called Cyg-like Z source behavior (Lin et al. 2009, ApJ, 696, 1257; Homan et al. 2010, ApJ, 719, 201). Although we were not able to construct a full Z track from the NICER observations made between September 20-24, the morphology of the incomplete track is broadly consistent with a Cyg-like Z source track in a hardness-intensity diagram.  
+ 
+<p> 
+ 
+The above suggests that the source must also have passed through a Sco-like Z source phase during the rise, since Sco-like Z behavior occurs at lower luminosities (see references above). Clear Sco-like Z source tracks cannot be identified in the NICER hardness-intensity diagram, likely due to a lack of coverage above 12 keV. However, we did observe flaring in the 8-12 keV band between September 10 and 20, with count rates briefly (tens of minutes) increasing by factors of up to ~2-3  (see figure). This flaring at high energies was also observed with RXTE during the Sco-like Z source phase of XTE J1701-462 during its 2006/2007 outburst. The Z source behavior observed with NICER is in line with reports on the recent radio properties of the source (ATel #<A href=https://www.astronomerstelegram.org/?read=15617>15617</A>, #<A href=https://www.astronomerstelegram.org/?read=15621>15621</A>). 
+ 
+<p> 
+ 
+A spectrum from the segment with the highest 0.5-12 keV count rate (Sep. 20.4; 1.3 ks exposure) was fit with a double thermal model (absorbed disk blackbody plus blackbody). This model did not perform as well as for the atoll soft state spectrum reported in ATel #<A href=https://www.astronomerstelegram.org/?read=15605>15605</A>, especially at the low-energy end, with a reduced chi-squared of ~1.6 for 939 degrees of freedom. Replacing the blackbody with a Comptonized blackbody slightly improved the fit (reduced chi-squared of ~1.4 for 939 d.o.f.). For this model the unabsorbed 0.5-10 keV flux was 1.8e-8 erg/cm^2/s, which, for a distance of 8.8 kpc, corresponds to a luminosity of 1.7e38 erg/s. 
+ 
+<p> 
+ 
+Rapid X-ray variability remained weak and no clear QPOs could be identified in the power spectra of the recently obtained NICER data. 
+ 
+<p> 
+ 
+NICER will continue to observe XTE J1701-462. We encourage further observations of the source with other observatories. 
+ 
+<p> 
+ 
+NICER is a 0.2-12 keV X-ray telescope operating on the International Space Station. The NICER mission and portions of the NICER science team activities are funded by NASA. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="https://www.dropbox.com/s/3g8xz2slowr1jzw/XTEJ1701-462.pdf?dl=0">NICER Light curve of XTE J1701-462</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15959 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15959> NICER, Swift, and NuSTAR observations of a rapid decay in XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 15726 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15726> AstroSat detects  XTE J1701-462 near the 2022 outburst peak </a></TD>
+<TR  valign=top><TD class="rnum" > 15654 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15654> AstroSat observes  XTE J1701-462 in its Z phase </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15627 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15627> Strong changes in the X-ray behavior of XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 15621 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15621> MeerKAT radio detection of XTE J1701-462 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 15617 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15617> MeerKAT and ATCA observations of the new outburst of XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 15616 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15616> NuSTAR observation of the new outburst of XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 15605 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15605> XTE J1701-462 continues its rise in the soft state </a></TD>
+<TR  valign=top><TD class="rnum" > 15602 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15602> Rapid X-ray brightening of XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 15594 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15594> Swift/XRT confirms outburst of XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 15592 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15592> MAXI/GSC detection of a new X-ray outburst from XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 13483 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13483> Swift/XRT confirms new outburst from XTE J1739-285 </a></TD>
+<TR  valign=top><TD class="rnum" > 1193 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1193> Optical observations of XTE J1701-462 and SAX J1810.8-2609 </a></TD>
+<TR  valign=top><TD class="rnum" > 784 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=784> Optical and NIR observations of XTE J1739-285 </a></TD>
+<TR  valign=top><TD class="rnum" > 781 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=781> Correction: XTE J1701-462: Swift/XRT refined position </a></TD>
+<TR  valign=top><TD class="rnum" > 780 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=780> XTE J1709-462: Swift/XRT refined position </a></TD>
+<TR  valign=top><TD class="rnum" > 777 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=777> Chandra Localization of the Neutron Star X-Ray Transients XTE J1739-285 and XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 748 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=748> Spectral evolution and kHz QPOs in the transient Z source XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 725 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=725> Continuing RXTE observations of XTE J1701-462: a new &quot;Z&quot; in town? </a></TD>
+<TR  valign=top><TD class="rnum" > 712 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=712> Near-Infra-Red Observations of XTE J1701-462 using SMARTS </a></TD>
+<TR  valign=top><TD class="rnum" > 710 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=710> XTE J1701-462: possible radio counterpart </a></TD>
+<TR  valign=top><TD class="rnum" > 708 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=708> XTE J1701-462 seen by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 706 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=706> Optical Counterpart of J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 704 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=704> Swift X-ray Spectrum and V-band Upper Limit for XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 703 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=703> RXTE Pointed Observations of XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 702 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=702> Swift/XRT localization of XRT J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 700 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=700> RXTE PCA position of XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 696 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=696> New X-ray Transient, XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 622 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=622> Type-I X-ray bursts from XTE J1739-285 </a></TD>
+<TR  valign=top><TD class="rnum" > 602 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=602> Swift XRT position for XTE J1739-285 </a></TD>
+<TR  valign=top><TD class="rnum" > 592 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=592> INTEGRAL detects XTE J1739-285 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,161 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13036: Insight-HXMT detection of the hard-to-soft state transition in the black hole candidate EXO 1846-031 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:47 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13035">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13037">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13036%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Insight-HXMT detection of the hard-to-soft state transition in the black hole candidate EXO 1846-031</h1></CENTER>
+<P ALIGN=CENTER>ATel #13036; <EM> <STRONG><A HREF="mailto:yjyang312@gmail.com">Yi-Jung Yang (IHEP), Roberto Soria (UCAS/NAOC/Uni. of Sydney), Dave Russell (NYU Abu Dhabi), Guangcheng Xiao, Jinlu Qu, Shuang-Nan Zhang (IHEP), on behalf of the HXMT team</A></STRONG><BR> on <STRONG>17 Aug 2019; 04:32 UT</STRONG><BR><EM>Credential Certification: Roberto Soria (rsoria@physics.usyd.edu.au)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13037">13037</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13255">13255</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13344">13344</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>A new outburst of the black hole candidate EXO 1846-031 was first reported by MAXI on July 23 (ATel #<A href=https://www.astronomerstelegram.org/?read=12968>12968</A>), followed by several reports in different wavebands (ATels #<A href=https://www.astronomerstelegram.org/?read=12969>12969</A>, #<A href=https://www.astronomerstelegram.org/?read=12976>12976</A>, #<A href=https://www.astronomerstelegram.org/?read=12977>12977</A>, #<A href=https://www.astronomerstelegram.org/?read=12991>12991</A>, #<A href=https://www.astronomerstelegram.org/?read=12992>12992</A>, #<A href=https://www.astronomerstelegram.org/?read=13012>13012</A>).  
+<br><br> 
+We triggered a ToO monitoring program on Insight-HXMT starting from 2019 August 2. EXO 1846-031 is being observed regularly, and can be detected by all three instruments onboard HXMT (LE: 1-15 keV; ME: 5-30 keV; HE: 20-250 keV). Here we report results from the observations taken on August 2 (MJD 58697.3416 at mid exposure), August 3 (MJD 58698.1730) and August 8 (MJD 58703.1950).  
+<br><br> 
+We fitted the spectra from all three instruments (1-250 keV) simultaneously. We find that both the August 2 and 3 spectra are well fitted with an absorbed broken power-law model (significantly better fit than a single power-law model). We also tried adding a disk blackbody component, but it does not improve the fit. In the August 2 spectrum, at high energies, a broken power law is a better fit than an exponentially cutoff power law; the two models are equivalent for the August 3 spectrum. The power-law break is at an energy E = (40 +/- 1) keV and E = (29 +/- 2) keV in the two spectra, respectively. The photon index below the break is Gamma = 1.84 +/- 0.01 and Gamma = 1.96 +/- 0.02, respectively. The photon index above the break remained constant (2.76 +/- 0.05 and 2.7 +/- 0.1, respectively). The steepening of the low-energy photon index and the cooling of the break energy as the flux increased are typical of transient black hole X-ray binaries approaching their peak luminosity in the hard state, before a state transition towards the thermal high/soft state.  
+<br><br> 
+The observed flux in the 1-10 keV band increased from 3.7E-9 erg/cm^2/s (August 2) to 4.2E-9 erg/cm^2/s (August 3). The observed flux in the full 1-250 keV band was 13.9E-9 erg/cm^2/s on August 2 and 12.3E-9 erg/cm^2/s the next day. The extrapolated unabsorbed model flux in the 0.5-10 keV band was 8.6E-9 erg/cm^2/s and 10.3E-9 erg/cm^2/s, respectively. At an assumed distance of 8 kpc, this corresponds to a 0.5-10 keV luminosity of 6.6E37 erg/s (August 2) and 7.9E37 erg/s (August 3). The 2-10 keV luminosity was 3.9E37 erg/s and 4.4E37 erg/s, respectively. The extrapolated luminosity in the 0.5-250 keV band was 1.4E38 erg/s both on August 2 and 3. Such luminosities are consistent with the peak of the hard state (around 10 per cent of the Eddington luminosity) just before a soft transition.  
+<br><br> 
+On August 8, the spectrum had softened substantially, and was well fitted with an absorbed disk-blackbody plus power-law model. The observed 1-10 keV flux was 7.3E-9 erg/cm^2/s, and the extrapolated 0.5-10 keV isotropic luminosity was 2.2E38 erg/s (8.4E37 erg/s in the 2-10 keV band). The power-law photon index was 2.45 +/- 0.03. The peak colour temperature of the disk was T_{in} = (0.93 +/- 0.09) keV, at an apparent inner radius r_{in} sqrt{cos theta} = (11.7 +/- 2.9) km. If the compact object is a black hole, this small radius is consistent with a high-inclination disk and/or near-maximal spin, in agreement with the conclusions of Miller et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=13012>13012</A>) based on relativistic reflection models fitted to the NuSTAR data. In addition, an Fe Kalpha emission line was also detected by HXMT on August 8, centred at (6.8 +/- 0.1) keV, with a full-width-half-maximum ~ 0.1 keV and equivalent width ~ 45 eV.  
+<br><br> 
+In summary, the X-ray spectral properties are typical of canonical outbursts in low-mass black hole X-ray binaries, and suggest that EXO 1846-031 transitioned from the hard to the soft-intermediate state between August 2 and 8. New radio and sub-mm observations are strongly encouraged, to determine whether the jet (reported in ATels #<A href=https://www.astronomerstelegram.org/?read=12977>12977</A> and #<A href=https://www.astronomerstelegram.org/?read=12992>12992</A>) is now quenched.  
+<br><br> 
+A sample of spectral models is shown here:  
+<br><A href="http://www.hxmt.org/images/atel/201908/Atel_EXO1846-031.png"> http://www.hxmt.org/images/atel/201908/Atel_EXO1846-031.png </A>   
+</P>
+<P ALIGN=CENTER><EM><A HREF="https://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13725 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13725> Quiescent X-ray observations of Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 13719 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13719> Fading of low-mass X-ray binary Swift J1858.6-0814 to quiescence level </a></TD>
+<TR  valign=top><TD class="rnum" > 13563 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13563> NICER and NuSTAR detections of Type I bursts and periodic dips in Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 13536 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13536> NICER detection of flux increase and spectral state change in Swift 1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 13455 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13455> MAXI/GSC detection of a probable new soft X-ray transient MAXI J1857-086 or renewed activity of Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 13344 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13344> Swift Monitoring of the Black Hole Candidate EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 13255 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13255> Transient Activity in recent GPS observations </a></TD>
+<TR  valign=top><TD class="rnum" > 13223 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13223> Swift J1845.7-0037: Lulin optical observation </a></TD>
+<TR  valign=top><TD class="rnum" > 13222 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13222> Revised SED of the Probable Infrared Counterpart to Swift J1845.7-0037 </a></TD>
+<TR  valign=top><TD class="rnum" > 13220 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13220> Near-Infrared archival data on  2MASS J18455462-0039341 / Swift J1845.7-0037 </a></TD>
+<TR  valign=top><TD class="rnum" > 13219 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13219> Swift J1845.7-0037: Comparison of X-ray and optical positions </a></TD>
+<TR  valign=top><TD class="rnum" > 13218 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13218> 2MASS J18455462-0039341 /  Swift J1845.7-0037 is a double star </a></TD>
+<TR  valign=top><TD class="rnum" > 13214 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13214> Erratum to ATEL#13208 </a></TD>
+<TR  valign=top><TD class="rnum" > 13211 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13211> Evidence of a B Star Counterpart to  Swift J1845.7-0037 </a></TD>
+<TR  valign=top><TD class="rnum" > 13208 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13208> A descriptive title </a></TD>
+<TR  valign=top><TD class="rnum" > 13195 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13195> Swift J1845.7-0037: 199s period detection, possible BeXRB? </a></TD>
+<TR  valign=top><TD class="rnum" > 13191 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13191> MAXI J1847-004: Swift observation and identification with Swift J1845.7-0037 </a></TD>
+<TR  valign=top><TD class="rnum" > 13189 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13189> MAXI/GSC discovery of a new hard X-ray transient MAXI J1847-004 </a></TD>
+<TR  valign=top><TD class="rnum" > 13037 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13037> Insight-HXMT monitoring of the Type-C QPO in the black hole candidate EXO 1846-031  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13036 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13036> Insight-HXMT detection of the hard-to-soft state transition in the black hole candidate EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 13012 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13012> Disk Reflection and Winds in a NuSTAR Observation of the Black Hole Candidate EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 12992 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12992> MeerKAT detection of EXO 1846-031 at 1.3 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 12991 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12991> ZTF limits on optical emission from EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 12977 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12977> VLA radio detection of the black hole candidate X-ray binary EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 12976 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12976> NICER detection of QPOs from EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 12969 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12969> Localization of EXO 1846-031 by Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 12968 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12968> MAXI/GSC detection of renewed activity of the black hole candidate EXO 1846-031 after 34 years </a></TD>
+<TR  valign=top><TD class="rnum" > 12881 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12881> Detection of optical P-Cygni profiles in Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12704 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12704> INTEGRAL&#39;s detection of two Galactic X-ray transient sources: SWIFT J1858.6-0814 and 4U 1901+014 </a></TD>
+<TR  valign=top><TD class="rnum" > 12512 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12512> NuSTAR shows continued X-ray activity of Swift J1858.6-0814 in an unusual spectral state </a></TD>
+<TR  valign=top><TD class="rnum" > 12499 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12499> ULTRASPEC observations of SWIFT J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12220 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12220> Significant Intrinsic Absorption in Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12197 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12197> Blue Oscillations and Rapid Red Flares in Swift J1858.6-0814 Observed with ULTRACAM/NTT </a></TD>
+<TR  valign=top><TD class="rnum" > 12186 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12186> More optical follow-up of Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12184 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12184> AMI-LA radio observations of the galactic X-ray transient Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12180 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12180> Optical observations of the rapidly varying newly discovered transient Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12167 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12167> INTEGRAL detection of the X-ray transient Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12164 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12164> Swift J1858.6-0814: Localization and variability of the optical counterpart  </a></TD>
+<TR  valign=top><TD class="rnum" > 12163 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12163> MAXI/GSC observations of the X-ray transient Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12160 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12160> Swift J1858.6-0814: Swift XRT and UVOT localization </a></TD>
+<TR  valign=top><TD class="rnum" > 12158 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12158> Initial NICER observation of the new X-ray transient Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12151 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12151> Swift reports the detection of a new galactic transient source Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 4130 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4130> Swift reports the detection of the transient source XMMSL1 J184555.4-003941 = Swift J1845.7-0037 </a></TD>
+<TR  valign=top><TD class="rnum" > 1322 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1322> Swift/XRT follow-up observations of unidentified INTEGRAL sources (1) </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

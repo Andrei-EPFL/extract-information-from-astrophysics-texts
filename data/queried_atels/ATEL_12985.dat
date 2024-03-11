@@ -1,0 +1,135 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12985: IceCube-190730A: Swift XRT and UVOT Follow-up and prompt BAT Observations </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:46 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12984">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12986">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12985%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">IceCube-190730A: Swift XRT and UVOT Follow-up and prompt BAT Observations</h1></CENTER>
+<P ALIGN=CENTER>ATel #12985; <EM> <STRONG><A HREF="mailto:jmsantander@ua.edu,ak4279@columbia.edu,aaronb@swift.psu.edu">Marcos Santander (U. Alabama), Azadeh Keivani (Columbia U.), Aaron Tohuvavohu (Penn State U.)</A></STRONG><BR> on <STRONG>2 Aug 2019; 17:00 UT</STRONG><BR><EM>Credential Certification: Marcos Santander (jmsantander@ua.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutrinos, AGN, Quasar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><par>The Neil Gehrels Swift Observatory observed the field of the ICECUBE_Astrotrack_Gold astrophysical neutrino candidate event IceCube-190730A (revision 1, ATel #<A href=https://www.astronomerstelegram.org/?read=12967>12967</A>) on two epochs: the first one beginning on July 30, 21:57:43 UT, about 1.1 hours after the neutrino detection, and a follow-up exposure starting on August 1, 00:49:52 UT. The neutrino 50% localization region contains the FSRQ PKS 1502+106 (z ~ 1.84), which is listed in the 3FHL Fermi-LAT catalog of hard-spectrum gamma ray sources, and the Seyfert 1 galaxy Markarian 841 (z ~ 0.03).</par>  
+ 
+<par>Swift-XRT collected a total exposure of 1.8 ks in PC mode over the two epochs. Data were reduced using the online tools described in Evans et al. 2014 (ApJS, 210, 8). Photon spectra for both sources were extracted in the 0.3-10 keV range and fitted with an absorbed power-law function. Unabsorbed fluxes were obtained using a Galactic column density of 2.52 x 10^20 cm^-2 from Willingale et al. 2013 (MNRAS 431, 1). The best-fit spectral values for both sources are given below for the combined XRT exposure.</par> 
+ 
+<pre>Source		Index		Unabsorbed flux (erg cm^-2 s^-1) 
+PKS 1502+106	1.3 +/- 0.5 	7.5 (+3.7, -2.5) x 10^-13 
+Markarian 841	1.7 +/- 0.1	1.9 (+0.2, -0.1) x 10^-11 </pre> 
+ 
+<par>We compare these values with those listed for the sources in the 1SXPS catalog (Evans et al. 2013, ApJS 210, 1). For PKS 1502+106 the flux is lower than the 1SXPS value (1.62 +/- 0.06 x 10^-12 erg cm^-2 s^-1) while the photon index is consistent. For Markarian 841 the flux and photon index are consistent with the 1SXPS values at the 1-2 sigma level.</par> 
+ 
+<par>Simultaneous Swift-UVOT observations were performed on both epochs. Magnitude values are given below for both sources, which have been corrected for Galactic extinction using values from Schlafly & Finkbeiner 2011 (ApJ 737, 103). As found by MASTER (ATel #<A href=https://www.astronomerstelegram.org/?read=12971>12971</A>), ZTF (ATel #<A href=https://www.astronomerstelegram.org/?read=12974>12974</A>) and Keel (ATel #<A href=https://www.astronomerstelegram.org/?read=12983>12983</A>) no indication of a substantial outburst was found in these observations when compared with SDSS photometry. </par> 
+ 
+<pre>Epoch 1 (July 30):  
+Source 		Filter		Exposure	Magnitude 	 
+PKS 1502+106 	UVM2 		978 s		18.24 +/- 0.09 
+Markarian 841	UVM2		978 s		13.02 +/- 0.02 
+ 
+Epoch 2 (August 1):  
+PKS 1502+106 	U 		807 s		18.01 +/- 0.06 
+Markarian 841	U		807 s		13.42 +/- 0.02</pre> 
+ 
+<par>At the neutrino arrival time the localization region was outside the coded BAT field-of-view, but above the Earth-limb with respect to the spacecraft. Within T0-200s to T0+75s no significant detections (SNR > 4 sigma) were found in  a targeted search of the BAT raw light curves with time-bins of 64 ms, 1 s, and 1.6 s. We find no evidence for the possible transient reported by INTEGRAL (GCN. 25232) but note that the typical 4-sigma BAT upper limit for GRBs outside the coded field-of-view is above the flux reported by the INTEGRAL team.</par> 
+ 
+<br/> 
+<par>We wish to thank the Swift Team for making these observations possible, in particular N. Klingler as the Swift Observatory Duty Scientist.</par></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12996 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12996> Neutrino candidate source FSRQ PKS 1502+106 at highest flux density at 15 GHz </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12985 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12985> IceCube-190730A: Swift XRT and UVOT Follow-up and prompt BAT Observations </a></TD>
+<TR  valign=top><TD class="rnum" > 12983 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12983> Optical fluxes of candidate neutrino blazar PKS 1502+106 </a></TD>
+<TR  valign=top><TD class="rnum" > 12981 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12981> ASKAP observations of blazars possibly associated with neutrino events IC190730A and IC190704A </a></TD>
+<TR  valign=top><TD class="rnum" > 12974 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12974> Optical follow-up of IceCube-190730A with ZTF </a></TD>
+<TR  valign=top><TD class="rnum" > 12971 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12971> IceCube-190730A: MASTER alert observations and analysis </a></TD>
+<TR  valign=top><TD class="rnum" > 12967 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12967> IceCube-190730A an astrophysical neutrino candidate in spatial coincidence with FSRQ PKS 1502+106 </a></TD>
+<TR  valign=top><TD class="rnum" > 12926 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12926> VLA observations reveal increasing brightness of 1WHSP J104516.2+275133, a potential source of IC190704A </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

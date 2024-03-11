@@ -1,0 +1,119 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15958: A NuSTAR Observation of the Rapid Outburst of X-ray Binary XTE J1901+014 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:20 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15957">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15959">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15958%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">A NuSTAR Observation of the Rapid Outburst of X-ray Binary XTE J1901+014</h1></CENTER>
+<P ALIGN=CENTER>ATel #15958; <EM> <STRONG><A HREF="mailto:pdraghis@umich.edu">Paul Draghis (University of Michigan), Jon M. Miller (University of Michigan)</A></STRONG><BR> on <STRONG>22 Mar 2023; 14:09 UT</STRONG><BR><EM>Credential Certification: Paul Draghis (pdraghis@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Black Hole, Neutron Star, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The MAXI/GSC nova alert system detected an outburst of the X-ray binary XTE J1901+014 on February 14 2023 (ATEL #<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><a href="https://www.astronomerstelegram.org/?read=15904">15904</a>). We observed the system using NuSTAR on February 17 2023 under ObsID 80802345001 for an effective exposure of 34 ks. By the time of the NuSTAR observation, the flux had decreased from 658 &plusmn; 75 mCrab (4.0-10.0keV, 1&#963; error - ATEL #<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><a href="https://www.astronomerstelegram.org/?read=15904">15904</a>), or 1.58 &plusmn; 0.18 &times;10<math></math><sup>-8</sup> erg/s/cm<math></math><sup>2</sup>, to roughly 1mCrab, or 2.4 &plusmn; 0.15 &times;10<math></math><sup>-11</sup> erg/s/cm<math></math><sup>2</sup>.  
+</p>   
+The NuSTAR FPMA and FPMB spectra were background dominated at energies higher than 30keV. We rebinned the spectra from the two detectors using the optimal binning scheme described by Kaastra & Bleeker (2016) and fit them in the 3-30 keV band using a disk blackbody component and a power law component, while accounting for galactic absorption. In XSPEC parlance, the model used was TBabs&times;(diskbb+powerlaw). The model produces a good fit, returning &#967;<math></math><sup>2</sup>/dof.=205.74/185. The measured galactic column density was 2.0 +1.3/-0.8 cm<math></math><sup>-2</sup>, the diskbb temperature and normalization were kT_in=0.92 &plusmn; 0.16 keV and norm_diskbb=0.95 +2.48/-0.60, while the power law index and normalizations were &#915;=2.04 &plusmn; 0.03 and norm_powerlaw=1.7 +/- 0.1 &times;10<math></math><sup>-2</sup>. When removing the effects of the galactic absorption, the unabsorbed flux of the source during the observation in the 2-10 keV band corresponds to 4.2&times;10<math></math><sup>-11</sup>  erg/s/cm<math></math><sup>2</sup>. Assuming that the compact object in the system is a black hole with a mass of 10 solar masses, located at a distance of 10 kpc, this flux corresponds to an Eddington fraction of 0.04%. No signs of relativistic reflection are present in the NuSTAR spectra of this observation owing to its modest sensitivity. 
+</p>   
+We thank the NuSTAR team for quickly executing this observation. 
+ 
+</p>   
+References: 
+Kaastra & Bleeker, 2016; A&A 587, A151.<br> 
+Kawamuro et al, 2023; ATEL #<A href=https://www.astronomerstelegram.org/?read=15904>15904</A>. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15958 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15958> A NuSTAR Observation of the Rapid Outburst of X-ray Binary XTE J1901+014 </a></TD>
+<TR  valign=top><TD class="rnum" > 15904 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15904> MAXI/GSC detection of X-ray outburst probably from XTE J1901+014 </a></TD>
+<TR  valign=top><TD class="rnum" > 13328 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13328> MAXI/GSC detection of the fast X-ray transient XTE J1901+014 </a></TD>
+<TR  valign=top><TD class="rnum" > 2375 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2375> Swift/BAT Detects an Outburst from XTE J1901+014  </a></TD>
+<TR  valign=top><TD class="rnum" > 1268 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1268> XMM-Newton localization of the fast x-ray transient XTE J1901+014 </a></TD>
+<TR  valign=top><TD class="rnum" > 88 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=88> XTE J1901+014: a new, fast X-ray transient </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

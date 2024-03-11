@@ -1,0 +1,155 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11810: AT2018cow: MAXI GSC data search </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:09 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11809">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11811">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11810%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">AT2018cow: MAXI GSC data search</h1></CENTER>
+<P ALIGN=CENTER>ATel #11810; <EM> <STRONG><A HREF="mailto:sugizaki.m.ab@m.titech.ac.jp">M. Sugizaki, N. Kawai, Y. Tachibana, K. Morita (Tokyo Tech), H. Negoro, M. Nakajima, A. Sakamaki, W. Maruyama (Nihon U.), T. Mihara, S. Nakahira, F. Yatabe, Y. Takao, M. Matsuoka (RIKEN), T. Sakamoto, M. Serino, S. Sugita, Y. Kawakubo, T. Hashimoto, A. Yoshida (AGU), S. Ueno, H. Tomida, M. Ishikawa, Y. Sugawara, N. Isobe, R. Shimomukai (JAXA), Y. Ueda, A. Tanimoto, T. Morita, S. Yamada (Kyoto U.), Y. Tsuboi, W. Iwakiri, R. Sasaki, H. Kawai, T. Sato (Chuo U.), H. Tsunemi, T. Yoneyama (Osaka U.), M. Yamauchi, K. Hidaka, S. Iwahori (Miyazaki U.), T. Kawamuro (NAOJ), K. Yamaoka (Nagoya U.), M. Shidatsu (Ehime U.) on behalf of MAXI Team</A></STRONG><BR> on <STRONG>3 Jul 2018; 03:25 UT</STRONG><BR><EM>Credential Certification: Mutsumi Sugizaki (sugizaki@riken.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Supernovae, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cow>AT2018cow</a>: MAXI GSC data search 
+ 
+We investigated MAXI/GSC all-sky survey data of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2013cow>AT2013cow</a>, discovered 
+on 2016-06-15 (MJD 58284) (ATEL#<A href=https://www.astronomerstelegram.org/?read=11727>11727</A>).  Since 2016-05-01 to 
+2016-06-14T05 (MJD 58283.21), the source sky position of (RA, 
+Dec)=(244.00090, 22.26800) had been scanned with good GSC units in the 
+normal-operation mode.  After that time, it has been covered by the 
+GSC_#3 unit, which has a problem in the veto function for the 
+anti-coincidence background cut.  We have not found any significant 
+emission on the source location.  Because the backgrounds of the 
+GSC_#3 are higher by an order of magnitude than those of the normal 
+GSCs, the sensitivity got worse by a factor of 4-5.  The 3-simga upper 
+limit on the 2-20 keV source flux for each scan transit from 
+2016-06-14 (MJD 58283) to 2016-06-16 (MJD 58286) is listed in the 
+below. 
+<pre> 
+Scan time (MJD) 3-sigma upper limit (mCrab) 
+58283.017338    95 
+58283.081678    86 
+58283.146019    82 
+58283.210347    81 
+58283.274688    308 
+58283.339028    360 
+58283.403333    506 
+58284.111123    548 
+58284.175463    408 
+58284.239803    339 
+58284.304144    294 
+58284.368484    281 
+58284.432836    261 
+58284.497176    276 
+58284.561516    269 
+58284.625868    270 
+58284.690208    272 
+58284.754560    274 
+58284.818900    295 
+58284.883252    294 
+58284.947593    328 
+58285.076285    298 
+58285.140625    283 
+58285.204977    285 
+58285.269329    274 
+58285.333669    264 
+58285.398009    267 
+58285.462361    275 
+58285.526701    266 
+58285.591053    263 
+58285.655405    271 
+58285.719757    276 
+58285.784109    300 
+58285.848461    304 
+58285.912812    311 
+</pre> 
+ 
+The light-curve data preliminarily processed from 2018-06-01 to 2018-06-25 
+are on the web page<A href="http://maxi.riken.jp/figure/<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cow>AT2018cow</a>/index.html"> http://maxi.riken.jp/figure/<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cow>AT2018cow</a>/index.html </A>  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://maxi.riken.jp/figure/AT2018cow/index.html"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

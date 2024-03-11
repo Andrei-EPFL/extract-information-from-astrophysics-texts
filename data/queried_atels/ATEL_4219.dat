@@ -1,0 +1,134 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #4219: IGR J17062-6143 is likely a bursting neutron star low-mass X-ray binary </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:13 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=4218">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=4220">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.4219%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">IGR J17062-6143 is likely a bursting neutron star low-mass X-ray binary</h1></CENTER>
+<P ALIGN=CENTER>ATel #4219; <EM> <STRONG><A HREF="mailto:degenaar@umich.edu">N. Degenaar (University of Michigan), D. Altamirano, R. Wijnands (University of Amsterdam)</A></STRONG><BR> on <STRONG>27 Jun 2012; 15:53 UT</STRONG><BR><EM>Credential Certification: Nathalie Degenaar (degenaar@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=8241">8241</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+<P> 
+On 2012 June 25, Swift/BAT triggered on an event consistent with the location of the unclassified X-ray transient IGR J17062-6143 (GCN #<A href=http://gcn.nasa.gov/circulars/13386>13386</A>). This source undergoes long faint outbursts (ATel #<A href=https://www.astronomerstelegram.org/?read=1840>1840</A>, #<A href=https://www.astronomerstelegram.org/?read=1853>1853</A>). We investigated the BAT, XRT and UVOT data to asses the nature of the BAT trigger. 
+</P> 
+
+<P> 
+The BAT lightcurve shows a single broad peak of ~200 s. We extracted a spectrum around the peak, using data from t=0-70 s after the trigger. The spectrum is very soft and can be described by a blackbody model with a temperature of 2.5+/-0.5 keV and an emitting radius of ~5 km for an assumed distance of 5 kpc (see below). Extrapolating the fit to the 0.01-100 keV energy range suggests an average bolometric luminosity of ~5E-8 erg cm-2 s-1, and a fluence of ~4E-6 erg cm-2. These values are typical of thermonuclear bursts from accreting neutron stars, and suggest that the BAT likely triggered on such an event. We estimate that the peak BAT count rate was a factor ~3 higher than the average rate in the 70-s interval that was used for the spectrum, which would suggest that the burst reached a bolometric peak flux of ~2E-7 erg cm-2 s-1. Assuming that this is equal to the empirical Eddington limit of thermonuclear X-ray bursts, we estimate a source distance of ~5 kpc. 
+</P> 
+
+<P> 
+The XRT started to observe the source field in WT mode ~150 s after the BAT trigger. The lightcurve shows a continuous decay along the 925-s observation from ~300 to ~10 counts s-1. We performed time-resolved spectroscopy to investigate any possible spectral evolution. The data fits to a blackbody that cools from ~2 to ~1 keV along the decay. This is typical of thermonuclear X-ray bursts. During an interval of ~600 s, the intensity strongly fluctuates up to a factor of ~3 on a timescale of ~10-30 s. Such behavior has sometimes been observed during the tails of (long) thermonuclear X-ray bursts (e.g., in 't Zand et al. 2011, A&A 525, 111). Preliminary timing analysis does not reveal a periodicity. 
+The count rate continues to decrease till the end of the observation, which suggests that the X-ray burst was likely ongoing. The implied duration of >1100 s is considerably longer than that typically observed (~10-100 s), and suggests that it was possibly an energetic intermediately long X-ray burst. Such rare events have been observed with Swift from a few neutron star X-ray binaries that accrete at similarly low intensities as that seen for IGR J17062-6143 (e.g., in 't Zand 2008, A&A 485, 183; Degenaar et al. 2010, MNRAS 404, 1591). 
+</P> 
+
+<P> 
+Simultaneous UVOT observations detect IGR J17062-6143 in all bands. The longest exposure (~250 s) was obtained with the u-filter and started ~300 s after the BAT trigger. Similar to that seen in the XRT, the UVOT u-band data shows a continuous decay in intensity from ~15 to ~5 counts s-1. Such behavior is also consistent with a thermonuclear X-ray burst and provides strong evidence that IGR J17062-6143 caused the BAT trigger. 
+</P> 
+
+<P> 
+Between 2008 May 1 and 2008 July 13, IGR J17062-6143 was observed with the XRT during a series of 7 exposures (~30 ks in total), during which it was detected at ~5 counts s-1. The averaged spectrum can be described by an absorbed powerlaw model with a hydrogen column density of N_H=(2.0 +/- 0.1)E21 cm-2 and a photon index of 2.1+/-0.1 (see also ATel #<A href=https://www.astronomerstelegram.org/?read=1840>1840</A>). The resulting 0.5-10 keV unabsorbed flux is ~2.1E-10 erg cm-2 s-1, which translates into a luminosity of ~6E35 erg s-1 for a distance of 5 kpc. The spectral parameters and inferred flux are consistent with a neutron star X-ray binary nature. The spectral energy distribution of the optical/infra-red counterpart of IGR J17062-6143 was found to very blue, as expected for an accretion disk spectrum (ATel #<A href=https://www.astronomerstelegram.org/?read=4214>4214</A>). 
+</P> 
+
+<P> 
+The above considerations suggests that Swift/BAT trigger 525148 was likely caused by a thermonuclear X-ray burst and identifies IGR J17062-6143 as a new neutron star low-mass X-ray binary. 
+</P></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11623 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11623> A hard X-ray flare of SAX J1712.6-3739: a superburst event ? </a></TD>
+<TR  valign=top><TD class="rnum" > 8253 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8253> Swift/XRT observation of superburst from IGR J17062-6143/Swift J1706.6-6146 </a></TD>
+<TR  valign=top><TD class="rnum" > 8241 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8241> MAXI/GSC detection of a possible superburst from IGR J17062-6143/Swift J1706.6-6146 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 4219 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=4219> IGR J17062-6143 is likely a bursting neutron star low-mass X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 4214 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4214> IGRJ17062-6143: GROND observations of the optical/near-IR counterpart </a></TD>
+<TR  valign=top><TD class="rnum" > 1853 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1853> The long, faint outburst of IGR J17062-6143 </a></TD>
+<TR  valign=top><TD class="rnum" > 1840 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1840> Localization of the hard X-ray transient IGR J17062-6143 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

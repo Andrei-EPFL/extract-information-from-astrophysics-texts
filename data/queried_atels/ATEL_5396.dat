@@ -1,0 +1,130 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5396: Swift/XRT associates X-ray brightening episode in M15 to a source in its core </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:50 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5395">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5397">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5396%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT associates X-ray brightening episode in M15 to a source in its core</h1></CENTER>
+<P ALIGN=CENTER>ATel #5396; <EM> <STRONG><A HREF="mailto:bahramia@ualberta.ca">Arash Bahramian, Craig O. Heinke, Gregory R. Sivakoff (U. of Alberta), Diego Altamirano, Rudy Wijnands (U. of Amsterdam)</A></STRONG><BR> on <STRONG>17 Sep 2013; 15:18 UT</STRONG><BR><EM>Credential Certification: Craig Heinke (cheinke@virginia.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Globular Cluster, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=5490">5490</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15586">15586</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following a MAXI report of brightening from a source in M15 (ATel #<A href=https://www.astronomerstelegram.org/?read=5327>5327</A>), we performed a ~1 ks Swift/XRT observation of M15 in PC mode on September 7, 2013 at 6.35 UT (Obs.ID 91683028).  
+ 
+<p> 
+Using the online tool to build XRT products, we found the centroid of the X-ray emission to be RA=21h 29m 58.67s and Dec=+12deg 09' 58.4'' with a reported radial error of 3.5''. This appears inconsistent with the positions of the two previously known bright persistent sources (AC-211 & M15-X2)  in the core of M15, as it is 7" from the nearest. We compared the known positions of AC 211 and M15 X-2 (White & Angelini 2001, ApJ, 561, L101) to the measured centroid of the X-ray emission from M15 from previous Swift/XRT PC observations during more typical X-ray emission from the cluster, and noticed a few arcsecond (~6'') offset in some cases. Therefore, we cannot rule out that the currently bright source is one of the known persistent sources.  The shape of the PSF, with only one saturated hole, indicates that the active transient is located in or close to the core (otherwise AC211 and M15 X-2 would produce a second detectable hole in the PSF due to saturation).  Note that M15 X-2 was responsible for at least one similarly bright X-ray flare (ATel #<A href=https://www.astronomerstelegram.org/?read=3393>3393</A>), and that other persistently bright ultracompact X-ray binaries exhibit similar flaring episodes (in't Zand et al. 2007, A&A, 465, 953). 
+ 
+<p> 
+The source is heavily piled-up in this observation. Following the UKSSDC pile-up thread, we extracted a spectrum from an annulus with radii 17 to 120 arcsec.  
+ 
+<p> 
+Fitting an absorbed power-law in Xspec (tbabs*pegpwrlw, with abundances from Wilms et al. 2000, ApJ, 542, 914 and photoelectric absorption cross-sections from Verner et al. 1996, ApJ, 465, 487) yields a (interstellar + intrinsic) column density of  N_H = (1.6 +/- 0.2)e21 cm^-2 and a photon index of 1.86 +/- 0.06, with a reduced chi-squared of 0.76 for 82 degrees of freedom. Assuming a distance of 10.3 kpc, the total flux in the 0.5-10 keV band is (1.18 +/- 0.04)e37 erg s^-1.  
+We note that the best-fit column density is significantly larger than that reported for the cluster (either 4.6e20 cm^-2 Janulis 1992, Baltic Astr., 1, 25 or 6.7e20 cm^-2 Hannikainen et al. 2005, MNRAS, 357, 325 ).  A fit with N_H fixed to the cluster value gave a reduced chi-square value of 2.2.  This could indicate either that there is substantial N_H intrinsic to the binary during this observation, or that a power-law is not an accurate description of the spectrum. 
+As an example of a more complex spectral fit, we tried a disk blackbody (diskbb in XSPEC) plus power-law, and were able to find reasonable (reduced chi-square of 0.84) spectral fits with the N_H fixed to the cluster value, giving kT_in=0.8 +/- 0.1 keV and a power-law photon index of 1.3 +/- 0.2.  We do not claim that this is the best or most appropriate spectral fit, merely that a spectrum with intrinsic curvature can remove the need for intrinsic  N_H. 
+ 
+<p> 
+We thank the Swift team for rapidly scheduling our observation. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15640 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15640> Chandra identifies M15 X-2 as the source currently in outburst in M15 </a></TD>
+<TR  valign=top><TD class="rnum" > 15604 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15604> e-MERLIN radio observations of M15 </a></TD>
+<TR  valign=top><TD class="rnum" > 15593 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15593> NICER detects a type I X-ray burst from the M15 field </a></TD>
+<TR  valign=top><TD class="rnum" > 15589 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15589> Swift confirms outburst of transient in M15 </a></TD>
+<TR  valign=top><TD class="rnum" > 15586 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15586> MAXI/GSC detection of a new X-ray outburst from M15 </a></TD>
+<TR  valign=top><TD class="rnum" > 5490 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5490> Chandra observation of the globular cluster M15: X-2 is the source of the current activity </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5396 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5396> Swift/XRT associates X-ray brightening episode in M15 to a source in its core </a></TD>
+<TR  valign=top><TD class="rnum" > 5327 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5327> MAXI/GSC detection of an outburst of an X-ray source in  M15 following a bright X-ray burst </a></TD>
+<TR  valign=top><TD class="rnum" > 3393 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3393> Chandra HRC confirms that M15 X-2 is the currently flaring source in M15  </a></TD>
+<TR  valign=top><TD class="rnum" > 3378 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3378> EVLA observations suggest that M15 X-2 is the currently flaring source in M15  </a></TD>
+<TR  valign=top><TD class="rnum" > 3363 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3363> Swift/XRT measurement of position and X-ray spectrum of M15 X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 3356 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3356> MAXI/GSC detection of X-ray activities in the globular cluster M15 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

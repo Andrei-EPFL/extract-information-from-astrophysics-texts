@@ -1,0 +1,152 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1144: First detection of a type-I X-ray burst from the transient Z source XTE J1701-462 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:35 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1143">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1145">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1144%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">First detection of a type-I X-ray burst from the transient Z source XTE J1701-462</h1></CENTER>
+<P ALIGN=CENTER>ATel #1144; <EM> <STRONG><A HREF="mailto:jeroen@space.mit.edu">Jeroen Homan (MIT), Tomaso Belloni (INAF/OAB), Rudy Wijnands, Michiel van der Klis (UvA), Jean Swank (NASA/GSFC), Evan Smith, Divya Pereira (NASA/GSFC/RSIS), Craig Markwardt (NASA/GSFC/UMD)</A></STRONG><BR> on <STRONG>18 Jul 2007; 20:13 UT</STRONG><BR><EM>Credential Certification:  Jeroen Homan (jeroen@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1165">1165</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1178">1178</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1183">1183</a>,   <A HREF="https://www.astronomerstelegram.org/?read=3028">3028</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+We report the first detection of a short type-I X-ray burst from the  
+transient Z source XTE J1701-462 (Homan et al. 2007, ApJ, 656, 420).  
+The detection was made with the RXTE/PCA in an observation that  
+started on July 17 2007 12:18 UTC. A preliminary analysis showed that  
+the burst reached a maximum bolometric black body flux of ~2.2e-8  
+ergs/cm^2/s (kT~2.1 keV, assuming an Nh of 2e22 atoms/cm^2) and had an  
+exponential decay time of ~4.5 sec. No burst oscillations were found  
+and we saw no indications for photospheric radius expansion,  
+suggesting that the peak luminosity of the burst is below the  
+Eddington luminosity. Based on the burst peak flux, and using the  
+empirically determined Eddington limit for short bursts (Kuulkers et  
+al. 2003, A&A, 399, 663), we put an upper limit on the distance to XTE  
+J1701-462 of ~12.0 kpc. This is roughly consistent with the initial  
+estimate of 14.7+/-3 kpc that was based on a comparison of color-color  
+diagrams with Sco X-1 (Homan et al. 2007).  
+  
+<p>  
+  
+XTE J1701-462 is still being observed with the RXTE/PCA on a daily  
+basis. After the initial peak of the outburst in January/February 2006  
+(~3.4e-8 erg/cm^2/s [2.5-50 keV]) the source was at a  
+fairly stable level of ~0.3 Crab, but since early April 2007 the  
+source flux has been steadily going down to ~4e-9 erg/cm^2/s on July  
+17. The decay has been strongest at low energies (<5 keV). Around the  
+time of the start of the decay, the source also stopped showing the  
+~20-25 day flux cycles that were reported earlier (Homan et al. 2007).  
+In the color-color diagram the source is now gradually evolving from Z  
+source-like tracks to Atoll-like tracks. As for the luminous Atoll  
+sources such as GX 9+9, only the spectrally soft "banana' branch is  
+currently being traced out. The average power spectrum from the last  
+two weeks is also similar to that of the luminous Atoll sources, in  
+terms of strength (~4% rms, 0.1-100 Hz) and variability components  
+(broad Lorentzian near 20 Hz, on top of red noise).  
+  
+<p>  
+  
+RXTE/PCA will continue to observe XTE J1701-462 on a daily basis.  
+  
+  
+
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 3029 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3029> RXTE observation XTE J1701-462: no indications for renewed activity  </a></TD>
+<TR  valign=top><TD class="rnum" > 3028 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3028> Swift/BAT detects renewed hard X-ray activity from the neutron star transient XTE  J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 1193 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1193> Optical observations of XTE J1701-462 and SAX J1810.8-2609 </a></TD>
+<TR  valign=top><TD class="rnum" > 1183 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1183> Radius expansion bursts from the neutron star transient XTE J1701-462; a new distance estimate </a></TD>
+<TR  valign=top><TD class="rnum" > 1178 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1178> Following the neutron star transient XTE J1701-462 as it turns into quiescence. </a></TD>
+<TR  valign=top><TD class="rnum" > 1165 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1165> Rapid decay of the neutron star transient XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1144 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1144> First detection of a type-I X-ray burst from the transient Z source XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" > 712 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=712> Near-Infra-Red Observations of XTE J1701-462 using SMARTS </a></TD>
+<TR  valign=top><TD class="rnum" > 696 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=696> New X-ray Transient, XTE J1701-462 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

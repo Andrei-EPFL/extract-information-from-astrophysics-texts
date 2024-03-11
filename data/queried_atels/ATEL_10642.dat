@@ -1,0 +1,173 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10642: Swift, Loiano and LCOGT observations of ASASSN-17gs/AT2017egv (Fermi J1544-0649) - awakening of a dormant high-energy peaked blazar? </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:33 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10641">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10643">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10642%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift, Loiano and LCOGT observations of ASASSN-17gs/AT2017egv (Fermi J1544-0649) - awakening of a dormant high-energy peaked blazar?</h1></CENTER>
+<P ALIGN=CENTER>ATel #10642; <EM> <STRONG><A HREF="mailto:kirx@noa.gr">K. Sokolovsky (IAASARS NOA/ASC Lebedev/SAI MSU), F. Cusano (INAF-OABo), M. Dominik (University of St Andrews), S. Hodgkin (IoA/Cambridge), K. A. Rybicki, L. Wyrzykowski, M. Gromadzki, A. Hamanowicz (Warsaw Observatory), T. W.-S. Holoien (Ohio State) and S. Ciprini (SSDC-ASI Rome and INFN), C. C. Cheung (Naval Research Laboratory), on behalf of the Fermi LAT Collaboration</A></STRONG><BR> on <STRONG>15 Aug 2017; 14:11 UT</STRONG><BR><EM>Credential Certification: Kirill Sokolovsky (kirx@scan.sai.msu.ru)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, Request for Observations, AGN, Black Hole, Blazar, Quasar, Supernovae, Transient, Tidal Disruption Event</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11434">11434</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+ASASSN-17gs is an extragalactic transient of uncertain nature  
+detected in GeV gamma rays (Fermi LAT), X-rays (Swift, MAXI) and  
+optical bands (ATel #<A href=https://www.astronomerstelegram.org/?read=10482>10482</A>, #<A href=https://www.astronomerstelegram.org/?read=10491>10491</A>, #<A href=https://www.astronomerstelegram.org/?read=10495>10495</A>) near the center of  
+the galaxy 2MASX J15441967-0649156. Swift observed ASASSN-17gs for  
+21.7ks split in 15 epochs between 2017-05-26 and 2017-08-09  
+following up the discovery of the Fermi LAT transient. Swift/XRT  
+detected a bright X-ray source with a net count rate of  
+0.856 +/-0.006 cts/s at the position of the transient. Fixing  
+the absorbing column density to the Galactic value  
+n_H = 8.7x10^20 cm^-2 (Kalberla et al. 2005 A&A, 440, 775),  
+the average spectrum can be fit by an absorbed power law with  
+the photon index of 1.86 +/-0.01 and the unabsorbed 0.3-10 keV flux  
+of 4.7x10^-11 ergs/cm^2/s. The XRT count rate varies irregularly by  
+up to a factor of four between the epochs and shows  
+no obvious decline.  
+<p> 
+ 
+</p> 
+Swift/UVOT and ground-based Loiano 1.5m and LCOGT 1m photometry  
+reveal irregular variations with the amplitude of up to 1 mag in UV  
+bands (0.6 mag in i-band) that do not seem to be correlated with  
+the XRT count rate. The mean observed magnitudes are W2=16.87,  
+M2=16.99, W1=16.89, U=16.95, B=17.56, V=17.00. Taking into account  
+the source redshift and the Galactic reddening of E(B-V)=0.139  
+(Schlafly et al. 2011 ApJ, 737, 103) the UV magnitudes (expected to  
+be less affected by the host light) correspond to the color  
+temperature ~20000 K.  
+</p> 
+ 
+<p> 
+We use Swift/UVOT images to measure the transient's position with  
+respect to the UCAC3 (Zacharias et al. 2010 AJ, 139, 2184) stars in  
+the field of view, RA = 15:44:19.671, Decl. = -06:49:15.35 (J2000)  
+which is 0.4" from the 2MASX galaxy position and 1.7" away from  
+the position originally reported by ASASSN. 
+</p> 
+ 
+<p> 
+The host galaxy of ASASSN-17gs is not listed in X-ray catalogs, but  
+is a radio source NVSS J154419-064913 (46.6 +/-1.5 mJy at 1.4 GHz;  
+Condon et al. 1998 AJ, 115, 1693), GLEAM J154419-064930  
+(77 +/-18 mJy in the 170-231 MHz band; Hurley-Walker et al. 2017  
+MNRAS, 464, 1146) suggesting previous AGN activity. One of the  
+likely explanations for the transient event is a bright flare of  
+a previously unknown GeV blazar with its relativistic jet producing  
+most of the observed GeV-to-radio emission. We encourage further  
+multiwavelength observations to confirm this hypothesis and follow  
+the development of the flare.  
+</p> 
+ 
+<p> 
+We thank the Swift team for performing ToO monitoring observations  
+of this unusual transient and Dr. D. J. Thompson, Dr. E. Cavazzuti, 
+Dr. S. Digel, Dr. S. Buson and Dr. P. T. Tam for the suggestions  
+that helped to improve this telegram. The photometric calibrations  
+of Loiano and LCOGT data were performed using the  
+<a href="http://gsaweb.ast.cam.ac.uk/followup" name="CPCS">Cambridge Photometric Calibration Server (CPCS)</a>, 
+designed and maintained by Sergey Koposov and Lukasz Wyrzykowski.  
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://scan.sai.msu.ru/~kirx/ATel/ASASSN-17gs/">X-ray/UV/optical lightcurve of ASASSN-17gs/AT2017egv</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11434 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11434> VLT, SALT and Swift observations confirm the blazar nature of OGLE18wc = AT2018wc </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10642 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10642> Swift, Loiano and LCOGT observations of ASASSN-17gs/AT2017egv (Fermi J1544-0649) - awakening of a dormant high-energy peaked blazar? </a></TD>
+<TR  valign=top><TD class="rnum" > 10495 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10495> MAXI/GSC observations of the gamma-ray/X-ray transient Fermi J1544-0649 </a></TD>
+<TR  valign=top><TD class="rnum" > 10491 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10491> MDM Redshift of the Host of ASASSN-17gs </a></TD>
+<TR  valign=top><TD class="rnum" > 10482 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10482> Fermi LAT detection and Swift X-ray follow-up of a new gamma-ray/X-ray transient source Fermi J1544-0649 (Swift 154419.7-064915) </a></TD>
+<TR  valign=top><TD class="rnum" > 7504 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7504> MAXI/GSC detection of a faint X-ray transient MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 6174 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6174> MAXI/GSC detection of a possible bright X-ray flare from the BL Lac 2FGL J1931.1+0938 </a></TD>
+<TR  valign=top><TD class="rnum" > 6012 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6012> MAXI/GSC detection of an X-ray enhancement of MAXI J0243-582 (= BL Lac object BZB J0244-5819) </a></TD>
+<TR  valign=top><TD class="rnum" > 5946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5946> MAXI J1930+093: Likely a flare of the BL Lac 2FGL J1931.1+0938 </a></TD>
+<TR  valign=top><TD class="rnum" > 5943 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5943> MAXI/GSC detection of an X-ray transient MAXI J1930+093 </a></TD>
+<TR  valign=top><TD class="rnum" > 4877 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4877> MAXI/GSC detection of 1ES 0033+595 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

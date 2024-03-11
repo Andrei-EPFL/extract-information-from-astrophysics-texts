@@ -1,0 +1,109 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #9097: Hubble Space Telescope Discovery of a Probable Caustic-Crossing Event in the MACS1149 Galaxy Cluster Field </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:45 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=9096">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=9098">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.9097%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Hubble Space Telescope Discovery of a Probable Caustic-Crossing Event in the MACS1149 Galaxy Cluster Field</h1></CENTER>
+<P ALIGN=CENTER>ATel #9097; <EM> <STRONG><A HREF="mailto:pkelly@astro.berkeley.edu">Patrick L. Kelly (UCB), Steven Rodney (USC), Jose Maria Diego (Cantabria), Adi Zitrin (Caltech), Tom Broadhurst (Ikerbasque), Jonatan Selsing (DARK), Italo Balestra (INAF), Alberto Molino Benito (IAG/USP), Marusa Bradac (UCD), Larry Bradley (STScI), Gabriel Brammer (STScI),  Brad Cenko (GSFC/UMD), Lise Christensen (DARK), Dan Coe (STScI), Alexei V. Filippenko (UCB), Ryan Foley (UIUC), Brenda Frye (UA), Melissa Graham (UW), Or Graur (NYU), Claudio Grillo (DARK), Jens Hjorth (DARK), Andy Howell (UCSB), Mathilde Jauzac (Durham), Saurabh Jha (Rutgers), Nick Kaiser (UH), Ryota Kawamata (Tokyo), Jean-Paul Kneib (Marseille), Jennifer Lotz (STScI), Thomas Matheson (NOAO), Curtis McCully (UCSB), Julian Merten (Oxford), Mario Nonino (INAF), Masamune Oguri (Tokyo), Johan Richard (Lyon), Adam Riess (JHU/STScI), Piero Rosati (Ferrara), Kasper Borello Schmidt (AIP),  Keren Sharon (UMich), Nathan Smith (UA), Lou Strolger (STScI), Tommaso Treu (UCLA), Xin Wang (UCLA), Ben Weiner (UA), Liliya Williams (UMN), Weikang Zheng (UCB)</A></STRONG><BR> on <STRONG>29 May 2016; 07:50 UT</STRONG><BR><EM>Credential Certification: Patrick Kelly (pkelly@astro.berkeley.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Infra-Red, Optical, Ultra-Violet, Request for Observations, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>While monitoring the MACS1149 (z = 0.54) galaxy cluster as part of the RefsdalRedux program (PID 14199; PI Kelly) with the Hubble Space Telescope (HST) WFC3 IR camera, we have detected a rising transient that appears to be coincident (<0.1 arcsec) with the cluster's critical curve (line of formally infinite magnification) in cluster models (including those of C. Diego, C. Grillo, M. Oguri, A. Zitrin, M. Jauzac, K. Sharon, and J. Merten).  Remarkably, the most likely current interpretation of the transient is that of an individual star in the host galaxy of SN Refsdal (z = 1.49) approaching the cluster caustic owing to the relative motion of the host galaxy, the cluster lens, and Earth. If so, we expect that it is currently magnified by a factor of possibly ten thousand to hundreds of thousands.</p> 
+ 
+<p>Target-of-opportunity optical follow-up imaging in several ACS and WFC3 bands with the FrontierSN program (PID 14208; PI Rodney) has revealed that its rest-frame ultraviolet through optical spectrum may be reasonably well fit with that of a B star at z=1.49 exhibiting a strong Balmer break.   At discovery on April 29 UT, the transient had a flux of F125W (J band) = 26.5 +/- 0.1 mag AB, and has subsequently brightened to F125W = 25.8 mag AB and F606W (R band) 26.8 +/-  0.1 mag AB during the most recent visit on May 28 UT. The coordinates we have measured are RA = 11:49:35.66, Dec = 22:23:48.0 J2000 in the CLASH astrometric system.</p> 
+ 
+<p>Our models indicate that the transient, if a caustic-crossing event, will undergo an exponential rise to reach a peak R-band magnitude of ~24 AB or brighter for a period of 5-10 hours, when the magnification may reach of order ten million (see Miralda-Escude 1991), and this should be followed by an extremely rapid decline in flux over a period of several hours. Observations near peak should provide a useful test of the open question of the scale of substructure in the cluster. The current 95% confidence interval spans June 6 and July 7, and favors a date for the peak in mid June.</p> 
+ 
+<p>With the RefsdalRedux and FrontierSN as well as ground-based programs, we are scheduled to monitor the field during the next month to make it possible to anticipate the time of peak for high-cadence ground-based follow-up observations.</p> 
+ 
+<p>We are organizing a coordinated global campaign for follow-up observations near peak brightness in the MACS1149 field, which is only visible during a fraction of the night at any location during June and July.  If you have access to a useful observing facility, we would very much welcome your participation in our follow-up effort and encourage you to email our team (pkelly@astro.berkeley and srodney@sc.edu), since a full observation of the light curve will be important for a full interpretation of the event.</p> 
+ 
+<p>An HST image of the transient in the MACS1149 cluster field may be found <a href=http://astro.berkeley.edu/~pkelly/m1149_images.pdf>here</a>.</p> </P>
+<P ALIGN=CENTER><EM><A HREF="http://astro.berkeley.edu/~pkelly/m1149_images.pdf"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

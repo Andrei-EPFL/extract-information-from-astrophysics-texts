@@ -1,0 +1,122 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14347: Non-detection of radio pulses from GRB 210119A/Swift J1851.2-6148 with Parkes </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:29 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14346">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14348">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14347%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Non-detection of radio pulses from GRB 210119A/Swift J1851.2-6148 with Parkes</h1></CENTER>
+<P ALIGN=CENTER>ATel #14347; <EM> <STRONG><A HREF="mailto:mlower@swin.edu.au">Marcus E. Lower (Swinburne University of Technology, SUT), Rahul Sengar (SUT), Pravir Kumar (SUT) and Ryan M. Shannon (SUT)</A></STRONG><BR> on <STRONG>26 Jan 2021; 02:52 UT</STRONG><BR><EM>Credential Certification: Marcus Lower (mlower@swin.edu.au)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Gamma-Ray Burst, Neutron Star, Soft Gamma-ray Repeater, Fast Radio Burst, Magnetar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Following the Swift-BAT detection of a short burst from either a gamma-ray burst (GRB) or undiscovered soft gamma-ray repeater (SGR) in the Galactic bulge (GCN #<A href=http://gcn.nasa.gov/circulars/29323>29323</A>), we conducted a target of opportunity observation of the source with the Parkes radio telescope using the Ultra-Wideband Low receiver system (Hobbs et al. 2020), starting at UTC 2021-01-19-22:13:21.</p> 
+ 
+<p>We recorded 2777 seconds of pulsar search-mode data using both the DFB4 (3.1 GHz central frequency, 1024 MHz bandwidth, 256 microsec time resolution) and Medusa (2.368 GHz central frequency, 3328 MHz bandwidth, 64 microsec time resolution) backend recording systems. After flagging channels affected by radio-frequency interference, we searched the DFB4 data for periodic signals using both the peasoup (Barr 2020) and PRESTO (Ransom 2001) pulsar-search packages with dispersion measure (DM) trials ranging between 0-1000 pc/cm^3 and a S/N threshold of 7. Visual inspection of the output candidates did not identify any positive pulsar candidates. Additionally, no candidates were found in a separate search of the Medusa data split into two subbands covering 1230-1790 MHz and 1030-2030 MHz using the peasoup package.</p> 
+ 
+<p>Both the DFB4 and Medusa data were searched for single pulses and fast radio bursts (FRBs) using Heimdall (Barsdell 2012) and Fetch (Agarwal et al. 2020) over a DM range of 50-1000 pc/cm^3.  Data were searched using a tiered sub-band strategy as described in Kumar et al. (2021).  No significant candidates were identified.<p> 
+ 
+<p>The lack of any associated radio pulses is consistent with the gamma-ray burst originating from either a radio-quiet Galactic SGR or an extragalactic short GRB. However, we note that subsequent spectral analysis of the Swift-BAT data (GCN #<A href=http://gcn.nasa.gov/circulars/29332>29332</A>) and the detection of the burst by GECAM-B (GCN #<A href=http://gcn.nasa.gov/circulars/29331>29331</A>) both suggest a short GRB origin is most probable. If a millisecond magnetar was born during the GRB, then we can rule out the emission of 1 ms width FRBs down to a limiting fluence of ~0.15 Jy ms for broadband (3.3 GHz bandwidth) bursts or ~1 Jy ms for narrowband (64 MHz bandwidth) bursts during our observation.</p> 
+ 
+<p>We would like to thank the ATNF staff, in particular James Green, for allocating the observation time.</p> 
+ 
+References: 
+<br> 
+Agarwal, D., et al., FETCH: A deep-learning based classifier for fast transient classification, MNRAS, 479, 1661 (2020) 
+<br> 
+Barr, E., Peasoup: C++/CUDA GPU pulsar searching library, Astrophysics Source Code Library, record ascl:2001.014 (2020) 
+<br> 
+Barsdell, B. R., Advanced Architectures for Astrophysical Supercomputing PhD thesis, Swinburne Univ. Technology (2012) 
+<br> 
+Hobbs, G., et al., An ultra-wide bandwidth (704 to 4032 MHz) receiver for the Parkes radio telescope, PASA, 37, e012 (2020) 
+<br> 
+Kumar, P., et al., Extremely band-limited repetition from a fast radio burst source, MNRAS, 500, 2525 (2021) 
+<br> 
+Ransom, S. M., New search techniques for binary pulsars, PhD thesis, Harvard University (2001) 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

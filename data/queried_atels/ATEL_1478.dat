@@ -1,0 +1,193 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1478: The persistent, spectral variable pre-nova X-ray source in V2491 Cyg: Swift J194302.1+321913 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:45 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1477">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1479">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1478%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">The persistent, spectral variable pre-nova X-ray source in V2491 Cyg: Swift J194302.1+321913</h1></CENTER>
+<P ALIGN=CENTER>ATel #1478; <EM> <STRONG><A HREF="mailto:Erik.Kuulkers@sciops.esa.int">A. Ibarra, E. Kuulkers (ESA/ESAC, Spain), A. Beardmore, P. Evans (U. Leicester, UK), K. Mukai (NASA/GSFC &amp; UMBC, USA), J.-U. Ness (Arizona State U., USA), M. Orio (INAF-Padova, Italy &amp; U. of Wisconsin, USA), J. P. Osborne, K. L. Page (U. Leicester, UK), R. Saxton (ESA/ESAC, Spain), S. Starrfield (Arizona State U., USA), J. Tueller (NASA/GSFC, USA)</A></STRONG><BR> on <STRONG>15 Apr 2008; 19:43 UT</STRONG><BR><EM>Credential Certification:  Erik Kuulkers (ekuulker@rssd.esa.int)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Binary, Cataclysmic Variable, Nova, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1480">1480</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1485">1485</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1504">1504</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1514">1514</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1523">1523</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+We provide further details on the V2491 Cyg pre-nova X-ray source (ATel #<A href=https://www.astronomerstelegram.org/?read=1473>1473</A>).  
+The full designation of the pre-nova XRT source is Swift J194302.1+321913.  
+ 
+
+<P>  
+Below we list all Swift/XRT pre-nova observations, and provide the   
+background corrected count rates in two bands, and the 68% confidence Baysian rate errors  
+(Kraft et al. 1991, ApJ 374, 344) because of the low numbers of counts.  
+The source is variable, and changes dramatically in spectral shape between  
+observations on a time scale down to 4 days. Especially noticeable is  
+the soft spectrum on 2007 July 21.  
+ 
+
+<P>  
+<TABLE width='400'>  
+<TR><TD>Date</TD><TD>exposure</TD><TD>c/ks</TD><TD>c/ks</TD></TR>  
+<TR><TD></TD><TD>time (ks)</TD><TD>0.3-1 keV</TD><TD>1-8 keV</TD></TR>  
+<TR><TD>2007-05-25</TD><TD>1.06</TD><TD>1.9 +1.9/-1.3</TD><TD>20 +5/-4</TD></TR>  
+<TR><TD>2007-06-10</TD><TD>0.97</TD><TD>11.8 +4.2/-3.6</TD><TD>31 +7/-6</TD></TR>  
+<TR><TD>2007-07-17</TD><TD>3.82</TD><TD>3.5 +1.3/-1.1</TD><TD>19 +3/-3</TD> </TR>  
+<TR><TD>2007-07-21</TD><TD>4.87</TD><TD>27.9 +3.2/-3.2</TD><TD>9 +2/-2</TD></TR>  
+<TR><TD>2008-01-02</TD><TD>5.65</TD><TD>3.9 +1.0/-1.0</TD><TD>20 +2/-2</TD></TR>  
+</TABLE>  
+ 
+
+<P>  
+The last 3 observations provided sufficient counts to fit the spectra. We adopted  
+N_H=1.5e21 atoms/cm^2 derived  
+from E(B-V)=0.3 (IAUC #<a href="http://cfa-www.harvard.edu/iauc/08900/08935.html"> <a href="http://cfa-www.harvard.edu/iauc/08900/08935.html"> 8935 </a> </a>) and obtained satisfactory fits with simple power laws  
+(except in the case of the softest spectrum, which appears to be more complex than a power law).  
+We find photon indices of -1.4+/-0.3, -4.8+/-0.5, and -1.2+/-0.3 for the  
+observations performed on 2007 Jul 17, Jul 21 and 2008 Jan 2, respectively (90% errors are quoted).  
+The 0.3-8 keV unabsorbed fluxes at the 3 epochs are (1.4, 4.4, 1.5)e-12 erg/cm^2/s, respectively.  
+Except for the softest spectrum, the spectra are quite hard and more like  
+those seen from magnetic rather than non-magnetic cataclysmic variables in quiescence.  
+ 
+
+<P>  
+Swift J194302.1+321913 has a position consistent with that of the  
+faint (1.71+/-0.43 e-11 erg/cm^2/s, 14-195 keV) unidentified Swift/BAT source  
+Swift J1942.8+3220. However, the BAT source has a position error (~6') which  
+also includes the X-ray source Swift J194245.9+322411 at (J2000)   
+RA=19h42m45.9s, Dec=+32d24'10.7",  
+with 90% confidence error radius of 3.6". While the latter source has an absorbed  
+AGN-like X-ray spectrum, it is not bright enough to account for the BAT detection.  
+ 
+
+<P>  
+The XMM-Newton slew-survey source XMMSL1 J194301.9+321911 (see ATel #<A href=https://www.astronomerstelegram.org/?read=1473>1473</A>) has a position error  
+radius of 8" including systematics. This position is consistent with the  
+pre-nova XRT source, but not with the AGN-like XRT source. The 1.2+/-0.6 c/s XMM-Newton slew source  
+count rate would give ~170 c/ks in the XRT assuming the mean XRT spectrum  
+(power-law index=-1.4, N_H=1.5e21 atoms/cm^2), somewhat higher than the observed XRT count rates.  
+We note that the XMM-Newton slew source detection significance was less than 4 sigma.  
+ 
+
+<P>  
+The ROSAT All-Sky Survey Faint Source 1RXS J194259.9+321940 (see ATel #<A href=https://www.astronomerstelegram.org/?read=1473>1473</A>) had a PSPC count rate of  
+0.028+/-0.011 c/s. Assuming the mean XRT spectrum, this corresponds to ~27 XRT c/ks, consistent with the  
+XRT observations. The position of this source is also not consistent with that of the AGN-like XRT source  
+reported above.  
+ 
+
+<P>  
+Summarising, a variable and sometimes very soft X-ray source has been present  
+at the position of V2491 Cyg from the ROSAT survey era (1990/91) to 3 months before  
+the nova outburst. A harder spectral component would be suggested by the Swift/BAT detection,  
+but the association with the pre-nova is not secure.  
+This is only the 2nd nova (after V2487 Oph, Hernanz & Sala 2002, Science  
+298, 393) to have been seen in X-rays before eruption.  
+Together with the optical spectral peculiarity (IAUC #<a href="http://cfa-www.harvard.edu/iauc/08900/08935.html"> <a href="http://cfa-www.harvard.edu/iauc/08900/08935.html"> 8935 </a> </a>) and the very fast  
+decline (ATel #<A href=https://www.astronomerstelegram.org/?read=1475>1475</A>), these observations mark out V2491 Cyg as an unusual nova,  
+worthy of further observations.  
+
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 2025 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2025> Detection of Super-Soft X-ray emission in Nova LMC 2009 </a></TD>
+<TR  valign=top><TD class="rnum" > 1573 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1573> Second XMM/RGS spectrum of V2491 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 1561 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1561> XMM-Newton RGS observation of V2491 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 1542 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1542> Nova V2491 Cyg has become a bright super-soft source </a></TD>
+<TR  valign=top><TD class="rnum" > 1523 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1523> Swift X-ray and UV evolution of nova V2491 Cyg 7-34 days after eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 1514 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1514> Discovery of the optical variability of Nova V2491 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 1504 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1504> On the Pre-nova Optical Brightness of V2491 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 1485 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1485> V2491 Cyg - a possible recurrent nova? </a></TD>
+<TR  valign=top><TD class="rnum" > 1480 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1480> Swift and MERLIN observations of Swift J194302.1+321913 during the nova outburst of V2491 Cyg </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1478 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1478> The persistent, spectral variable pre-nova X-ray source in V2491 Cyg: Swift J194302.1+321913 </a></TD>
+<TR  valign=top><TD class="rnum" > 1475 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1475> Optical observations of the fast nova V2491 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 1473 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1473> X-ray identification of the prenova of V2491 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 838 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=838> The end of the super-soft X-ray phase of the recurrent nova RS Ophiuchi </a></TD>
+<TR  valign=top><TD class="rnum" > 801 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=801> Soft X-ray decline and cessation of pulsation in RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 770 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=770> RS Oph: Swift X-ray observations find short period modulation and highly  variable low energy flux </a></TD>
+<TR  valign=top><TD class="rnum" > 764 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=764> The decline and rise of the X-ray flux of RS Oph  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

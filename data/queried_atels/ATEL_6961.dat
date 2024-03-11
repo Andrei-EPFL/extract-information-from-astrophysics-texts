@@ -1,0 +1,105 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6961: GRB 150101B/Swift J123205.1-105602: XMM-Newton observation </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:38 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6960">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6962">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6961%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">GRB 150101B/Swift J123205.1-105602: XMM-Newton observation</h1></CENTER>
+<P ALIGN=CENTER>ATel #6961; <EM> <STRONG><A HREF="mailto:sergio.campana@brera.inaf.it">S. Campana (INAF-Osservatorio astronomico di Brera)</A></STRONG><BR> on <STRONG>20 Jan 2015; 11:25 UT</STRONG><BR><EM>Credential Certification: Sergio Campana (campana@merate.mi.astro.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, AGN, Gamma-Ray Burst</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>XMM-Newton observed GRB 150101B/Swift J123205.1-10560 (Cummings 2015, GCN 17267) on Jan 07, 2015 10:13:31 UT (5.79 d after the burst discovery). The last ~16 ks of the observation were affected by a mildly-enhanced background and were filtered out. The resulting EPIC/pn exposure times is 33.2 ks. 
+ 
+A source is well detected at a position consistent with the Swift's (Cummings et al. 2015, GCN 17268), Chandra's (Troja et al. 2015, GCN 17289), and radio (Fong 2015, GCN 17288) ones. No X-ray source is detected at the position of a second radio source (Fong 2015), whereas the two closeby sources detected by Chandra are too close to be separated by XMM-Newton. 
+ 
+The source is relatively bright with a pn count rate of (2.8+/-0.1)x10^{-1} cts/s. We extracted 8620 source photons from the pn and fitted the X-ray spectrum with a power law model including a non-negligible absorption component at the galaxy redshift (z=0.134, Levan et al 2015, GCN 17281) in addition to the Galactic one (3.5x10^{20} cm^{-2}). The best fit power law (chi2=1.03 with 244 degrees of freedom) implies a photon index of Gamma=2.29+/-0.06 (90% c.l. for one parameter of interest) and an additional column density marginally not consistent with zero NH_z=(1.3+/-0.9)x10^{20} cm^{-2} (90% c.l.). Any unresolved iron emission line (6.4-6.9 keV interval) should have an equivalent width <230 eV. The 0.5-8 keV unabsorbed flux is (4.3+/-0.1)x10^{-13} erg/cm^2/s, fully consistent with the with the Chandra observation (Troja et al 2015). 
+ 
+This testifies that we are observing emission from a low luminosity Active Galactic Nucleus (2x10^{43} erg/s) and not from the GRB afterglow. </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

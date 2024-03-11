@@ -1,0 +1,234 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #8649: New Galactic Center X-ray Transient Detected by Swift: SWIFT J174540.7-290015 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:31 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=8648">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=8650">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.8649%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">New Galactic Center X-ray Transient Detected by Swift: SWIFT J174540.7-290015</h1></CENTER>
+<P ALIGN=CENTER>ATel #8649; <EM> <STRONG><A HREF="mailto:markrey@umich.edu">Mark Reynolds (Michigan), Jamie Kennea (Penn State), Nathalie Degenaar (Cambridge), Rudy Wijnands (Amsterdam), Jon Miller (Michigan) on behalf of a larger collaboration.</A></STRONG><BR> on <STRONG>7 Feb 2016; 20:04 UT</STRONG><BR><EM>Credential Certification: Mark Reynolds (markrey@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Infra-Red, X-ray, Request for Observations, Binary, Neutron Star, Soft Gamma-ray Repeater, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=8684">8684</a>,   <A HREF="https://www.astronomerstelegram.org/?read=8689">8689</a>,   <A HREF="https://www.astronomerstelegram.org/?read=8729">8729</a>,   <A HREF="https://www.astronomerstelegram.org/?read=8737">8737</a>,   <A HREF="https://www.astronomerstelegram.org/?read=8746">8746</a>,   <A HREF="https://www.astronomerstelegram.org/?read=8793">8793</a>,   <A HREF="https://www.astronomerstelegram.org/?read=9109">9109</a>,   <A HREF="https://www.astronomerstelegram.org/?read=9196">9196</a>,   <A HREF="https://www.astronomerstelegram.org/?read=9236">9236</a>,   <A HREF="https://www.astronomerstelegram.org/?read=9551">9551</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We report on our ongoing Swift monitoring observations of the Galactic center (Degenaar et 
+al. 2015). In the first Swift observation after the GC exited the solar constraint window, a new 
+X-ray source is detected in a ~ 1ks observation on MJD 57424.87742 (t_start: 160206 @21:02UT), at a 
+position of<br /><br /> 
+ 
+RA (J2000): 17 45 40.74 (266.41974)<br />  
+Dec (J2000): -29 00 14.7 (-29.00407) <br /> 
+90% Error radius: 2.2''<br /><br /> 
+ 
+This lies approximately 16" to the north of Sgr A* and the magnetar SGR J1745-29. This observation 
+also reveals the eclipsing neutron star transient AX J1745.6-2901 (Degenaar & Wijnands 2009, 2010) 
+to remain active over 2.5yrs since the onset of the current outburst (ATEL #<A href=https://www.astronomerstelegram.org/?read=5222>5222</A>, #<A href=https://www.astronomerstelegram.org/?read=5226>5226</A>). 
+</p> 
+<p> 
+Extracting a spectrum from a circular region (r=20") centered on this source and background from an 
+annular region 28"-37" from the source position, we measure a net count rate of 0.50+\-0.02 
+ct/s. Assuming a constant column of N_H = 9.1e22 cm^-2, the resulting spectrum is equally well 
+characterized by both a power-law (gamma=0.60+\-0.26) and blackbody (kT=2.1+0.4-0.3 keV, 
+norm=0.9+0.4-0.3, implying an emission radius of approx. 1.2 km at 8 kpc) model. Assuming a distance 
+of 8 kpc, the source luminosity is 7.9e35 erg/s (2 - 10 keV). The observed spectrum would favor a 
+transient accreting neutron star or magnetar interpretation for this source. The observed spectral 
+shape is inconsistent with that observed from a typical accreting black hole. Inspection of the 
+source lightcurve does not reveal the presence of pulsations, though the observation was acquired in 
+PC mode (delta_t = 2.5s), thus limiting our ability to detect rapid coherent pulsations. 
+</p> 
+ 
+<p> 
+We note the presence of two catalogued CXO sources in the immediate vicinity of this source.<br /> 
+CXOU J174540.1-290016 <br /> 
+CXOGC J174540.0-290014<br /><br /> 
+ 
+Chandra observations have determined CXOGC J174540.0-290014 to be a (very-faint) X-ray transient 
+(Muno et al. 2005). However, at the current time, we cannot firmly associate this source with either 
+of the above sources and as such it is possible that the detected source is a newly active Galactic 
+center transient, which we designate SWIFT J174540.7-290015.<br /><br /> 
+ 
+Follow-up observations are encouraged to determine the nature of this source.<br /><br /> 
+ 
+The Swift/XRT Galactic Center monitoring campaign website can be found at: <a href="http://www.swift-sgra.com">http://www.swift-sgra.com</a><br /> 
+</p> 
+ 
+References:<br /> 
+Degenaar & Wijnands 2009, A&A 495, 547<br /> 
+Degenaar & Wijnands 2010, A&A 524, 69<br /> 
+Degenaar et al., 2015, JHEAp, 7, 137<br /> 
+Muno et al., 2005, ApJ 622, L113<br /></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16436 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16436> Swift X-ray monitoring observations of the Galactic center have resumed after Sun constraints </a></TD>
+<TR  valign=top><TD class="rnum" > 16106 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16106> Re-brightening of Galactic Center X-ray Transient AX J1745.6-2901 </a></TD>
+<TR  valign=top><TD class="rnum" > 14788 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14788> Swift/XRT detects a new accretion outburst from the Galactic center X-ray transient AX J1745.6-2901 </a></TD>
+<TR  valign=top><TD class="rnum" > 14378 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14378> Swift resumes X-ray monitoring observations of the Galactic center after Sun constraints </a></TD>
+<TR  valign=top><TD class="rnum" > 14047 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14047> MAXI/GSC detection of a new outburst from RX J1709.5-2639 (XTE J1709-267) </a></TD>
+<TR  valign=top><TD class="rnum" > 13839 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13839> Renewed activity of the Galactic center transient Swift J174535.5-285921 seen with Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13683 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13683> Swift/XRT detects a new outburst of the Galactic Center transient GRS 1741.9-2853 </a></TD>
+<TR  valign=top><TD class="rnum" > 13453 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13453> Swift/XRT detects (continued) activity of the Galactic center transient AX J1745.6-2901 </a></TD>
+<TR  valign=top><TD class="rnum" > 13150 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13150> Swift/XRT detects a new outburst of the Galactic Center transient AX J1745.6-2901 </a></TD>
+<TR  valign=top><TD class="rnum" > 11263 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11263> Swift resumes X-ray monitoring observations of the Galactic center in 2018 </a></TD>
+<TR  valign=top><TD class="rnum" > 10900 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10900> Swift/XRT detects activity of a very-faint X-ray transient, likely the neutron star X-ray binary AX J1745.6-2901, near Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 10859 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10859> Swift/XRT detects a new accretion outburst of the Galactic center neutron star transient GRS 1741-2853 </a></TD>
+<TR  valign=top><TD class="rnum" > 10671 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10671> MAXI/GSC detection of a weak X-ray outburst from RX J1709.5-2639 (XTE J1709-267) </a></TD>
+<TR  valign=top><TD class="rnum" > 10323 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10323> Swift/XRT detects renewed activity of the Galactic center transient AX J1745.6-2901 </a></TD>
+<TR  valign=top><TD class="rnum" > 10089 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10089> Swift resumes X-ray monitoring observations of the Galactic center in 2017 </a></TD>
+<TR  valign=top><TD class="rnum" > 9551 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9551> Swift/XRT detects renewed activity of the Galactic center transient XMM J174457-2850.3 </a></TD>
+<TR  valign=top><TD class="rnum" > 9236 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9236> Swift/XRT detects renewed activity of the Galactic center X-ray transient Swift J174535.5-285921 </a></TD>
+<TR  valign=top><TD class="rnum" > 9196 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9196> Continued Swift/XRT observations of the new Galactic center transients SWIFT J174540.2-290037 and SWIFT J174540.7-290015 </a></TD>
+<TR  valign=top><TD class="rnum" > 9152 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9152> VVV near-infrared observations of the Swift J174540.2-290037 field </a></TD>
+<TR  valign=top><TD class="rnum" > 9109 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9109> Swift/XRT detection of another active X-ray transient close to Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 9000 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9000> Hard X-ray activity from the direction to Sgr A* revealed by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 8881 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8881> Swift/XRT detects renewed activity of the Galactic center transient GRS 1741-2853 </a></TD>
+<TR  valign=top><TD class="rnum" > 8793 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8793> A Search for a Radio Counterpart to Swift J174540.7-290015 </a></TD>
+<TR  valign=top><TD class="rnum" > 8746 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8746> Chandra Position of Galactic Center X-ray Transient Swift J174540.7-290015 </a></TD>
+<TR  valign=top><TD class="rnum" > 8737 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8737> VVV near-infrared observations of the Swift J174540.7-290015 field </a></TD>
+<TR  valign=top><TD class="rnum" > 8729 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8729> Search for pulsed radio emission from SWIFT J174540.7-290015 </a></TD>
+<TR  valign=top><TD class="rnum" > 8689 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8689> Near-IR source content of the error region for SWIFT J174540.7-290015 </a></TD>
+<TR  valign=top><TD class="rnum" > 8684 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8684> INTEGRAL observations of Swift J174540.7-290015 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 8649 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=8649> New Galactic Center X-ray Transient Detected by Swift: SWIFT J174540.7-290015 </a></TD>
+<TR  valign=top><TD class="rnum" > 7023 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7023> Swift resumes X-ray monitoring observations of the Galactic center </a></TD>
+<TR  valign=top><TD class="rnum" > 5861 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5861> Continued Swift/XRT monitoring observations of the Galactic center </a></TD>
+<TR  valign=top><TD class="rnum" > 5847 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5847> Swift/XRT observations of the Galactic center have resumed </a></TD>
+<TR  valign=top><TD class="rnum" > 5332 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5332> Report on (non-)activity in the Galactic bulge region as seen by INTEGRAL  </a></TD>
+<TR  valign=top><TD class="rnum" > 5319 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5319> MAXI/GSC detection of a new X-ray outburst from RX J1709.5-2639(=XTE J1709-267) </a></TD>
+<TR  valign=top><TD class="rnum" > 5301 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5301> A new outburst from LMXB 1A 1744-361 </a></TD>
+<TR  valign=top><TD class="rnum" > 5254 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5254> Swift detection of a third burst from SGR J1745-29  </a></TD>
+<TR  valign=top><TD class="rnum" > 5246 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5246> Swift/XRT detects activity of the Galactic center transient GRS 1741-2853 </a></TD>
+<TR  valign=top><TD class="rnum" > 5241 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5241> MAXI/GSC detection of a renewed outburst from the black hole candidate H 1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 5226 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5226> New Swift/XRT observations confirm that the active Galactic center transient is AX J1745.6-2901 </a></TD>
+<TR  valign=top><TD class="rnum" > 5222 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5222> Swift/XRT monitoring observations detect an active X-ray transient near the Galactic center </a></TD>
+<TR  valign=top><TD class="rnum" > 5159 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5159> Limits on Low Frequency Radio Flux Density Changes for Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5124 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5124> Swift/BAT detection of a burst from SGR J1745-29 </a></TD>
+<TR  valign=top><TD class="rnum" > 5095 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5095> Chandra confirmation of transient X-ray activity from CXOGC J174540.0-290005 north of the Galactic Center </a></TD>
+<TR  valign=top><TD class="rnum" > 5076 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5076> Detection of radio pulsations at 22 GHz from the Magnetar PSR J1745-2900 in the archival data from 2011 </a></TD>
+<TR  valign=top><TD class="rnum" > 5074 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5074> Swift/XRT detection of an active X-ray transient near the Galactic center </a></TD>
+<TR  valign=top><TD class="rnum" > 5073 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5073> NuSTAR detection of a transient in outburst north of  Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5070 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5070> Search for pulsed radio emission from PSR J1745-2900 at 1 GHz with the GMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 5064 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5064> Polarisation profiles and rotation measure of PSR J1745-2900 measured at Effelsberg </a></TD>
+<TR  valign=top><TD class="rnum" > 5058 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5058> On-going radio observations of PSR J1745-2900 at Effelsberg, Nancay, and Jodrell Bank: flux density estimates, polarisation properties, spin-down measurement, and the highest dispersion measure measured. </a></TD>
+<TR  valign=top><TD class="rnum" > 5053 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5053> Detection by Sardinia Radio Telescope of radio pulses at 7 GHz from the Magnetar PSR J1745-2900 in the Galactic center region </a></TD>
+<TR  valign=top><TD class="rnum" > 5046 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5046> Spin-down Measurement of PSR J1745-2900: a New Magnetar </a></TD>
+<TR  valign=top><TD class="rnum" > 5043 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5043> Further radio pulsations from the direction of the NuSTAR 3.76-second X-ray pulsar, and a dispersion measure estimate. </a></TD>
+<TR  valign=top><TD class="rnum" > 5040 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5040> Detection of radio pulsations from the direction of the NuSTAR 3.76 second X-ray pulsar at 8.35 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 5037 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5037> Swift-BAT monitoring for additional bursts from SGR J1745-29 (Trigger 554491) </a></TD>
+<TR  valign=top><TD class="rnum" > 5035 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5035> Detection of radio pulsations from the direction of the Galactic center Soft Gamma-ray Repeater with Parkes and the GBT </a></TD>
+<TR  valign=top><TD class="rnum" > 5033 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5033> Searches for Dispersed Radio Pulsar Emission from the Sag A* SGR </a></TD>
+<TR  valign=top><TD class="rnum" > 5032 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5032> Chandra localization of the soft gamma repeater in the Galactic Center region </a></TD>
+<TR  valign=top><TD class="rnum" > 5027 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5027> Searches for radio pulsations from the 3.76 second NuSTAR X-ray pulsar in the Galactic centre.   </a></TD>
+<TR  valign=top><TD class="rnum" > 5025 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5025> Limits on Radio Frequency Flux Density Changes in Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5020 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5020> NuSTAR discovery of a 3.76 second pulsar in the Sgr A* region </a></TD>
+<TR  valign=top><TD class="rnum" > 5016 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5016> Continued Swift Monitoring of the Galactic Center Flare </a></TD>
+<TR  valign=top><TD class="rnum" > 5014 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5014> Brightening of Sgr A* at 32 GHz from VLA observations </a></TD>
+<TR  valign=top><TD class="rnum" > 5013 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5013> Possible brightening at 22 GHz of Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5011 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5011> Swift XRT spectrum of transient X-ray source at Sgr A*&#39;s position </a></TD>
+<TR  valign=top><TD class="rnum" > 5009 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5009> Swift/BAT detection of an SGR-like flare from near Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5008 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5008> Ongoing X-ray activity from Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5006 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5006> Large Flare from Sgr A* Detected by Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 4840 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4840> Transient X-ray burster KS 1741-293 active again </a></TD>
+<TR  valign=top><TD class="rnum" > 4471 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4471> 1E 1740.7-2942 (the Great Annihilator) enters a low-intensity state </a></TD>
+<TR  valign=top><TD class="rnum" > 3529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3529> IR counterpart candidates to the transient Swift J174535.5-285921 - UPDATE </a></TD>
+<TR  valign=top><TD class="rnum" > 3525 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3525> Chandra Localization of the Galactic Center X-ray Transient Swift J174535.5-285921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3508 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3508> The Galactic center transient Swift J174535.5-285921 has returned to quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 3481 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3481> IR counterpart candidates to the transient Swift J174535.5-285921  </a></TD>
+<TR  valign=top><TD class="rnum" > 3476 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3476> Search for an IR counterpart to the newly discovered transient Swift J174535.5-285921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3472 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3472> Swift/XRT discovers a new X-ray transient near the Galactic center: Swift J174535.5-285921 </a></TD>
+<TR  valign=top><TD class="rnum" > 2770 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2770> Swift/XRT detects new outbursts of the galactic center X-ray transients GRS 1741-2853 and XMM J174457-2850.3 </a></TD>
+<TR  valign=top><TD class="rnum" > 1531 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1531> Chandra detects activity from the Galactic X-ray transients KS 1741-293, Swift J174535.5-290135.6 and CXOGC J174535.5-290124 </a></TD>
+<TR  valign=top><TD class="rnum" > 1513 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1513> Chandra detects Swift J174535.5-290135.6 in a relatively bright state </a></TD>
+<TR  valign=top><TD class="rnum" > 1058 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1058> Long duration outbursts from the two X-ray bursters AX J1745.6-2901 and GRS 1741.9-2853 suggested by XMM-Newton observations </a></TD>
+<TR  valign=top><TD class="rnum" > 1006 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1006> Renewed activity of the Galactic center transients Swift J174535.5-290135.6 and GRS 1741.9-2853 as observed with Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 1005 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1005> Two active X-ray transients in the Galactic Center region as seen by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 904 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=904> Announcement of the Swift/BAT Hard X-ray Transient Monitor </a></TD>
+<TR  valign=top><TD class="rnum" > 892 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=892> Renewed activity of the very faint X-ray transient CXOGC J174535.5-290124 and continued activity of the neutron-star X-ray transient SAX J1747.0-2853 </a></TD>
+<TR  valign=top><TD class="rnum" > 756 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=756> INTEGRAL detects SWIFT J174535.5-290135.6 </a></TD>
+<TR  valign=top><TD class="rnum" > 753 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=753> Swift/XRT detection of a transient source in the Galactic Center </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

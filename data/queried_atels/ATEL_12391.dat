@@ -1,0 +1,135 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12391: SCAT classification of optical transients </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:27 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12390">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12392">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12391%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">SCAT classification of optical transients</h1></CENTER>
+<P ALIGN=CENTER>ATel #12391; <EM> <STRONG><A HREF="mailto:tuckerma@hawaii.edu">M A Tucker, A V Payne, A Do, B J Shappee, M E Huber (IfA), J Strader (MSU), K Z Stanek (OSU)</A></STRONG><BR> on <STRONG>15 Jan 2019; 06:49 UT</STRONG><BR>Distributed as an Instant Email Notice Supernovae<BR><EM>Credential Certification: Michael Tucker (tuckerma95@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Cataclysmic Variable, Supernovae, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+The Spectral Classification of Astronomical Transients (SCAT) survey (ATel #<A href=https://www.astronomerstelegram.org/?read=11444>11444</A>) presents the classification of 14 optical transients. We report optical spectroscopy (330-970nm) taken with the University of Hawaii 88-inch (UH88) telescope using the SuperNova Integral Field Spectrograph (SNIFS). Transients were classified using the SuperNova IDentification code (SNID, Blondin & Tonry 2007, ApJ, 666, 1024). Targets are chosen from TNS transient reports, and data from Lasair (https://lasair.roe.ac.uk/) was used when available. Redshifts given to 2 decimal places are derived with SNID, otherwise NED or host emission lines are used. All spectra are made publicly available via TNS. 
+ 
+<pre style="font-size:12px" >                                                              
+Survey Name       IAU Name    Date Obs.     Disc ATel.      Type        Phase     Redshift          Notes 
+ASASSN-18acl      2018lei    2018-12-31     ATel #<A href=https://www.astronomerstelegram.org/?read=12348>12348</A>     Ic-norm     -1 (5)    0.006            (1) 
+ZTF19aacqeai      2019ri     2019-01-12     ...             Ia-norm     +2 (6)    0.04     
+ZTF19aacsofi      2019oc     2019-01-12     ...             Ia-norm     -2 (4)    0.07 
+ATLAS19awx        2019on     2019-01-12     ...             Ia-norm     -2 (5)    0.03             (2) 
+ATLAS19awz        2019oo     2019-01-12     ...             CV/Stellar  ...       0                (3) 
+ZTF19aacijie      2019qb     2019-01-12     ---             Ia-norm     +0 (5)    0.06      
+ZTF18aacdbzx      2019qg     2019-01-12     ...             Ic-broad    +15(10)   0.080   
+ZTF19aaafgbt      2019qj     2019-01-12     ...             Ia-norm     -3 (3)    0.120 
+ZTF19aadgimr      2019qt     2019-01-12     ...             IIn         post-max? 0.035            (4) 
+ZTF19aaaheft      2019is     2019-01-13     ...             CV          ...       0                (5) 
+ZTF19aaaajtq      2019ir     2019-01-13     ---             Ia-norm     +0 (4)    0.07    
+ZTF18adcbyiw      2019gj     2019-01-13     ...             Ia-norm     +3 (2)    0.08 
+ATLAS19bdu        2019rn     2019-01-13     ATel# <A href=https://www.astronomerstelegram.org/?read=12384>12384</A>     IIb         -5 (3)    0.013            (1) 
+ATLAS19axa        2019op     2019-01-13     ...             Ia-91bg     +1 (5)    0.04 
+</pre> 
+ 
+<p> 
+1) Significant host emission in the reduced spectrum. <br /> 
+2) Already classified on TNS by Prentice et al. (TNS CRN 3402).<br /> 
+3) Noisy blue spectrum with weak Balmer emission and CaII H aand K in absorption at z=0, yet no obvious HeI or HeII lines. SDSS has a faint object at the same location (r ~ 23.5 mag), and compared to the ATLAS discovery mag indicates a ~3.5 mag outburst. We consider this a likely CV, although other stellar variability cannot be concretely ruled out. <br /> 
+4) Blue spectrum with strong Balmer and weaker HeI emission. Inconsistent with the host galaxy center, so not an AGN. However, likely host galaxy contributions in the reduced spectrum make phase determination difficult. Based on the amount of host galaxy contribution or lack thereof, SNID finds matches to SNe IIn templates from -10 days (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/1998S>SN1998S</a>) to +60 days (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/1996L>SN1996L</a>), so we conclude the true phase is likely somewhere after maximum light. <br /> 
+5) Noisy blue spectrum showing CaII H (3969A) and Hbeta absorption, Halpha in emission, and HeI absorption with emission cores at z~0. The PanSTARRS Stack Object Catalog has a faint object (g ~ 22.7 mag) at the source position, and comparison to Lasair photometry indicates an outburst of > ~6.6 mag. <br /> 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 12391 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12391> SCAT classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 12388 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12388> Spectroscopic classification of SN2019rn as a Type II supernova with Keck-II </a></TD>
+<TR  valign=top><TD class="rnum" > 12384 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12384> ATLAS19bdu (AT2019rn): discovery of a candidate SN in NGC 0877 (47 Mpc) </a></TD>
+<TR  valign=top><TD class="rnum" > 12348 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12348> Discovery of 6 ASAS-SN Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,159 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7104: Swift/UVOT constrains outburst of Nova M31 2015-02a to well  before optical detection </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:42 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7103">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7105">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7104%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/UVOT constrains outburst of Nova M31 2015-02a to well  before optical detection</h1></CENTER>
+<P ALIGN=CENTER>ATel #7104; <EM> <STRONG><A HREF="mailto:delvaux@mpe.mpg.de">Corentin Delvaux, Jochen Greiner, Wolfgang Pietsch (all MPE Garching)</A></STRONG><BR> on <STRONG>18 Feb 2015; 20:24 UT</STRONG><BR><EM>Credential Certification: J. Greiner (jcg@mpe.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, Nova</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=7158">7158</a>,   <A HREF="https://www.astronomerstelegram.org/?read=7818">7818</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Based on monitoring observations of the central region of the Andromeda Galaxy M31 
+with the Ultraviolet/Optical Telescope (UVOT) on board the Swift 
+satellite from 2015-01-17 to 2015-02-18, we derived the UV light curve (UVW1 
+filter, 181-321 nm) for the recently discovered nova M31 2015-02a (ATel 
+#<A href=http://www.astronomerstelegram.org/?read=7065>7065</A>, and 
+#<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><A href=http://www.astronomerstelegram.org/?read=7076>7076</A>). 
+  
+ 
+The following table gives the observation ID, the exposure time, the date 
+and start time of the observations, UVW1 magnitudes (Vega system) and 
+2-sigma statistical uncertainties for M31 2015-02a.  
+<br> 
+ 
+<pre> 
+ObsID        Exp      Date           Time             Magnitude 
+             [ks]                    (MJD)            (Vega) 
+00031283028  4.0      2015-01-17     57039.46          &lt;21.01 
+00031283029  3.9      2015-01-25     57047.31        20.19&plusmn;0.52 
+00031283030  4.1      2015-02-02     57055.24        18.90&plusmn;0.16 
+00031283031  3.2      2015-02-10     57063.55        18.87&plusmn;0.17 
+00031283032  3.7      2015-02-14     57067.48        19.88&plusmn;0.40 
+00031283033  1.1      2015-02-18     57071.28          &gt;19.50 
+</pre> 
+<br>   
+The systematic uncertainty of these magnitudes is estimated to be 0.03 mag. 
+<br><br> 
+ 
+M31 2015-02a has been detected by Swift/UVOT already 20 days before the 
+first optical detection at Feb 13.75625 UT as reported in ATel #<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><A 
+href=http://www.astronomerstelegram.org/?read=7065>7065</A>. The upper 
+limit on 2015-01-17 constrains the outburst time to Jan 18-24. The nova 
+seems to have reached its maximum in the UVW1 filter around 2015-02-10 and 
+appears to have faded since then.  
+<br><br> 
+ 
+We encourage spectroscopic observations of M31 2015-02a. 
+ 
+<br><br> 
+We would like to thank the Swift Team for making these observations 
+possible, in particular N. Gehrels, the duty scientists, as well as the 
+science planners.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 10040 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10040> Swift UV/X-ray non-detection of the recurrent nova M31N 2007-11f </a></TD>
+<TR  valign=top><TD class="rnum" > 10001 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10001> Additional Photometry for nova M31N 2016-12e and classification as a recurrent nova (= M31N 2007-11f) </a></TD>
+<TR  valign=top><TD class="rnum" > 9942 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9942> Spectroscopic confirmation and photometry of the nova candidate M31N 2016-12e </a></TD>
+<TR  valign=top><TD class="rnum" > 9912 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9912> MASTER Independent  Detection: Possible Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 7921 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7921> H-alpha confirmation of novae in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 7834 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7834> Possible Nova in M31 detected by MASTER-IAC </a></TD>
+<TR  valign=top><TD class="rnum" > 7818 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7818> Nova 2015-02a in M31 brightens up again </a></TD>
+<TR  valign=top><TD class="rnum" > 7795 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7795> Optical Nova Candidate in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 7189 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7189> Discovery of a Slowly-Evolving and Faint Probable Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 7158 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7158> Spectral confirmation of the M31 novae M31N 2015-02a and M31N 2015-02b (= M31N 2006-11c) </a></TD>
+<TR  valign=top><TD class="rnum" > 7142 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7142> Optical light curve parameters of the M31 recurrent nova M31N 2006-11c during its 2015 outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 7116 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7116> M31N 2006-11c appears to be spatially coincident with PNV J00413317+4110124 and hence a recurrent nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 7113 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7113> Discovery of an Apparent Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7104 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7104> Swift/UVOT constrains outburst of Nova M31 2015-02a to well  before optical detection </a></TD>
+<TR  valign=top><TD class="rnum" > 7076 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7076> Optical confirmation of the nova candidate in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 7065 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7065> Optical Nova Candidate in M31 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

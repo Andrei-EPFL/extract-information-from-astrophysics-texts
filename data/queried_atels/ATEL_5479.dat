@@ -1,0 +1,125 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5479: MAXI J1828-249: Swift UV counterpart and XRT spectral fit </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:52 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5478">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5480">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5479%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI J1828-249: Swift UV counterpart and XRT spectral fit</h1></CENTER>
+<P ALIGN=CENTER>ATel #5479; <EM> <STRONG><A HREF="mailto:kennea@swift.psu.edu">J. A. Kennea (PSU), M. Linares (IAC, Spain), H. A. Krimm (CRESST/GSFC/USRA), P. A. Evans (U Leicester),, P. Romano (INAF-IASF PA), V. Mangano (PSU), P. Curran (Curtin), K. Yamaoka (Nagoya U) and H. Negoro (Nihon U.) </A></STRONG><BR> on <STRONG>17 Oct 2013; 04:20 UT</STRONG><BR><EM>Credential Certification: Jamie A. Kennea (kennea@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=5482">5482</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5483">5483</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5484">5484</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5492">5492</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5559">5559</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5886">5886</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5911">5911</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>At 19:52UT on October 16th, 2013, Swift took a 1ks long target-of-opportunity observation of MAXI J1828-249 (Nakahira et al, ATEL #<A href=https://www.astronomerstelegram.org/?read=5474>5474</A>), utilizing XRT in Windowed Timing (WT) mode to avoid pile-up, and with UVOT using the uvm2 filter. We detect an uncatalogued UV point source in the UVOT data at the following location: RA/Dec(J2000) = 277.241958, -25.029412, which is equivalent to: 
+<br> 
+<br>RA(J2000) = 18h 28m 58.07 
+<br>Dec(J2000) = -25d 01m 45.88 
+ 
+<p>with an estimated uncertainty of 0.03 arc-seconds. This position lies 4.3 arc-seconds from center the XRT error circle reported by Kennea et al (ATEL #<A href=https://www.astronomerstelegram.org/?read=5478>5478</A>). The brightness of the new point source is uvm2 = 18.64 +/- 0.04 (stat) +/- 0.03 (sys), utilizing the AB system, this magnitude has not been corrected for interstellar reddening. We find no catalogued point source (searching using the VizieR tool -<A href="http://vizier.u-strasbg.fr/viz-bin/VizieR"> http://vizier.u-strasbg.fr/viz-bin/VizieR </A> ), at this position and therefore suggest that this is likely the UV counterpart of MAXI J1828-249. We note that the appearance of a UV counterpart is similar to the behavior seen in Galactic Black Hole X-ray Binaries with modest extinction, e.g. MAXI J1659-152 (Kennea et al., 2011, ApJ, 736, 22; Kuulkers et al., 2013, A&A, 552, 32).  
+ 
+<p>Analyzing the XRT WT mode data, we find that the source is very bright in X-rays, with a count rate of ~213 XRT count/s. Fitting the spectrum with an absorbed (XSPEC TBabs with abundance set to "wilm") disk blackbody (XSPEC diskbb) + power-law model, we find the following parameters: N<sub>H</sub> = 0.44 +/- 0.04 x 10<sup>22</sup> cm<sup>-2</sup>, kT_in = 0.68 +/- 0.03 keV, photon index = 2.86 +/- 0.13, with a reduced chi^2 = 0.92 (343 dof). We note that an absorbed diskbb model is a poorer fit (reduced chi^2 = 2.26 for 345 dof), as is an absorbed power-law model (reduced chi^2 = 2.90 for 345 dof). The flux in the 0.5 - 10 keV band is 5.8 +/- 0.1 x 10<sup>-9</sup> erg s<sup>-1</sup> cm<sup>-2</sup>, uncorrected for absorption.  
+ 
+<p>Given the presence of a strong disk component required by the spectral fit, and the apparently soft power-law component, it appears as if MAXI J1828-249 may be evolving towards the soft state. We note however that given the limited energy range of XRT, measurement of the power-law photon index may be inaccurate when performing fits that contain multiple continuum components. Fixing the photon index at the INTEGRAL measured value of 1.7 (Filippova et al., ATEL #<A href=https://www.astronomerstelegram.org/?read=5476>5476</A>), gives a poorer, but still statistically acceptable fit (reduced chi^2 = 1.08 for 344 dof). 
+ 
+<p>Observations of this new transient with Swift are on-going.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 5911 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5911> A radio counterpart to the X-ray transient MAXI J1828-249 detected with the ATCA </a></TD>
+<TR  valign=top><TD class="rnum" > 5886 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5886> Swift/XRT Observation of MAXI J1828-249 in the Hard State </a></TD>
+<TR  valign=top><TD class="rnum" > 5559 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5559> MAXI J1828-249: REM optical/NIR observations </a></TD>
+<TR  valign=top><TD class="rnum" > 5492 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5492> INTEGRAL/IBIS and Swift/XRT follow up softening of MAXI J1828-249 </a></TD>
+<TR  valign=top><TD class="rnum" > 5484 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5484> Radio non-detection of MAXI J1828-249 </a></TD>
+<TR  valign=top><TD class="rnum" > 5483 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5483> MAXI/GSC detection of a possible hard-to-soft state transition in the initial phase of  the outburst and further brightening of MAXI J1828-249 </a></TD>
+<TR  valign=top><TD class="rnum" > 5482 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5482> MAXI J1828-249: GROND observations of the optical/NIR counterpart </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5479 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5479> MAXI J1828-249: Swift UV counterpart and XRT spectral fit </a></TD>
+<TR  valign=top><TD class="rnum" > 5478 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5478> MAXI J1828-249: Swift detection and localization </a></TD>
+<TR  valign=top><TD class="rnum" > 5476 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5476> INTEGRAL detection of hard X-ray emission from MAXI J1828-249 </a></TD>
+<TR  valign=top><TD class="rnum" > 5474 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5474> MAXI/GSC discovery of a new soft X-ray transient MAXI J1828-249 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

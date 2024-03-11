@@ -1,0 +1,160 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3585: Further Analysis of the archival HST images of PTF11kly in M101 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:53 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3584">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3586">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3585%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Further Analysis of the archival HST images of PTF11kly in M101</h1></CENTER>
+<P ALIGN=CENTER>ATel #3585; <EM> <STRONG><A HREF="mailto:weidong@astron.berkeley.edu">Weidong Li (UCB), Peter Nugent (LBL/UCB), Josh Bloom (UCB), Alexei V.  Filippenko (UCB), and Saurabh Jha (Rutgers), report on behalf of a large collaboration:</A></STRONG><BR> on <STRONG>25 Aug 2011; 15:17 UT</STRONG><BR><EM>Credential Certification: Weidong Li (weidong@astron.berkeley.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3623">3623</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+ 
+We performed preliminary photometry on the HST/ACS data of M101 reported by Li et 
+al. (ATEL #<A href=https://www.astronomerstelegram.org/?read=3582>3582</A>). Two different approaches, one following the recipe by Sirianni et 
+al. (2005, PASP 117, 1049) and the other utilizing the HSTphot/dolphot pipeline 
+developed by Andrew Dolphin (2000, PASP 112, 1383), yielded similar results. The 
+3-sigma detection limits (in the VEGAMAG system) for the F435W, F555W, and F814W 
+images are B = 27.4, V = 27.0, and I = 26.3, respectively. Star "1" has I = 24.9 +/- 
+0.1, and is not detected in the F555W or F435W images. Star "2" has I = 25.0 +/- 
+0.1, V = 26.8 +/- 0.2, and is not detected in F435W. 
+ 
+<p> 
+ 
+Adopting a distance modulus of DM = 29.05 mag for M101 (Stetson et al. 1998, ApJ 
+508, 491; Shappee & Stanek 2011, ApJ, 733, 124) and assuming no host galaxy 
+reddening toward the objects in the neighborhood of PTF11kly (the Milky Way 
+reddening in the direction of M101 is negligible), the above photometry suggest the 
+following: 
+ 
+<p> 
+ 
+(a) If the progenitor system of PTF11kly is not detected in the HST/ACS images,  the 
+limiting absolute magnitudes [M(B) > -1.7, M(V) > -2.0, and M(I) > -2.8] cannot rule 
+out a red giant star as the binary companion to the white dwarf that exploded as 
+PTF11kly. 
+ 
+<p> 
+ 
+(b) Both Star "1" and "2" have M(I) = -4, and (V - I) colors of 1.8 mag or redder, 
+and are thus red giant stars. If one of the two stars is associated with PTF11kly, 
+it would suggest at least some SNe Ia come from white dwarfs in binary systems with 
+red giant companions. 
+ 
+<p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 7392 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7392> Extremely Late-Time Photometric Observations of SN 2011fe </a></TD>
+<TR  valign=top><TD class="rnum" > 5714 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5714> LSQ13dsm is a pre-maximum type Ia supernova, classification by FIRE near-infrared spectroscopy </a></TD>
+<TR  valign=top><TD class="rnum" > 3822 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3822> Constraints on the gamma-ray emission of SN 2011fe after the maximum of light as obtained by INTEGRAL/SPI </a></TD>
+<TR  valign=top><TD class="rnum" > 3696 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3696> Swift Discovery of a Luminous New X-ray Source in M101 near SN2011fe </a></TD>
+<TR  valign=top><TD class="rnum" > 3683 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3683> Bounds to the gamma--ray flux emitted by SN 2011fe before the maximum of light as obtained by INTEGRAL/SPI </a></TD>
+<TR  valign=top><TD class="rnum" > 3642 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3642> Continued Swift monitoring campaign of SN2011fe </a></TD>
+<TR  valign=top><TD class="rnum" > 3623 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3623> No progenitor detection for PTF11kly/SN2011fe in Hubble Space Telescope pre-explosion images </a></TD>
+<TR  valign=top><TD class="rnum" > 3620 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3620> RTT-150 optical follow-up observations of SN2011fe (PTF11kly) </a></TD>
+<TR  valign=top><TD class="rnum" > 3607 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3607> Myungshin Im, Won-Kee Park, Changsu Choi, Yiseul Jeon, Ji-Hoon Kim (CEOU/SNU), Giseon Baek, Young-Seok Oh, Soojong Pak (Kyunghee Univ.) </a></TD>
+<TR  valign=top><TD class="rnum" > 3605 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3605> Near-Infrared follow-up of SN2011fe </a></TD>
+<TR  valign=top><TD class="rnum" > 3602 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3602> Chandra Non-detection of X-ray Emission from PTF11kly  </a></TD>
+<TR  valign=top><TD class="rnum" > 3598 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3598> Nova M101-1997-02 is not the progenitor of PTF11kly, the recent type Ia supernova in M101 </a></TD>
+<TR  valign=top><TD class="rnum" > 3597 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3597> EVLA Radio Observations of SN 2011fe </a></TD>
+<TR  valign=top><TD class="rnum" > 3594 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3594> Continued Swift/UVOT Monitoring of PTF11kly / SN2011fe </a></TD>
+<TR  valign=top><TD class="rnum" > 3593 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3593> Evidence for X-ray emission from the type Ia SN PTF11kly (Erratum) </a></TD>
+<TR  valign=top><TD class="rnum" > 3592 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3592> Evidence for X-ray emission from the type Ia SN PTF11kly </a></TD>
+<TR  valign=top><TD class="rnum" > 3590 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3590> Swift/UVOT Observations of PTF11kly </a></TD>
+<TR  valign=top><TD class="rnum" > 3589 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3589> Pre-Explosion Chandra Observations of PTF11kly </a></TD>
+<TR  valign=top><TD class="rnum" > 3588 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3588> Metallicity at Galactocentric Radius of Type Ia SN PTF11kly in M101  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3585 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3585> Further Analysis of the archival HST images of PTF11kly in M101 </a></TD>
+<TR  valign=top><TD class="rnum" > 3584 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3584> No detected X-ray counterpart to type Ia SN PTFkly </a></TD>
+<TR  valign=top><TD class="rnum" > 3583 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3583> Lick/Kast Spectroscopy Confirms PTF11kly is a Type Ia Supernova </a></TD>
+<TR  valign=top><TD class="rnum" > 3582 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3582> Analysis of the archival HST images of PTF11kly in M101 </a></TD>
+<TR  valign=top><TD class="rnum" > 3581 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3581> Young Type Ia Supernova PTF11kly in M101 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,139 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13716: VLA radio detection of the new X-ray transient SRGt J071522.1-191609 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:09 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13715">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13717">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13716%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">VLA radio detection of the new X-ray transient SRGt J071522.1-191609</h1></CENTER>
+<P ALIGN=CENTER>ATel #13716; <EM> <STRONG><A HREF="mailto:a.j.vandeneijnden@uva.nl">J. van den Eijnden, N. Degenaar, R. Wijnands, T. Russell, M. Stoop (Univ. of Amsterdam), M. Armas Padilla (Instituto de Astrofisica de Canarias), D. M. Russell (NYU Abu Dhabi), D. Maitra (Wheaton College), C. O. Heinke, G. R. Sivakoff (Univ. of Alberta), A. W. Shaw (Univ. of Nevada, Reno),  T. J. Maccarone (Texas Tech Univ.), J. C. A. Miller-Jones, A. Bahramian (ICRAR-Curtin)</A></STRONG><BR> on <STRONG>8 May 2020; 14:03 UT</STRONG><BR><EM>Credential Certification: Jakob Van den Eijnden (a.j.vandeneijnden@uva.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Black Hole, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13717">13717</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13718">13718</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> Following the eROSITA discovery of the new X-ray transient SRGt J071522.1-191609 (ATel #<A href=https://www.astronomerstelegram.org/?read=13657>13657</A>) and the first follow-up observation using the X-ray telescope (XRT) on board the Neil Gehrels Swift Observatory (ATel #<A href=https://www.astronomerstelegram.org/?read=13661>13661</A>), we triggered an X-ray and radio monitoring program using Swift/XRT and the Karl G. Jansky Very Large Array (VLA).  
+ 
+<p> The VLA performed an initial observation of SRGt J071522.1-191609 on 27 April 2020 22:09 UT to 28 April 2020 00:08 UT, while the array was in its C configuration. We observed in 8-bit mode, with two sub-bands centred at 4.5 and 7.5 GHz with 1 GHz bandwidth each. For primary and secondary calibration, we used 3C48 (0137+331) and the nearby calibrator J0725-1904, respectively. We then used the Common Astronomy Software Applications package (CASA) version 4.7.2 (McMullin et al. 2007, ASPC, 376, 127) to analyse the data. We imaged Stokes I using a Briggs weighting scheme, setting the robust parameter to 0 to balance sensitivity and minimise the effects from a brighter background radio source 5.56' away.  
+ 
+<p> SRGt J071522.1-191609 is clearly detected at both 4.5 and 7.5 GHz. To measure its flux density, we applied the imfit-task in CASA to fit an elliptical Gaussian in the image plane, using the FWHM and angle  of the synthesized beam (4.2" x 1.9", and position angle -8.3 degrees East of North at 7.5 GHz). We measure flux densities of 193 +/- 22 &mu;Jy and 176 +/- 7 &mu;Jy at 4.5 and 7.5 GHz, respectively. The spectral index is &alpha; = -0.18 +/- 0.25 (where the flux density S<sub>&nu;</sub> &prop; &nu;<sup>&alpha;</sup>). This is consistent with a flat radio spectrum from a self-absorbed, compact jet launched by an X-ray binary or, potentially, a steep spectrum (&alpha; ~ -0.7) typical of jet ejecta.  
+ 
+<p> The radio position of SRGt J071522.1-191609 at 7.5 GHz is: </br> 
+RA (J2000) = 07h 15m 21.88s +/- 0.01s</br> 
+Dec (J2000) = -19d 16' 05.0" +/- 0.4",</br> 
+ 
+<p> The positional accuracy is limited by standard VLA systematics at 10% of the synthesized beam. The radio position (1.4" from the Swift/XRT position reported in ATel #<A href=https://www.astronomerstelegram.org/?read=13661>13661</A>) is within the Swift/XRT 90%-confidence region and consistent with the optical counterpart suggested in ATels #<A href=https://www.astronomerstelegram.org/?read=13663>13663</A> and #<A href=https://www.astronomerstelegram.org/?read=13669>13669</A>. 
+ 
+<p> Swift/XRT observed SRGt J071522.1-191609 on 28 April 2020 for 1 ks between 09:28 and 09:46 UT (ObsID 13484002). We used the online XRT pipeline (https://www.swift.ac.uk; Evans et al. 2009, MNRAS, 397, 1177) to extract the PC-mode X-ray spectrum. Fitting an absorbed power law model using C-statistics with XSPEC v12.10.1 (Arnaud 1996, ASPC, 101, 17), we find a hydrogen column density of N_H = (1.2 +/- 0.3)E+22 cm<sup>-2</sup> and a power law index of Gamma = 1.91 +/- 0.25, both consistent with the values reported for the first XRT observation in ATel #<A href=https://www.astronomerstelegram.org/?read=13661>13661</A>. We measure an unabsorbed X-ray flux of (2.0 +/- 0.3)E-11 erg s<sup>-1</sup> cm<sup>-2</sup> ((1.15 +/- 0.15)E-11 erg s<sup>-1</sup> cm<sup>-2</sup>) in the 0.5-10 keV (2-10 keV) band.  
+ 
+<p> The quasi-simultaneous radio and X-ray measurements correspond to 5-GHz and 0.5-10 keV luminosities of L_R = 5.7E+28 (D/7 kpc)<sup>2</sup> erg s<sup>-1</sup> and L_X = 1.1E+35 (D/7 kpc)<sup>2</sup> erg s<sup>-1</sup>, respectively. These luminosities support an X-ray binary nature of SRGt J071522.1-191609; the source is a very faint X-ray transient candidate (i.e. peak X-ray luminosity below 1E+36 erg s<sup>-1</sup>) for source distances nearer than ~20 kpc. Depending on the distance, the radio and and X-ray luminosities are consistent with both the observed sample of black hole X-ray binaries and the radio-brightest neutron star X-ray binaries (e.g. Bahramian et al. 2018; https://github.com/bersavosh/XRB-LrLx_pub).  
+ 
+<p> We thank the Swift and VLA observatories for rapidly scheduling and performing these observations. Further X-ray and radio monitoring is ongoing, and we encourage multi-wavelength follow-up observations. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14664 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14664> X-ray dimming and hardening, a newly launched X-ray outflow, and optical dimming of the nuclear transient AT2019avd/eRASStJ082337+042303/ZTF19aaiqmgl: NICER observations </a></TD>
+<TR  valign=top><TD class="rnum" > 14036 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14036> X-ray flaring of the nuclear transient AT2019avd/eRASStJ082337+042303/ZTF19aaiqmgl: Swift and NICER observations </a></TD>
+<TR  valign=top><TD class="rnum" > 13718 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13718> Erratum to ATel #13717 </a></TD>
+<TR  valign=top><TD class="rnum" > 13717 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13717> Spectroscopic classification of AT2019avd/ZTF19aaiqmgl/eRASSt J082337+042303 as a NLSy1 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13716 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13716> VLA radio detection of the new X-ray transient SRGt J071522.1-191609 </a></TD>
+<TR  valign=top><TD class="rnum" > 13712 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13712> eRASSt J082337+042303: A bright, ultra-soft, high-amplitude transient in the direction of 2MASX J08233674+042300 </a></TD>
+<TR  valign=top><TD class="rnum" > 13672 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13672> MASTER prediscovery optical counterpart of SRGt J071522.1-191609 observations </a></TD>
+<TR  valign=top><TD class="rnum" > 13669 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13669> Optical counterpart of the new X-ray transient SRGt J071522.1-191609 </a></TD>
+<TR  valign=top><TD class="rnum" > 13663 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13663> Possible optical counterpart of SRGt J071522.1-191609 </a></TD>
+<TR  valign=top><TD class="rnum" > 13662 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13662> No bright optical counterpart to the X-ray transient SRGt J071522.1-191609 </a></TD>
+<TR  valign=top><TD class="rnum" > 13661 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13661> Swift follow up observation of SRGt J071522.1-191609 </a></TD>
+<TR  valign=top><TD class="rnum" > 13657 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13657> SRGt J071522.1-191609: SRG/eROSITA discovery of a bright transient X-ray source  </a></TD>
+<TR  valign=top><TD class="rnum" > 13238 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13238> The X-ray Spectral Change and Light Curve of the TDE Candidate AT2019pev/ZTF19abvgxrq </a></TD>
+<TR  valign=top><TD class="rnum" > 13213 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13213> Chandra LETG X-ray Grating Observations of AT2019pev/ZTF19abvgxrq </a></TD>
+<TR  valign=top><TD class="rnum" > 13170 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13170> INTEGRAL observation of the nuclear transient AT2019pev and the TDE candidate AT2019qiz </a></TD>
+<TR  valign=top><TD class="rnum" > 13163 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13163> Early Chandra X-ray Spectroscopy of the Nuclear Transient AT2019pev </a></TD>
+<TR  valign=top><TD class="rnum" > 13135 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13135> AMI-LA radio upper limits of the nuclear optical transient AT2019PEV </a></TD>
+<TR  valign=top><TD class="rnum" > 13132 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13132> NICER follow-up of rapidly variable and rising nuclear transient AT2019pev </a></TD>
+<TR  valign=top><TD class="rnum" > 13127 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13127> X-ray Bright Nuclear Transient with Bowen Fluorescence Lines </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

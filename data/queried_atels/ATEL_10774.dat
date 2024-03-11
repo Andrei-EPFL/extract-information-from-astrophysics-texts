@@ -1,0 +1,145 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10774: Archival Data Spectral Energy Distribution and Variability of the ASASSN-17mt Transient </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:37 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10773">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10775">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10774%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Archival Data Spectral Energy Distribution and Variability of the ASASSN-17mt Transient</h1></CENTER>
+<P ALIGN=CENTER>ATel #10774; <EM> <STRONG><A HREF="mailto:peter.pessev@gtc.iac.es">Peter Pessev (GRANTECAN, IAC, ULL)</A></STRONG><BR> on <STRONG>24 Sep 2017; 23:33 UT</STRONG><BR><EM>Credential Certification: Peter Pessev (peter.pessev@gtc.iac.es)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Far-Infra-Red, Infra-Red, Optical, Request for Observations, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>The ASASSN-17mt transient was recently reported by the ongoing All Sky Automated Survey for SuperNovae (ASAS-SN), as a possible classical nova or a bright CV. The historic light curve, based on the ASAS-SN observations, could be seen in ATel #<A href=https://www.astronomerstelegram.org/?read=10772>10772</A>. On both 2017-09-23.40UT and 2017-09-24.39UT, the source was reported with V~11.3 mag. </p> 
+ 
+ 
+<p>A comprehensive search of the available surveys data on the reported location was carried out. The data is given below, organized by increasing wavelength. The bulk of the optical information is based on the PPMXL catalogue, the V band data is from the NOMAD1 catalogue.</p> 
+ 
+<br>Survey      SourceID              Distance  Band   Magnitude   MagErr</br> 
+<br>PPMXL       6174775978413473599   0.00015   B2     17.39             </br> 
+<br>NOMAD1      0422-0196640          0.00019   V      16.66             </br> 
+<br>Gaia        5328722974475504256   0.00013   G      16.367            </br>  
+<br>PPMXL       6174775978413473599   0.00015   R1     15.09             </br> 
+<br>PPMXL       6174775978413473599   0.00015   R2     15.38             </br> 
+<br>PPMXL       6174775978413473599   0.00015   I      14.97             </br> 
+<br>2MASS       08502962-4745283      0.00015   J      13.807      0.038 </br> 
+<br>2MASS       08502962-4745283      0.00015   H      13.310      0.047 </br> 
+<br>2MASS       08502962-4745283      0.00015   Ks     13.043      0.041 </br> 
+<br>WISE        J085029.63-474528.0   0.00021   W1     12.673      0.024 </br> 
+<br>WISE        J085029.63-474528.0   0.00021   W2     12.595      0.025 </br> 
+<br>WISE        J085029.63-474528.0   0.00021   W3     10.373      0.143 </br> 
+<br>WISE        J085029.63-474528.0   0.00021   W4      7.935      0.296 </br> 
+ 
+<p>The reported SED spans from ~0.4 to 22 microns and in the photometric systems of the surveys. According to the Schlafly & Finkbeiner 2011 (ApJ 737, 103) reddening map, we have Av = 3.03, Aj = 0.82 and Ak = 0.35, which transfers to (V-Ks)0 ~ 0.94 and (J-Ks)0 ~ 0.3. Both values refer to a F type star (Ducati et al. 2001, ApJ 558, 309). </p> 
+ 
+<p>There is photometry from two epochs, available in the USNO-B1.0 catalogue:</p> 
+ 
+<br>Survey      SourceID              Distance  Epoch    Band   Magnitude</br> 
+<br>USNO-B1.0   0422-0194885          0.00027   1984.7   B2     17.39    </br>          
+<br>USNO-B1.0   0422-0194883          0.00019   1980.5   R1     16.08    </br>          
+<br>USNO-B1.0   0422-0194885          0.00027   1984.7   R1     15.09    </br>          
+<br>USNO-B1.0   0422-0194885          0.00027   1984.7   R2     15.38    </br>          
+<br>USNO-B1.0   0422-0194883          0.00019   1980.5   I      17.87    </br>          
+<br>USNO-B1.0   0422-0194885          0.00027   1984.7   I      14.97    </br>          
+ 
+<p>There is a dR1 ~ 1 mag and dI ~ 2.9 mag between the 1980.5 and 1984.7 observations. (Unfortunately no information about the measurement uncertainties).</p> 
+ 
+<p>Based on the progenitor colours/rough spectral type, historic photometry and the duration of the seasonal gap in the ASAS-SN observations, ASASSN-17mt could be a recurrent nova that went off after the last observations of the field and is now on the decline. As noted in ATel #<A href=https://www.astronomerstelegram.org/?read=10772>10772</A>, further observations (especially spectroscopy) are needed to constrain the nature of the transient. </p> 
+ 
+This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France. This publication makes use of data products from the Two Micron All Sky Survey, which is a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronautics and Space Administration and the National Science Foundation. This research has made use of the NASA/ IPAC Infrared Science Archive, which is operated by the Jet Propulsion Laboratory, California Institute of Technology, under contract with the National Aeronautics and Space Administration.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11649 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11649> Discovery of [Fe X] and super-soft X-ray emission from the gamma-ray nova ASASSN-17mt (Nova Vel 2017) </a></TD>
+<TR  valign=top><TD class="rnum" > 10977 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10977> A new Fermi-LAT source in the direction of ASASSN-17mt </a></TD>
+<TR  valign=top><TD class="rnum" > 10795 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10795> Spectroscopic confirmation of ASASSN-17mt as a classical nova in the optically thick (Fe curtain) stage  </a></TD>
+<TR  valign=top><TD class="rnum" > 10785 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10785> Multi-Band Photometry of a Bright Galactic Plane Transient ASASSN-17mt Supports the Nova Scenario </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10774 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10774> Archival Data Spectral Energy Distribution and Variability of the ASASSN-17mt Transient </a></TD>
+<TR  valign=top><TD class="rnum" > 10772 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10772> ASAS-SN Discovery of a Possible Bright Galactic Nova ASASSN-17mt </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

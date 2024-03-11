@@ -1,0 +1,173 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10675: FRB 121102: Detection at 4 - 8 GHz band with Breakthrough Listen backend at Green Bank </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:34 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10674">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10676">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10675%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">FRB 121102: Detection at 4 - 8 GHz band with Breakthrough Listen backend at Green Bank</h1></CENTER>
+<P ALIGN=CENTER>ATel #10675; <EM> <STRONG><A HREF="mailto:vishalg@berkeley.edu">Gajjar, Vishal (University of California, Berkeley, USA), Andrew P. V. Siemion (University of California, Berkeley, USA),        David H. E. MacMahon (University of California, Berkeley, USA), Steve Croft (University of California, Berkeley, USA), Gregory Hellbourg (University of California, Berkeley, USA), Howard Isaacson (University of California, Berkeley, USA), J. Emilio Enriquez (University of California, Berkeley, USA), Danny C. Price (University of California, Berkeley, USA), Matthew Lebofsky (University of California, Berkeley, USA), David DeBoer (University of California, Berkeley, USA), Dan Werthimer (University of California, Berkeley, USA), Jack Hickish (University of California, Berkeley, USA), Casey Brinkman (University of Vermont, Burlington, USA), Shami Chatterjee (University of Cornell, Ithaca, USA), Scott Ransom (University of Virginia, Charlottesville, USA)</A></STRONG><BR> on <STRONG>29 Aug 2017; 03:11 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Steve Croft (scroft@astro.berkeley.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Transient, Fast Radio Burst</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=10693">10693</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11376">11376</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>On Saturday, August 26 at 13:51:44 UTC we initiated observations of the well-known repeating fast radio burst FRB 121102 [Spitler et al., Nature, 531, 7593 202-205, 2016] using the Breakthrough Listen Digital Backend with the C-band receiver  
+at the Green Bank Telescope.  We recorded baseband voltage data across 5.4375 GHz of bandwidth, completely covering the C-band receiver's nominal 4-8 GHz band [MacMahon et al. arXiv:1707.06024v2].  Observations were conducted over ten 30-minute scans, as detailed in Table 1.  
+ 
+Immediately after observations, the baseband data were reduced to form high time resolution (300 us integration) Stokes-I products using a GPU-accelerated spectroscopy suite. These reduced products were searched for dispersed pulses consistent with the known dispersion measure of FRB 121102 (557 pc cm^-3); baseband voltage data were preserved. 
+ 
+We detected 15 bursts above our detection threshold of 10 sigma in the first two 30-minute scans, denoted 11A-L and 12A-B in Table 2.  In Table 2, we include the detection signal-to-noise ratio (SNR) of each burst, along with a very rough estimate of pulse energy density assuming a 12 Jy system equivalent flux density, 300 us pulse width, and uniform 3800 MHz bandwidth. 
+ 
+We note the following phenomenological properties of the detected bursts: 
+ 
+1. Bursts show marked changes in spectral extent, with characteristic spectral structure in the 100 MHz - 1 GHz range. 
+  
+2. Several bursts appear to peak in brightness at frequencies above 6 GHz.  
+ 
+ 
+<pre> 
+Table 1:  
+ 
+Scan No. |    MJD        |    Duration (min)  | No. Bursts detected  
+----------------------------------------------------------------------- 
+11       |  57991.5776   |        30          |       12      
+12       |  57991.5986   |        30          |       3  
+13       |  57991.6196   |        30          |       0 
+14       |  57991.6406   |        30          |       0 
+15       |  57991.6616   |        30          |       0  
+16       |  57991.6825   |        30          |       0 
+17       |  57991.7035   |        30          |       0 
+18       |  57991.7245   |        30          |       0 
+19       |  57991.7454   |        30          |       0 
+20       |  57991.7664   |        20          |       0 
+ 
+</pre> 
+ 
+<pre> 
+Table 2: 
+ 
+ 
+Burst   | SNR* | Energy Density   |    Time*       | Sample  
+        |      |    (Jy us)       |     (s)        |        
+------------------------------------------------------------- 
+11G     | 60.6 |     144.5        |    597.612     | 1709782  
+11A     | 47.9 |     114.2        |    16.2505     | 46493    
+11C     | 47.2 |     112.5        |    323.352     | 925118   
+11D     | 25.6 |     61.0         |    344.768     | 986388   
+11E     | 24.6 |     58.7         |    356.033     | 1018619  
+11F     | 21.2 |     50.5         |    356.034     | 1018620  
+11L     | 20.8 |     49.6         |    1454.55     | 4161497  
+12B     | 20.7 |     49.4         |    743.071     | 2125942  
+12A     | 13.6 |     32.4         |    104.922     | 300184   
+11J     | 12.3 |     29.3         |    1036.42     | 2965234  
+11I     | 11.6 |     27.7         |    769.864     | 2202599  
+11K     | 11.1 |     26.5         |    1142.41     | 3268458  
+12C     | 10.8 |     25.7         |    1526.39     | 4367026  
+11H     | 10.6 |     25.3         |    691.83      | 1979341  
+11B     | 10.4 |     24.8         |    285.436     | 816640   
+ 
+* seconds from tstart = MJD 57991.5776 
+ 
+</pre> 
+ 
+These are the highest frequency and widest bandwidth detections of bursts from FRB 121102 obtained to-date.  Additional fully calibrated full-Stokes analysis employing coherent dedispersion on raw voltage data is ongoing. 
+ 
+These observations may indicate FRB 121102 is currently in a heightened activity state [Law et al. arXiv:1705.07553], and follow-on observations are encouraged, particularly at higher radio frequencies. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://104.197.48.230/frb-121102-c-band-using-bl-backend-at-gbt/">Plots are available here</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11438 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11438> FRB180301: Xinglong GWAC_F60 optical upper limit </a></TD>
+<TR  valign=top><TD class="rnum" > 11417 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11417> FRB180311: AstroSat CZTI upper limits and correction to FRB180301 upper limits </a></TD>
+<TR  valign=top><TD class="rnum" > 11413 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11413> FRB180301: AstroSat CZTI upper limits </a></TD>
+<TR  valign=top><TD class="rnum" > 11396 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11396> A second fast radio burst discovered with Parkes Telescope within 50 hours: FRB180311 in the direction of PSR J2129-5721 </a></TD>
+<TR  valign=top><TD class="rnum" > 11386 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11386> INTEGRAL serendipitous upper limits on FRB180301 </a></TD>
+<TR  valign=top><TD class="rnum" > 11376 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11376> Detection of a new fast radio burst during Breakthrough Listen observations </a></TD>
+<TR  valign=top><TD class="rnum" > 10693 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10693> Detection of a bright burst from FRB 121102 with Apertif at the Westerbork Synthesis Radio Telescope. </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10675 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10675> FRB 121102: Detection at 4 - 8 GHz band with Breakthrough Listen backend at Green Bank </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

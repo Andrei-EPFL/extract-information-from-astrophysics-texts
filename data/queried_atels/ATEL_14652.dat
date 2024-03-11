@@ -1,0 +1,117 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14652: Confirmation of a change in the emission properties of PSR J1713+0747 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:39 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14651">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14653">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14652%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Confirmation of a change in the emission properties of PSR J1713+0747</h1></CENTER>
+<P ALIGN=CENTER>ATel #14652; <EM> <STRONG><A HREF="mailto:bmeyers@phas.ubc.ca">Bradley Meyers (UBC) on behalf of the CHIME/Pulsar Collaboration</A></STRONG><BR> on <STRONG>21 May 2021; 22:56 UT</STRONG><BR><EM>Credential Certification: Bradley Meyers (bmeyers@phas.ubc.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Neutron Star, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14667">14667</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15223">15223</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report on CHIME/Pulsar observations that confirm the recent sustained profile shape change of the millisecond pulsar PSR J1713+0747, initially reported in ATEL #<A href=https://www.astronomerstelegram.org/?read=14642>14642</A>.  
+ 
+The CHIME/Pulsar project (CHIME/Pulsar Collaboration et al. 2020, arXiv:2008.05681) observes several hundred pulsars per sidereal day over a frequency range of 400-800 MHz, and with declinations greater than -20 degrees. Consequently, we observe many targets of interest to pulsar timing array experiments at near daily cadence. 
+ 
+CHIME/Pulsar typically observes PSR J1713+0747 for ~840 seconds at a daily cadence. Prompted by ATEL #<A href=https://www.astronomerstelegram.org/?read=14642>14642</A>, we inspected the archival data from this pulsar around the provided epoch range and can confirm that a significant change in the total-intensity pulse profile shape has occurred between UTC 2021-04-16 and 2021-04-17 (MJD 59320 and 59321, respectively). The new profile shape has persisted up to at least UTC 2021-05-20 (MJD 59354). In Figure 1 we show observations of PSR J1713+0747 from four consecutive days (fully averaged in time and frequency after basic RFI excision, and downsampled from the usual 1024 profile bins to 256 bins) covering the apparent profile change epoch. We also note that the signal-to-noise ratio per observation post-event appears lower than prior to the profile shape change by a factor of ~2. 
+ 
+CHIME/Pulsar is also very sensitive to small changes in the dispersion measure (DM), owing to its low observing frequency and wide fractional bandwidth. We created frequency-resolved templates from pre- and post-event data (Figure 2) to attempt to measure the DM offset (Figure 3). We note that it is extremely difficult to disentangle a real (i.e. absolute) change in the DM from the (likely) frequency-dependent profile evolution, even with the different templates. In effect, the measured DMs obtained from using the new templates mean different things and, therefore, cannot be directly compared. Careful analysis of the pre- and post-event profiles and their frequency dependence is required in order to claim an absolute DM change. 
+ 
+We will continue to monitor PSR J1713+0747, and echo the original ATEL's suggestion that other teams should do the same. The potential change in timing properties of this pulsar will be explored in the near future once additional data is acquired. 
+ 
+The figures, with accompanying short descriptions, are available at the included link. </P>
+<P ALIGN=CENTER><EM><A HREF="https://bao.chimenet.ca/pulsar-data-releases/ATEL-J1713+0747-profile-shape-change/">Supporting figures</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15223 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15223> Recovery of PSR J1713+0747 from a sustained pulse shape change </a></TD>
+<TR  valign=top><TD class="rnum" > 14667 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14667> Low frequency view of profile change event in PSR J1713+0747 with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14652 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14652> Confirmation of a change in the emission properties of PSR J1713+0747 </a></TD>
+<TR  valign=top><TD class="rnum" > 14642 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14642> A sustained pulse shape change in PSR J1713+0747 possibly associated with timing and DM events </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

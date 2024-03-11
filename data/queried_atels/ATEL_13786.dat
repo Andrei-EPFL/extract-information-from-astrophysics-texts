@@ -1,0 +1,169 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13786: A search for persistent radio emission and millisecond-duration radio bursts from SGR 1935+2154 using the European VLBI Network </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:11 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13785">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13787">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13786%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">A search for persistent radio emission and millisecond-duration radio bursts from SGR 1935+2154 using the European VLBI Network</h1></CENTER>
+<P ALIGN=CENTER>ATel #13786; <EM> <STRONG><A HREF="mailto:j.w.t.hessels@uva.nl">K. Nimmo (ASTRON, U. of Amsterdam), B. Marcote (JIVE), J. W. T. Hessels (ASTRON, U. of Amsterdam), U. Bach (Max-Planck-Institut fur Radioastronomie), M. Jenkins (U. of Amsterdam), R. Karuppusamy (Max-Planck-Institut fur Radioastronomie), F. Kirsten (Chalmers/OSO, Sweden), Z. Paragi (JIVE), M. Snelders (U. of Amsterdam)</A></STRONG><BR> on <STRONG>6 Jun 2020; 06:39 UT</STRONG><BR><EM>Credential Certification: Jason W.T. Hessels (j.w.t.hessels@uva.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Soft Gamma-ray Repeater, Fast Radio Burst</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report on real-time European VLBI Network observations (e-EVN) of SGR 1935+2154 on 13 May 2020, following the recent bright radio burst detection (ATel #<A href=https://www.astronomerstelegram.org/?read=13681>13681</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13684>13684</A>). SGR 1935+2154 is a recently active Galactic magnetar (GCN #<A href=http://gcn.nasa.gov/circulars/27657>27657</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13675>13675</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13678>13678</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13748>13748</A>) that emitted a bright radio burst on 28 April 2020 with properties similar to what is seen in extragalactic fast radio bursts. A simultaneous short, hard X-ray burst (ATel #<A href=https://www.astronomerstelegram.org/?read=13685>13685</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13686>13686</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13687>13687</A>, GCN #<A href=http://gcn.nasa.gov/circulars/27669>27669</A>) was also detected.  
+<br><br> 
+We observed SGR 1935+2154 with the EVN at L-band (1.66 GHz) from 01:00 to 09:00 UT. The data were recorded with eight 16-MHz subbands and full polarisation. The participating telescopes were Westerbork (Netherlands; using the single-dish RT1), Effelsberg (Germany), Onsala (Sweden), Torun (Poland), Hartebeesthoek (South Africa) and Irbene (Latvia). These observations resulted in a synthesised beam of 3.8 mas x 22.2 mas with a position angle of 77.1 degrees. The total on-source time was 5.7 hr, which resulted in a target image rms noise level of 19 uJy/beam. No radio emission was detected above the 6-sigma threshold of 95 uJy/beam, within +/- 1.5 arcseconds of the position of SGR 1935+2154 (note the 90% confidence level uncertainty on the position is 0.7 arcseconds; Israel et al. 2016). 
+<br><br> 
+We simultaneously recorded high-time-resolution filterbank data with the Effelsberg telescope and PSRIX pulsar backend. The data were recorded with a total bandwidth of 156.25 MHz, with a time and frequency resolution of 102.4 us and 0.49 MHz, respectively. We found no millisecond-duration bursts above a S/N threshold of 7 in the 4.3 hr of data recorded by the pulsar backend. Taking the typical Effelsberg gain and system temperature (1.54 K/Jy and 20 K, respectively), this corresponds to a fluence upper limit of 0.2 Jy ms.  
+<br><br> 
+We also performed a periodicity search, using the dispersion measure determined from the bright L-band burst detected by STARE2 (332.7 pc/cc; Bochenek et al. 2020), and the rotational period measured from NuSTAR data (P = 3.247331(3) s; ATel #<A href=https://www.astronomerstelegram.org/?read=13720>13720</A>). Assuming a duty cycle of 10%, and a minimum detectable S/N of 15, we find no periodic emission above 0.05 mJy. 
+<br><br> 
+Acknowledgements: We thank the EVN PC for approving these e-EVN ToO observations. The European VLBI Network (EVN) is a joint facility of independent European, African, Asian, and North American radio astronomy institutes. The observations presented here were obtained under the project code RN001. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15745 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15745> XMM-Newton and NuSTAR observations of SGR 1935+2154 during its latest activation in 2022 October </a></TD>
+<TR  valign=top><TD class="rnum" > 15667 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15667> Multiple Bursts from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15168 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15168> GBT observations of SGR J1935+2154 during its recent high-energy bursting activity phase </a></TD>
+<TR  valign=top><TD class="rnum" > 15162 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15162> Fermi-GBM Observations of Recent Bursting Activity from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15141 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15141> Additional Bursts from SGR 1935+2154 Seen by Swift BAT </a></TD>
+<TR  valign=top><TD class="rnum" > 14395 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14395> Upper limits on the continuum radio emission of SGR J1935+2154 from uGMRT observations </a></TD>
+<TR  valign=top><TD class="rnum" > 14151 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14151> Search for burst and periodic radio emission from SGR1935+2154 using GBT observations at 800 MHz and S-band </a></TD>
+<TR  valign=top><TD class="rnum" > 14087 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14087> SGR 1935+2154 October 8 radio bursts: No gamma-ray counterparts in INTEGRAL/SPI-ACS and IBIS observations </a></TD>
+<TR  valign=top><TD class="rnum" > 14084 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14084> FAST detection of radio bursts and pulsed emission from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 14080 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14080> Properties of the CHIME/FRB 2020 October 8 detections of SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 14077 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14077> Upper limit to radio bursts from SGR 1935+2154 (ATEL 14074) by STARE2 </a></TD>
+<TR  valign=top><TD class="rnum" > 14075 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14075> Swift/BAT detection of a soft X-ray flare possibly associated with CHIME/FRB detection of SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 14074 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14074> CHIME/FRB Detection of Three More Radio Bursts from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13838 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13838> Non-detection of radio pulsations from SGR1935+2154 by CHIME/Pulsar </a></TD>
+<TR  valign=top><TD class="rnum" > 13816 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13816> MWA low-frequency radio imaging of SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13799 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13799> Radio pulsation and imaging study of SGR J1935+2154 with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13786 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13786> A search for persistent radio emission and millisecond-duration radio bursts from SGR 1935+2154 using the European VLBI Network </a></TD>
+<TR  valign=top><TD class="rnum" > 13783 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13783> Marginal detection of radio pulsations from the magnetar SGR 1935+2154 with the Medicina Northern Cross </a></TD>
+<TR  valign=top><TD class="rnum" > 13778 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13778> Search for radio pulsations from SGR 1935+2154 with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13777 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13777> Radio pulsation and imaging study of SGR J1935+2154 with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13773 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13773> A uGMRT search for low-frequency persistent radio emission and afterglow from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13769 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13769> A search for radio pulsations from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13758 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13758> SGR 1935+2154: A complete catalog of X-ray burst times from Swift/BAT imaging </a></TD>
+<TR  valign=top><TD class="rnum" > 13748 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13748> SGR 1935+2154: A catalog of X-ray burst times from Swift/BAT during the ongoing 2020 activity period </a></TD>
+<TR  valign=top><TD class="rnum" > 13739 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13739> Search for radio bursts from SGR 1935+2154 at 408 MHz with the Northern Cross </a></TD>
+<TR  valign=top><TD class="rnum" > 13735 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13735> Simultaneous multi-frequency limits on radio emission at the time of a bright X-ray burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13729 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13729> Insight-HXMT&#39;s continued observation plan for SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13726 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13726> Arecibo search for radio bursts following a previous SGR-like activity from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13723 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13723> SRG observations of SGR 1935+2154: four days prior to the FRB event </a></TD>
+<TR  valign=top><TD class="rnum" > 13721 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13721> Search for a neutrino counterpart to the X-ray and millisecond radio bursts observed from SGR 1935+2154, with ANTARES </a></TD>
+<TR  valign=top><TD class="rnum" > 13720 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13720> Â X-ray monitoring of the active magnetar SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13713 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13713> A Search for Radio Bursts and Periodic Emission from SGR 1935+214 at High Radio Frequencies using the Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 13707 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13707> A LOFAR high time resolution search for radio bursts from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13704 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13704> Geocentric time correction for Insight-HXMT detection of the x-ray counterpart of the FRB by CHIME and STARE2 from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13703 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13703> Insight-HXMT X-ray and hard X-ray upper limits to the radio burst detected by FAST from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13699 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13699> A highly polarised radio burst detected from SGR 1935+2154 by FAST </a></TD>
+<TR  valign=top><TD class="rnum" > 13697 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13697> FAST: No detection of fast radio bursts from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13696 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13696> Insight-HXMT X-ray and hard X-ray detection of the double peaks of the Fast Radio Burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13693 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13693> VLA Monitoring of SGR 1935+2154 on 2020, April 30 </a></TD>
+<TR  valign=top><TD class="rnum" > 13692 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13692> Update on Insight-HXMT detection of a bright short x-ray counterpart of the Fast Radio Burst from SGR 1935+2154: No intrinsic delay between radio and X-ray flares </a></TD>
+<TR  valign=top><TD class="rnum" > 13690 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13690> VLA search for persistent and bursting emission from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13689 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13689> SGR 1935+2154 bursts: IceCube neutrino search </a></TD>
+<TR  valign=top><TD class="rnum" > 13688 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13688> Konus-Wind observation of hard X-ray counterpart of the radio burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13687 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13687> Insight-HXMT detection of a bright short x-ray counterpart of the Fast Radio Burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13686 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13686> AGILE detection of a hard X-ray burst in temporal coincidence with a radio burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13685 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13685> INTEGRAL IBIS and SPI-ACS detection of a hard X-ray counterpart of the radio burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13684 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13684> Independent detection of the radio burst reported in ATel #13681 with STARE2 </a></TD>
+<TR  valign=top><TD class="rnum" > 13682 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13682> AGILE observations of the SGR 1935+2154 &quot;burst forest&quot; </a></TD>
+<TR  valign=top><TD class="rnum" > 13681 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13681> A bright millisecond-timescale radio burst from the direction of the Galactic magnetar SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13679 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13679> SGR 1935+2154: Swift detection of enhanced X-ray emission and dust scattered halo </a></TD>
+<TR  valign=top><TD class="rnum" > 13678 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13678> Burst forest from SGR 1935+2154 as detected with NICER </a></TD>
+<TR  valign=top><TD class="rnum" > 13675 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13675> A Forest of Bursts from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 6376 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6376> Upper limits on the pulsed radio emission of SGR 1935+2154 from the Ooty Radio Telescope and the Giant Meterwave Radio Telescope  </a></TD>
+<TR  valign=top><TD class="rnum" > 6371 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6371> Parkes upper limits on the pulsed radio emission of SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 6370 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6370> Chandra discovery of 3.2s X-ray pulsations from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 6299 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6299> SGR 1935+2154 Swift-BAT archival data search </a></TD>
+<TR  valign=top><TD class="rnum" > 6294 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6294> Newly discovered SGR 1935+2154: Swift observations </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

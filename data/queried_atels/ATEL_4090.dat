@@ -1,0 +1,128 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #4090: PTF SN discovery report, April 2012 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:09 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=4089">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=4091">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.4090%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">PTF SN discovery report, April 2012</h1></CENTER>
+<P ALIGN=CENTER>ATel #4090; <EM> <STRONG><A HREF="mailto:avishay.gal-yam@weizmann.ac.il">Avishay Gal-Yam, I. Arcavi, S. Ben-Ami, O. Yaron (WIS), P. Nugent (LBL), D. Levitam, G. Simonian, B. Sesar, Y. Cao, A. Horesh, E. Bellm (Caltech), J. Silverman, A. Miller, S. B. Cenko, K. I. Clubb, A. V. Filippenko, I. Shivvers (UCB), M. Kasliwal (OCIW/Princeton), J. Parrent (UCSB/LCOGT) and K. Maguire, Y.-C. Pan (Oxford) report for the PTF</A></STRONG><BR> on <STRONG>3 May 2012; 21:45 UT</STRONG><BR>Distributed as an Instant Email Notice Supernovae<BR><EM>Credential Certification: Avishay Gal-Yam (avishay.gal-yam@weizmann.ac.il)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The PTF (ATEL #<A href=https://www.astronomerstelegram.org/?read=1964>1964</A>, #<A href=https://www.astronomerstelegram.org/?read=3253>3253</A>;<A href="http://www.astro.caltech.edu/ptf/"> http://www.astro.caltech.edu/ptf/ </A>  ; Law et al. 2009, PASP, 121, 1395; Rau et al. 2009, PASP, 121, 1334) reports the discovery of 19 new supernovae. PTF discoveries are made by autonomous PTF software (Bloom et al. 2011,<A href="http://adsabs.harvard.edu/abs/2011arXiv1106.5491B"> http://adsabs.harvard.edu/abs/2011arXiv1106.5491B </A>  ), as well as by the Galaxy Zoo Supernova Project (Smith et al. 2011, MNRAS, 412, 1309;<A href="http://supernova.galaxyzoo.org"> http://supernova.galaxyzoo.org </A>  ). 
+ 
+<pre> 
+ 
+Name     | RA (J2000)  | Dec (J2000) | Discovery | Mag  | Redshift | Type     | Spec.  | Phase | Instrument     | Notes  
+PTF12cks | 14 22 44.18 | +34 15 16.3 | Apr 02.41 | 18.7 | 0.063    | SN Ia    | Apr 20 |   7 d |      P200+DBSP |   
+PTF12cli | 13 42 34.46 | +35 01 15.8 | Apr 02.37 | 17.4 | 0.024    | SN II    | Apr 12 |       |        APO+DIS |   
+PTF12csi | 16 47 13.82 | +33 18 20.5 | Apr 08.43 | 18.8 | 0.0529   | SN Ia    | Apr 29 |       |     Keck1+LRIS |   
+PTF12cyd | 13 36 06.69 | +34 46 22.3 | Apr 16.23 | 20.2 | 0.17     | SN Ia    | Apr 19 |   0 d |  Gemini N+GMOS |   
+PTF12czu | 14 15 37.30 | +53 07 56.7 | Apr 17.45 | 19.6 | 0.145    | SN Ia    | Apr 20 |   5 d |      P200+DBSP |   
+PTF12dcg | 12 38 22.36 | +38 39 49.6 | Apr 16.27 | 20.0 | 0.115    | SN Ia    | Apr 20 |   6 d |      P200+DBSP |   
+PTF12dco | 15 20 31.73 | +59 11 44.6 | Apr 18.50 | 18.8 | 0.0749   | SN Ia    | Apr 28 |   0 d |  Lick 3-m+KAST |   
+PTF12dgy | 16 16 17.42 | +40 40 28.3 | Apr 20.47 | 20.4 | 0.18     | SN Ia    | Apr 26 |   2 d |     UH88+SNIFS |   
+PTF12dhb | 16 16 57.43 | +49 41 50.5 | Apr 20.47 | 17.7 | 0.0565   | SN Ia    | Apr 23 |   0 d |  Lick 3-m+KAST |   
+PTF12dhl | 13 22 55.63 | +52 14 00.5 | Apr 21.17 | 18.4 | 0.057    | SN Ia    | Apr 23 |   0 d |  Lick 3-m+KAST |   
+PTF12dhv | 12 31 01.99 | +53 36 15.9 | Apr 21.24 | 20.3 | 0.14     | SN Ia    | Apr 24 |  -2 d |     UH88+SNIFS |   
+PTF12dja | 13 27 10.84 | +60 40 24.8 | Apr 21.43 | 20.0 | 0.166    | SN Ia    | Apr 24 |  10 d |  Lick 3-m+KAST |   
+PTF12dke | 15 48 46.33 | +56 31 19.1 | Apr 21.29 | 20.3 | 0.0674   | SN II    | Apr 24 |       |     Keck1+LRIS |   
+PTF12dlz | 13 43 18.92 | +61 48 25.4 | Apr 21.51 | 16.8 | 0.0324   | SN Ia    | Apr 26 |   3 d |     UH88+SNIFS |   
+PTF12dsu | 14 46 19.12 | +43 38 45.0 | Apr 23.36 | 20.3 | 0.157882 | SN Ia    | Apr 29 |  11 d |      P200+DBSP |   
+PTF12dwm | 13 18 17.76 | +35 42 25.7 | Apr 28.26 | 19.0 | 0.0532   | SN Ia    | Apr 29 |  -2 d |     Keck1+LRIS |   
+PTF12dxm | 13 53 26.48 | +43 54 48.6 | Apr 29.30 | 19.0 | 0.063    | SN Ia    | May 01 |  -2 d |  Gemini N+GMOS |   
+PTF12dyr | 15 46 36.63 | +50 27 52.9 | Apr 30.28 | 19.9 | 0.14     | SN Ia    | May 01 |   0 d |     UH88+SNIFS |   
+PTF12dyv | 12 31 33.30 | +55 20 24.0 | Apr 30.36 | 19.8 | 0.12     | SN Ia    | May 01 |  -3 d |     UH88+SNIFS |   
+ 
+</pre> 
+ 
+Weekly PTF SN discovery reports will now resume.<br> 
+<br> 
+PTF is a collaboration of Caltech, LCOGT, the Weizmann Institute, LBNL, Oxford, Columbia, IPAC, and Berkeley. </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

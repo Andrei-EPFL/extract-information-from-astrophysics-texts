@@ -1,0 +1,179 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12312:  Detection of pulsed radio emission from bursting Magnetar XTE1810-197 below 750 MHz with the uGMRT </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:25 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12311">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12313">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12312%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title"> Detection of pulsed radio emission from bursting Magnetar XTE1810-197 below 750 MHz with the uGMRT</h1></CENTER>
+<P ALIGN=CENTER>ATel #12312; <EM> <STRONG><A HREF="mailto:bcj@ncra.tifr.res.in">Bhal Chandra Joshi (NCRA-TIFR, Pune, India), Yogesh Maan (ASTRON, Netherlands), Mayuresh P Surnis(WVU, USA), Manjari Bagchi(IMSc-HBNI, Chennai, India), P. K. Manoharan(RAC, Ooty, India)</A></STRONG><BR> on <STRONG>20 Dec 2018; 10:49 UT</STRONG><BR><EM>Credential Certification: Bhal Chandra Joshi (bcj@ncra.tifr.res.in)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Neutron Star, Soft Gamma-ray Repeater, Star, Pulsar, Magnetar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12323">12323</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12353">12353</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12372">12372</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Intense radio emission from the magnetar XTE J1810-197 (Gotthelf et al. 2003, 
+Ibrahim et al.  2004) has recently been reported in monitoring 
+observations with the Lovell radio telescope (Lyne et al. 2018, ATEL 
+#<A href=https://www.astronomerstelegram.org/?read=12284>12284</A>). These observations have been at higher frequencies 
+and subsequent follow-up have detected pulsation at frequencies 
+above 835 MHz (Lyne et al. 2018, ATEL #<A href=https://www.astronomerstelegram.org/?read=12284>12284</A>; Desvignes et al. 2018, 
+ATEL #<A href=https://www.astronomerstelegram.org/?read=12285>12285</A>; Lower et al. 2018, ATEL #<A href=https://www.astronomerstelegram.org/?read=12288>12288</A>). Although the source is near 
+Sun, enhanced high energy emission is also indicated in follow up 
+observations (Mihara et al. 2018, ATel #<A href=https://www.astronomerstelegram.org/?read=12291>12291</A>; Gotthelf et al. 2018, 
+ATEL #<A href=https://www.astronomerstelegram.org/?read=12297>12297</A>). This is only second such outburst accompanied 
+by radio emission from this unique magnetar in last 10 years, during 
+which the source was in quiescence state (Camilo et al. 2006; 
+Camilo et al. 2016) 
+ 
+<br> <br> 
+ 
+We observed this source for about 40 minutes with the upgraded 
+GMRT (Gupta et al. 2018) using a phased array of 19 antennas 
+at Band 4 between 550-750 MHz. We recorded the data with 4096 channels 
+across 200 MHz bandwidth with a sampling time of 1.3 ms. Intense 
+single pulses were detected with 35 to 70 signal-to-noise ratio (S/N). 
+Our best estimate of the period and DM are  5.54156(7) s 
+ and 181(5) respectively. The average profile with very high S/N of 
+about 700 shows two 
+distinct components with a large and narrow trailing  component 
+following a smaller and wider leading component. The emission 
+was seen across the whole band from 550 to 750 MHz. The profile 
+evolves across the band with the ratio of peak of trailing 
+component to leading component varying from 2.7 to 3 from 550 to 750 
+MHz. Our preliminary estimate of the source flux density averaged 
+over the full bandwidth is 17(7) mJy. We also notice a significant 
+evolution of the flux density across the observed bandwidth. 
+ 
+<br> <br> 
+ 
+Plot of the detection can be found at          
+<a href="http://astron.nl/~maan/MagObs/summary_band4_20181218.png"> XTE J1810-197 </a>.  
+The individual profiles for four 
+sub-bands across 200 MHz bandwidth can be seen in this 
+<a href="http://www.ncra.tifr.res.in/~bcj/subband.pdf"> sub-band plot </a>.  
+The 
+time and frequency variations with phase are in  
+<a href="http://www.ncra.tifr.res.in/~bcj/pdmp.pdf"> this summary plot </a>. 
+ 
+ 
+<br> <br> 
+ 
+Further observations at even lower frequencies (300-500 MHz) as well 
+as the same band are scheduled. We will continue to monitor the source 
+at frequencies 300-750 MHz using the uGMRT. 
+ 
+<br> <br> 
+ 
+ 
+We thank the GMRT staff members for making these 
+observations possible at short notice. We are also thankful 
+for a prompt allocation of Director's discretionary time for 
+these observations. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16017 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16017> SWIFT observations of the transient magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 13553 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13553> Detection of pulsed radio emission from new magnetar Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 12689 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12689> Recent Swift X-ray Monitoring of the Magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 12600 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12600> XMM-Newton, NuSTAR and Swift follow-up of the new outburst of the magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 12484 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12484> NICER follow-up observation of the transient magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 12372 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12372> RATAN-600 multi-frequency measurements of the magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 12353 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12353> High Frequency Radio Observations of the Reactivated Magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 12323 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12323> Follow up of the radio flare from the magnetar XTE J1810-197 at 1.4 GHz </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12312 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12312>  Detection of pulsed radio emission from bursting Magnetar XTE1810-197 below 750 MHz with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 12297 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12297> NuSTAR X-ray Observation of the Outburst of Magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 12291 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12291> MAXI/GSC detection of the magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 12288 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12288> Detection of low-frequency radio emission from the magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 12285 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12285> High-frequency observations of the radio magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 12284 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12284> Intense radio flare from the magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 5064 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5064> Polarisation profiles and rotation measure of PSR J1745-2900 measured at Effelsberg </a></TD>
+<TR  valign=top><TD class="rnum" > 5058 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5058> On-going radio observations of PSR J1745-2900 at Effelsberg, Nancay, and Jodrell Bank: flux density estimates, polarisation properties, spin-down measurement, and the highest dispersion measure measured. </a></TD>
+<TR  valign=top><TD class="rnum" > 5035 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5035> Detection of radio pulsations from the direction of the Galactic center Soft Gamma-ray Repeater with Parkes and the GBT </a></TD>
+<TR  valign=top><TD class="rnum" > 5020 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5020> NuSTAR discovery of a 3.76 second pulsar in the Sgr A* region </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14695: NICER detection of the X-ray pulsation of Bursting Pulsar GRO J1744-28 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:40 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14694">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14696">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14695%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NICER detection of the X-ray pulsation of Bursting Pulsar GRO J1744-28</h1></CENTER>
+<P ALIGN=CENTER>ATel #14695; <EM> <STRONG><A HREF="mailto:masonng@mit.edu">M. Ng (MIT), P. M. Bult (NASA/GSFC), A. Sanna (Univ. of Cagliari), D. Altamirano, A. C. Albayati (University of Southampton), J. M. Miller (Univ. Michigan), D. Chakrabarty (MIT), K. C. Gendreau, Z. Arzoumanian (NASA/GSFC), on behalf of the NICER team </A></STRONG><BR> on <STRONG>10 Jun 2021; 00:09 UT</STRONG><BR><EM>Credential Certification: Mason Ng (masonng@mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>On 2021 June 04, Swift/BAT detected the X-ray bursting pulsar GRO J1744-28 in an outburst in the hard X-ray band (15-50 keV). Swift/XRT subsequently observed the source on 2021 June 08 and estimated an unabsorbed flux (0.3-10 keV) of about 1.5 &times; 10<sup>-9</sup> erg/s/cm<sup>2</sup> (ATel #<A href=https://www.astronomerstelegram.org/?read=14689>14689</A>). NICER began observing the source and collected 1.6 ks of exposure on 2021 June 09 between 18:35 UTC and 19:04 UTC. The 0.3-12 keV count rate is roughly 38 c/s (including a background of < 1 c/s).  
+ 
+<p> 
+We detected highly significant coherent pulsations, and from an analysis on four pulse arrival times in the 2-12 keV band, we find a barycentric pulse frequency of F0 = 2.141175(12) Hz at epoch T0 = MJD 59374.78 (TDB), or equivalently, a period of P = 0.467033(3) s. This is uncorrected for the pulsar's 11.8-day binary orbit, which will introduce a sinusoidal Doppler shift of amplitude around 3.5 &times; 10<sup>-5</sup> Hz; our observation baseline is not yet long enough to determine the orbital phase. The pulse profile has a 12% fractional sinusoidal amplitude in the 2-12 keV band. The power density spectrum in the same energy band further shows an 8% rms amplitude QPO centered at 0.12 Hz. 
+ 
+<p> 
+The 1-10 keV spectrum can be fitted with a combination of cooler (disk blackbody kT = 1.1 keV) and hotter (blackbody kT = 2.5 keV) thermal components. This is only marginally preferred over a simple power-law (photon index Gamma = 1.1) within the initial snapshot.  In both cases, the line-of-sight absorption is approximately N_H = 9.5 &times; 10<sup>22</sup> cm<sup>-2</sup>.  The model with two thermal components implies an absorbed flux of F = 6.8 &times; 10<sup>-10</sup> erg/s/cm<sup>2</sup>, or an unabsorbed flux of F = 1.1 &times; 10<sup>-9</sup> erg/s/cm<sup>2</sup> (1-10 keV), consistent with the value observed with Swift/XRT (ATel #<A href=https://www.astronomerstelegram.org/?read=14689>14689</A>).  In the Fe K band, emission lines consistent with He-like Fe XXV triplet are evident.  They may plausibly be associated with the forbidden and resonance lines, and are of approximately equal strength (50 eV and 40 eV, respectively). There is weaker evidence of H-like Fe XXVI in emission.  A qualitatively similar spectrum was observed with Chandra during the prior outburst of GRO J1744-28, and was better described in terms of a broad emission line imprinted with strong absorption (Degenaar et al. 2014, ApJ, 796, L9). Subsequent NICER spectra may be able to distinguish these alternatives. 
+ 
+<p> 
+NICER will continue to monitor GRO J1744-28. Further observations of this source are highly encouraged. 
+ 
+<p> 
+NICER is a 0.2-12 keV X-ray telescope operating on the International Space Station. The NICER mission and portions of the NICER science team activities are funded by NASA.  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 14695 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14695> NICER detection of the X-ray pulsation of Bursting Pulsar GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum" > 14689 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14689> New outburst from the bursting pulsar GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum" > 10106 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10106> Radio luminosity upper limits of the transient neutron star low-mass X-ray binary GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum" > 10079 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10079> Swift-XRT confirms the renewed X-ray activity of the Bursting Pulsar &quot;GRO J1744-28&quot; </a></TD>
+<TR  valign=top><TD class="rnum" > 10073 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10073> The new X-ray outburst of GRO J1744-28 detected with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 5997 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5997> Broadband X-ray observations of GRO J1744-28 during outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 5963 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5963> MAXI/GSC observations of the bursting pulsar GRO J1744-28 close to the Eddington luminosity </a></TD>
+<TR  valign=top><TD class="rnum" > 5790 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5790> MAXI/GSC and Swift/BAT detection of enhanced hard X-ray emission from the Galactic center region, renewed activity of GRO J1744-28 ? </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

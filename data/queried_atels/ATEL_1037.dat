@@ -1,0 +1,117 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1037: e-VLBI detection of Circinus X-1 at 1.6 and 8.4 GHz </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:32 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1036">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1038">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1037%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">e-VLBI detection of Circinus X-1 at 1.6 and 8.4 GHz</h1></CENTER>
+<P ALIGN=CENTER>ATel #1037; <EM> <STRONG><A HREF="mailto:stingay@astro.swin.edu.au">A. Deller (Swinburne University of Technology), C. Phillips (CSIRO ATNF), S. W. Amy (CSIRO ATNF), A. K. Tzioumis (CSIRO ATNF), J. E. Reynolds (CSIRO ATNF), D. L. Jauncey (CSIRO ATNF), J. Stevens (University of Tasmania), S. Ellingsen (University of Tasmania), J. Dickey (University of Tasmania), R. Fender (University of Southampton), G. D. Nicolson (Hartebeestoek Radio Astronomy Observatory), S. J. Tingay (Swinburne University of Technology), V. Tudose (University of Amsterdam)</A></STRONG><BR> on <STRONG>30 Mar 2007; 23:58 UT</STRONG><BR><EM>Credential Certification:  Steven Tingay (stingay@astro.swin.edu.au)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Binary, Neutron Star, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+Following the return of Circinus X-1 to a recurrent radio flaring state (last seen in 1975 - 1985: ATel #<A href=https://www.astronomerstelegram.org/?read=563>563</A>, #<A href=https://www.astronomerstelegram.org/?read=985>985</A>) we have performed e-VLBI observations on the source at 1.6 and 8.4 GHz using an Australian array of radio telescopes (Parkes, ATCA, Mopra, and Hobart).  e-VLBI allows rapid response to transient events and real-time analysis of VLBI data, in this case implemented by transfer of data between telescopes via optical fibres and software correlation on a PC cluster.  Observations were made on 2007 March 23/24/25, commencing approximately 10 hours after the predicted peak of a radio flare, and reveal a 10 mJy source of extent 60 mas (best-fit circular Gaussian FWHM) at 1.6 GHz.  At 8.4 GHz the source has a flux density of 5 mJy and was unresolved on the ATCA - Mopra baseline (~100 km ~ 60 mas).  However, it was not detected on the long baselines to Hobart (~1500 km ~ 5 mas) due to the limited sensitivity.  This implies an angular size significantly less than 60 mas at 8.4 GHz, consistent with scatter  
+broadening by the interstellar medium.  The source was observed over two consecutive nights at 1.6 GHz but no significant variation in the flux density was observed in this 24 hour period at this frequency.  Continuing total flux density observations at Hartebeesthoek Radio Astronomy Observatory have shown that the strong flaring observed at 8.5 and 4.8 GHz (ATel #<A href=https://www.astronomerstelegram.org/?read=985>985</A>) has declined rapidly during 2007 with the source currently below the 30 mJy detection level at Hartebeesthoek. This matches the very low X-ray levels recently observed by RXTE.
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 4661 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4661> MAXI/GSC detection of X-ray brightening of Cir X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2699 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2699> Radio brightening of Circinus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2674 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2674> X-ray re-brightening of Cir X-1 confirmed by MAXI/GSC </a></TD>
+<TR  valign=top><TD class="rnum" > 2671 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2671> Swift/XRT detection of an X-ray flare and jet emission from Cir X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2653 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2653> Conclusive evidence of Cir X-1 as an accreting neutron star </a></TD>
+<TR  valign=top><TD class="rnum" > 2651 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2651> Swift-XRT detects X-ray burst from Circinus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2650 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2650> Swift observations of Circinus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2643 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2643> RXTE detects X-ray bursts from Circinus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2608 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2608> MAXI/GSC detects X-ray brightening of Cir X-1 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1037 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1037> e-VLBI detection of Circinus X-1 at 1.6 and 8.4 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 985 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=985> Circinus X-1 -- Return to high radio flaring state </a></TD>
+<TR  valign=top><TD class="rnum" > 563 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=563> Dramatic radio brightening of Circinus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,132 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2444: MAXI/GSC detection of a bright X-ray flare from Mrk 421  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:16 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2443">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2445">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2444%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC detection of a bright X-ray flare from Mrk 421 </h1></CENTER>
+<P ALIGN=CENTER>ATel #2444; <EM> <STRONG><A HREF="mailto:n-isobe@kusastro.kyoto-u.ac.jp">N. Isobe (Kyoto U.), H. Negoro (Nihon U.),  M. Matsuoka, K. Kawasaki, S. Ueno, H. Tomida, M. Suzuki, M. Ishikawa (JAXA),  T. Mihara, M. Sugizaki, M. Kohama, Y. E. Nakagawa,  T. Yamamoto, T. Saotome (RIKEN),  N. Kawai, M. Morii, K. Sugimori (Tokyo Tech),  A. Yoshida, K. Yamaoka, S. Nakahira (AGU),  H. Tsunemi, M. Kimura (Osaka U.),  M. Nakajima, S. Miyoshi, H. Ozawa, R. Ishiwata (Nihon U.),  Y. Ueda, S. Eguchi, K. Hiroi (Kyoto U.),  A. Daikyuji (Miyazaki U.),  A. Uzawa, T. Matsumura, K. Yamazaki (Chuo U.)  on behalf of the MAXI team</A></STRONG><BR> on <STRONG>18 Feb 2010; 03:38 UT</STRONG><BR>Distributed as an Instant Email Notice Request For Observations<BR><EM>Credential Certification:  Nobuyuki Kawai (nkawai@phys.titech.ac.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, AGN, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3637">3637</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5320">5320</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11186">11186</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+MAXI/GSC has detected a bright X-ray flare from a BL Lac object Mrk 421.  
+Its X-ray flux increased to 156 +- 11 mCrab (1.5 - 10 keV) on 2010  
+February 16 (mid MJD = 55243.5) from  <30 mCrab on 2010 February 14.  
+The current flux is higher than that in the recent bright X-ray flare  
+reported by MAXI on 2010 January 01 (116 +- 10 mCrab, ATEL #<A href=https://www.astronomerstelegram.org/?read=2368>2368</A>).  
+Multiwavelength observations of this source are encouraged.  
+<br>  
+The latest light curve and image of this source are available  
+at the following URL:<A href="http://maxi.riken.jp/sourcelist.html."> http://maxi.riken.jp/sourcelist.html. </A>  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://maxi.riken.jp/sourcelist.html">MAXI/GSC light curves</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11216 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11216> Extended Optical Flaring of the Blazars 3C 279 and Mark 421 </a></TD>
+<TR  valign=top><TD class="rnum" > 11199 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11199> TACTIC  detection of a strong TeV flare from  Mrk 421    </a></TD>
+<TR  valign=top><TD class="rnum" > 11195 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11195> Swift/BAT finds hard X-Ray flaring activity correlated with an ongoing TeV flare of Mrk421 </a></TD>
+<TR  valign=top><TD class="rnum" > 11194 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11194> HAWC observation of Mrk421 reaching peak TeV flux in month-long enhanced activity </a></TD>
+<TR  valign=top><TD class="rnum" > 11186 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11186> MAXI/GSC detection of a rapid X-ray brightening from Mrk 421 </a></TD>
+<TR  valign=top><TD class="rnum" > 11184 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11184> Exceptional Flare of Mrk 421 at TeV energies </a></TD>
+<TR  valign=top><TD class="rnum" > 11086 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11086> Mrk 421 exceptionally bright at TeV energies </a></TD>
+<TR  valign=top><TD class="rnum" > 11077 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11077> Mrk 421 showing enhanced activity at TeV energies with two short bright outbursts </a></TD>
+<TR  valign=top><TD class="rnum" > 5320 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5320> MAXI/GSC detection of a bright X-ray flare from Mrk 421 </a></TD>
+<TR  valign=top><TD class="rnum" > 4983 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4983> Swift/BAT observations of the X-ray flare from Mrk 421 </a></TD>
+<TR  valign=top><TD class="rnum" > 3637 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3637> MAXI/GSC detects an X-ray brightening of Mrk 421 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2444 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2444> MAXI/GSC detection of a bright X-ray flare from Mrk 421  </a></TD>
+<TR  valign=top><TD class="rnum" > 2368 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2368> MAXI/GSC detection of a bright X-ray flare from Mkn 421 </a></TD>
+<TR  valign=top><TD class="rnum" > 2295 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2295> Swift/XRT follow-up observation confirms the flaring activity of Mrk 421 </a></TD>
+<TR  valign=top><TD class="rnum" > 2292 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2292> Swift/BAT reports new flaring activity from Mrk 421 </a></TD>
+<TR  valign=top><TD class="rnum" > 1574 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1574> SuperAGILE detects enhanced hard X-ray emission from Mkn 421 </a></TD>
+<TR  valign=top><TD class="rnum" > 1449 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1449> Swift/BAT reports new flaring activity from Mrk 421 </a></TD>
+<TR  valign=top><TD class="rnum" > 848 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=848> INTEGRAL observation of flaring activity of Mrk 421 </a></TD>
+<TR  valign=top><TD class="rnum" > 840 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=840> High state of Mkn 421 in the hard X-rays </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

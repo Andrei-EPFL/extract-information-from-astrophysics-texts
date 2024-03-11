@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2521: ATCA observations of the soft gamma-ray repeater SGR 1833-0832 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:19 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2520">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2522">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2521%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ATCA observations of the soft gamma-ray repeater SGR 1833-0832</h1></CENTER>
+<P ALIGN=CENTER>ATel #2521; <EM> <STRONG><A HREF="mailto:paoloesp@iasf-milano.inaf.it">M. H. Wieringa (CSIRO), A. Possenti (INAF-O. A.Cagliari), M. Burgay (INAF-O. A.Cagliari), P. Esposito (INAF-IASF Milano), G. L. Israel (INAF-O. A.Roma), N. Rea (CSIC-ICE Barcelona), A. Tiengo (INAF-IASF Mi), R. Turolla (U. Padua), S. Zane (MSSL/UCL), D. Gotz (Irfu/SAp/CEA Saclay), S. Mereghetti (INAF-IASF Mi), L. Stella (INAF-0. A.Roma) on behalf of a larger collaboration</A></STRONG><BR> on <STRONG>29 Mar 2010; 11:43 UT</STRONG><BR><EM>Credential Certification:  Paolo Esposito (paoloesp@iasf-milano.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Soft Gamma-ray Repeater, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+<p>The soft gamma-ray repeater SGR 1833-0832 has been discovered on 2010 March 19 thanks to the detection of a short burst by Swift (GCN #<A href=http://gcn.nasa.gov/circulars/10526>10526</A>). We observed its Swift/XRT position (GCN #<A href=http://gcn.nasa.gov/circulars/10530>10530</A>) with the Australia Telescope Compact Array (ATCA).</p>   
+  
+<p>ATCA observations at 20cm were made from 2010 Mar 22 21:40-22:20 and Mar 23 00:17-01:32, the total integration on source was 1.75 h. The frequency range covered was 1.1 to 1.9 GHz, average frequency 1.52 GHz, several ranges of RFI were excised from the spectrum. The frequency range was covered with 1 MHz channels.</p>   
+  
+<p>The images including the short baselines were too confused by extended emission to yield useful limits. Continuum images combining all frequency channels were made using just the long baselines (baselines with antenna 6). These images were still somewhat confused by other sources in the field and the rms noise near the field center was twice that outside the beam.</p>   
+  
+<p>In the image, the local rms at the SGR position is 0.3 mJy, whence the 3-sigma flux density limit for an unresolved continuum radio emission from SGR 1833-0832 is 0.9 mJy.</p>   
+  
+<p>See ATEL #<A href=https://www.astronomerstelegram.org/?read=2515>2515</A> for an upper limit on the pulsed radio emission from SGR 1833-0832 at 1.4 GHz.</p>   
+  
+<p>We thank Philip Edwards of CSIRO-ATNF for promptly allocating us the time for this observation.</p>   
+
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 2550 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2550> Spin down rate and inferred dipole magnetic field of the new soft gamma-ray repeater SGR 1833-0832 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2521 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2521> ATCA observations of the soft gamma-ray repeater SGR 1833-0832 </a></TD>
+<TR  valign=top><TD class="rnum" > 2515 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2515> Upper limit on the radio emission from the soft gamma-ray repeater SGR 1833-0832 </a></TD>
+<TR  valign=top><TD class="rnum" > 2509 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2509> INTEGRAL observations of SGR 1833-0832: The detection of the prompt emission and the non-detection of soft gamma-rays in the post-burst era </a></TD>
+<TR  valign=top><TD class="rnum" > 2494 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2494> Possible pulsation period in SGR 1833-0832 </a></TD>
+<TR  valign=top><TD class="rnum" > 2493 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2493> Discovery of the Spin Period of SGR 1833-0832 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

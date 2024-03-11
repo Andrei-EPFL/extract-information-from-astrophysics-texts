@@ -1,0 +1,111 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15156: Spectroscopic classification of ZTF transients </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:55 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15155">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15157">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15156%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Spectroscopic classification of ZTF transients</h1></CENTER>
+<P ALIGN=CENTER>ATel #15156; <EM> <STRONG><A HREF="mailto:sfiguere@ucsc.edu">Stephanie Figuereo, Kevin McKinnon, Rafael Nunez, Stefan Kimura, Puragra Guhathakurta (UCSC), Monika Soraisam (NOIRLab), Chien-Hsiu Lee (NOIRLab)</A></STRONG><BR> on <STRONG>10 Jan 2022; 22:53 UT</STRONG><BR><EM>Credential Certification: Monika Soraisam (soraisam@illinois.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We report the spectroscopic classification of the following transients from the SALVATION project (ATel #<A href=https://www.astronomerstelegram.org/?read=13952>13952</A>). They were flagged from the ZTF public alert stream by the ANTARES alert-broker. The spectra were obtained on 2021 December 03 UT for ZTF21acmrdga and 2021 December 04 UT for ZTF21acjniho, ZTF21acourni, and ZTF21acpfduf with the Kast double spectrograph on the Shane 3-m telescope at Lick Observatory. 
+</p> 
+<pre> 
+Name             | IAU Name          | RA (J2000)     | Dec (J2000)       | z       | Type        | Phase 
+ZTF21acmrdga     | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021adud>AT2021adud</a>        | 10h43m58s      | +31d07m30s        | 0.034   |  SN IIb     | -18 to -14 days 
+ZTF21acjniho     | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021acpe>AT2021acpe</a>        |  06h12m57s     |  +09h18m14s       | 0.043   |  SN Ia-91T  | 10 to 22 days 
+ZTF21acourni     | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021aekc>AT2021aekc</a>        |  06h27m37s     |  +43h36m05s       | 0.087   |  SN Ia-91T  | 6 to 10 days 
+ZTF21acpfduf     | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021aevw>AT2021aevw</a>        |  08h02m22s     |  +19h29m48s       | 0.117   |  SN Ia-91T  | 6 to 10 days 
+Note: 
+Classification for the supernovae was performed with DASH (Muthukrishna et al. 2019, arXiv:1903.02557). 
+Light curves can be accessed at https://antares.noirlab.edu/loci/ANT2021aeal42y (ZTF21acmrdga), https://antares.noirlab.edu/loci/ANT20216kp76 (ZTF21acjniho), https://antares.noirlab.edu/loci/ANT2021aedvg5a (ZTF21acourni), and https://antares.noirlab.edu/loci/ANT2021aee6rhq (ZTF21acpfduf). 
+</pre></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

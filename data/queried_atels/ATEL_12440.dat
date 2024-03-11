@@ -1,0 +1,129 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12440: NICER Observes Transition to the Intermediate State in MAXI J1631-479 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:29 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12439">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12441">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12440%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NICER Observes Transition to the Intermediate State in MAXI J1631-479</h1></CENTER>
+<P ALIGN=CENTER>ATel #12440; <EM> <STRONG><A HREF="mailto:a.j.vandeneijnden@uva.nl">J. van den Eijnden (UvA), R. M. Ludlam (U. Michigan), J. Homan (Eureka Scientific &amp; SRON), K. C. Gendreau, Z. Arzoumanian (NASA/GSFC), D. Altamirano (U. Southampton), J. Steiner, R. Remillard (MIT), N. Degenaar, T. Russell, P. Uttley (UvA), A. L. Stevens (Michigan State U. &amp; U. Michigan), J. M. Miller (U. Michigan)</A></STRONG><BR> on <STRONG>28 Jan 2019; 19:03 UT</STRONG><BR><EM>Credential Certification: Jakob Van den Eijnden (a.j.vandeneijnden@uva.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12504">12504</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>NICER has observed the new X-ray transient MAXI J1631-479 (Kobayashi et al., ATel #<A href=https://www.astronomerstelegram.org/?read=12320>12320</A>; Miyasaka et al., ATel #<A href=https://www.astronomerstelegram.org/?read=12340>12340</A>) on a daily basis since January 15, 2019. An analysis of these data confirms an earlier report by Negoro et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=12421>12421</A>) that the source started its transition out of the soft state and into an intermediate state on January 23. 
+ 
+<p> 
+Although NICER hardness ratios indicate that X-ray spectral hardening had begun between January 23 ~09:30 UTC and ~19:00 UTC, clear changes in the X-ray variability properties were not seen until January 24 ~12:00 UTC. The weak power-law noise that was present in the power spectra before that time was replaced by stronger peaked noise and type-C QPOs, while the total power in the 0.1-100 Hz range increased from ~2% rms to ~12% rms (3-12 keV). During the past few days, as both the flux and spectral hardness fluctuated, the QPO frequencies varied between ~4 Hz and ~8 Hz and often showed strong harmonics. The QPO shows a hard phase lag of ~0.1 rad between the 4-6 and 6-10 keV energy bands, consistent with the QPO phase lags seen in low-inclination black-hole X-ray binaries (Van den Eijnden et al. 2017). 
+ 
+<p> 
+We extracted an energy spectrum from an observation on January 24, selecting events outside high-latitude radiation zones (cut-off rigidities > 4 GeV/c), and normalized to the Crab Nebula as per Ludlam et al. (2018) for an exposure of 2.98 ks. The spectrum can be described by an absorbed disk blackbody and power-law model [tbnew*(diskbb+pow)] with a temperature of 1.12(1) keV (90% confidence level) and the photon index is 2.02(2). This photon index is consistent with the transition into an intermediate state suggested by the variability properties. There are strong emission features consistent with reflection emission near 1.1 keV and 6.4 keV. The absorbed flux in the 0.5-10 keV energy band was ~3.3E-8 erg/cm2/s with a flux in the 0.5-2 keV energy band of ~1.3E-9 erg/cm2/s. We measure an absorption column along the line of sight of N_H=5.00(2)E22 cm^-2 with a non-solar silicon abundance of 1.63(2) due to strong absorption below 2 keV. The absorption column is larger than the value reported in ATel #<A href=https://www.astronomerstelegram.org/?read=12340>12340</A>, but our values for the disk component and power-law are in good agreement with the NuSTAR values.  
+ 
+<p> 
+Continued multi-wavelength monitoring is encouraged. An overview of planned NICER observations of MAXI J1631-479 can be found <a href="https://www.dropbox.com/sh/b1nvsm8f0kvb5sd/AADUv-JKIFRXEi1Znv15F3Jqa?dl=0">here</a>.  
+ 
+<p> 
+NICER is a 0.2-12 keV X-ray telescope operating on the International Space Station. The NICER mission and portions of the NICER science team activities are funded by NASA. 
+ 
+<p> 
+References: <br> 
+Van den Eijnden et al. 2017, MNRAS, 464, 2643 <br> 
+Ludlam et al. 2018, ApJL, 858, L5 <br> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12504 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12504> Optical follow-up and archival X-ray/optical observations of the new X-ray transient MAXI J1631-479 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12440 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12440> NICER Observes Transition to the Intermediate State in MAXI J1631-479 </a></TD>
+<TR  valign=top><TD class="rnum" > 12438 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12438> Optical observations of MAXI J1631-479 </a></TD>
+<TR  valign=top><TD class="rnum" > 12421 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12421> MAXI/GSC detection of a soft-to-hard state transition of MAXI J1631-479 </a></TD>
+<TR  valign=top><TD class="rnum" > 12418 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12418> INTEGRAL detection of the new transient MAXI J1631-479 </a></TD>
+<TR  valign=top><TD class="rnum" > 12396 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12396> ATCA radio detection of the new X-ray transient MAXI J1631-478  </a></TD>
+<TR  valign=top><TD class="rnum" > 12340 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12340> MAXI J1631-479 is a new X-ray transient </a></TD>
+<TR  valign=top><TD class="rnum" > 12320 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12320> MAXI/GSC detection of a bright hard X-ray outburst probably from AX J1631.9-4752 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

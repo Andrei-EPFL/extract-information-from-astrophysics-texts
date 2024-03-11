@@ -1,0 +1,159 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5126: Superorbital Modulation in the Wind-Accretion HMXBs IGR J16418-4532 and IGR J16479-4514 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:41 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5125">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5127">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5126%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Superorbital Modulation in the Wind-Accretion HMXBs IGR J16418-4532 and IGR J16479-4514</h1></CENTER>
+<P ALIGN=CENTER>ATel #5126; <EM> <STRONG><A HREF="mailto:corbet@umbc.edu">Robin H. D. Corbet (UMBC/NASA GSFC), Hans A. Krimm (USRA/NASA GSFC)</A></STRONG><BR> on <STRONG>12 Jun 2013; 18:18 UT</STRONG><BR><EM>Credential Certification: Robin Corbet (corbet@umbc.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Star, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=5131">5131</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the detection of a superorbital period in the wind-accretion 
+HMXB 4U 1909+07 (= X 1908+075) with Swift/BAT transient monitor data 
+(ATel #<A href=https://www.astronomerstelegram.org/?read=5119>5119</A>), we have searched for superorbital modulation in similar 
+systems. We again used light curves covering the energy range 15-50 
+keV and calculated power spectra for all sources for which transient 
+monitor light curves exist. We find evidence for previously unreported 
+superorbital modulation in the HMXB systems IGR J16418-4532 and IGR 
+J16479-4514. For both sources the light curves cover time ranges of 
+MJD 53416 to 56451 (2005-02-15 to 2013-06-08). 
+<p> 
+For IGR J16418-4532, in addition to modulation at the 3.74 day orbital 
+period (e.g. ATel #<A href=https://www.astronomerstelegram.org/?read=779>779</A>; Levine et al. 2011, ApJS, 196, 6), the power 
+spectrum shows a peak near 14.7 days with a false alarm probability of 
+< 1e-6. The light curve folded on this period shows an approximately 
+sinusoidal modulation. From a sine wave fit to the light curve we 
+obtain: 
+<p> 
+Tmax = MJD 55994.6 +/- 0.4 + n x 14.730 +/- 0.006 
+where Tmax is the time of maximum flux. 
+<p> 
+The full amplitude of the modulation, defined as (maximum - minimum)/ 
+mean flux, from the sine fit is approximately 70%. 
+<p> 
+For IGR J16479-4514 the power spectrum of the BAT light curve shows, 
+in addition to modulation at the 3.32 day orbital period (Jain et 
+al. 2009, MNRAS, 397, L11) and harmonics of this, peaks near 11.9 days 
+and its second harmonic.  The second harmonic is stronger than the 
+fundamental and from this we derive a superorbital period of 11.880 
++/- 0.002 days.  The light curve folded on this period shows a 
+relatively sharp rise from minimum to maximum followed by a 
+plateau. The time of minimum flux is approximately MJD 55993 +/- 1 
+with maximum flux occurring approximately 0.25 in phase after this. 
+The full amplitude of the modulation is approximately 130%. 
+<p> 
+The ratios of the superorbital and orbital periods of IGR J16418-4532 
+and IGR J16479-4514 are 3.9 and 3.6 respectively.  These are similar 
+to the period ratios of the three other wind-accretion high-mass X-ray 
+binaries for which superorbital periods have been reported (ATel #<A href=https://www.astronomerstelegram.org/?read=5119>5119</A> 
+and references therein).  Although the total number of proposed 
+superorbital periods in wind-accretion HMXBs is only 5, we note a 
+monotonic relationship between superorbital and orbital periods in 
+this limited dataset. 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 5131 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5131> Confirmation of the superorbital modulation of the high mass X-ray binaries 4U 1909+07, IGR J16479-4514 and IGR J16418-4532 with INTEGRAL/IBIS </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5126 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5126> Superorbital Modulation in the Wind-Accretion HMXBs IGR J16418-4532 and IGR J16479-4514 </a></TD>
+<TR  valign=top><TD class="rnum" > 5119 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5119> Superorbital Periodicity in the Wind-Accretion HMXB 4U 1909+07 (= X 1908+075) </a></TD>
+<TR  valign=top><TD class="rnum" > 5104 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5104> Swift/XRT follow-up of the periodic activity of the transient pulsar IGR J19294+1816 </a></TD>
+<TR  valign=top><TD class="rnum" > 5079 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5079> INTEGRAL Galactic Plane Scans detect enhanced activity from the HMXBs IGR J19294+1816 and 4U 1909+07 </a></TD>
+<TR  valign=top><TD class="rnum" > 3361 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3361> Announcement of INTEGRAL Galactic Plane monitoring program  and detection of 2 new hard X-ray sources. </a></TD>
+<TR  valign=top><TD class="rnum" > 3174 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3174> Swift observations of a flare in IGR J16418-4532 </a></TD>
+<TR  valign=top><TD class="rnum" > 2766 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2766> Discovery of the Pulse Period of IGR J16493-4348 from RXTE PCA Observations </a></TD>
+<TR  valign=top><TD class="rnum" > 2599 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2599> A 6.8 Day Period in IGR J16493-4348 from Swift/BAT and RXTE/PCA Observations </a></TD>
+<TR  valign=top><TD class="rnum" > 2008 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2008> A 117-day Period in IGR J19294+1816 </a></TD>
+<TR  valign=top><TD class="rnum" > 779 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=779> Swift/BAT and RXTE/ASM Discovery of the Orbital Period of IGR J16418-4532 </a></TD>
+<TR  valign=top><TD class="rnum" > 457 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=457> IGR J16493-4348 - a radiopulsar or a new X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 224 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=224> Two New INTEGRAL Sources:  IGR J15479-4529 and IGR J16418-4532 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,155 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15264: ATCA and ASKAP radio observations of classical nova YZ Ret </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:58 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15263">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15265">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15264%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ATCA and ASKAP radio observations of classical nova YZ Ret</h1></CENTER>
+<P ALIGN=CENTER>ATel #15264; <EM> <STRONG><A HREF="mailto:tara.murphy@sydney.edu.au">Ashna Gulati (U. Sydney), Tara Murphy (U. Sydney), Yuanming Wang (U. Sydney), James Leung (U. Sydney), Joshua Pritchard (U. Sydney), Emil Lenc (CSIRO), David Kaplan (UWM)</A></STRONG><BR> on <STRONG>7 Mar 2022; 08:38 UT</STRONG><BR><EM>Credential Certification: Tara Murphy (tara.murphy@sydney.edu.au)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Nova</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15301">15301</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+Following multi-wavelength observations of classical nova YZ Ret (see ATels #<A href=https://www.astronomerstelegram.org/?read=13867>13867</A>, #<A href=https://www.astronomerstelegram.org/?read=13868>13868</A>, #<A href=https://www.astronomerstelegram.org/?read=14124>14124</A>, #<A href=https://www.astronomerstelegram.org/?read=14043>14043</A>, #<A href=https://www.astronomerstelegram.org/?read=14048>14048</A>), associated with known cataclysmic variable MGAB-V207 and identified by R. H. McNaught on 2020 July 15.590 (CBET #<a href="http://www.cbat.eps.harvard.edu/iau/cbet/004800/CBET004811.txt">4811</a>), we initiated radio observations centred on its Gaia optical position. 
+</p> 
+<p> 
+The radio observation with the Australia Telescope Compact Array (ATCA) took place on 2022 February 6 (568 days post-discovery in optical) at frequencies 2.1, 5.5 and 9.0 GHz, and the source was detected at all three observed frequencies. 
+</p> 
+<p> 
+An earlier radio observation with Australian Square Kilometre Array Pathfinder (ASKAP) was taken as part of the Rapid ASKAP Continuum Survey (RACS; McConnell et al. 2021). The observation on 2022 January 25 (559 days post-discovery in optical) , shows a marginal detection with an SNR of 3.2 at 1.65 GHz. Earlier radio observations taken as part of the ASKAP Variable And Slow Transients survey (VAST; Murphy et al. 2021), with multiple epochs from 2020 August 29 to 2021 August 22, show non-detections for the source. 
+</p> 
+ 
+<p> 
+We report our radio detections and 3-sigma upper limits below: 
+</p> 
+ 
+<table> 
+<tr><th>Date (UTC)</th><th>Telescope</th><th>Freq (GHz)</th><th>Flux Density (mJy)</th></tr> 
+<tr><td>2020-08-29</td><td>ASKAP</td><td>0.888</td><td>< 0.69</td></tr> 
+<tr><td>2021-01-24</td><td>ASKAP  </td><td> 1.367  </td><td> < 0.51</td></tr> 
+<tr><td>2021-07-24</td><td>ASKAP  </td><td>  0.888   </td><td> < 0.58</td></tr> 
+<tr><td>2021-08-22</td><td>ASKAP  </td><td>  0.888   </td><td> < 0.58</td></tr> 
+<tr><td>2022-01-25</td><td>ASKAP  </td><td>  1.655  </td><td> 0.63 +/- 0.19</td></tr> 
+<tr><td>2022-02-06</td><td>ATCA   </td><td>  2.868     </td><td> 1.43 +/- 0.15</td></tr> 
+<tr><td>2022-02-06</td><td>ATCA   </td><td>  5.500    </td><td> 1.80 +/- 0.04</td></tr> 
+<tr><td>2022-02-06</td><td>ATCA    </td><td>  9.000    </td><td> 1.67 +/- 0.03</td></tr> 
+</table> 
+ 
+<p> 
+We thank CSIRO staff for supporting these observations. 
+</p> 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15301 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15301> ATCA radio observations of classical nova YZ Ret </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15264 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15264> ATCA and ASKAP radio observations of classical nova YZ Ret </a></TD>
+<TR  valign=top><TD class="rnum" > 14530 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14530> Early NuSTAR and Swift X-ray detection of Nova Cassiopeiae 2021 = V1405 Cas = PNV J23244760+6111140 </a></TD>
+<TR  valign=top><TD class="rnum" > 14214 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14214> Chandra  high resolution X-ray spectroscopy of Nova Ret 2020 </a></TD>
+<TR  valign=top><TD class="rnum" > 14205 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14205> Coronal Line Emission in YZ Reticuli (Nova Reticuli 2020) </a></TD>
+<TR  valign=top><TD class="rnum" > 14146 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14146> Chandra Localization of IGR J17494-3030 </a></TD>
+<TR  valign=top><TD class="rnum" > 14129 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14129> VLA detection of a likely radio counterpart of IGR J17494-3030 </a></TD>
+<TR  valign=top><TD class="rnum" > 14126 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14126> Neil Gehrels Swift Observatory monitoring of the X-ray transient IGR 17494-3030 </a></TD>
+<TR  valign=top><TD class="rnum" > 14124 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14124> NICER detection of 376 Hz X-ray pulsations from IGR J17494-3030 </a></TD>
+<TR  valign=top><TD class="rnum" > 14119 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14119> INTEGRAL detection of hard X-ray emission from the very faint X-ray transient IGR J17494-3030 </a></TD>
+<TR  valign=top><TD class="rnum" > 14067 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14067> NICER observations of Nova Ret 2020 </a></TD>
+<TR  valign=top><TD class="rnum" > 14048 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14048> UVES observations of Nova Reticuli 2020 during Minimal Science Operations show it is entering the nebular phase </a></TD>
+<TR  valign=top><TD class="rnum" > 14043 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14043> Super-soft X-ray emission of Nova Reticuli 2020 </a></TD>
+<TR  valign=top><TD class="rnum" > 13900 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13900> NuSTAR detection of Nova Reticuli 2020 = MGAB-V207 </a></TD>
+<TR  valign=top><TD class="rnum" > 13874 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13874> WiFeS follow-up observations of the naked-eye nova associated to MGAB-V207 </a></TD>
+<TR  valign=top><TD class="rnum" > 13868 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13868> Fermi-LAT detection of the naked-eye classical nova MGAB-V207 </a></TD>
+<TR  valign=top><TD class="rnum" > 13867 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13867> SALT spectroscopic classification of MGAB-V207 as a classical nova </a></TD>
+<TR  valign=top><TD class="rnum" > 4886 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4886> 2012 Chandra Non-Detection of the Fading X-ray Transient IGR J17494-3030 </a></TD>
+<TR  valign=top><TD class="rnum" > 3989 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3989> Swift follow-up observation of IGR J17494-3030 </a></TD>
+<TR  valign=top><TD class="rnum" > 3986 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3986> Possible quiescent Chandra counterpart to IGRJ17494-3030 </a></TD>
+<TR  valign=top><TD class="rnum" > 3985 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3985> Erratum to ATel #3984: &quot;A new hard X-ray transient discovered by INTEGRAL: IGR J17494-3030&quot; </a></TD>
+<TR  valign=top><TD class="rnum" > 3984 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3984> A new hard X-ray transient discovered by INTEGRAL: IGR J17494-3030 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

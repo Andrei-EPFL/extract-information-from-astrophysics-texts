@@ -1,0 +1,143 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14535: Swift upper limit on early X-ray emission of Nova Sagittarii 2021 No. 2 = V6595 Sgr = PNV J17581670-2914490 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:35 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14534">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14536">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14535%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift upper limit on early X-ray emission of Nova Sagittarii 2021 No. 2 = V6595 Sgr = PNV J17581670-2914490</h1></CENTER>
+<P ALIGN=CENTER>ATel #14535; <EM> <STRONG><A HREF="mailto:kirx@kirx.net">Kirill Sokolovsky, Elias Aydi, Laura Chomiuk, Adam Kawash, Jay Strader (MSU), Koji Mukai (NASA/GSFC), Kwan-Lok Li (NCKU)</A></STRONG><BR> on <STRONG>9 Apr 2021; 07:46 UT</STRONG><BR><EM>Credential Certification: Kirill Sokolovsky (kirx@scan.sai.msu.ru)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, X-ray, Nova</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14625">14625</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+The eruption of V6595 Sgr (Nova Sgr 2021 No. 2,  
+PNV J17581670-2914490) was first noted by A. Pearce on DSLR  
+images obtained on 2021-04-04.825 UT. The object was  
+spectroscopically confirmed as a classical nova (CBET #<a href="http://www.cbat.eps.harvard.edu/iau/cbet/004900/CBET004952.txt">4952</a>,  
+ATel #<A href=https://www.astronomerstelegram.org/?read=14513>14513</A>, #<A href=https://www.astronomerstelegram.org/?read=14533>14533</A>). The latest pre-discovery image of  
+the nova field was obtained on 2021-04-02.776 by R. McNaught.  
+</p> 
+<p> 
+Swift observed V6595 Sgr for 2.0ks split between the two pointings  
+centered on 2021-04-05.7821 and 2021-04-05.8606, 23 and 25 hours  
+post-discovery, respectively. The nova is clearly visible in  
+Swift/UVOT images having the following UVW2 (Vega) magnitudes: 
+</p> 
+<pre> 
+2459310.2821 12.49 +/- 0.02 (stat) +/- 0.03 (sys)  
+2459310.3606 12.54 +/- 0.02 (stat) +/- 0.03 (sys)  
+</pre> 
+<p> 
+The Swift/UVOT nova position measured with respect to UCAC3 star in  
+the field is 17:58:16.09 -29:14:56.3 +/-0.2" J2000.  
+</p> 
+<p> 
+Swift/XRT detected no X-ray source at the position of the nova with  
+a one-sigma upper limit of 0.003 cts/s. Assuming kT= 2 keV thermal  
+plasma emission and HI column density of 3.46x10^21 cm^-2 (Kalberla  
+et al. 2005 A&A, 440, 775) this translates to the unabsorbed  
+0.3-10.0 keV flux limit of 2x10^-13 erg/cm^2/s.  
+</p> 
+<p> 
+We thank the Neil Gehrels Swift Observatory team and PI,  
+Brad Cenko, for rapid scheduling these ToO observations.  
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14671 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14671> Object Name Correction to ATel #14655 </a></TD>
+<TR  valign=top><TD class="rnum" > 14655 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14655> Physical Characteristics of the Progenitor of Nova V6585 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 14625 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14625> VVV near-IR observations of V6585 Sgr progenitor </a></TD>
+<TR  valign=top><TD class="rnum" > 14553 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14553> Visible and infrared spectroscopy of the nova V6595 Sagittarii </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14535 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14535> Swift upper limit on early X-ray emission of Nova Sagittarii 2021 No. 2 = V6595 Sgr = PNV J17581670-2914490 </a></TD>
+<TR  valign=top><TD class="rnum" > 14533 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14533> Spectroscopic follow up of the classical nova V6595 Sgr (PNV J17581670-2914490) </a></TD>
+<TR  valign=top><TD class="rnum" > 14514 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14514> Correction: ATel #14513 Spectroscopic Classification of PNV J17581670-2914490 as a classical nova </a></TD>
+<TR  valign=top><TD class="rnum" > 14513 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14513> Spectroscopic Classification of PNV J17581670-2914490 as a classical nova </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

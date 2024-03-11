@@ -1,0 +1,180 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14179: NICER and NuSTAR observations of the Be/X-ray binary pulsar 1A 0535+262 during the 2020 November giant outburst </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:24 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14178">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14180">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14179%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NICER and NuSTAR observations of the Be/X-ray binary pulsar 1A 0535+262 during the 2020 November giant outburst</h1></CENTER>
+<P ALIGN=CENTER>ATel #14179; <EM> <STRONG><A HREF="mailto:gaurava@space.dtu.dk">Gaurava K. Jaisawal (DTU Space, Denmark), Sachindra Naik (PRL, India), K. C. Gendreau (NASA-GSFC), Z. Arzoumanian (NASA-GSFC), A. Jana (PRL, India), J. B. Coley (Howard Univ./NASA-GSFC/CRESST),  C. Malacaria (NASA-MSFC/USRA), G. Vasilopoulos (Yale Univ.), F. Fuerst (ESAC/ESA), D. Altamirano (Southampton Univ.), K. Pottschmidt (NASA-GSFC, UMBC, CRESST), J. Wilms (Remeis-Observatory, ECAP), M. Wolff (NRL), D. J. K. Buisson (Southampton Univ.) </A></STRONG><BR> on <STRONG>15 Nov 2020; 19:39 UT</STRONG><BR><EM>Credential Certification: Sachindra Naik (snaik@prl.res.in)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14193">14193</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14227">14227</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14732">14732</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the detection of recent X-ray activity from the Be X-ray binary pulsar 1A 0535+262  on 2020 November 6 (ATel #<A href=https://www.astronomerstelegram.org/?read=14157>14157</A>), the Neutron Star Interior Composition Explorer (NICER) has observed the system at multiple epochs. The 0.5-10 keV source count rate continues to rise from 600 cps on November 7 to 2820 cps on November 14. To investigate the broadband emission of the pulsar, a 30 ks target-of-opportunity (ToO) observation was also carried out with the Nuclear Spectroscopic Telescope Array (NuSTAR) telescope on 2020 November 11-12. We detected an average count rate of 690 cps per module in the 3-79 keV range with NuSTAR.  The current outburst is still in the rising phase (ATel #<A href=https://www.astronomerstelegram.org/?read=14171>14171</A>, #<A href=https://www.astronomerstelegram.org/?read=14173>14173</A>), and the pulsar is accreting above the 6.5 Crab level in the 15-50 keV range as seen by Swift/BAT around 2020 November 15 (e.g., see the BeXRB monitor page for 1A 0535+262 at<A href="http://integral.esac.esa.int/bexrbmonitor/Plots/sim_plot_1A0535+262.html"> http://integral.esac.esa.int/bexrbmonitor/Plots/sim_plot_1A0535+262.html </A> ). The X-ray source has now crossed the peak intensity level observed by BAT in the 2005 and 2009 giant outbursts.   
+ 
+<p>  
+ 
+Initial timing analysis of the NICER and NuSTAR data shows a barycenter-corrected pulsation period at 103.57 s. The pulse shape is found to be complex - a broad profile with notches in soft X-rays evolving into a double-peaked profile in the 15-30 keV range, and further evolving into a broad and smooth profile in hard X-rays (>40 keV). The pulse fraction is negatively correlated with energy up to 20 keV, whereas a positive dependence between pulse fraction and energy is found in hard X-rays.   
+ 
+<p>  
+ 
+A preliminary simultaneous spectral fit to one of the NuSTAR and NICER observations showed that the 0.7-79 keV spectrum can be described with an absorbed cutoff power-law model along with two thermal blackbody components, a Gaussian function for the 6.4 keV iron emission line, and a cyclotron absorption feature. The spectral parameters are: hydrogen column density N_H = (5.4+/-0.1)x10^21 cm^-2, soft black body temperature  kT_1 = 0.42+/-0.01 keV, second black body temperature kT_2 = 1.57+/-0.01 keV, photon index \Gamma = 0.07+/-0.03, and cutoff energy 14.1+/-0.2 keV. The cyclotron line parameters are E_cyc = 44.3+/-0.5 keV and width W_cyc = 12+/-1 keV. The observed cyclotron line agrees with the values found in previous giant outbursts (see, e.g., Caballero et al. 2013). The best-fit reduced chi^2 is 1.34 for 2791 degrees of freedom. Quoted uncertainties are estimated at the 90% confidence level. The 0.5-79 keV unabsorbed source flux is derived to be (4.84+/-0.01)x10^{-8} erg/s/cm^2, corresponding to a source luminosity of 2.6x10^{37} erg/s at a distance of 2.13 kpc (Bailer-Jones et al. 2018).  
+<p>  
+ 
+NICER is continuing to observe 1A 0535+262. Analysis of the full NICER and NuSTAR datasets is in progress.   
+ 
+As the outburst is still rising we encourage additional observations of the source. 
+ 
+<p>  
+ 
+NICER is a 0.2-12 keV X-ray telescope operating at the International Space Station. The NICER mission and portions of the NICER science team activities are funded by NASA.  
+We sincerely thank the NuSTAR team for promptly approving our ToO request. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14732 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14732> MAXI/GSC observation of the X-ray outburst from the Be/X-ray binary pulsar A 0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 14401 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14401> INTEGRAL detects renewed activity of the Be/X-ray binary pulsar 1A 0535+262   </a></TD>
+<TR  valign=top><TD class="rnum" > 14392 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14392> Renewed activity of X-ray binary pulsar A 0535+262 detected by Swift/BAT, MAXI/GSC, and Fermi/GBM </a></TD>
+<TR  valign=top><TD class="rnum" > 14227 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14227> Super-critical accretion onto the Be/X-ray binary pulsar 1A 0535+262 during its 2020 giant X-ray outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 14193 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14193> VLA detection of the radio counterpart of the BeXRB 1A 0535+262 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14179 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14179> NICER and NuSTAR observations of the Be/X-ray binary pulsar 1A 0535+262 during the 2020 November giant outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 14173 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14173> MAXI/GSC observation of the giant outburst from the Be/X-ray binary pulsar A 0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 14171 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14171> Optical spectroscopic observations of A 0535+262 during its ongoing  giant outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 14170 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14170> X-ray pulsar A 0535+262 reached ~3 Crab: update with Neil Gehrels Swift Observatory </a></TD>
+<TR  valign=top><TD class="rnum" > 14157 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14157> Swift/BAT detection of flaring activity from X-ray binary pulsar A 0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 12092 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12092> MAXI/GSC detection of the X-ray outbursts from Be/X-ray binary pulsars, A 0535+26 and GRO J10087-57 </a></TD>
+<TR  valign=top><TD class="rnum" > 8977 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8977> MAXI/GSC detection of the onset of the X-ray outburst from Be/X-ray binary pulsar A 0535+26 </a></TD>
+<TR  valign=top><TD class="rnum" > 8592 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8592> MAXI/GSC detection of the outburst onset from Be/X-ray binary pulsar GX 304-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 8055 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8055> MAXI/GSC detection of the X-ray outbursts from Be/X-ray binary pulsars, GX 304-1 and A 0535+26 </a></TD>
+<TR  valign=top><TD class="rnum" > 8024 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8024> Rise in optical activity of HDE245770/A0535+26 system </a></TD>
+<TR  valign=top><TD class="rnum" > 7441 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7441> MAXI/GSC detection of an onset of X-ray brightening from Be/X-ray binary pulsar GX 304-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 7435 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7435> Optical Polarimetry of A0535+262 in February and March 2015 </a></TD>
+<TR  valign=top><TD class="rnum" > 7030 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7030> H-alpha line profile variation in the Be/X-ray binary A0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 7029 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7029> Shrinking of the Be disk whilst the X-ray activity increases in the binary system A0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 7015 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7015> MAXI/GSC detection of the onset of the outburst from Be/X-ray binary pulsar A0535+26 </a></TD>
+<TR  valign=top><TD class="rnum" > 6969 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6969> Weak optical activity in HDE245770/A0535+26 system </a></TD>
+<TR  valign=top><TD class="rnum" > 6569 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6569> MAXI/GSC detection of X-ray outburst from the Be/X-ray binary pulsar A0535+26 </a></TD>
+<TR  valign=top><TD class="rnum" > 6528 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6528> Optical activity of the transient X-ray source A0535+26/HDE 245770 </a></TD>
+<TR  valign=top><TD class="rnum" > 6259 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6259> A0535+26 in Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 6043 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6043> Detection of a large increase of the size of the Be disk from the X-ray binary A 0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 5942 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5942> INTEGRAL detection of the onset of renewed  X-ray activity from 1A 0535+26  </a></TD>
+<TR  valign=top><TD class="rnum" > 5941 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5941> Optical activity of HDE 245770: the counterpart of the X-ray pulsar A0535+26  </a></TD>
+<TR  valign=top><TD class="rnum" > 5931 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5931> MAXI/GSC detection of a new outburst from the Be X-ray binary pulsar A 0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 3198 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3198> Radio observations of the Be/X-ray binary pulsar A 0535+262 during its recent giant outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 3176 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3176> Optical Activity of HDE 245770/A0535+26 System </a></TD>
+<TR  valign=top><TD class="rnum" > 3173 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3173> INTEGRAL detection of a new outburst of A 0535+262  </a></TD>
+<TR  valign=top><TD class="rnum" > 3166 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3166> Renewed activity of the transient binary system HDE 245770/ A 0535+26 </a></TD>
+<TR  valign=top><TD class="rnum" > 3075 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3075> MAXI/GSC detects a renewed activity from binary X-ray pulsar GX304-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 3020 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3020> Near-Infrared Observations of A0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 2970 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2970> MAXI/GSC detects a new activity from Be pulsar A0535+262  </a></TD>
+<TR  valign=top><TD class="rnum" > 2798 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2798> Radio observations of the Be X-ray binary A0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 2754 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2754> MAXI/GSC detects re-brightening of Be pulsar A0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 2705 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2705> Another outburst from A0535+26 is beginning  </a></TD>
+<TR  valign=top><TD class="rnum" > 2541 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2541> New outburst of A0535+26 observed with INTEGRAL, RXTE, Suzaku, and Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 2497 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2497> Strong Optical Activity of HDE 245770/A0535+26 System </a></TD>
+<TR  valign=top><TD class="rnum" > 2496 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2496> INTEGRAL observes enhanced activity of A0535+26 outside of outbursts </a></TD>
+<TR  valign=top><TD class="rnum" > 2346 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2346> Quasi-Periodic Oscillations  detected in the hard-X ray flux of  A 0535+26  by  Fermi/GBM </a></TD>
+<TR  valign=top><TD class="rnum" > 2343 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2343> Swift XRT observation of 1A 0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 2337 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2337> Giant outburst of A0535+26 monitored with RXTE </a></TD>
+<TR  valign=top><TD class="rnum" > 2336 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2336> 1A 0535+262 is now three times as bright as the Crab </a></TD>
+<TR  valign=top><TD class="rnum" > 2324 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2324> Rapid Brightening of A0535+26 Observed by Fermi GBM </a></TD>
+<TR  valign=top><TD class="rnum" > 2277 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2277> Renewed activity of A0535+26 detected by MAXI/GSC </a></TD>
+<TR  valign=top><TD class="rnum" > 2161 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2161> INTEGRAL and RXTE observations of A0535+26 </a></TD>
+<TR  valign=top><TD class="rnum" > 2146 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2146> INTEGRAL observes outburst from 1A 0535+262  </a></TD>
+<TR  valign=top><TD class="rnum" > 2142 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2142> New Outburst from A 0535+26 Beginning </a></TD>
+<TR  valign=top><TD class="rnum" > 1725 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1725> A New X-ray Outburst of the HMXB Pulsar X0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 676 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=676> A 0535+26 Begins Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 605 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=605> RXTE confirms cyclotron line near 50 keV for A 0535+26 </a></TD>
+<TR  valign=top><TD class="rnum" > 601 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=601> Integral observes possible cyclotron line at 47 keV for 1A 0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 597 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=597> A 0535+26 Flux Rising </a></TD>
+<TR  valign=top><TD class="rnum" > 595 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=595> Renewed Activity from A 0535+26 </a></TD>
+<TR  valign=top><TD class="rnum" > 557 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=557> Outburst Evolution and Pulse Period of 1A 0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 504 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=504> 1A 0535+262 in Outburst </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

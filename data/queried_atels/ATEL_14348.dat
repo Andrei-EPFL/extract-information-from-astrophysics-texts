@@ -1,0 +1,125 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14348: NuSTAR observation of the ongoing outburst of the accreting X-ray pulsar 2S 1553-542 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:29 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14347">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14349">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14348%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NuSTAR observation of the ongoing outburst of the accreting X-ray pulsar 2S 1553-542</h1></CENTER>
+<P ALIGN=CENTER>ATel #14348; <EM> <STRONG><A HREF="mailto:cmalacaria@usra.edu">C. Malacaria (NASA-MSFC/USRA), K. Pottschmidt (NASA-GSFC, CRESST, UMBC), F. Fuerst (Quasar for ESA), P. Kretschmar (ESA/ESAC), J. B. Coley (Howard University, NASA-GSFC/CRESST), L. Ducci (IAAT), J. Wilms (ECAS), M. T. Wolff (NRL), R. Staubert (IAAT), I. Kreykenbohm (ECAS)</A></STRONG><BR> on <STRONG>26 Jan 2021; 03:02 UT</STRONG><BR><EM>Credential Certification: Christian Malacaria (cmalacaria@usra.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Based on the renewed activity from the accreting pulsar in the Be/X-ray binary system 2S 1553-542 (ATel #<A href=https://www.astronomerstelegram.org/?read=14301>14301</A>, #<A href=https://www.astronomerstelegram.org/?read=14308>14308</A>, #<A href=https://www.astronomerstelegram.org/?read=14335>14335</A>), we initiated a 30 ks Discretionary Directorâs Time observation with NuSTAR, which was performed starting on January 22, 21:45:08 (UTC). The source was clearly detected through the full NuSTAR energy band (3-79 keV), with an average count rate of 45 c/s (FPMA and FPMB combined). 
+<br> 
+<br> 
+Following the 2015 NuSTAR observation of 2S 1553-542 analyzed by Tsygankov et al. (2016, MNRAS 457, 258), we describe the spectrum with a soft blackbody plus an absorbed cutoff power-law model modified by an Fe Kalpha line at 6.4 keV and a Gaussian absorption line to account for the Cyclotron Resonant Scattering Feature. The resulting &chi;<sup>2</sup>/d.o.f. is 1429/1285. The best-fit spectral parameters are (all errors at 90% c.l.): <br> 
+N<sub>H</sub> = (1.2 +/- 0.3)x10<sup>22</sup> cm<sup>-2</sup>, kT<sub>BB</sub> = 1.29 +/- 0.07 keV, norm<sub>BB</sub> = 6.9 +/- 1.3, \Gamma = -0.43 +/- 0.3,  
+<br> 
+HighECut = 5.7 +/- 0.3 keV, E<sub>cyc</sub> = 27.0 +/- 0.3 keV, \sigma<sub>cyc</sub> = 6.4 +/- 0.5 keV, Strength<sub>cyc</sub> = 9.2 +/- 1.8. <br> These values are roughly consistent with those obtained from the NuSTAR observation in 2015. However, the currently observed flux is 1.6x10<sup>-9</sup> erg/cm<sup>2</sup>/s (3-79 keV), that is 60% higher than that catched by NuSTAR in 2015. 
+<br> 
+<br> 
+For a barycentered (not orbit corrected) lightcurve, the obtained pulse period is 9.2821(5) s. The pulse profile in the 3-79 keV energy band is dominated by a single pulse over roughly half a phase, with a hint of a second, narrower peak in the second half of the spin phase. Its pulsed fraction is about 60%. 
+<br> 
+<br> 
+The data analysis is ongoing. We encourage further observations at all wavelengths to cover the current outburst. 
+<br> 
+<br> 
+We thank the NuSTAR PI, Fiona Harrison, for approving the DDT request, and the NuSTAR SOC for rapidly carrying out the observation.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 14348 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14348> NuSTAR observation of the ongoing outburst of the accreting X-ray pulsar 2S 1553-542 </a></TD>
+<TR  valign=top><TD class="rnum" > 14335 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14335> INTEGRAL detection of 2S 1553-542 </a></TD>
+<TR  valign=top><TD class="rnum" > 14308 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14308> Swift/MAXI follow-up of recent outburst from X-ray pulsar 2S 1553-542 </a></TD>
+<TR  valign=top><TD class="rnum" > 14301 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14301> Fermi/GBM detects a new outburst from the transient Be/X-ray binary 2S 1553-54 </a></TD>
+<TR  valign=top><TD class="rnum" > 1373 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1373> RXTE observation of 2S 1553-542 at the time of recent flare </a></TD>
+<TR  valign=top><TD class="rnum" > 1371 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1371> 2S 1553-54: Swift/XRT position </a></TD>
+<TR  valign=top><TD class="rnum" > 1345 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1345> Swift/BAT detects increased activity from accreting pulsar H 1553-542 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,128 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15542: Luminosity radiated by the symbiotic star V919 Sgr in outburst, as derived from ground-based and Swift observations </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:07 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15541">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15543">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15542%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Luminosity radiated by the symbiotic star V919 Sgr in outburst, as derived from ground-based and Swift observations</h1></CENTER>
+<P ALIGN=CENTER>ATel #15542; <EM> <STRONG><A HREF="mailto:ulisse.munari@inaf.it">U. Munari (INAF Padova) and N. Masetti (INAF OAS Bologna)</A></STRONG><BR> on <STRONG>7 Aug 2022; 09:35 UT</STRONG><BR><EM>Credential Certification: U. Munari (ulisse.munari@oapd.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, Cataclysmic Variable, Nova</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Following the announcement of a new outburst of the symbiotic star V919 Sgr (Munari et al., ATel #<A href=https://www.astronomerstelegram.org/?read=15528>15528</A>), on 2022 July 31 we observed V919 Sgr with the Swift satellite.  The pointing started at 13:57 UT.  The source was well detected in all UVOT filters, yielding the Vega-system magnitudes reported in the Table below (errors +/-0.07 mag).  It was instead not detected in X-rays: a simultaneous XRT observation lasting about 1700 s did not reveal any emission in the 0.3-10 keV band down to a 3-sigma limit of 3.3x10<sup>-3</sup> counts s<sup>-1</sup>.  For the distance and reddening listed below, and assuming a kT=0.1 keV bremsstrahlung, this corresponds to <4x10<sup>-13</sup> erg/cm<sup>2</sup>/s in flux and <1x10<sup>33</sup> erg/s in L<sub>X</sub> luminosity.</p> 
+ 
+<p>To extend the photometric coverage to the optical range, we also observed V919 Sgr with the Asiago 67/92cm Schmidt telescope.  The resulting UBVRI magnitudes are listed in the table below (errors <0.005 mag).  We have also obtained on Aug 5.959 UT a near-UV, medium-resolution, high S/N spectrum of V919 Sgr with the Asiago 1.22m+B&C telescope, covering the 3190-4400 Ang at 0.58 Ang/pix.  
+The only feature visible in emission is a feeble Hgamma, with Hdelta exactly filling the absorption from the underlying continuum spectrum which is best described as a forest of very sharp absorption atomic lines, so tightly packed that the "true" continuum emerges only at a few pixels sparsely distributed over the recorded spectral interval.</p> 
+ 
+<p></p><center> 
+<table border="1"> 
+<tbody><tr><th>2022 UT</th><th>UVW2</th><th>UVM2</th><th>UVW1</th><th>U</th><th>B</th><th>V</th><th>R</th><th>I</th></tr> 
+<tr><td>Jul 31.581</td><td>12.63</td><td>12.78</td><td>11.89</td><td></td><td></td><td></td><td></td><td></td></tr> 
+<tr><td>Aug 02.904</td><td></td><td></td><td></td><td>11.004</td><td>11.127</td><td>10.573</td><td>10.056</td><td>9.313</td></tr> 
+<tr><td>Aug 03.905</td><td></td><td></td><td></td><td>10.988</td><td>11.125</td><td>10.563</td><td>10.051</td><td>9.311</td></tr> 
+</tbody></table> 
+</center> 
+ 
+<p>The distance to V919 Sgr is determined by Gaia DR3 in 4.6 kpc (4.0-5.5 kpc limits).  The high Galactic latitude (-10deg) favors a low reddening, determined in E(B-V)=0.19 by averaging the results of Marshall et al. (2006, A&A 453, 635) and Green et al.  (2019, ApJ 887, 93).  After subtracting the contribution of the non-variable M3III giant and dereddening by E(B-V)=0.19, the luminosity radiated by the hot component in the UVOT-UBVRI range is 4.27 x 10<sup>36</sup> erg/s (3.20 x 10<sup>36</sup> and 5.96 x 10<sup>36</sup> at lower and upper limits to Gaia distance).  V919 Sgr belongs to the group of symbiotic stars characterized by stable nuclear burning on the surface of the WD.  The large luminosity radiated at optical and near-UV wavelengths during the present outburst (1100 Lsun) and the drastic drop in the ionization conditions described by Munari et al.  (ATel #<A href=https://www.astronomerstelegram.org/?read=15528>15528</A>), support the idea that the outburst was caused by a shift toward optical wavelengths of the emission from the WD, driven by an expansion in radius of its burning shell and fueled by a possible surge in mass-transfer 
+from the M3III companion or the accretion disk.</p> 
+ 
+<p>Flickering is ubiquitous in accreting-only symbiotic stars (Luna et al.  2013, A&A 559, A6) and absent for the burning variety (Sokoloski 2003, ASPC 303, 202).  During the UBVRI observations of V919 Sgr on Aug 2 and 3, we have collected sparse U-band data distributed over 1.5 hours intervals on 
+both nights, and found the U-band brightness stable to better than 0.01 mag.  The absence of flickering agrees with the inferred nuclear burning on the WD.</p> 
+ 
+<p>We thank the Swift Team for the quick approval, scheduling and acquisition of the observation presented in this communication.</p> 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16326 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16326> Rebrightening of the symbiotic star V919 Sgr </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15542 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15542> Luminosity radiated by the symbiotic star V919 Sgr in outburst, as derived from ground-based and Swift observations </a></TD>
+<TR  valign=top><TD class="rnum" > 15528 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15528> A new outburst of the symbiotic star V919 Sgr, again 15 yrs past the previous one </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

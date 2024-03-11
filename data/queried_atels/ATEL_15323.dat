@@ -1,0 +1,131 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15323: The Seyfert 1.2 Mrk 817 is in a Very Heavily Obscured State </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:00 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15322">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15324">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15323%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">The Seyfert 1.2 Mrk 817 is in a Very Heavily Obscured State</h1></CENTER>
+<P ALIGN=CENTER>ATel #15323; <EM> <STRONG><A HREF="mailto:jonmm@umich.edu">J. M. Miller, M. K. Zak, P. Draghis, M. T. Reynolds (Univ. of Michigan), A. Zoghbi (Univ. Maryland, College Park), E. Kammoun (IRAP/OMP Toulouse)</A></STRONG><BR> on <STRONG>12 Apr 2022; 15:43 UT</STRONG><BR><EM>Credential Certification: Jon Miller (jonmm@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, AGN, Black Hole</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=16376">16376</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Mrk 817 is a Seyfert 1.2 AGN, recently noted for an unusual lack of connection between its UV and X-ray flux trends (Morales et al. 2019).  On the time scales of days and weeks, at least some of this unusual phenomenology can likely be attributed to a disk wind (Miller et al. 2021, Kara et al. 2021).  It is unclear if the same mechanism might also explain why the source was about 40 times fainter in X-rays in the distant past (e.g., Winter et al. 2011).<br>   
+<br>  
+Following the recent detection of a very low X-ray flux (Zak et al. 2022, ATEL #<A href=https://www.astronomerstelegram.org/?read=15316>15316</A>), we triggered observations with Swift, NuSTAR, and XMM-Newton.  The Swift and NuSTAR observations have been completed.  Swift XRT exposures were made on April 07 and April 08 2022 (6.2 ks and 3.8 ks, respectively).  NuSTAR observed the source on April 07 2022 (46.9 ks).  <br>  
+<br>  
+We fit the Swift and NuSTAR spectra jointly using a model consisting of neutral absorption in the Milky Way, ionized partial covering absorption of a power-law continuum, neutral reflection, and ionized diffuse plasma emission. In XSPEC parlance, the model was: tbabs*(zxipcf*pow+pexmon+apec).  The reflection model, pexmon, was fit to only include reflection, and its parameters were matched to the power-law.   An overall normalizing constant was allowed to float between the spectra.  Minimizing a Cash statistic, we measure the following key model parameters and 1-sigma errors:<br>  
+<br>  
+Gamma = 1.85(5)<br>  
+Log xi = 2.11(6)<br>  
+N_H  =  4.9(4) E+23 cm^-2<br>  
+F_cov = 0.92(2)<br>  
+R (Omega/2pi) = 0.67 +/- 0.15<br>  
+kT = 0.89 +/- 0.13 keV<br>  
+Flux = 2.1(4) E-12 erg/cm2/s (2-10 keV)<br>  
+Flux = 1.0(2) E-11 erg/cm2/s (0.3-40 keV)  <br>  
+Flux = 1.8(3) E-11 erg/cm2/s (0.3-40 keV, unabsorbed)<br>  
+<br>  
+Relative to the largely typical state previously observed with Swift and NuSTAR by Miller et al. (2021), the continuum flux is now an order of magnitude lower, while the obscuring column density and ionization are an order of magnitude higher.  Comparing absorbed and unabsorbed flux levels, it is clear that the obscuration does not account for all of the flux decrement, likely pointing to a substantial actual drop in the mass accretion rate.  Upcoming observations with XMM-Newton will help to determine whether or not the obscuring gas is an outflow.  It is possible that the gas is a failed wind that has enveloped the central engine, similar to the stellar-mass black hole GRS 1915+105 (Miller et al. 2020).<br>  
+<br>  
+We thank the Swift and NuSTAR teams and directors for executing these observations.<br>  
+<br>  
+Kara, E., et al., 2021, ApJ, 922, 151<br>  
+Miller, J. M., et  al., 2020, ApJ, 904, 30<br>  
+Miller, J. M., et al., 2021, ApJ, 911, L12<br>  
+Morales, A., et al., 2019, ApJ, 870, 54<br>  
+Winter, L., et al., 2011, ApJ, 728, 28<br>  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16376 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16376> Recent Monitoring of Markarian 817  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15323 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15323> The Seyfert 1.2 Mrk 817 is in a Very Heavily Obscured State </a></TD>
+<TR  valign=top><TD class="rnum" > 15316 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15316> Recent Swift Monitoring of Mrk 817 Reveals an Extremely Low Flux State </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

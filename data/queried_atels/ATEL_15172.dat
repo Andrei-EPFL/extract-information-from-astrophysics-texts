@@ -1,0 +1,120 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15172: Parkes ultra-wideband observations of SGR 1935+2154 during recent epochs of high activity </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:55 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15171">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15173">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15172%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Parkes ultra-wideband observations of SGR 1935+2154 during recent epochs of high activity</h1></CENTER>
+<P ALIGN=CENTER>ATel #15172; <EM> <STRONG><A HREF="mailto:marcus.lower@csiro.au">M. E. Lower (CSIRO Space and Astronomy), R. M. Shannon (Swinburne University of Technology) and P. Kumar (Swinburne University of Technology)</A></STRONG><BR> on <STRONG>21 Jan 2022; 05:04 UT</STRONG><BR><EM>Credential Certification: Marcus Lower (mlower@swin.edu.au)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Gamma Ray, Neutron Star, Soft Gamma-ray Repeater, Transient, Pulsar, Magnetar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Following reports of renewed high-energy activity of magnetar SGR 1935+2154 in September 2021 (GCN #<A href=http://gcn.nasa.gov/circulars/30806>30806</A>) and January 2022 (GCN #<A href=http://gcn.nasa.gov/circulars/31445>31445</A>), we conducted 10425 s and 9416 s target of opportunity observations of the source starting at UTC 2021-09-11-09:04:54 and UTC 2022-01-14-01:09:33 respectively, with the CSIRO Parkes 64-m radio telescope (Murriyang). We recorded pulsar search-mode data via the Medusa backend using the Ultra-Wideband Low receiver system (central frequency of 2368 MHz, 3328 MHz of bandwidth; Hobbs et al. 2020) with 0.5 MHz-wide frequency channels and 64 microsecond sampling. These data were coherently dedispersed at a DM of 332.72 pc/cc.</p> 
+ 
+<p>The data were searched for single pulses and fast radio bursts using the Heimdall (Barsdell 2012) and Fetch (Agarwal et al. 2020) packages over a DM range of 100-1100 pc/cm^3, employing a tiered sub-band strategy as described in Kumar et al. (2021). No significant single-pulse candidates of astrophysical origin were identified in either observation. Hence, we constrain the the fluence of 1 ms wide single pulses down to be less than ~0.15 Jy ms for broadband (3.3 GHz bandwidth) pulses or ~1 Jy ms for narrowband (64 MHz bandwidth) pulses during our observations.</p> 
+ 
+<p>We note that two high-energy bursts were recorded by Fermi Gamma-Ray Burst Monitor at UTC 2021-09-11-10:42:51.85 and UTC 2021-09-11-11:53:57.29 (GCN #<A href=http://gcn.nasa.gov/circulars/30831>30831</A>), both of which overlap with our first Parkes observation. Neither burst appears to have been accompanied by a radio counterpart.</p> 
+ 
+<p>We also searched for signs of low-level pulsed emission by folding the data at the magnetar rotation period. No evidence for a periodic signal was found in a search spanning +/- 1 ms from the nominal period of the magnetar and +/- 25 pc/cc around its previously reported dispersion measure. Using the radiometer equation with an assumed 10 percent duty cycle and limiting S/N of 7, we place upper limits on the 2368 MHz flux of SGR 1935+2154 of 4.9 uJy on 2021-09-11 and 5.2 uJy on 2022-01-14.</p> 
+ 
+<p>We would like to thank the ATNF staff, in particular James Green, for allocating the observation time.</p> 
+ 
+<p> 
+References: 
+<br> 
+Agarwal, D., et al., FETCH: A deep-learning based classifier for fast transient classification, MNRAS, 479, 1661 (2020) 
+<br> 
+Barsdell, B. R., Advanced Architectures for Astrophysical Supercomputing PhD thesis, Swinburne Univ. Technology (2012) 
+<br> 
+Hobbs, G., et al., An ultra-wide bandwidth (704 to 4032 MHz) receiver for the Parkes radio telescope, PASA, 37, e012 (2020) 
+<br> 
+Kumar, P., et al., Extremely band-limited repetition from a fast radio burst source, MNRAS, 500, 2525 (2021) 
+</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

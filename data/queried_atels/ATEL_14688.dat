@@ -1,0 +1,125 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14688: MAXI J1733-222 / 4U 1730-22: Updated Swift localization </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:40 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14687">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14689">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14688%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI J1733-222 / 4U 1730-22: Updated Swift localization</h1></CENTER>
+<P ALIGN=CENTER>ATel #14688; <EM> <STRONG><A HREF="mailto:jak51@psu.edu">J. A. Kennea (PSU), P. A. Evans (U Leicester), A. Bahramian (ICRAR), A. P. Beardmore (U Leicester), H. A. Krimm (CRESST/GSFC/USRA), P. Romano (INAF-IASFPA), K. Yamaoka (Nagoya U.), M. Serino (RIKEN), H. Negoro (Nihon U.)</A></STRONG><BR> on <STRONG>9 Jun 2021; 09:56 UT</STRONG><BR><EM>Credential Certification: Jamie A. Kennea (kennea@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14693">14693</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14694">14694</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14757">14757</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14769">14769</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Swift performed a second target of opportunity observation of the transient MAXI J1733-222 (ATEL #<A href=https://www.astronomerstelegram.org/?read=14683>14683</A>), which is likely a new outburst from the transient source 4U 1730-22 (ATEL #<A href=https://www.astronomerstelegram.org/?read=14687>14687</A>), the first detected since its discovery in 1972 (Cominsky et al. 1978). Starting at 23:16UT on Jun 8th, 2021 Swift observed for a total of 2ks, utilizing a broader range of UVOT filters in order to obtain a higher quality localization of the source. 
+ 
+<p>Utilizing UVOT data in order to correct for systematic errors in astrometry (Goad et al., 2007, A&A, 476, 1401; Evans et al., 2009, MNRAS, 2009, 397, 1177), we find an updated position for the transient of  RA/Dec (J2000) = 263.48976, -22.03266, which is equivalent to: 
+<br> 
+<br>RA(J2000) = 17h 33m 57.54s,  
+<br>Dec(J2000) = -22d 01m 57.6s, 
+<br> 
+with an estimated uncertainty of 2.1 arcseconds radius (90% confidence). This position lies 0.8 arc-seconds from CXOU J173357.5-220156, the purported quiescent X-ray counterpart of 4U 1730-22 suggested by Tomsick et al (2007), unambiguously showing that the outburst from MAXI J1733-222 came from CXOU J173357.5-220156. That  CXOU J173357.5-220156 showed such a bright transient outburst makes its association with 4U 1730-22 more likely. 
+ 
+<p>We note that the flux and spectrum of this source does not show any significant changes from the values reported in ATEL #<A href=https://www.astronomerstelegram.org/?read=14686>14686</A>. 
+ 
+<p>This work is supported by funding from the NASA Swift Guest Investigator Program.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15945 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15945> NICER detection of renewed activity from 4U 1730-22 </a></TD>
+<TR  valign=top><TD class="rnum" > 14896 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14896> INTEGRAL follow-up of the 4U 1730-22 outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 14870 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14870> 4U 1730-22 (CXOU J173357.5-220156) was detected in outburst by INTEGRAL for the first time since 1972 </a></TD>
+<TR  valign=top><TD class="rnum" > 14769 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14769> NICER detects a type I X-ray burst from 4U 1730-22 </a></TD>
+<TR  valign=top><TD class="rnum" > 14757 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14757> MAXI/GSC detection of rapid rebrightening of 4U 1730-22 </a></TD>
+<TR  valign=top><TD class="rnum" > 14694 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14694> Spectroscopy and photometry of the optical counterpart to 4U 1730-22 with SOAR </a></TD>
+<TR  valign=top><TD class="rnum" > 14693 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14693> Optical counterpart of MAXI J1733-222 / 4U 1730-22 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14688 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14688> MAXI J1733-222 / 4U 1730-22: Updated Swift localization </a></TD>
+<TR  valign=top><TD class="rnum" > 14687 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14687> Small Apparent Outburst of Comet 7P/Pons-Winnecke </a></TD>
+<TR  valign=top><TD class="rnum" > 14686 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14686> MAXI J1733-222: Swift identification as likely 4U 1730-22 in first outburst since 1972 discovery  </a></TD>
+<TR  valign=top><TD class="rnum" > 14683 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14683> MAXI/GSC detection of an X-ray short transient event GRB 210607A/MAXI J1733-222 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

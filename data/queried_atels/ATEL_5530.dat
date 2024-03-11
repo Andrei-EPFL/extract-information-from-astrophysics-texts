@@ -1,0 +1,163 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5530: VLA detection of radio emission from the new outburst of XTE J1908+094 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5529">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5531">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5530%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">VLA detection of radio emission from the new outburst of XTE J1908+094</h1></CENTER>
+<P ALIGN=CENTER>ATel #5530; <EM> <STRONG><A HREF="mailto:sivakoff@ualberta.ca">James C. A. Miller-Jones (ICRAR - Curtin), Gregory R. Sivakoff (U. Alberta), and Hans A. Krimm (CRESST/GSFC/USRA), on behalf of the JACPOT-XRB collaboration</A></STRONG><BR> on <STRONG>30 Oct 2013; 20:25 UT</STRONG><BR><EM>Credential Certification: Gregory R Sivakoff (sivakoff@ualberta.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Request for Observations, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=5532">5532</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5549">5549</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5551">5551</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5575">5575</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12628">12628</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Following the recent Swift/BAT detection of increasing hard X-ray 
+flux from the known transient X-ray binary XTE J1908+094 (ATel #<A href=https://www.astronomerstelegram.org/?read=5523>5523</A>), 
+we triggered radio observations with the Very Large Array.  We observed 
+from 22:51-23:21 UT on 2013 October 29 (MJD 56594.96) with the array in 
+its relatively-extended B-configuration using two 1024-MHz basebands 
+centred at 5.25 and 7.45 GHz.  The source was significantly detected at 
+both frequencies, and was fully consistent with being unresolved down to 
+the beam size of 0.93&times;0.83 arcseconds at 7.45 GHz.</p> 
+ 
+<p>Fitting a point source model in the image plane gave flux densities 
+of 868 &plusmn; 21 and 807 &plusmn 29 microJy beam<sup>-1</sup> at 5.25 
+and 7.45 GHz, respectively. The fitted source position in the 
+higher-frequency baseband (with the highest resolution) was<br> 
+RA (J2000) = 19 08 53.076 &plusmn; 0.001<br> 
+Dec (J2000) = 09 23 04.84 &plusmn; 0.01<br> 
+where the quoted uncertainties are the statistical errors from the 
+source fitting procedure.  Nominal systematic uncertainties are 
+estimated to be of order 10% of the beam size, i.e., 90&times;80 
+milliarcseconds. The source position is fully consistent with that 
+determined by Rupen et al. (2002, IAUC <a href="http://cfa-www.harvard.edu/iauc/07800/07874.html"> 7874 </a>). 
+ 
+<p>Our measured spectral index (defined by 
+S<sub>&nu;</sub>&prop;&nu;<sup>&alpha;</sup>) is -0.21&plusmn;0.14, 
+approximately consistent with the flat spectrum expected from the 
+compact jets known to exist in the hard spectral state of a black hole 
+X-ray binary.  Although we cannot rule out a steep declining spectrum 
+at the 3&sigma; level, the increasing Swift/BAT flux suggests that 
+the source remains in the hard spectral state, and that the radio 
+emission is therefore likely to arise from compact jets.</p> 
+ 
+<p>Although the distance is not well-determined, it is believed to lie 
+in the range 3-10 kpc (Chaty et al. 2006, MNRAS, 365, 1387). Krimm et 
+al. (ATel #<A href=https://www.astronomerstelegram.org/?read=5529>5529</A>) report an X-ray flux of 1.5&plusmn;0.1&times;10<sup>-9</sup> 
+erg s <sup>-1</sup> cm<sup>-2</sup> (0.3-10 keV). 
+Given the reported photon spectral index of 1.63&plusmn;0.07 in the X-ray 
+band, this corresponds to a flux of 1.2&plusmn;0.1&times;10<sup>-9</sup> 
+erg s <sup>-1</sup> cm<sup>-2</sup> (1-10 keV). 
+If XTE J1908+094 follows the standard (upper/radio-loud) track in the 
+radio X-ray correlation (Corbel et al. 2013, MNRAS, 428, 2500), it would 
+need to be beyond about 80 kpc. At this distance, the source would be too 
+luminous to be a stellar mass black hole in the hard state. 
+Our measured radio flux together with the X-ray flux suggest that, instead, 
+XTE J1908+094 lies on the lower (radio quiet or X-ray bright) track in the 
+radio/X-ray correlation with a distance of about 2-10 kpc.</p>  
+ 
+<p>We strongly encourage simultaneous multi-wavelength observations at all frequencies.</p> 
+ 
+<p>We thank the NRAO staff for rapid scheduling of these VLA observations.</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://www.astro.virginia.edu/xrb_jets/">JACPOT XRB</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14920 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14920> Swift observations identified the X-ray transient MAXI J1909+094 as 4U 1907+09 </a></TD>
+<TR  valign=top><TD class="rnum" > 14912 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14912> MAXI/GSC detection of renewed activity from XTE J1908+094/MAXI J1909+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 12652 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12652> NICER Observations of the new outburst from XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 12632 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12632> A Neil Gehrels Swift Observatory Snapshot of the Black Hole Candidate XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 12630 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12630> AMI-LA 15.5 GHz observation of the Black Hole candidate XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 12628 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12628> INTEGRAL detects renewed activity from the microquasar XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 5575 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5575> Optically thin synchrotron emission from XTE J1908+094 observed by the ATCA </a></TD>
+<TR  valign=top><TD class="rnum" > 5551 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5551> AMI detection of a flare from BHC XTE1908+094 at 2cm </a></TD>
+<TR  valign=top><TD class="rnum" > 5549 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5549> MAXI/GSC detection of a hard-to-soft state transition of XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 5532 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5532> AMI detection of 2 cm radio emission from the XRB BHC J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5530 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5530> VLA detection of radio emission from the new outburst of XTE J1908+094 </a></TD>
+<TR  valign=top><TD class="rnum" > 5529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5529> Swift Observations of the current outburst of XTE J1908+094  </a></TD>
+<TR  valign=top><TD class="rnum" > 5523 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5523> Swift/BAT detects a new outburst from the HXMB/BHC XTE J1908+094  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

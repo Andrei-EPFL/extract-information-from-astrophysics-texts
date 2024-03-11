@@ -1,0 +1,155 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5972: Swift detection of a long thermonuclear X-ray burst from 4U 1850-08 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:08 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5971">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5973">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5972%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift detection of a long thermonuclear X-ray burst from 4U 1850-08</h1></CENTER>
+<P ALIGN=CENTER>ATel #5972; <EM> <STRONG><A HREF="mailto:jeanz@sron.nl">Jean in &#39;t Zand (SRON, Netherlands), Manuel Linares (IAC, Spain), Craig Markwardt (NASA-GSFC, USA)</A></STRONG><BR> on <STRONG>11 Mar 2014; 20:49 UT</STRONG><BR><EM>Credential Certification: Jean in' t Zand (jeanz@sron.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Globular Cluster, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=5978">5978</a>,   <A HREF="https://www.astronomerstelegram.org/?read=7500">7500</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>On March 10, 2014, at 21:05:00 UT the Swift Burst Alert Telescope 
+triggered on an interesting increase of flux from the the low-mass 
+ultracompact X-ray binary 4U 1850-08 in the globular cluster NGC 
+6712. The BAT light curve shows an increasing flux starting 2.2 min 
+before and peaking at 5.8+/-0.8 min after the trigger. The average 
+15-50 keV spectrum can be modeled by a black body with kT=2.78+/-0.13 
+keV. 
+<p> 
+Swift carried out an automatic slew of the narrow field instrument to 
+the source starting 7.0 min after the trigger and was on target 8.3 
+min after the trigger. The pointed observation lasted 12.9 min. The 
+X-ray telescope (XRT) shows a bright source, decaying by a factor of 2 
+throughout the observation, suggesting an overal e-folding decay time 
+of roughly 10<sup>3</sup> s. A time-resolved spectroscopic analysis 
+shows the spectrum to be consistent with a simple black body, with kT 
+decaying from 2.65+/-0.07 keV to 1.65+/-0.01 keV and an emission area 
+consistent with a sphere with a radius varying between 11.8+/-0.4 km 
+and 15.8+/-0.6 km at a distance of 6.9 kpc (Harris 2010, 
+arXiv:1012.3224). The bolometric flux varies between 
+(10.7+/-0.9)x10<sup>-8</sup> erg/s/cm<sup>2</sup> at the beginning to 
+(2.53+/-0.05)x10<sup>-8</sup> erg/s/cm2 at the end. This is after 
+ignoring a 23-s long dip which occurs 550 s into the observation. We 
+note that the typical 2-10 keV flux of 4U 1850-08 is 
+1x10<sup>-10</sup> erg/s/cm2. Clearly, the Eddington limit is reached 
+of a canonical 1.4 solar-mass neutron star with a hydrogen-poor 
+photosphere of 7x10<sup>-8</sup> erg/s/cm<sup>2</sup> at 6.9 kpc. The 
+burst shows strong flux variations around the general decay trend, 
+somewhat similar as those seen previously in 2S 0918-549 (in 
+'t Zand et al. 2005, A&A 471, 675, in 't Zand et al. 2011, A&A 525, 
+A111) and IGR J17062-6143 (Degenaar et al. 2013, ApJ 767, L37). 
+<p> 
+These properties are all consistent with a long thermonuclear X-ray 
+burst, lasting until at least 24 min when it is still approximately 
+half the peak brightness. The rising BAT flux indicates a period of 
+photospheric expansion lasting 8.0+/-0.8 min. These durations are much 
+longer than for any other X-ray burst ever detected from 4U 1850-08, 
+which were always ~< 1 min long. The longevity places this burst 
+between the class of intermediate duration bursts (thought to be due 
+to ignition of thick helium-rich layers on relatively cold neutron 
+stars in ultracompact X-ray binaries; Cumming et al. 2006, ApJ 646, 
+429) and superbursts (though to be due to ignition of deep carbon-rich 
+layers; Cumming et al. 2001, ApJ 559, L127, and Strohmayer & Brown 
+2002, ApJ 566, 1045). The longest intermediate duration burst has an 
+e-folding decay time of 600 s (SLX 1735-269; Molkov et al. 2005, A&A 
+434, 1069), the shortest superburst 1800 s (4U 1820-30; in 't Zand et 
+al. 2011). We favor the intermediate duration hypothesis, because 4U 
+1850-08 has a relatively low accretion rate (~0.5% of Eddington; in 't 
+Zand et al. 2007, A&A 665, 953), in contrast to other sources with 
+short superbursts. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 7500 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7500> MAXI detection of a highly energetic X-ray burst from 4U 1850-08 </a></TD>
+<TR  valign=top><TD class="rnum" > 5978 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5978> MAXI/GSC detection of the tail of a long thermonuclear X-ray burst from  4U 1850-08 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5972 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5972> Swift detection of a long thermonuclear X-ray burst from 4U 1850-08 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

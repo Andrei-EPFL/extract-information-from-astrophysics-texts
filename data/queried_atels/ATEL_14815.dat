@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14815: ATCA radio detection of the new X-ray transient Swift J1729.5-3223 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:44 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14814">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14816">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14815%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ATCA radio detection of the new X-ray transient Swift J1729.5-3223</h1></CENTER>
+<P ALIGN=CENTER>ATel #14815; <EM> <STRONG><A HREF="mailto:thomas.russell@inaf.it">Thomas Russell, Melania Del Santo, Antonino DAi, Elena Ambrosi, Alberto Segreto  (INAF/IASF Palermo), Alessio Marino (Palermo University), Arash Bahramian (ICRAR/Curtin)</A></STRONG><BR> on <STRONG>29 Jul 2021; 13:57 UT</STRONG><BR><EM>Credential Certification: Thomas Russell (t.d.russell@uva.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Black Hole, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14818">14818</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Following the recent discovery of the new X-ray transient Swift J1729.5-3223 (Atel #<A href=https://www.astronomerstelegram.org/?read=14791>14791</A>), we observed the field with the Australia Telescope Compact Array (ATCA). 
+ 
+<p>Observations were carried out on 2021-07-21 between 10:39:50 UT and 13:48:50 UT (MJD 59416.51 +/-  0.07). ATCA was in its compact H168 configuration. Data were recorded simultaneously at two basebands, with central frequencies of 5.5 GHz and 9 GHz, and 2 GHz of bandwidth at each frequency band. PKS 1934-638 was used for bandpass and flux calibration, while the nearby (2.84 degrees away) source TXS 1714-336 was used for complex gain calibration. Data were edited and calibrated following standard procedures within the Common Astronomy Software Package (CASA, version 5.1.0; McMullin et al. 2007). Imaging was carried out with a Briggs robust parameter of 0. Due to the compact array configuration of ATCA, the isolated antenna 6 was used. These choices provided a synthesized beam of 7âx0.9â with a position angle of 4.7 deg at 5.5 GHz and 4.3âx0.6â at 4.6 deg at 9 GHz. 
+ 
+<p>We detected a radio counterpart entirely consistent with the enhanced Swift-XRT position (of R.A. (J2000) = 262.39377 deg, and Dec (J2000) = -32.37359 deg, with a 90% error radius of 2.5â). Fitting for a point source in the image plane, our best radio position (measured at 9 GHz) of: </br> 
+R.A. (J2000) = 17:29:34.50 +/- 0.07â </br> 
+Dec. (J2000) = -32:22:25.59 +/- 0.44â,  </br> 
+where uncertainties are systematic and statistical errors added in quadrature. A similar position was found at 5.5 GHz. 
+ 
+<p>We measure flux densities of 180 +/- 22 &mu;Jy at 5.5 GHz and 100 +/- 20 &mu;Jy at 9 GHz, providing a radio spectral index of &alpha; = 1.3 +/- 0.7 (where S<sub>&nu;</sub> &prop; &nu;<sup>&alpha;</sup>), consistent with a optically-thin synchrotron emission from a transient jet. Our radio detection translates to a 5 GHz radio luminosity of &sim;7.8E29 (D/8kpc)<sup>2</sup> erg s<sup>-1</sup> (L<sub>r</sub> = 4 &pi; d<sup>2</sup> &nu; S<sub>&nu;</sub>). 
+ 
+<p>Swift-XRT observed the source 2 days later (on 2021-07-23). These X-ray data were well fit with a simple absorbed powerlaw (tbabs x powerlaw) with NH = (3.1 +/- 0.7)x10<sup>22</sup> cm<sup>-2</sup> and an X-ray photon index of 1.6 +/- 0.3, providing an unabsorbed 1-10 keV flux of (6.3 +/- 0.5)x10<sup>-11</sup> erg cm<sup>-2</sup> s<sup>-1</sup>, marginally fainter than the previous XRT observations reported in ATel #<A href=https://www.astronomerstelegram.org/?read=14791>14791</A>. The X-ray flux corresponds to an X-ray luminosity of &sim;4.8E35 (D/8kpc)<sup>2</sup> erg s<sup>-1</sup> (1-10 keV). 
+ 
+<p>The X-ray spectrum and luminosity are consistent with a typical hard X-ray state at low-Eddington luminosity. This state is associated with a compact, steady jet. However, our measured radio spectral index is most consistent with optically-thin spectra expected for a transient jet (&alpha; &sim; -0.7), typically observed at much higher X-ray luminosity during the hard to soft state transition. Although the general radio/X-ray correlation does not apply for transient jet emission, the radio and X-ray luminosities would place Swift J1729.5-3223 at a position on the radio/X-ray plane consistent with it being either a black hole or neutron star X-ray binary.  
+ 
+<p>Further observations are planned. Multiwavelength support is encouraged. 
+ 
+<p>We thank Jamie Stevens and ATCA staff for making this observation possible. We acknowledge the Gomeroi people as the traditional owners of the ATCA observatory site. We also thank the Neil Gehrels Swift Observatory team for making the X-ray observation possible.  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14818 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14818> NICER follow up of the new X-ray transient Swift J1729.5-3223 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14815 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14815> ATCA radio detection of the new X-ray transient Swift J1729.5-3223 </a></TD>
+<TR  valign=top><TD class="rnum" > 14791 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14791> Swift/BAT discovery of a new transient source Swift J1729.5-3223 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

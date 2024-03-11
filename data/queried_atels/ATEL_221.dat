@@ -1,0 +1,149 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #221: Variability in the X-ray Warm Absorber in GX 339-4 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:01 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=220">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=222">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel..221%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Variability in the X-ray Warm Absorber in GX 339-4</h1></CENTER>
+<P ALIGN=CENTER>ATel #221; <EM> <STRONG><A HREF="mailto:jmmiller@cfa.harvard.edu">J. M. Miller (CfA), J. Raymond (CfA), A. C. Fabian (Cambridge), R. Wijnands (Amsterdam), M. van der Klis (Amsterdam), W. H. G. Lewin (MIT) </A></STRONG><BR> on <STRONG>22 Jan 2004; 19:55 UT</STRONG><BR><EM>Credential Certification:  Jon M. Miller (jmmiller@cfa.harvard.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, A Comment, Binary, Black Hole, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+We have previously reported evidence for a Seyfert-like warm absorber 
+in the stellar-mass Galactic black hole GX 339-4, based on a 
+Chandra/HETGS spectrum obtained during a 75 ksec observation during 
+its 2002-2003 outburst starting on 2003 March 17.8 [1].<br> 
+<br> 
+The ionized absorption lines detected with this observation were 
+strong, but showed little variability on the timescale of the 
+observation.  Variability is perhaps the most important property for 
+ascribing X-ray absorption lines to an accreting source, rather than 
+to absorption in the ISM (which is also a possibility for GX 339-4). 
+There are weak indications for a variable warm absorber in XTE 
+J1650-500 [1].  To search for variability in the putative absorber in 
+GX 339-4, we have analyzed the XMM-Newton/RGS spectra obtained during 
+our 76 ksec observation starting on 2002 Sept. 29.4.  Note that the 
+XMM-Newton observation preceded the Chandra observation by half a 
+year.  Deconvolution of the broad-band XMM-Newton spectrum gives an 
+unabsorbed 0.5-10.0 keV flux of 2.1 E-8 erg/cm^2/s [2]; the flux 
+during the Chandra observation was 4.2 E-9 erg/cm^2/s [1].<br> 
+<br> 
+The RGS spectra were reduced using SAS version 5.4.1, and analyzed 
+using ISIS version 1.1.3.  To reduce pile-up, single CCDs covering the 
+same wavelength range in the RGS-1 and RGS-2 arrays were read-out for 
+approximately 36 minutes at a time.  Comparison with the Chandra/HETGS 
+spectra revealed that pile-up was negligible in the ranges considered 
+here.  The spectra were fit jointly; the continua were fit with local 
+power-law spectra and absorption line upper limits were calculated 
+using Gaussians with wavelength and FWHM values fixed to those measured 
+with Chandra [1].<br> 
+<br> 
+O VIII (18.967 A), Ne II (14.631 A), Ne III (14.526 A), and Ne IX 
+(13.447 A) absorption line equivalent widths of 19(5) mA, 13(1) mA, 
+11(1) mA, and 17(1) mA (respectively) were measured in the later 
+Chandra/HETGS spectrum.  In constrast, the 95% confidence upper limits 
+on these lines in the prior XMM-Newton/RGS spectra are 23 mA, 8 mA, 6 
+mA, and 2 mA (respectively).  Equivalent width is directly related to the  
+absorbing column density.  Where the XMM-Newton spectra are most sensitive,  
+it is clear that the  column density was significantly lower in the  
+early/bright phase of the outburst, than in the decline of the outburst.   
+Absorption in the coronal ISM provides an attractive explanation for these  
+absorption lines [1], and even the variability measured here cannot  
+definitively rule-out such an explanation.  However, this variability 
+strongly suggests that a significant part of the absorbing gas is 
+local to the source, and suggests that the ISM plays a lesser role.  A 
+modest disk wind or shell ejection is capable of producing a warm 
+absorber of the kind implied in GX 339-4 [1].<br> 
+<br> 
+[1] Miller, J. M., et al., 2004a, ApJ, in press, astro-ph/0307394<br> 
+[2] Miller, J. M., et al., 2004b, ApJ, subm., astro-ph/0312033 
+ 
+
+</P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

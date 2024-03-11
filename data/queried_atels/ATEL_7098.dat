@@ -1,0 +1,141 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7098: INTEGRAL detection of a hard X-ray transient in NGC 6440  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:42 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7097">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7099">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7098%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">INTEGRAL detection of a hard X-ray transient in NGC 6440 </h1></CENTER>
+<P ALIGN=CENTER>ATel #7098; <EM> <STRONG><A HREF="mailto:Erik.Kuulkers@esa.int">E. Kuulkers (ESAC/ESA, Spain), E. Bozzo (ISDC, Switzerland), A. Bazzano (INAF/IAPS, Italy), V. Beckmann (APC, France), T. Bird (Southampton U., UK), A. Bodaghee (GCSU, USA), J. Chenevez (DTU Space, Denmark), M. Del Santo (INAF/IAPS, Italy), A. Domingo (CAB/INTA-CSIC, Spain), P. Jonker (SRON, The Netherlands), P. Kretschmar (ESA/ESAC, Spain), A. Paizis (INAF-IASF, Italy), K. Pottschmidt (UMBC/NASA GSFC, USA), C. Markwardt (GSFC, USA), C. Sanchez-Fernandez (ESA/ESAC, Spain), R. Wijnands (UvA, The Netherlands)</A></STRONG><BR> on <STRONG>18 Feb 2015; 11:19 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Erik Kuulkers (Erik.Kuulkers@sciops.esa.int)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Binary, Globular Cluster, Neutron Star, Transient, Variables, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=7106">7106</a>,   <A HREF="https://www.astronomerstelegram.org/?read=7136">7136</a>,   <A HREF="https://www.astronomerstelegram.org/?read=7183">7183</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10821">10821</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15033">15033</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>During INTEGRAL Galactic bulge monitoring (e.g., ATel #<A href=https://www.astronomerstelegram.org/?read=438>438</A>) observations performed on UT 2015 February 17 at 12.53-16:45, IBIS/ISGRI detected renewed activity at hard X-rays from a transient within the Globular Cluster NGC 6440. The best determined position is: 
+RA, Dec (J2000) = 267.208, -20.314 degrees, with an error radius of 2.4 arcmin (90% c.l.). Formally, there is no known X-ray source within the error circle, so we label the source as IGR J17488-2018. 
+<p> 
+The hard X-ray transient is detected at a significance of 11 (6.5) sigma on the IBIS/ISGRI mosaic in the 20-40 keV (40-80 keV) energy band. The IBIS/ISGRI spectrum (total exposure time of 12 ks) provides a photon index of 2.4 +/- 0.5 and a 20-100 keV flux of 4.8E-10 ergs/cm^2/s. 
+<p> 
+NGC 6440 was outside the JEM-X field-of-view for the entire observation. 
+<p> 
+The Globular Cluster NGC 6440 is known to host millisecond X-ray pulsars (see, e.g., ATel #<A href=https://www.astronomerstelegram.org/?read=2672>2672</A>), so it is possible that INTEGRAL detected an outburst from one of these sources. We can not rule out that one of the known X-ray sources just outside the error circle (such as MXB 1746-20 aka H1745-203) is experiencing an outburst. Note that Swift/BAT also detects enhanced activity from H1745-203 over the last days. 
+<p> 
+Further INTEGRAL observations in the direction of NGC 6440 are planned for the coming weeks. Swift ToO follow-up observations have been requested. Observations at other wavelengths are encouraged.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15095 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15095> A correction to ATel 15048 </a></TD>
+<TR  valign=top><TD class="rnum" > 15083 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15083> Candidate Radio Counterparts to the 2021 Nov. X-ray binary outburst in NGC 6440 </a></TD>
+<TR  valign=top><TD class="rnum" > 15048 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15048> NuSTAR observations of a type-I X-ray burst and preliminary pulse detection identify SAX J1748.9-2021 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 15033 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15033> MAXI/GSC detection of a new outburst from NGC 6440 </a></TD>
+<TR  valign=top><TD class="rnum" > 10891 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10891> Chandra Observation of the MAXI J1749-200 Field </a></TD>
+<TR  valign=top><TD class="rnum" > 10843 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10843> Radio Non-Detection of the Currently Outbursting Transient Source in NGC 6440 </a></TD>
+<TR  valign=top><TD class="rnum" > 10835 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10835> Swift/XRT observation of the on-going outburst from Terzan 6 </a></TD>
+<TR  valign=top><TD class="rnum" > 10832 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10832> INTEGRAL detection of the on-going outburst from NGC 6440 and a new outburst likely from GRS 1747-312 in Terzan 6. </a></TD>
+<TR  valign=top><TD class="rnum" > 10827 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10827> MAXI/GSC detection of an X-ray burst probably from SAX J1748.9-2021 </a></TD>
+<TR  valign=top><TD class="rnum" > 10826 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10826> Swift Confirmation of new transient activity in NGC 6440 </a></TD>
+<TR  valign=top><TD class="rnum" > 10821 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10821> MAXI/GSC detection of weak X-ray enhancement from the direction of NGC 6440 </a></TD>
+<TR  valign=top><TD class="rnum" > 9072 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9072> Outburst from low-mass X-ray binary GRS 1747-312 in Terzan 6 </a></TD>
+<TR  valign=top><TD class="rnum" > 7183 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7183> Chandra identification of the current X-ray transient in NGC 6440 </a></TD>
+<TR  valign=top><TD class="rnum" > 7136 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7136> INTEGRAL/JEM-X detection of type-I X-ray bursts from IGR J17488-2018 </a></TD>
+<TR  valign=top><TD class="rnum" > 7106 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7106> Swift/XRT observations of the X-ray transient in NGC6440  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7098 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7098> INTEGRAL detection of a hard X-ray transient in NGC 6440  </a></TD>
+<TR  valign=top><TD class="rnum" > 4915 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4915> Confirmation of GRS 1747-312 as the active transient in Terzan 6 </a></TD>
+<TR  valign=top><TD class="rnum" > 2672 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2672> New outburst of the accreting millisecond X-ray pulsar NGC 6440 X-2 and discovery of a strong 1 Hz modulation in the light-curve </a></TD>
+<TR  valign=top><TD class="rnum" > 2500 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2500> New outburst of the accreting-millisecond X-ray pulsar NGC 6440 X-2 </a></TD>
+<TR  valign=top><TD class="rnum" > 2426 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2426>  Discovery of kilohertz QPOs in RXTE observations of SAX J1748.9-2021. </a></TD>
+<TR  valign=top><TD class="rnum" > 2407 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2407> Detection of pulsations and identification of SAX J1748.9-2021  as the X-ray transient in NGC 6440. </a></TD>
+<TR  valign=top><TD class="rnum" > 2377 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2377> Radio follow-up of the ongoing transient event in NGC 6440 </a></TD>
+<TR  valign=top><TD class="rnum" > 2360 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2360> MAXI/GSC detection of an X-ray outburst from NGC6440 </a></TD>
+<TR  valign=top><TD class="rnum" > 2223 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2223> Strong Millimeter-Band Flaring of 3C454.3 Continues </a></TD>
+<TR  valign=top><TD class="rnum" > 2182 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2182> Discovery of a ~205 Hz X-ray pulsar in the globular cluster NGC 6440 </a></TD>
+<TR  valign=top><TD class="rnum" > 2180 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2180> NGC 6440 active again </a></TD>
+<TR  valign=top><TD class="rnum" > 2143 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2143> New NGC 6440 transient declining rapidly </a></TD>
+<TR  valign=top><TD class="rnum" > 2139 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2139> New transient LMXB in the globular cluster NGC 6440 </a></TD>
+<TR  valign=top><TD class="rnum" > 495 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=495> 4U 1715-390 and NGC 6440 in Outburst </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

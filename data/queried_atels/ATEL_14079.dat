@@ -1,0 +1,139 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14079: MAXI/GSC detections of a new superburst from Aql X-1 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:20 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14078">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14080">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14079%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC detections of a new superburst from Aql X-1</h1></CENTER>
+<P ALIGN=CENTER>ATel #14079; <EM> <STRONG><A HREF="mailto:iwakiri@phys.chuo-u.ac.jp">W. Iwakiri (Chuo U.), M. Serino (AGU), H. Negoro, M. Nakajima, M. Aoki, K. Kobayashi, R. Takagi, K, Asakura, K, Seino (Nihon U.), T. Mihara, C. Guo, Y. Zhou, T. Tamagawa, M. Matsuoka (RIKEN), T. Sakamoto, S. Sugita, H. Nishida, K. Komachi, A. Yoshida (AGU), Y. Tsuboi, R. Sasaki, H. Kawai, Y. Okamoto, S. Kitakoga (Chuo U.), M. Shidatsu (Ehime U.), N. Kawai, R. Adachi, M. Niwano (Tokyo Tech), S. Nakahira, Y. Sugawara, S. Ueno, H. Tomida, M. Ishikawa, M. Tominaga, T. Nagatsuka (JAXA), Y. Ueda, S. Yamada, S. Ogawa, K. Setoguchi, T. Yoshitake, U. Goto, R. Uematsu (Kyoto U.), H. Tsunemi (Osaka U.), M. Yamauchi, K. Kurogi, K. Miike (Miyazaki U.), T. Kawamuro (NAOJ), K. Yamaoka (Nagoya U.), Y. Kawakubo (LSU), M. Sugizaki (NAOC) </A></STRONG><BR> on <STRONG>9 Oct 2020; 10:12 UT</STRONG><BR><EM>Credential Certification: Wataru Iwakiri (wataru.iwakiri@riken.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14437">14437</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report a superburst from Aql X-1 
+found in MAXI/GSC observations on 2020 October 8 (MJD 59130).  
+The detection of this event was 16:59 UT and lasted for at least 6 hours  
+in the total five scan transits of MAXI. 
+The light curve was shaped as 
+a fast-rise and an exponential-decay with the e-folding decay time  
+of 2.3 (+0.9, -0.6) hours. <br> 
+Assuming that the persistent emission did not change during the burst, we  
+extracted the spectrum from 4 consecutive scans just before the burst as the  
+persistent emission and included it in the fitting of the burst 
+spectrum extracted from each scan. 
+Each spectrum of the first three scan transits at 16:59, 18:32 and 20:05 UT is well fitted by an absorbed blackbody model  
+with temperatures of kT = 2.0 (+/- 0.1), 1.4 (+0.1, -0.2) and 1.3 (+/- 0.2) keV, respectively.  
+Here, the hydrogen column density was fixed at 6 x10<sup>21</sup> cm<sup>-2</sup> (Bult et al. 2018).  
+The bolometric flux declined from 2.9 (+0.3, -0.2) x10<sup>-8</sup>  
+to 0.8 (+0.1, -0.2) x10<sup>-8</sup> erg s<sup>-1</sup> cm<sup>-2</sup>  
+over the course of 3 hours. <br> 
+A long decay time of the burst (more than an hour) and cooling along with the decay clearly 
+indicate a superburst. 
+This is the second detection of a superburst from Aql X-1 with MAXI  
+after the first one on 2013 Jul 20 (Serino et al. 2016). <br> 
+<br> 
+Bult et al. 2018, ApJL, 859, L1<br> 
+Serino et al. 2016, PASJ, 68, 95  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16187 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16187> Aql X-1 reaches the peak of its 2023 outburst making it the brightest outburst since 2016 </a></TD>
+<TR  valign=top><TD class="rnum" > 16147 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16147> New outburst of Aql X-1 detected with XB-NEWS and MAXI </a></TD>
+<TR  valign=top><TD class="rnum" > 15056 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15056> Optical outburst of Aql X-1 detected by Murikabushi telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 14563 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14563> Aquila X-1 returns to quiescence : optical monitoring of the 2021 outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 14437 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14437> Optical brightening of Aql X-1 detected by ZTF </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14079 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14079> MAXI/GSC detections of a new superburst from Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 13961 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13961> Swift/XRT Detects Hard-State X-ray Emission from the 2020 Outburst of Aquila X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 13953 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13953> XB-NEWS detects a new outburst from Aquila X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 13016 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13016> Aquila X-1 in outburst: radio detection with AMI-LA </a></TD>
+<TR  valign=top><TD class="rnum" > 9306 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9306> Faulkes Telescope observations of the optical rise of a bright outburst of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2871 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2871> Aql X-1 in brightest outburst since 2003 </a></TD>
+<TR  valign=top><TD class="rnum" > 1218 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1218> Optical and Near-IR Observations of the Current Outburst of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,123 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #9064: MAXI/GSC detection of a weak X-ray activity from Be/X-ray binary pulsar GX 304-1 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:44 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=9063">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=9065">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.9064%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC detection of a weak X-ray activity from Be/X-ray binary pulsar GX 304-1</h1></CENTER>
+<P ALIGN=CENTER>ATel #9064; <EM> <STRONG><A HREF="mailto:nakajima.motoki@nihon-u.ac.jp">M. Nakajima, K. Tanaka (Nihon U.), T. Mihara (RIKEN), S. Ueno, H. Tomida, S. Nakahira, M. Ishikawa, Y. E. Nakagawa, Y. Sugawara (JAXA), M. Sugizaki, M. Serino, W. Iwakiri, M. Shidatsu, J. Sugimoto, T. Takagi, M. Matsuoka (RIKEN), N. Kawai, N. Isobe, S. Sugita, T. Yoshii, Y. Tachibana, Y. Ono, T. Fujiwara (Tokyo Tech), A. Yoshida, T. Sakamoto, Y. Kawakubo, Y. Kitaoka (AGU), H. Tsunemi, R. Shomura (Osaka U.), H. Negoro, T. Masumitsu, T. Kawase (Nihon U.), Y. Ueda, T. Kawamuro, T. Hori, A. Tanimoto (Kyoto U.), Y. Tsuboi, Y. Nakamura, R. Sasaki (Chuo U.), M. Yamauchi, K. Furuya (Miyazaki U.), K. Yamaoka (Nagoya U.)</A></STRONG><BR> on <STRONG>19 May 2016; 01:05 UT</STRONG><BR><EM>Credential Certification: Motoki Nakajima (nakajima.motoki@nihon-u.ac.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=9067">9067</a>,   <A HREF="https://www.astronomerstelegram.org/?read=9101">9101</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>On 2016 May 17 (MJD 57525), the MAXI/GSC Nova-alert system (Negoro et al. 2016) detected a weak X-ray emission from the position consistent with the recurrent Be/X-ray transient pulsar, GX 304-1.  Prior to this alert, the nova-alert system has issued two trigger information about the brightening of GX 304-1 on May 2 and May 11.  The flux levels of the previous events were as low as &sim 8 mCrab.  The day-averaged fluxes in 4-10 keV band reached 0.027 +- 0.017 photons/s/cm<sup>2</sup> (22 +- 14 mCrab) on May 17, and 0.035 +- 0.010 photons/s/cm<sup>2</sup> (28 +- 8 mCrab) on May 16.  The weak X-ray activity has also been observed by Swift/BAT since May 9 (MJD 57517).  In the 15-50 keV energy band, GX 304-1 has exhibited the constant flux level of 0.0046 +- 0.0009 counts/s/cm<sup>2</sup> (21 +- 4 mCrab) between May 9 (MJD 57517) and May 17 (MJD 57525).  According to the orbital parameters (P<sub>orb</sub>=132.189 d, T<sub>0</sub>=55425.6(MJD) ; Sugizaki et al. 2015), the onset phase of the present brightening (May 17) is turned out to be 0.85.  In contrast to the trend of the outburst onset delay observed for at last 5 brightening events (Atel#<A href=https://www.astronomerstelegram.org/?read=8592>8592</A>), the onset phase of the present outburst has changed to "before the periastron".  Before the present event, we had expected that the present outburst start from the orbital phase of &sim 0.05, based on the steady shift of the outbursts (Atel#<A href=https://www.astronomerstelegram.org/?read=8592>8592</A>).  This outburst onset transition might imply that the elongated elliptical circumstellar disc exists around the Be star.  To investigate the profiles of the circumstellar disc, we strongly encourage multiwavelength observations.  The latest light curve can be checked at the following page;<br><A href="http://maxi.riken.jp/top/index.php?cid=1&jname=J1301-616"> http://maxi.riken.jp/top/index.php?cid=1&jname=J1301-616 </A> <br> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14157 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14157> Swift/BAT detection of flaring activity from X-ray binary pulsar A 0535+262 </a></TD>
+<TR  valign=top><TD class="rnum" > 9101 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9101> Swift monitoring observation of the Be/X-ray transient GX 304-1 in quiescence and its current outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 9067 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9067> INTEGRAL detection of the on-going activity from the Be HMXB GX 304-1 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 9064 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=9064> MAXI/GSC detection of a weak X-ray activity from Be/X-ray binary pulsar GX 304-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 8592 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8592> MAXI/GSC detection of the outburst onset from Be/X-ray binary pulsar GX 304-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 8055 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8055> MAXI/GSC detection of the X-ray outbursts from Be/X-ray binary pulsars, GX 304-1 and A 0535+26 </a></TD>
+<TR  valign=top><TD class="rnum" > 8024 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8024> Rise in optical activity of HDE245770/A0535+26 system </a></TD>
+<TR  valign=top><TD class="rnum" > 7441 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7441> MAXI/GSC detection of an onset of X-ray brightening from Be/X-ray binary pulsar GX 304-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 7015 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7015> MAXI/GSC detection of the onset of the outburst from Be/X-ray binary pulsar A0535+26 </a></TD>
+<TR  valign=top><TD class="rnum" > 5782 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5782> INTEGRAL/IBIS detects renewed activity from H 1417-624  </a></TD>
+<TR  valign=top><TD class="rnum" > 4420 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4420> MAXI/GSC detection of an outburst from Be/X-ray binary pulsar GX 304-1  </a></TD>
+<TR  valign=top><TD class="rnum" > 3856 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3856> MAXI/GSC detects the onset of a recurrent outburst of GX 304-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 3624 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3624> MAXI/GSC detects the onset of a recurrent outburst of GX 304-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 3309 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3309> MAXI/GSC detected a renewed X-ray activity from GX 304-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2297 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2297> MAXI/GSC detection of an outburst from GX 304-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2277 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2277> Renewed activity of A0535+26 detected by MAXI/GSC </a></TD>
+<TR  valign=top><TD class="rnum" > 2276 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2276> Swift/BAT confirms the outburst from 2S 1417-624 </a></TD>
+<TR  valign=top><TD class="rnum" > 2275 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2275> 2S 1417-624 in Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1613 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1613> INTEGRAL hard X-ray detection of HMXB GX 304-1 and H 1417-624 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

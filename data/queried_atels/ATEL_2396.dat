@@ -1,0 +1,141 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2396: MAXI/GSC observes a rapid spectral softening in XTE J1753-223 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:14 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2395">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2397">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2396%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC observes a rapid spectral softening in XTE J1753-223</h1></CENTER>
+<P ALIGN=CENTER>ATel #2396; <EM> <STRONG><A HREF="mailto:negoro@phys.cst.nihon-u.ac.jp">H. Negoro, S. Miyoshi, H. Ozawa (Nihon U.), K. Yamaoka, S. Nakahira (AGU),  M. Matsuoka, K. Kawasaki, S. Ueno, H. Tomida, M. Suzuki,  M. Ishikawa (JAXA), T. Mihara, M. Kohama, Y. E. Nakagawa, M. Sugizaki,  T. Yamamoto (RIKEN), N. Kawai, M. Morii, K. Sugimori (Tokyo Tech),  A. Yoshida (AGU), H. Tsunemi, M. Kimura (Osaka U.), M. Nakajima,  R. Ishiwata (Nihon U.),Y. Ueda, N. Isobe, S. Eguchi, K. Hiroi (Kyoto U.),  A. Daikyuji (Miyazaki U.) report on behalf of the MAXI team</A></STRONG><BR> on <STRONG>23 Jan 2010; 09:32 UT</STRONG><BR>Distributed as an Instant Email Notice Request For Observations<BR><EM>Credential Certification:  Hitoshi Negoro (negoro@phys.cst.nihon-u.ac.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Request for Observations, Binary, Black Hole, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+MAXI/GSC has observed further spectral changes of the black hole  
+candidate XTE J1753-223 (ATel #<A href=https://www.astronomerstelegram.org/?read=2258>2258</A>, #<A href=https://www.astronomerstelegram.org/?read=2259>2259</A>).  After the gradual spectral  
+softening since early January 2010 (ATel #<A href=https://www.astronomerstelegram.org/?read=2387>2387</A>), we observed a sharp increase  
+of the soft (<4 keV) X-ray flux and a decline of the hard (>10 keV)  
+X-ray flux on January 22, 2010.  On January 22, the MAXI/GSC spectrum clearly  
+shows two spectral components, a disk blackbody component and a power law  
+component (as seen by RXTE, ATel #<A href=https://www.astronomerstelegram.org/?read=2391>2391</A>), which implies that the source  
+is now in the soft state.  
+  
+The soft X-ray count rate (1.5-4 keV) increased by more than a factor of two  
+(> 400 mCrab) from January 15 to 22, while the hard X-ray count rate   
+(10-20 keV) decreased to less than half (< 200 mCrab).  
+  
+Further multi-wavelength observations are strongly encouraged.  
+The MAXI/GSC light curve and image are updated daily at the following   
+URL:http://maxi.riken.jp/sourcelist.html
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 2818 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2818> XTE J1752-223: back to optical quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 2805 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2805> Addendum: Optical re-brightening of the black hole transient XTE J1752-223 </a></TD>
+<TR  valign=top><TD class="rnum" > 2804 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2804> Optical re-brightening of the black hole transient XTE J1752-223 </a></TD>
+<TR  valign=top><TD class="rnum" > 2775 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2775> XTE J1752-223 has faded to quiescence: optical and infrared magnitudes </a></TD>
+<TR  valign=top><TD class="rnum" > 2630 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2630> Candidate Supernovae from CRTS </a></TD>
+<TR  valign=top><TD class="rnum" > 2564 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2564> AX J1700.2-4220 is a 54 second X-ray pulsar </a></TD>
+<TR  valign=top><TD class="rnum" > 2549 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2549> IR brightening and possible appearance of the compact jet in XTE J1752-223 in the hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 2530 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2530> INTEGRAL observations of XTEJ1752-223 </a></TD>
+<TR  valign=top><TD class="rnum" > 2518 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2518> XTE J1752-223 in transition from a soft to a hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 2424 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2424> Swift Pointed Observations of XTE J1752-223 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2396 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2396> MAXI/GSC observes a rapid spectral softening in XTE J1753-223 </a></TD>
+<TR  valign=top><TD class="rnum" > 2391 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2391> XTE J1752-223  seen by RXTE in  Black Hole Intermediate State </a></TD>
+<TR  valign=top><TD class="rnum" > 2387 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2387> Spectral state transition in the X-ray transient XTE J1752-223 </a></TD>
+<TR  valign=top><TD class="rnum" > 2280 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2280> GBM detection of XTE J1752-223 to above 100 keV </a></TD>
+<TR  valign=top><TD class="rnum" > 2278 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2278> Radio detection of XTE J1752-223 with the ATCA </a></TD>
+<TR  valign=top><TD class="rnum" > 2269 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2269> XTE J1752-223: RXTE PCA Observation shows black hole candidate </a></TD>
+<TR  valign=top><TD class="rnum" > 2268 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2268> XTE J1752-223: Optical spectroscopy and infrared counterpart detection </a></TD>
+<TR  valign=top><TD class="rnum" > 2265 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2265> Increasing X-ray Intensity of XTE J1752-223 </a></TD>
+<TR  valign=top><TD class="rnum" > 2263 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2263> The Optical Counterpart to XTE J1752-223 </a></TD>
+<TR  valign=top><TD class="rnum" > 2261 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2261> Additional Observations of XTE J1752-223 </a></TD>
+<TR  valign=top><TD class="rnum" > 2259 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2259> XTE J1752-223: Flux increasing in a new RXTE and Swift X-ray transient in the Galactic center region  </a></TD>
+<TR  valign=top><TD class="rnum" > 2258 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2258> XTE J1752-223: a new RXTE and Swift detected X-ray transient in the galactic center region </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,127 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6242: 2014 Chandra X-ray Monitoring of Sgr A*/G2 and SGR J1745-29 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:16 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6241">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6243">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6242%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">2014 Chandra X-ray Monitoring of Sgr A*/G2 and SGR J1745-29</h1></CENTER>
+<P ALIGN=CENTER>ATel #6242; <EM> <STRONG><A HREF="mailto:dhaggard@northwestern.edu">Daryl Haggard (Northwestern/CIERA), Frederick K. Baganoff (MIT), Nanda Rea (CSIC-IEEC/U. Amsterdam), Francesco Coti Zelati (U. Insubria/INAF/U. Amsterdam), Gabriele Ponti (MPE), Craig Heinke (U. Alberta), Sergio Campana (INAF), Gian Luca Israel (INAF), Farhad Yusef-Zadeh (Northwestern/CIERA), Doug Roberts (Northwestern/CIERA)</A></STRONG><BR> on <STRONG>17 Jun 2014; 14:35 UT</STRONG><BR><EM>Credential Certification: Daryl  Haggard (dhaggard@northwestern.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, AGN, Black Hole, Neutron Star, Soft Gamma-ray Repeater, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We report ongoing Chandra monitoring of the object "G2" during its predicted close encounter with Sgr A* (~120 AU; Meyer et al. 2014, IAUS, 303, 264). We present six Chandra observations covering a period starting one month prior to and continuing about two months post pericenter (late March 2014, Phifer et al. 2013, ApJ, 773, 1; Gillessen et al. 2013, ApJ, 774, 44). To date, we find no clear changes in Sgr A*'s 2-8 keV X-ray emission.</p> 
+ 
+<p>Our instrumental configuration consists of the ACIS-S3 chip with a 1/8 subarray to minimize pile up from the nearby magnetar, SGR J1745-29, which is 2.4 arcsec from Sgr A* and remains bright throughout this period. Using a 1.25 arcsec region at the position of Sgr A* (2.0 arcsec for the magnetar), we extract lightcurves and spectra, mask Sgr A* flares, and determine X-ray fluxes for each epoch. We create model PSFs using CIAO's ChaRT/MARX ray-tracing simulations, which indicate that about 0.6% of the magnetar's flux falls within Sgr A*'s 1.25 arcsec extraction region. However, since the PSF is likely set by dust scattering (Tan & Draine 2004, ApJ, 606, 296), these simulations may not accurately describe the point source PSF in the Galactic Center. Hence, we check the magnetar's flux contribution in three additional extraction regions, also offset by 2.4 asec, and find an average contribution from the magnetar to Sgr A*'s flux of 0.9%. We use this more conservative estimate in the table below. Adopting an absorbed MEKAL model for Sgr A* (kT=2.7 keV), an absorbed blackbody for the magnetar, a neutral hydrogen column density of N_H=1.18(1)x10^23 cm^-2, and dust scattering, we find the following unabsorbed 2-8 keV fluxes (units: erg/cm^2/s; 90% confidence):</p> 
+ 
+Date(UT)&nbsp;&nbsp;&nbsp;&nbsp; Exp(ks)&nbsp;  flux_SgrA*&nbsp;&nbsp;  flux_mag&nbsp;&nbsp;&nbsp;      corr_flux_SgrA*<br> 
+2014.02.21&nbsp;   41.78&nbsp;&nbsp;&nbsp;      5.1x10^-13&nbsp;&nbsp;        1.1x10^-11&nbsp;&nbsp;      4.1x10^-13<br> 
+2014.03.14&nbsp;   41.78&nbsp;&nbsp;&nbsp;      4.9x10^-13&nbsp;&nbsp;        1.0x10^-11&nbsp;&nbsp;      4.0x10^-13<br> 
+2014.04.04&nbsp;   45.39&nbsp;&nbsp;&nbsp;      4.6x10^-13&nbsp;&nbsp;        9.2x10^-12&nbsp;&nbsp;      3.7x10^-13<br> 
+2014.04.28&nbsp;   44.96&nbsp;&nbsp;&nbsp;      4.6x10^-13&nbsp;&nbsp;        8.5x10^-12&nbsp;&nbsp;      3.8x10^-13<br> 
+2014.05.20&nbsp;   45.41&nbsp;&nbsp;&nbsp;      4.2x10^-13&nbsp;&nbsp;        8.0x10^-12&nbsp;&nbsp;      3.5x10^-13<br> 
+2014.06.03&nbsp;   17.02&nbsp;&nbsp;&nbsp;      4.2x10^-13&nbsp;&nbsp;        7.4x10^-12&nbsp;&nbsp;      3.6x10^-13<br> 
+ 
+<p>The final column is Sgr A*'s quiescent flux, corrected for the magnetar's contribution. Typical statistical uncertainties on Sgr A*'s fluxes are +/-0.6x10^-13 erg/cm^2/s for the long exposures and +/-0.8x10^-13 erg/cm^2/s for the short June exposure (for the magnetar, these are +/-0.2x10^-12 and +/-0.3x10^-12 erg/cm^2/s, respectively).</p> 
+ 
+<p>Sgr A*'s average quiescent 2-8 keV unabsorbed flux from 3 Ms of Chandra data collected during the Galactic Center XVP in 2012 (http://www.sgra-star.com) is 4.5x10^-13 erg/cm^2/s (Nowak et al. 2012, ApJ, 759, 95; Neilsen et al. 2013, ApJ, 774, 42). There is little evidence in our new data for the large rise predicted by some models during G2's close passage by Sgr A*.</p> 
+ 
+<p>Within the Chandra monitoring of the Galactic Center region, we also regularly observe the new magnetar SGR J1745-29 (Kennea et al. 2013, ApJ, 770, L24; Mori et al. 2013, ApJ, 770, L23; Rea et al. 2013, ApJ, 775, L34). The magnetar is still bright, with an ACIS-S count rate of ~0.11 cts/s. On 2014, June 3rd, its spectrum was consistent with a 0.82(3)keV blackbody, and the 1-10keV absorbed flux was 2.6(1)x10^-12 erg/s/cm^2, only marginally decayed in the past months (Rea et al. 2014, ATel \# <A href=https://www.astronomerstelegram.org/?read=5922>5922</A>).</p> 
+ 
+<p>We thank Scott Wolk and the Science and Flight Operations teams of the Chandra X-ray Observatory for their dedicated work scheduling these observations.</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 6242 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6242> 2014 Chandra X-ray Monitoring of Sgr A*/G2 and SGR J1745-29 </a></TD>
+<TR  valign=top><TD class="rnum" > 6064 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6064> Pulse Profile Changes and a Possible Timing Anomaly in the Magnetar SGR J1745-29 </a></TD>
+<TR  valign=top><TD class="rnum" > 6041 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6041> Brightening of the Magnetar SGR J1745-29 near Sgr A* at 44 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 5922 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5922> Continued Chandra monitoring observations of the Galactic Center magnetar </a></TD>
+<TR  valign=top><TD class="rnum" > 5861 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5861> Continued Swift/XRT monitoring observations of the Galactic center </a></TD>
+<TR  valign=top><TD class="rnum" > 5847 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5847> Swift/XRT observations of the Galactic center have resumed </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

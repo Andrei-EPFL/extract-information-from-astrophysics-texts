@@ -1,0 +1,156 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3539: Variable Radio Emission from Nova V5588 Sgr </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:52 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3538">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3540">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3539%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Variable Radio Emission from Nova V5588 Sgr</h1></CENTER>
+<P ALIGN=CENTER>ATel #3539; <EM> <STRONG><A HREF="mailto:mkrauss@nrao.edu">M. I. Krauss (NRAO), L. Chomiuk (CfA/NRAO), J. L. Sokoloski (Columbia U.), M. P. Rupen, A. J. Mioduszewski, N. Roy (NRAO), T. J. O'Brien (U. of Manchester), M. F. Bode (Liverpool John Moores U.), S. P. S. Eyres (U. of Central Lancashire)</A></STRONG><BR> on <STRONG>9 Aug 2011; 20:47 UT</STRONG><BR><EM>Credential Certification: Miriam I. Krauss (miriam@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Nova</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>The <a href="https://safe.nrao.edu/evla/nova/index.shtml">EVLA Nova Team</a> reports additional radio flux measurements of the classical nova V5588 Sgr (IAUC #<a href="http://cfa-www.harvard.edu/iauc/09200/09203.html"> 9203 </a>, CBET #<a href="http://www.cbat.eps.harvard.edu/iau/cbet/002700/CBET002707.txt">2707</a>) which indicate significant variability.  Observations taken 66 days after the initial discovery of this nova yield non-detections at 5.9 and 33.1 GHz; the derived upper limits are significantly lower than our previously reported detections on day 48 (ATel #<A href=https://www.astronomerstelegram.org/?read=3397>3397</A>).  On day 79, we obtained an observation at 33.1 GHz which again provided a detection.  A final observation at 5.9 GHz on day 121 yielded a non-detection.  Flux values and 3-sigma upper limits are presented in the table below (this table also includes values previously reported in ATels #<A href=https://www.astronomerstelegram.org/?read=3319>3319</A> and #<A href=https://www.astronomerstelegram.org/?read=3397>3397</A>).</p> 
+ 
+<p>Comparing the 3-sigma upper limit from the 33.1 GHz observation on day 66 with the flux value at 33.1 GHz on day 79 implies that the flux increased approximately as t<sup>10</sup>.  This is an extremely fast rise, which is not possible to explain in the framework of the simple model for novae of radio emission from an expanding isothermal sphere.  The observed radio variability could be related to the multiple peaks in the optical light curve (see the <a href="http://www.aavso.org/data/lcg">AAVSO Light Curve Generator</a>), perhaps related to discrete ejection episodes and associated shocks.  The radio detections occur shortly before the third and fourth optical peaks.</p> 
+ 
+<p>The non-detections can be taken as upper limits to the thermal flux from the nova ejecta; these indicate that V5588 Sgr is quite distant (> 9 kpc) and likely associated with the Galactic center.  Because of its distance, we are no longer monitoring this object with the EVLA.</p> 
+ 
+<table border="1" cellpadding="4">  
+<tr>  
+<th>Date</th> <th>Day</th> <th>Freq</th> <th>Flux Density</th>  
+</tr>  
+<tr>  
+<td>(UT)</td> <td> &nbsp </td> <td> (GHz) </td> <td> microJy </td>   
+</tr> 
+<tr>  
+<td> April 21.5 </td> <td> 25 </td> <td> 5.9 </td> <td> < 24 </td>  
+</tr> 
+<tr>  
+<td> April 30.3 </td> <td> 33 </td> <td> 32.0 </td> <td> < 150 </td>  
+</tr> 
+<tr>  
+<td> May 1.3 </td> <td> 34 </td> <td> 5.9 </td> <td> < 22 </td>  
+</tr> 
+<tr>  
+<td> May 14.5 </td> <td> 48 </td> <td> 33.1 </td> <td> 394 +/- 55 </td>  
+</tr> 
+<tr>  
+<td> May 15.4 </td> <td> 49 </td> <td> 5.0 </td> <td> 49.3 +/- 9.1 </td>  
+</tr> 
+<tr>  
+<td> May 15.4 </td> <td> 49 </td> <td> 6.8 </td> <td> 69.0 +/- 7.5 </td>  
+</tr> 
+<tr>  
+<td> June 2.2 </td> <td> 66 </td> <td> 5.9 </td> <td> < 25.2 </td>  
+</tr>  
+<tr>  
+<td> June 2.2 </td> <td> 66 </td> <td> 32 </td> <td> < 129 </td>  
+</tr>  
+<tr>  
+<td> June 15.4 </td>  <td> 80 </td> <td> 5.9 </td> <td> 841 +/- 24 </td>  
+</tr>  
+<tr>  
+<td> July 27.1 </td>  <td> 121 </td> <td> 5.9 </td> <td> < 25.5 </td>  
+</tr>  
+</table>  
+ 
+<br> 
+ 
+The National Radio Astronomy Observatory is a facility of the National Science Foundation operated under cooperative agreement by Associated Universities, Inc. We are grateful to the EVLA scheduling and commissioning teams. 
+ 
+<br> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="https://safe.nrao.edu/evla/nova/index.shtml">EVLA Nova Collaboration Website</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 3539 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3539> Variable Radio Emission from Nova V5588 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 3397 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3397> First Radio Detections of Nova V5588 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 3319 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3319> EVLA Radio Upper Limits for Nova V5588 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,160 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10809: Swift J0243.6+6124: Swift discovery of an accreting NS transient </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:38 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10808">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10810">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10809%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift J0243.6+6124: Swift discovery of an accreting NS transient</h1></CENTER>
+<P ALIGN=CENTER>ATel #10809; <EM> <STRONG><A HREF="mailto:kennea@swift.psu.edu">J. A. Kennea (PSU), A. Y. Lien (NASA/GSFC/UMBC), H. A. Krimm (NSF), S. B. Cenko (NASA/GSFC), M. H. Siegel (PSU)</A></STRONG><BR> on <STRONG>3 Oct 2017; 14:53 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Jamie A. Kennea (kennea@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=10811">10811</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10812">10812</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10813">10813</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10815">10815</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10822">10822</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10866">10866</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10886">10886</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10907">10907</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10946">10946</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10968">10968</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11280">11280</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11517">11517</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>At 02:37UT on October 3, 2017, Swift/BAT triggered on a source which was identified as a possible GRB or Galactic transient (Cenko et al., GCN #<A href=http://gcn.nasa.gov/circulars/21960>21960</A>). Continued Swift observations showed that the source was at a constant X-ray brightness over 6 orbits, ruling out the GRB nature (Kennea et al., GCN #<A href=http://gcn.nasa.gov/circulars/21963>21963</A>). We therefore report that this is a new Galactic transient, Swift J0243.6+6124. Utilizing Photon Counting mode data, we localized the source to the following coordinates: RA/Dec(J2000) = 40.91806, 61.43412, which is equivalent to: 
+<br>  
+<br>RA (J2000) =02h 43m 40.33s,  
+<br>Dec(J2000) = +61d 26m 02.8s, 
+ 
+<p>with an estimated uncertainty of 1.5 arc-seconds radius (90% confidence). This position lies 1.4 arc-seconds from a B=13 star, USNO-B1.0 1514-0083050, suggesting that this may be the optical counterpart of Swift J0243.6+6124. We also note that the MAXI reported enhancement seen from LSI +61 303 (Sugita et al., ATEL #<A href=https://www.astronomerstelegram.org/?read=10803>10803</A>), is likely to be from this new transient, which lies 25 arc-minutes from LSI +61 303. 
+ 
+<p>Timing analysis of 3ks of WT data reveal a strongly detected periodicity at 9.86s (or 19.71s if the pulse is double peaked), suggesting that the new transient is in fact an X-ray pulsar, i.e. an X-ray binary containing a neutron star. Over the course of the observations in WT, the source maintains an average brightness of 14 XRT count/s. 
+ 
+<p>Analysis of the WT spectrum reveals that the source is hard. A simple absorbed power-law fit gives N_H = 1.5 +/- 0.1 x 10<sup>22</sup> cm<sup>-2</sup>, with a photon index of 0.74 +/- 0.03, which adequately describes the data (reduced chi<sup>2</sup> = 1.34, 481 dof). The addition of a thermal (blackbody) component improves the fit (reduced chi^2=1.0, 479 dof), and modifies the fitted parameters N_H = 1.2 +/- 0.2 x 10<sup>22</sup> cm<sup>-2</sup>, photon index = 1.3 +/- 0.4, blackbody kT = 2.0 +/- 0.1 keV. The average X-ray flux from WT data was 1.3 x 10<sup>-9</sup> erg/s/cm<sup>2</sup> (0.5 - 10 keV, uncorrected for absorption). 
+ 
+<p>The daily light curve in the 15-50 keV band from the BAT transient monitor (Krimm et al. 2013) shows some weak emission of ~ 0.004 counts/cm2/sec (~ 15 mCrab) that starts from around Sep. 21, 2017. The light curve starts rising significantly around Sep. 30, 2017, with the count rate reaching ~ 0.018 counts/cm2/sec (~ 80 mCrab) on Oct. 3, 2017. 
+ 
+<p>The time-averaged spectrum from 0.0 sec to 328.0 sec from the initial BAT trigger (02:37:00 UT 3 October 2017) is best fit by a simple power-law model.  The power law index of the time-averaged spectrum is 2.80 +/- 0.42.  The fluence in the 15-150 keV band is 6.7 +/- 1.6 x 10<sup>-7</sup> erg/cm<sup>2</sup>.  This spectrum is softer than that of a typical GRB. 
+ 
+<p>The daily light curve from the BAT transient monitor is available at 
+https://swift.gsfc.nasa.gov/results/transients/weak/SwiftJ0243.6p6124/ 
+ 
+<p>UVOT detects USNO-B1.0 1514-0083050 in all 6 filters, with the following magnitudes. There is no statistically strong evidence of optical variability. 
+ 
+<pre>Filter     T_start(s)  T_stop(s)    Exp(s)      Mag 
+v    	    557     	1077         58     12.88+-0.04 
+v    	   6317     	6517        196     12.89+-0.04 
+b    	    656     	 848         38     13.86+-0.05 
+b    	   5701     	24124       695     14.03+-0.04 
+u    	    631     	1147         54     13.45+-0.05 
+u    	 111672     	23661      1655     13.50+-0.04 
+uvw1 	    606     	1126         58     14.27+-0.06 
+uvw1 	   6728     	18380       887     14.44+-0.05 
+uvm2 	    582     	1101         58     15.70+-0.12 
+uvm2 	   6522     	16444       219     15.98+-0.08 
+uvw2 	    706     	1052         38     15.41+-0.11 
+uvw2 	   6112     	6312        196     15.57+-0.08 
+</pre> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="https://swift.gsfc.nasa.gov/results/transients/weak/SwiftJ0243.6p6124/">Swift J0243.6+6124 BAT Transient Monitor Light Curve</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16149 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16149> Hard X-ray emission from the Ultra-luminous X-ray Source Swift J0243.6+6124  detected with INTEGRAL   </a></TD>
+<TR  valign=top><TD class="rnum" > 16139 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16139> NuSTAR looks at Swift J0243.6+6124 during the rise of the 2023 outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 16121 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16121> NICER Monitors the Rise of the Be/X-ray Binary Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 16101 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16101> Radio detection of the 2023 outburst of Be/X-ray binary Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 16076 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16076> Swift-BAT detection of the outburst and current rise of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 15987 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15987> NICER Detects Pulsations from Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 15984 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15984> Swift/XRT confirms outburst of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 15983 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15983> MAXI/GSC detection of a new X-ray brightening from Swift J0243.6+6124, LS I +61 303, or a new X-ray transient MAXI J0242+611 </a></TD>
+<TR  valign=top><TD class="rnum" > 11517 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11517> X-ray rebrightening of the Be/X-ray transient Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 11280 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11280> Fermi/GBM Update on the Orbital Ephemeris of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10989 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10989> Historic light curve of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10968 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10968> Determination of the distance to SWIFT J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10946> VLA radio detection of the newly discovered transient and super-Eddington X-ray pulsar Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10907 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10907> Orbital ephemeris of Swift 0243.6+6124 estimated jointly with Insight-HXMT and Fermi/GBM </a></TD>
+<TR  valign=top><TD class="rnum" > 10886 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10886> Radio non-detection of the new accreting neutron star transient and X-ray pulsar Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10866 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10866> Swift and NuSTAR observations of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10822 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10822> The optical counterpart to the new accreting pulsar Swift J0243.6+6124 is a Be star </a></TD>
+<TR  valign=top><TD class="rnum" > 10815 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10815> OISTER follow-up optical and near-infrared observations of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10813 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10813> The outburst detected by MAXI/GSC (ATel. 10803) was not from LS I +61 303 but from the new X-ray transient Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10812 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10812> Fermi GBM detects pulsations from Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10811 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10811> ASAS-SN Optical Light Curve of Swift J0243.6+6124 Shows Long Term Variability </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10809 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10809> Swift J0243.6+6124: Swift discovery of an accreting NS transient </a></TD>
+<TR  valign=top><TD class="rnum" > 10803 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10803> MAXI/GSC detection of an increase in X-ray intensity from LS I +61 303 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

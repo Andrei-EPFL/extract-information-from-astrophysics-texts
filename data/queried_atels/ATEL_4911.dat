@@ -1,0 +1,162 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #4911: GRB 121225A might be an X-ray burst from Swift J1741.5-6548 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:35 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=4910">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=4912">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.4911%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">GRB 121225A might be an X-ray burst from Swift J1741.5-6548</h1></CENTER>
+<P ALIGN=CENTER>ATel #4911; <EM> <STRONG><A HREF="mailto:negoro@phys.cst.nihon-u.ac.jp">H. Negoro (Nihon U.), M. Serino (RIKEN), Y. Ogawa (Miyazaki U.),   S. Ueno, H. Tomida, S. Nakahira, M. Kimura, M. Ishikawa (JAXA),  M. Sugizaki, K. Morihana, T. Yamamoto, J. Sugimoto,  T. Takagi, T. Mihara, M. Matsuoka (RIKEN),  N. Kawai, M. Morii, R. Usui, K. Ishikawa (Tokyo Tech),  A. Yoshida, T. Sakamoto, Y. Nakano (AGU),  H. Tsunemi, M. Sasaki (OsakaU.),  M. Nakajima, M. Asada (Nihon U.),  Y. Ueda, K. Hiroi, M. Shidatsu, R. Sato, T. Kawamuro (Kyoto U.),  Y. Tsuboi, M. Higa (Chuo U.),  M. Yamauchi, Y. Nishimura, T. Hanayama, K. Yoshidome (Miyazaki U.),  K. Yamaoka (ISAS) report on  behalf of the MAXI team</A></STRONG><BR> on <STRONG>24 Mar 2013; 16:39 UT</STRONG><BR><EM>Credential Certification: Hitoshi Negoro (negoro@phys.cst.nihon-u.ac.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Gamma-Ray Burst, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=4919">4919</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Swift J1741.5-6548 is a hard X-ray transient recently discovered by 
+Swift (Krimm et al. ATel #<A href=https://www.astronomerstelegram.org/?read=4902>4902</A>, also see #<A href=https://www.astronomerstelegram.org/?read=4906>4906</A>). The source position is marginally  
+consistent with the position of GRB 121225A discovered by MAXI  
+(Ogawa et al. GCN #<A href=http://gcn.nasa.gov/circulars/14100>14100</A>), if the source variability and an additional  
+systematic uncertainty of 0.2 deg are taken into account.  
+The four corners of the error box (90 % C.L.) without the systematic  
+uncertainty are as follows:<br> 
+<br> 
+(R.A., Dec) = (+264.94 deg, -66.62 deg) = (17 39 46, -66 37 22)(J2000)<br> 
+(R.A., Dec) = (+264.21 deg, -66.59 deg) = (17 36 51, -66 35 40)(J2000)<br> 
+(R.A., Dec) = (+264.57 deg, -65.42 deg) = (17 38 18, -65 25  4)(J2000)<br> 
+(R.A., Dec) = (+265.27 deg, -65.45 deg) = (17 41  4, -65 26 59)(J2000) <br> 
+<br> 
+Assuming that the position of GRB 121225A is that of Swift J1741.5-6548, 
+a collimator-response corrected light curve shows an exponential decay 
+profile with a constant of 15-30 sec. 
+Furthermore, the GSC spectrum is roughly described by an absorbed  
+blackbody model with kT = 1.73 +/- 0.25 keV and the absorption column  
+density N_H fixed to the value of 1.51E21 cm-2 obtained with Swift/XRT  
+(Krimm et al. ATel #<A href=https://www.astronomerstelegram.org/?read=4902>4902</A>) (reduced Chi-squared = 1.50 for 8 d.o.f.). 
+Assuming that the flux and the temperature during the scan transit are  
+constant for simplicity, the 4-10 keV flux can be calculated to be  
+6.6E-9 erg/s/cm2,  
+which is corresponding to the radius of the spherical emission region  
+of 8.6^+1.4_-1.6 km for a 10 kpc distant source.<br> 
+<br> 
+These results are consistent with a picture that GRB 121225A was an X-ray  
+burst from Swift J1741.5-6548, and that Swift J1741.5-6548 is indeed a  
+low-mass X-ray binary hosting a neutron star (Krimm et al. #4902).<br> 
+<br> 
+It is also possible that MAXI detected the source in the middle of 
+the burst during the scan observation, and the burst near the peak was 
+brighter and hotter than observed. In fact, the collimator-response  
+corrected light curve suggests that the flux at the beginning of  
+the observation is 2-3 times larger than the above, averaged one. 
+In this case, the bolometric luminosity becomes 1.6-2.4 times the Eddington 
+luminosity for a 10 kpc distant source with 1.4 solar mass, which  
+implies that the distance to the source is closer than 10 kpc, e.g., 6-8 kpc. 
+This is likely to be consistent with with the relatively  
+high galactic latitude position (-17.8 degrees) and the low absorption  
+column density.<br> 
+<br> 
+A GSC long-term light curve of the region shows a tendency of 
+a gradual increase in X-ray intensity starting around the burst occurrence  
+time, and currently the 2-20 keV flux is approximately 10 mCrab. This result  
+does not make the connection between the burst and Swift J1741.5-6548 tightly. 
+It should be noted, however, that X-ray bursts are often observed  
+when a source is in the hard state.<br> 
+<br> 
+On the other hand, the above results are against the tidal disruption  
+hypothesis (also see Krimm et al.), and an absorbed power-law model  
+gives worse fits to the observed spectrum, and the obtained power-law  
+index is 3.0 +/- 0.6 and N_H is (1.8 +/- 0.8)E23 (reduced Chi-sq. = 1.86  
+for 7 d.o.f.), or the power-law index is 1.46 +/- 0.21 and N_H is  
+1.51E21 cm-2 fixed (reduced Chi-sq. = 3.16 for 8 d.o.f.). 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 4919 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4919> Optical Spectroscopy of Swift J1741.5-6548 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 4911 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=4911> GRB 121225A might be an X-ray burst from Swift J1741.5-6548 </a></TD>
+<TR  valign=top><TD class="rnum" > 4906 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4906> Swift J1741.5-6548: GROND observation </a></TD>
+<TR  valign=top><TD class="rnum" > 4902 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4902> Swift reports the detection of a new transient source Swift J1741.5-6548 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

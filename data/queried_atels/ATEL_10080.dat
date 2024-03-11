@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10080: iPTF report of bright transients </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:16 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10079">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10081">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10080%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">iPTF report of bright transients</h1></CENTER>
+<P ALIGN=CENTER>ATel #10080; <EM> <STRONG><A HREF="mailto:sma@astro.caltech.edu">Chris Cannella (California Institute of Technology), Daniel Kuesters (Humboldt University), Raphael Ferretti (The Oscar Klein Centre), Nadejda Blagorodnova, Scott Adams, Thomas Kupfer, James D. Neill, Richard Walters, Lin Yan, Shri Kulkarni (California Institute of Technology)</A></STRONG><BR> on <STRONG>16 Feb 2017; 01:30 UT</STRONG><BR><EM>Credential Certification: Scott Adams (sma@astro.caltech.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>The intermediate Palomar Transient Factory (iPTF; ATel #<A href=https://www.astronomerstelegram.org/?read=4807>4807</A>) reports the following bright (<19 mag) transients.  iPTF employs three filters: sdss-g, Mould-R, and Mould-I, denoted as g, R, and I.  The reported  magnitudes are obtained using difference image photometry based on the PTFIDE pipeline described in Masci et al. 2016. 
+<br><br> 
+Our automated candidate vetting to distinguish a real astrophysical source (1.0) from bogus artifacts (0.0) is powered by three generations of machine learning algorithms: RB2 (Brink et al. 2013MNRAS.435.1047B), RB4 (Rebbapragada et al. 2015AAS...22543402R), and RB5 (Wozniak et al. 2013AAS...22143105W).  See ATel #<A href=https://www.astronomerstelegram.org/?read=7112>7112</A> for additional details. 
+<br><br> 
+For a subset of transients, we have obtained follow-up observations with the Spectral Energy Distribution Machine (<a href="http://www.astro.caltech.edu/sedm">SEDM</a>) (range 350-950nm, spectral resolution R~100) mounted on the Palomar 60-inch (P60) telescope.  The approved classification (and/or subsequent) spectra are made publicly available through 
+<a href='http://wiserep.weizmann.ac.il'>WISeREP</a> (Yaron & Gal-Yam 2012). 
+<br><br> 
+</p> 
+<pre> 
+Name                  | RA (J2000)  | Dec (J2000)  | Discovery date | Discovery mag | Latest date   | Latest mag | Redshift | Classificiation | Classification Date | Notes 
+----------------------|-------------|--------------|----------------|---------------|---------------|------------|----------|-----------------|---------------------|------ 
+iPTF17atf (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017atf>AT2017atf</a>) | 07:58:33.37 | +11:55:21.98 | 2017-02-14.01  | 18.55 (R)     | 2017-02-14.29 | 18.21 (R)  | 0.0004   |                 |                     |       
+iPTF17aub (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017aub>AT2017aub</a>) | 06:40:24.69 | +64:33:02.77 | 2017-02-15.18  | 17.47 (g)     | 2017-02-15.30 | 17.40 (I)  |          |                 |                     |       
+</pre></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 10080 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10080> iPTF report of bright transients </a></TD>
+<TR  valign=top><TD class="rnum" > 10060 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10060> iPTF discovery and identification of bright transients </a></TD>
+<TR  valign=top><TD class="rnum" > 9052 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9052> iPTF Discoveries of Recent Core-Collapse Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 8723 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8723> iPTF Discovery of Recent Type Ia Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 8280 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8280> iPTF Discoveries of Recent Core-Collapse Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 8067 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8067> iPTF Discoveries of Recent Core-Collapse Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 7177 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7177> Spectroscopic classification of Gaia Alerts </a></TD>
+<TR  valign=top><TD class="rnum" > 7112 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7112> iPTF Discoveries of Recent Core-Collapse Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,110 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13456:  Initial NICER observations of the GRB 200205A = Swift J0840.7-3516 and detection of short X-ray flaring activity </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:01 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13455">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13457">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13456%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title"> Initial NICER observations of the GRB 200205A = Swift J0840.7-3516 and detection of short X-ray flaring activity</h1></CENTER>
+<P ALIGN=CENTER>ATel #13456; <EM> <STRONG><A HREF="mailto:iwakiri@phys.chuo-u.ac.jp">W. Iwakiri (Chuo U.),  K. Gendreau (NASA/GSFC), T. Enoto, T. Mihara (RIKEN), M. Nakajima, H. Negoro (Nihon U.), M. Serino (AGU), N. Kawai (Tokyo Tech), M. Ng (MIT), D. Chakrabarty (MIT), C. Malacaria (NASA-MSFC/USRA), D. Altamirano (University of Southampton)</A></STRONG><BR> on <STRONG>7 Feb 2020; 05:02 UT</STRONG><BR><EM>Credential Certification: Wataru Iwakiri (wataru.iwakiri@riken.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13495">13495</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report the initial NICER observations of the Swift J0840.7-3516 (ATel #<A href=https://www.astronomerstelegram.org/?read=13452>13452</A>) , formerly called as GRB 200205A (GCN #<A href=http://gcn.nasa.gov/circulars/26982>26982</A>). <br> 
+First NICER observation of  Swift J0840.7-3516 was carried out on 2020-02-05, from 14:44:47  to 21:08:59 UT (from 29336  to 52388 sec after the Swift/BAT trigger GCN #<A href=http://gcn.nasa.gov/circulars/26982>26982</A>), with 1.9 ksec exposure intermittently. The lightcurve shows a slow decay with a powerlaw index of -0.17. The NICER count rate was 2.9 cps averaged over the first observation, which corresponds to 4.7 x 10<sup>-12</sup> erg/cm<sup>2</sup>/s in 0.3-10 keV.<br> 
+Second NICER observation was carried out on 2020-02-06, from 15:30:26 to 20:14:49 UT, with 1.6 ksec exposure intermittently. We found that Swift J0840.7-3516 showed short X-ray flaring activity with duration of several tens of seconds whose peak count rates reached about 4 times higher than the average rate (4.6 cps) over the second observation. <br> 
+Although an 8.96 sec periodicity was reported by Swift (ATel #<A href=https://www.astronomerstelegram.org/?read=13452>13452</A>), no significant periodicity has been detected by NICER in either first or second observation. <br> 
+NICER will continue to monitor this source. Multi wavelength followup observations are strongly encouraged.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13495 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13495> Further Swift-XRT observations of Swift J0840.7-3516  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13456 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13456>  Initial NICER observations of the GRB 200205A = Swift J0840.7-3516 and detection of short X-ray flaring activity </a></TD>
+<TR  valign=top><TD class="rnum" > 13452 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13452> Swift J0840.7-3516 (AKA GRB 200205A): A newly discovered transient X-ray Pulsar </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

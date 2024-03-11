@@ -1,0 +1,147 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2055: Palomar Transient Factory :  Discovery, Photometric and Spectroscopic Follow Up Of Fifteen Optical Transients </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:04 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2054">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2056">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2055%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Palomar Transient Factory :  Discovery, Photometric and Spectroscopic Follow Up Of Fifteen Optical Transients</h1></CENTER>
+<P ALIGN=CENTER>ATel #2055; <EM> <STRONG><A HREF="mailto:mansi@astro.caltech.edu">M. M. Kasliwal (Caltech), S. R. Kulkarni (Caltech), R. Quimby (Caltech), P. E. Nugent (LBNL), D. A. Howell (LCOGT/UCSB), J. Cooke (UCI), S. B. Cenko (UCB), A. Gal-Yam (Weizmann),  N. Law (Caltech), D. Levitan (Caltech), E. O. Ofek (Caltech), D. Poznanski (UCB/LBNL)</A></STRONG><BR> on <STRONG>23 May 2009; 21:37 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification:  Mansi Manoj Kasliwal (mansi@astro.caltech.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, AGN, Cataclysmic Variable, Supernovae, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=2067">2067</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+ 
+
+<P>  The  Palomar Transient Factory  (ATEL#<A href=https://www.astronomerstelegram.org/?read=1964>1964</A>) discovered fifteen optical transients during UT 2009 May 15--20 in R-band. A total of 1271 sq deg  of sky were compared with reference imaging obtained during May 5--15. Candidates on the subtracted images (after applying minimal criterion to reject asteroids, cosmic rays and bad subtractions) were vetted by various team members and flagged as transients (counterpart in reference is galaxy or nothing) or variable stars (counterpart is point source).   
+  
+ 
+
+<P> Candidates classified as transients were photometrically followed up in three filters (gri) by the robotic Palomar 60-inch (P60; Cenko et al. 2006). An automated real-time pipeline differenced these images using SDSS images as templates and performed photometry. The P60 photometry provided -- first -- a confirmation of a candidate -- and next -- color information and whether it was rising/fading. The confirmed candidates were spectroscopically classified by the Double Beam Spectrograph on the Palomar Hale telescope between May 19--21. The type and phase of the supernovae (days since maximum light) were identified using Superfit (Howell et al. 2005).    
+  
+<PRE>  
+  
+--------+--------------+--------------+------------+------+----------------+-------------+-------+----------  
+Name    | RA(J2000)    | DEC(J2000)   | Discovery  | Mag  | P60 Follow-Up  | Offset      |   z   |  Class  
+        |              |              | UT 2009    | R    |   g',r',i'     | from Galaxy |       |              
+--------+--------------+--------------+------------+------+----------------+-------------+-------+----------  
+PTF09ds | 14:09:16.652 | +53:06:13.15 | May 15.236 | 20.6 | 20.0,....,20.0 | 0.9"W,0.2"N | 0.179 |  Ia ~0d     
+PTF09ec | 13:12:54.486 | +43:28:36.02 | May 15.259 | 19.8 | 19.8,19.7,19.8 | 0.3"E,0.0"N | 0.091 |  Ia ~0d     
+PTF09fr | 14:49:59.963 | +44:54:59.47 | May 17.172 | 19.1 | 19.0,18.8,18.8 | 0.8"E,0.9"S | 0.08  |  Ia ~0d     
+PTF09fu | 16:33:10.883 | +53:05:30.44 | May 17.247 | 20.5 | 19.9,19.9,19.7 | 8.1"W,2.5"N | 0.17  |  Ia ~0d     
+PTF09go | 16:47:34.803 | +49:50:00.38 | May 17.237 | 18.1 | 18.1,17.8,17.9 | 0.2"W,0.2"S | 0.047 |  II	       
+  
+PTF09do | 17:38:26.036 | +53:23:00.35 | May 15.220 | 20.2 | 19.1,19.2,19.5 | 4.0"E,1.1"N | 0.080 |  Ia >-7d    
+PTF09fb | 16:46:33.021 | +75:15:00.35 | May 16.198 | 17.7 | 17.1,17.1,17.4 | 9.5"W,0.3"S | 0.042 |  Ia ~0d     
+PTF09fs | 17:36:44.282 | +53:40:12.26 | May 17.244 | 20.3 | 20.7,20.6,20.6 | 1.4"W,3.5"S | 0.109 |  SN	     	     
+PTF09ge | 14:57:03.099 | +49:36:40.80 | May 17.229 | 19.4 | 18.1,18.3,18.6 | 0.1"E,0.1"S | 0.064 |  SN?	      	     
+PTF09gk | 15:06:11.064 | +53:17:42.90 | May 17.253 | 20.0 | 21.8,21.1,20.3 | 0.0"E,1.0"N | 0.0   |  CV	     	     
+PTF09gm | 15:27:48.585 | +41:35:33.97 | May 17.196 | 19.4 | 18.6,18.4,18.4 | 0.2"E,1.6"S | 0.082 |  Ia ~0d     
+PTF09gn | 15:29:10.952 | +40:47:39.00 | May 17.196 | 20.4 | 19.6,19.6,20.0 | 1.1"W,0.4"S | 0.139 |  Ia ~0d     
+  
+PTF09ib | 15:44:38.774 | +45:47:51.02 | May 20.401 | 20.4 | ....,19.2,.... | 0.1"E,0.2"S | 0.123 |  Ia -few     
+PTF09ij | 14:32:14.619 | +54:51:19.74 | May 20.288 | 20.3 | 20.6,20.9,.... | 3.7"W,2.1"N | 0.123 |  SN	       
+PTF09jw | 12:54:23.739 | +56:43:57.51 | May 20.245 | 20.4 | 20.3,20.4,20.5 | 0.2"E,0.3"N | 0.153 |  Ia -few    
+--------+--------------+--------------+------------+------+----------------+-------------+-------+----------  
+  
+</PRE>  
+  
+ 
+
+<P> Spectra were obtained on :  May 19 (PTF09ds through PTF09go), May 20 (PTF09do through PTF09gn) and May 21 (PTF09ib through PTF09jw). P60 magnitudes are reported on the same night (except for PTF09ds and PTF09ec which were observed on May 17).  
+  
+ 
+
+<P> We note that PTF09fs, PTF09ge and PTF09ij have a blue and mostly featureless continuum and require further spectroscopic follow-up. PTF09fs and PTF09ij are likely supernovae given their offset from host galaxy nuclei.
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 2067 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2067> Erratum to ATel#2055 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2055 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2055> Palomar Transient Factory :  Discovery, Photometric and Spectroscopic Follow Up Of Fifteen Optical Transients </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

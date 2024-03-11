@@ -1,0 +1,116 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6834: X-ray Astrometric Confirmation of Association of the Candidate Tidal Disruption Event ASASSN-14li with its Host Nucleus </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:34 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6833">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6835">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6834%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">X-ray Astrometric Confirmation of Association of the Candidate Tidal Disruption Event ASASSN-14li with its Host Nucleus</h1></CENTER>
+<P ALIGN=CENTER>ATel #6834; <EM> <STRONG><A HREF="mailto:wpmaksym@ua.edu">W. P. Maksym (Alabama), J. M. Miller (Michigan), S. B. Cenko (NASA/GSFC), J. J. Drake (SAO), S. Gezari (Maryland), R. Mushotzky (Maryland), J. Irwin (Alabama), K. Gultekin (Michigan), J. Kaastra (SRON), F. Paerels (Columbia), E. Ramirez-Ruiz (UCSC), M. Reynolds (Michigan)</A></STRONG><BR> on <STRONG>18 Dec 2014; 02:57 UT</STRONG><BR><EM>Credential Certification: Peter Maksym (peter.maksym@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Optical, X-ray, Black Hole, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report on the use of the 0th order images from the Chandra HRC-LETG DDT observations of ASSASN-14li (Miller et al., 2014; ATel #<A href=https://www.astronomerstelegram.org/?read=6800>6800</A>) to locate this likely tidal disruption event (TDE; Jose et al., 2014; ATel #<A href=https://www.astronomerstelegram.org/?read=6777>6777</A>) with respect to its host nucleus.  By referencing counterparts in other bands, it is in principle possible to obtain absolute astrometry accurate to 0.1"-0.2" with HRC. 
+ 
+<p>Obtaining optimal absolute astrometry is challenging due to the lack of strong field sources and Chandra's non-uniform off-axis PSF.  The uncorrected offset from the SDSS DR8 location of PGC 043234 was ~1.0" in epoch #1 (obsid 17566; RA, Dec = 12:48:15.238, +17:46:25.37) and ~0.8" in epoch #2 (obsid 17567; RA, Dec = 12:48:15.252, +17:46:25.74) from the centroid of the 0th order peak.  This is larger than the ~90th percentile limit  of ~0.6" for Chandra's absolute astrometry.  No obvious non-target reference sources were visible in either epoch.  We thus corrected the aspect solution for the relative offset between epochs, reprojected the photon events, and merged the two event files.  Using the wavelet detection tool wavdetect, we found two X-ray sources corresponding to SDSS objects besides PGC 043234.  SDSS J124825.03+174937.7 (obj1) is an unresolved SDSS "star" (possibly a quasar)  with ~24.5 net counts and SDSS J124808.84+174440.6 (obj2) is a faint, somewhat red galaxy, possibly a Sy2 or elliptical, with ~38.1 net counts.  Each has ~0.15" statistical uncertainty.  Other sources have no counterparts in FIRST or SDSS.  Three sources are necessary for Chandra catalog matching tools, so we determined a mean offset from the individual sources.  SAOTrace and MARX simulations show that the centroid of obj1 is within ~0.1" of its centroid, so we used its wavdetect position.  The Chandra PSF asymmetry is significant for obj2, so we measured the relative offset from SDSS using the PSF peak as a reference point from the actual source location, which should give results similar to formal PSF fitting. 
+ 
+<p>SDSS has flagged a nearby blue (u-g=1.03) object about ~10" south of PGC 043234 as a star.  X-ray emission from a bright nearby star would complicate XMM-Newton analysis, but there is no X-ray source in the 0th order image, with an 84% confidence upper limit of 2.5x10^-4 counts/s. 
+ 
+<p>We find a best 0th order position of (RA,Dec)=(12:48:15.213, +17:46:26.20), which is within ~0.3" of the SDSS position of the galaxy, and ~0.2" of the FIRST radio source corresponding to the nucleus of PGC 043234.  This radio source may indicate star formation or a prior weakly accreting (e.g. a RIAF: radiatively inefficient accretion flow) AGN (3.5e21 W/Hz at 1.4 GHz), and does not necessarily preclude a TDE.  The positional offsets are comparable to the uncertainty due to error propagation.  We thus confirm that the flare is consistent with the host nucleus, to <130 pc at z=0.0206 (vs. R~2.5 kpc for the host galaxy).    
+ 
+<p>This may be the best limit on publicly available astrometry for this flare.  Holoien (private communication) informs us that the offset from the host nucleus (Jose et al. 2014; ATel #<A href=https://www.astronomerstelegram.org/?read=6777>6777</A>) is a best position, and that the astrometric uncertainty is significantly higher.  Already the unusual X-ray characteristics of this object disfavor a supernova in the host nucleus (Miller et al., 2014; ATel #<A href=https://www.astronomerstelegram.org/?read=6800>6800</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=6825>6825</A>), but the positional certainty from Chandra alone reduces the expected supernova rate (see e.g. Strubbe & Quataert, 2011) to ~3x10^-5/galaxy/year, comparable to recent estimates of the TDE rate (e.g. Holoien et al., 2014; Maksym et al., 2013;  Khabibullin & Sazonov 2014).  Although a non-grating Chandra HRC observation would improve the astrometry with better source match statistics, higher-resolution optical and UV observations (e.g. AO or HST) would be significantly better.  Radio observations are urged to distinguish the spatial distribution of the radio emission, and to monitor changes related to any pre-existing jet structure. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 6834 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6834> X-ray Astrometric Confirmation of Association of the Candidate Tidal Disruption Event ASASSN-14li with its Host Nucleus </a></TD>
+<TR  valign=top><TD class="rnum" > 6825 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6825> X-ray Absorption Lines in the Candidate Tidal Disruption Event ASASSN-14li </a></TD>
+<TR  valign=top><TD class="rnum" > 6800 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6800> Chandra LETG Spectroscopy of the Tidal Disruption Candidate ASASSN-14li </a></TD>
+<TR  valign=top><TD class="rnum" > 6777 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6777> ASAS-SN Discovery of an Unusual Nuclear Transient in PGC 043234 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

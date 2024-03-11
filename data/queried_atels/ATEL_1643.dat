@@ -1,0 +1,147 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1643: AX J1754.2-2754: back in outburst </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:51 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1642">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1644">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1643%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">AX J1754.2-2754: back in outburst</h1></CENTER>
+<P ALIGN=CENTER>ATel #1643; <EM> <STRONG><A HREF="mailto:p.jonker@sron.nl">P. G. Jonker (SRON &amp; CfA), L. Keek (SRON)</A></STRONG><BR> on <STRONG>3 Aug 2008; 10:05 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification:  P.G. Jonker (pjonker@cfa.harvard.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=4109">4109</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10195">10195</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+We report on a Chandra DDT and multi-epoch (9) Swift observations of the faint,  
+bursting neutron star transient AX J1754.2-2754. We obtained a 29 ks-long  
+Chandra ACIS-S observation on July 15, 2008 to determine the luminosity of the  
+source in quiescence after a 2 ks Chandra ACIS-I observation did not detect the  
+source down to a 0.5-10 keV luminosity of 3.0-5.8E32 erg/s (Bassa et al. 2008,  
+Atel #<A href=https://www.astronomerstelegram.org/?read=1575>1575</A>).  
+  
+<p>To our surprise a bright point source was detected at the position of AX  
+J1754.2-2754. With a 0.3-10 keV count rate of 0.155 the source spectrum is  
+probably suffering from 10-20% pile-up. We modelled the spectrum with XSPEC12  
+taking into account the pile-up. The source spectrum could be described well by  
+a simple absorbed power law with an N_H of (2.3+-0.2)E22 cm-2 and a power-law index of  
+2.9+-0.4. The best-fit source 0.5-10 keV absorbed flux was ~2.4E-12 erg cm-2  
+s-1, whereas the unabsorbed 0.5-10 keV flux was 1.2E-11 erg cm-2 s-1. These  
+values are similar to those observed before the source went to quiescence. For a  
+distance of 9.2 kpc the 0.5-10 keV luminosity of the source is 1.2E35 erg/s.  
+  
+<p>To monitor the evolution of the source Swift has observed the source for 9  
+times. Using the XRT data we determine that the source spectrum and flux are  
+consistent with those derived from the 29 ks Chandra observation. We conclude  
+that the source has started another outburst after a brief transition to  
+quiescence. The non-detection during the 2 ks Chandra ACIS-I observation is  
+unlikely to be due to an X-ray eclipse since that would imply an orbital period  
+of several hours, in contradiction with the report of Bassa et al. (2008, Atel  
+#<A href=https://www.astronomerstelegram.org/?read=1575>1575</A>) that the source probably harbors an ultra-compact X-ray binary. We have  
+plotted the long-duration light curve in the attached figure (http://www.sron.nl/~peterj/images/axj1754-longterm-lc.pdf). The ASCA data is  
+from Sakano et al. (1999), the INTEGRAL data is from Krivonos et al. (2007), the  
+first Swift observation is reported in Del Santo et al. (2007; Atel #<A href=https://www.astronomerstelegram.org/?read=1143>1143</A>) and  
+the 1st and 2nd Chandra data point in Bassa et al. (2008; Atel #<A href=https://www.astronomerstelegram.org/?read=1575>1575</A>). The arrow  
+indicates the time of the detection of a type I X-ray burst by Chelovekov &  
+Grebenev (2007; Atel #<A href=https://www.astronomerstelegram.org/?read=1094>1094</A>).  
+  
+<p>We would like to thank the Swift and Chandra team for making the Swift  
+and Chandra DDT observations, respectively.  
+
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12117 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12117> MAXI/GSC detection of short-term X-ray enhancement from a possible new X-ray  transient MAXI J1724-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 10195 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10195> Intermediate-duration burst from AX J1754.2-2754 detected by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 4354 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4354> A new outburst of XTE J1739-285 </a></TD>
+<TR  valign=top><TD class="rnum" > 4111 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4111> Detection of a new Galactic Center X-ray source: Swift J174444.9-295042 </a></TD>
+<TR  valign=top><TD class="rnum" > 4109 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4109> A Swift detection of AX J1754.2-2754: renewed activity, or evidence of persistent accretion? </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1643 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1643> AX J1754.2-2754: back in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1575 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1575> The faint neutron star and probable ultra-compact transient AX J1754.2-2754: quiescent after a (long) outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1143 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1143> Refined position of AX J1754.2-2754 with Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 1094 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1094> First detection of a type I X-ray burst from AX J1754.2-2754 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

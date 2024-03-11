@@ -1,0 +1,167 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5966: Swift-XRT detection of V1369 Cen  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:08 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5965">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5967">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5966%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift-XRT detection of V1369 Cen </h1></CENTER>
+<P ALIGN=CENTER>ATel #5966; <EM> <STRONG><A HREF="mailto:kpa@star.le.ac.uk">K. L. Page, A. P. Beardmore, J. P. Osborne (U. Leicester) and G. J. Schwarz (AAS)</A></STRONG><BR> on <STRONG>10 Mar 2014; 12:49 UT</STRONG><BR><EM>Credential Certification: Kim Page (kpa@star.le.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Nova</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15310">15310</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+V1369 Cen (Nova Cen 2013) was discovered on 2013 December 2.692 (CBET 
+<a href="http://www.cbat.eps.harvard.edu/iau/cbet/003700/CBET003732.txt">3732</a>; IAUC <a href="http://www.cbat.eps.harvard.edu/iauc/09200/09265.html#Item1">9265</a>) and is the fifth LAT-detected nova (ATel #<A href=https://www.astronomerstelegram.org/?read=5649>5649</A>), detected in gamma-rays between 2013 December 7 and 10. Swift monitoring of V1369 
+Cen began on 2013 December 03, collecting XRT data in Windowed Timing (WT) 
+mode, in order to mitigate the optical loading caused by the optical 
+brightness of the nova. [WT mode provides only 1-dimensional imaging, but 
+has a much short frame time than Photon Counting mode (PC), which would 
+usually be the mode of choice when looking for faint sources.] No X-ray 
+source was detected throughout December and January (see also ATEL #<A href=https://www.astronomerstelegram.org/?read=5628>5628</A>). 
+</p> 
+<p> 
+An observation on 2014 February 18 suggested a possible detection of an 
+X-ray source at a count rate of 0.059 +/- 0.009 count s<sup>-1</sup>. 
+After this date, the optical magnitude had decreased sufficiently such 
+that PC mode could be used. In the next observation, on February 25, a hard X-ray 
+source was clearly detected, with a count rate of 0.057 +/- 0.005 count 
+s<sup>-1</sup>. The spectrum was well-fitted as strongly absorbed optically-thin 
+emission (the APEC component in XSPEC was used), with kT = 2.3 +3.9/-0.9 
+keV and N<sub>H</sub> = (4.1 +2.0/-1.6) x 10<sup>22</sup> cm<sup>-2</sup>. 
+</p> 
+<p> 
+A further observation on March 8 revealed that the X-ray source had 
+brightened to 0.217 +/- 0.008 count s<sup>-1</sup>. The majority of the spectrum is 
+consistent with that of the previous observation [kT = 2.2 +1.3/-0.7 keV; N<sub>H</sub> = (2.8 +1.0/-0.8) x 10<sup>22</sup> cm<sup>-2</sup>], though 
+there is a significant excess of counts below 0.7 keV, suggesting the onset of 
+softer emission. Further observations are planned and will confirm or deny 
+this as the start of the super-soft source phase. 
+</p> 
+<p> 
+We thank the Swift PI and mission operations team for their ongoing support. 
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15310 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15310> Dimming of classical nova V1369 Cen (Nova Centauri 2013) from ATCA and ASKAP radio observations </a></TD>
+<TR  valign=top><TD class="rnum" > 10557 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10557> On The Presence of Neon in the Spectrum of V5668 Sgr and other CO Novae </a></TD>
+<TR  valign=top><TD class="rnum" > 8133 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8133> A 71 second oscillation in the super-soft X-ray flux of V5668 Sgr (Nova Sgr 2015 No. 2) </a></TD>
+<TR  valign=top><TD class="rnum" > 7744 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7744> First Radio Detections of the Two 2015 Novae in Sagittarius </a></TD>
+<TR  valign=top><TD class="rnum" > 7315 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7315> Further Fermi-LAT Gamma-ray Observations of Nova Sagittarii 2015 No. 2 </a></TD>
+<TR  valign=top><TD class="rnum" > 7283 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7283> Fermi-LAT Gamma-ray Observations of Nova Sagittarii 2015 No. 2 </a></TD>
+<TR  valign=top><TD class="rnum" > 6413 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6413> First high resolution ultraviolet (HST/STIS) and supporting optical spectroscopy  (CHIRON/SMARTS, HRS/SALT) of V1369 Cen = Nova Cen 2013  </a></TD>
+<TR  valign=top><TD class="rnum" > 6088 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6088> Contemporaneous high resolution ultraviolet (HST/STIS) and Nordic Optical Telescope (NOT/FIES) spectroscopy of V339 Del = Nova Del 2013 in the Nebular Stage </a></TD>
+<TR  valign=top><TD class="rnum" > 6083 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6083> Sgr A* at 22 GHz around the G2 peri-center passing with Japanese VLBI Network </a></TD>
+<TR  valign=top><TD class="rnum" > 6058 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6058>  Nova Centauri 2013 brightens to 160 mJy at 35 GHz  </a></TD>
+<TR  valign=top><TD class="rnum" > 6004 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6004> Progress Report of the Monitor of Sgr A* with Japanese VLBI Network at 22 GHz until 2014/76 </a></TD>
+<TR  valign=top><TD class="rnum" > 5969 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5969> NRAO VLA service monitoring observations of Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5966 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5966> Swift-XRT detection of V1369 Cen  </a></TD>
+<TR  valign=top><TD class="rnum" > 5727 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5727> NRAO VLA service monitoring observations of Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5685 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5685>  ATCA detection of Nova Centauri 2013 </a></TD>
+<TR  valign=top><TD class="rnum" > 5653 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5653> Fermi-LAT Observations of Nova V1369 Centauri 2013 Brightening in Gamma rays </a></TD>
+<TR  valign=top><TD class="rnum" > 5649 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5649> Fermi-LAT Gamma-ray Observations of Nova Centauri 2013 </a></TD>
+<TR  valign=top><TD class="rnum" > 5639 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5639> Spectroscopic observations of Nova Cen 2013 </a></TD>
+<TR  valign=top><TD class="rnum" > 5628 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5628> XMM-Newton X-ray pre-nova detection and current Swift non-detection of PNV J13544700-5909080 (= Nova Cen 2013)  </a></TD>
+<TR  valign=top><TD class="rnum" > 5621 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5621> Confirmation of PNV J13544700-5909080 and Identification of a Probable Progenitor </a></TD>
+<TR  valign=top><TD class="rnum" > 5545 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5545> NRAO VLA service monitoring observations of Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5470 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5470> Detection of super-soft emission in nova V339 Del </a></TD>
+<TR  valign=top><TD class="rnum" > 5342 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5342> Continued Fermi-LAT gamma-ray monitoring of Nova Delphini 2013 </a></TD>
+<TR  valign=top><TD class="rnum" > 5305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5305> Further X-ray observations of Nova Del 2013 with Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 5302 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5302> Detection of gamma rays from Nova Delphini 2013 </a></TD>
+<TR  valign=top><TD class="rnum" > 5297 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5297> Spectroscopy of the very fast Nova Del 2013, already declining past maximum brightness </a></TD>
+<TR  valign=top><TD class="rnum" > 5184 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5184> Report of the Daily Monitor of Sgr A* at 22 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 5013 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5013> Possible brightening at 22 GHz of Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 4923 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4923> Non-detection of flare at 22 GHz of Sgr A* induced by the approaching G2 cloud in February and March 2013 </a></TD>
+<TR  valign=top><TD class="rnum" > 4321 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4321> X-ray and UV observations of Nova Mon 2012 </a></TD>
+<TR  valign=top><TD class="rnum" > 4310 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4310> Possible Association of the Gamma-ray Transient Fermi J0639+0548 with Nova Mon 2012   </a></TD>
+<TR  valign=top><TD class="rnum" > 4284 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4284> Fermi LAT Detection of a New Galactic Bulge Gamma-ray Transient in the Scorpius Region: Fermi J1750-3243, and its Possible Association with Nova Sco 2012 </a></TD>
+<TR  valign=top><TD class="rnum" > 4224 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4224> Fermi LAT Detection of a New Gamma-ray Transient in the Galactic Plane: Fermi J0639+0548   </a></TD>
+<TR  valign=top><TD class="rnum" > 2487 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2487> Fermi LAT Detection of a New Galactic Plane Gamma-ray Transient in the Cygnus Region: Fermi J2102+4542, and its Possible Association with V407 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

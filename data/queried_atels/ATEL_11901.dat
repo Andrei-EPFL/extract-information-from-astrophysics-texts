@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11901: First detection of fast radio bursts between 400 and 800 MHz by CHIME/FRB </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:12 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11900">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11902">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11901%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">First detection of fast radio bursts between 400 and 800 MHz by CHIME/FRB</h1></CENTER>
+<P ALIGN=CENTER>ATel #11901; <EM> <STRONG><A HREF="mailto:patrick.boyle@mcgill.ca">P. J. Boyle (McGill University) for the CHIME/FRB Collaboration</A></STRONG><BR> on <STRONG>1 Aug 2018; 01:12 UT</STRONG><BR><EM>Credential Certification: Patrick Boyle (patrick.boyle@mcgill.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Fast Radio Burst</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11902">11902</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The Canadian Hydrogen Intensity Mapping Experiment (CHIME; www.chime-experiment.ca) is a transit radio telescope consisting of four 20m x 100m cylindrical reflectors oriented North/South, plus a powerful F-X correlator, located at the Dominion Radio Astrophysical Observatory near Penticton, British Columbia, Canada. The CHIME Fast Radio Burst (FRB) Project (CHIME/FRB Collaboration, ApJ, in press, arXiv:1803.11235) forms 1024 independent stationary intensity beams with 1-ms time sampling and 16k frequency channels over a range of 400 - 800 MHz. CHIME/FRB is a uniquely fast survey instrument that can search for FRBs over an instantaneous field of view of ~200 square degrees in real time. <br><br> 
+ 
+During its ongoing commissioning CHIME/FRB detected FRB 180725A on 2018 July 25 at 17:59:43.115 UTC (topocentric, at 400 MHz). The automated pipeline triggered the recording to disk of ~20 seconds of buffered raw intensity data around the time of the FRB. The event had an approximate width of 2 ms and was found at dispersion measure 716.6 pc/cm^3 with a signal-to-noise ratio S/N ~20.6 in one beam and 19.4 in a neighbouring beam. The centres of these, approximately 0.5 deg wide and circular beams, were at RA, Dec = (06:13:54.7, +67:04:00.1; J2000) and RA, Dec = (06:12:53.1, +67:03:59.1; J2000). However, precise localisation of the source and a flux estimate await further commissioning and calibration. The expected maximum Galactic line-of-sight dispersion measure in the source's direction is 69 pc/cm^3 (from the NE2001 model)  or 81 pc/cm^3 (from the YMW16 model). The observed DM is far in excess of these values, even after accounting for the systematic uncertainties in the Galactic-DM models, confirming the identification of this event as an FRB. The event is clearly detected at frequencies as low as 580 MHz and represents the first detection of an FRB at radio frequencies below 700 MHz. <br><br> 
+ 
+The de-dispersed frequency versus time plots for both beams can be found at the link below. Some frequency channels with terrestrial radio frequency interference have been zero-weighted.  We do not find compelling evidence of scattering in the burst profile, and we caution against over-interpreting the band-limited structure of the pulse spectrum, as the data have not been corrected for frequency-dependent beam sensitivity.  Further observations to search for repeated bursts at all wavelengths are encouraged. <br><br> 
+ 
+Link to plot:  
+<a href='http://chime-experiment.ca/figures/chimefrb_1st_event.pdf'>FRB 180725A</a> 'http://chime-experiment.ca/figures/chimefrb_1st_event.pdf' 
+<br> 
+<br> 
+Additional FRBs have been found since FRB 180725A and some have flux at frequencies as low as 400 MHz. These events have occurred during both the day and night and their arrival times are not correlated with known on-site activities or other known sources of terrestrial RFI. <br><br> 
+ 
+We acknowledge local support from the Dominion Radio Astrophysical Observatory and also support from our funding agencies (for a full list please see arXiv:1803.11235). <br><br> 
+ 
+Footnote: We have named this event  appending  an upper-case letter, in alphabetical order corresponding to confirmed event number on the specified date. However, this approach is temporary and we look forward to discussing a sustainable convention with other FRB-detection experiments.  
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11902 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11902> MASTER Net:  FRB 180725A observations </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11901 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11901> First detection of fast radio bursts between 400 and 800 MHz by CHIME/FRB </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

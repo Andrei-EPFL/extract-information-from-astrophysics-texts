@@ -1,0 +1,133 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #4034: MAXI J1305-704: Swift follow-up observations  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:07 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=4033">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=4035">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.4034%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI J1305-704: Swift follow-up observations </h1></CENTER>
+<P ALIGN=CENTER>ATel #4034; <EM> <STRONG><A HREF="mailto:kennea@swift.psu.edu">J. A. Kennea (PSU), D. Altamirano (UvA), P. A. Evans (U Leicester), H. A. Krimm (CRESST/GSFC/USRA), P. Romano, V. Mangano (INAF-IASFPA), P. Curran (CEA-Saclay), K. Yamaoka (AGU) and H. Negoro (Nihon U.)</A></STRONG><BR> on <STRONG>12 Apr 2012; 03:04 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Jamie A. Kennea (kennea@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=4067">4067</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><br>We present analysis of Swift follow-up observations of MAXI J1305-704 (Sato et al., ATEL #<A href=https://www.astronomerstelegram.org/?read=4024>4024</A>), which has been proposed to be a newly discovered Galactic black-hole binary (BHB; Greiner et al., ATEL #<A href=https://www.astronomerstelegram.org/?read=4030>4030</A>). Starting 16:07UT on April 11th, 2012, Swift observed MAXI J1305-704 for 1ks as a Target of Opportunity, with the Swift/XRT in Windowed Timing (WT) mode, to avoid pile-up. This follows initial observations made by Swift in a 4-pointing Photon Counting (PC) mode tiling observation on April 10th, initial results of which have been reported by Greiner et al. (ATEL #<A href=https://www.astronomerstelegram.org/?read=4030>4030</A>). In order to compare the latest observation, we have re-analyzed the data taken starting 16:04UT on April 10th, and first present those results: 
+<br> 
+<br>Correcting the PC mode data for pile-up, we estimate that the XRT count rate on April 10th was 56 +/- 3 XRT count/s. Fitting the pile-up corrected spectrum with an absorbed power-law model, we find a photon index of 2.0 +/- 0.2, and an absorption column density of 2.3 +/- 0.4 x 10^21 cm^-2. We note that this photon index value is softer than that quoted by Greiner et al. (ATEL #<A href=https://www.astronomerstelegram.org/?read=4030>4030</A>), and believe this discrepancy likely due to the correction for pile-up in the PC mode data. The 0.3-10 keV flux is 2.0 x 10^-9 erg/s/cm^2 (uncorrected for absorption). A PSF fitted localization of the XRT source, utilizing UVOT to correct for astrometric errors finds a localization of RA,Dec (J2000) = 196.73138, -70.45144, equivalent to: 
+<br> 
+<br>RA(J2000) = 13h 06m 55.53s, 
+<br>Dec(J2000) = -70d 27' 01.8'', 
+<br> 
+<br>with an estimated uncertainty of 2.0 arc-seconds radius (90% confidence). The GROND/UVOT counterpart lies 0.9 arc-seconds from the center of the XRT error circle.  
+<br> 
+<br>The WT mode data shows that the source is at a similar brightness to the observation 24 hours earlier, the average WT count rate is 56 +/- 1 XRT count/s. Analysis of the power-spectrum of the WT mode data shows no significant detection of periodicities or QPOs. 
+<br> 
+<br>The WT spectrum can be fit by a power-law model, with a similar photon index (2.2 +/- 0.1), however this fit shows significant residuals (reduced chi^2 = 3). An absorbed thermal disk model (diskbb) gives a significantly improved fit (reduced chi^2=1.48), with kT_in = 1.21 +/- 0.04  keV, suggesting that if this source is a BHB it is in the Soft/Thermal State. The addition of a power-law component to the diskbb model does not improve the fit.  The non-detection of QPOs is also consistent with a BHB in the Soft/Thermal State. We note that fitting this thermal disk model to the earlier PC mode data gives a consistent fitted value of inner disk temperature: kT_in = 1.4 +/ 0.1 keV, although the lower statistics mean that this model is not significantly favored over the power-law model for the PC mode data. The WT mode flux is 1.8 x 10^-9 erg/s/cm^2 (0.3-10 keV), suggesting that the source flux and spectrum is not significantly evolving between the two observations. 
+<br> 
+<br>MAXI J1305-704 is detected in the Swift/BAT hard X-ray transient monitor in the 15-50 keV band. The rate on April 10, 2012 was 0.0049 +/- 0.0006 (~25 mCrab). ÃÂ It is not clear at present whether the flux is rising. 
+<br> 
+<br>Long term monitoring of MAXI J1305-704 with Swift is planned. We encourage follow-up with other instrumentation to confirm the nature of this source. 
+<br> 
+<br>This work made use of data supplied by the UK Swift Science Data Centre at the University of Leicester.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 4191 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4191> Chandra Spectroscopy of MAXI J1305-704 </a></TD>
+<TR  valign=top><TD class="rnum" > 4105 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4105> MAXI J1305-704: Optical Spectroscopy with SALT </a></TD>
+<TR  valign=top><TD class="rnum" > 4073 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4073> On the absorption dips in MAXI J1305-704  </a></TD>
+<TR  valign=top><TD class="rnum" > 4071 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4071> MAXI J1305-704 may be an Eclipsing Source </a></TD>
+<TR  valign=top><TD class="rnum" > 4070 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4070> Swift Detection of Ionized X-ray Absorption in MAXI J1305-704 </a></TD>
+<TR  valign=top><TD class="rnum" > 4067 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4067> Radio detection of MAXI J1305-704 with the ATCA </a></TD>
+<TR  valign=top><TD class="rnum" > 4060 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4060> Multiwavelength observations of the X-ray transient MAXI J1305-704  </a></TD>
+<TR  valign=top><TD class="rnum" > 4044 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4044> MAXI J1305-704: Swift/XRT detection of dips, possible 1.5 hour period  </a></TD>
+<TR  valign=top><TD class="rnum" > 4035 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4035> State transitions in the early stage of the outburst from the new  X-ray transient MAXI J1305-704 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 4034 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=4034> MAXI J1305-704: Swift follow-up observations  </a></TD>
+<TR  valign=top><TD class="rnum" > 4030 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4030> MAXI J1305-704: bright candidate counterpart from Swift and GROND  </a></TD>
+<TR  valign=top><TD class="rnum" > 4024 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4024> MAXI/GSC detection of a new X-ray transient MAXI J1305-704 </a></TD>
+<TR  valign=top><TD class="rnum" > 2912 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2912> MAXI J1659-152: the shortest period black-hole binary?  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

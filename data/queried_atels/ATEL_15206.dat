@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15206: Erratum: updated measurements for ATEL 15205 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:56 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15205">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15207">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15206%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Erratum: updated measurements for ATEL 15205</h1></CENTER>
+<P ALIGN=CENTER>ATel #15206; <EM> <STRONG><A HREF="mailto:jonmm@umich.edu">J. M. Miller, M. T. Reynolds, A. Zoghbi (Univ. of Michigan); J. J. Drake (SAO); C. Miller, R. Mushotzky (Univ. of Maryland); L. Dai (Univ. of Hong Kong); P. Jonker (SRON); E. Ramirez-Ruiz (UCSC); B. Cenko (NASA/GSFC)</A></STRONG><BR> on <STRONG>6 Feb 2022; 20:50 UT</STRONG><BR><EM>Credential Certification: Jon Miller (jonmm@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, AGN, Black Hole, Star, Transient, Tidal Disruption Event</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15217">15217</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Based on the recent evolution of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021ehb>AT 2021ehb</a>, we triggered an approved XMM-Newton ToO program to obtain spectra of this tidal disruption event.  The first two in a sequence of observations were obtained on 27 January 2022 and 29 January 2022.  Owing to limited visibility within each orbit, the EPIC-pn exposure time was 13 ks in each case.<br> 
+<br> 
+The continuum in both EPIC-pn spectra can be fit with a steep power-law (Gamma_27 = 2.85+/-0.03, F_0.3-10 = 4.5+/-0.1 E-12 erg/cm2/s; Gamma_29 = 3.46 +/- 0.03, F_0.3-10 = 4.3+/-0.01 E-12 erg/cm2/s).  The addition of a simple blackbody function (kT_27 = 0.12+/- 0.1 keV; kT_29 = 0.11+/-0.01 keV) improves each fit (delta C_27 = 61, delta C_29 = 115), but the addition of an outflow with v = -0.15c (fixed at the velocity given in ATEL #<A href=https://www.astronomerstelegram.org/?read=15179>15179</A>) is a greater improvement (delta C_27 = 76; delta C_29 = 135).  The best fits are found when both additional components are included.  It is interesting to note that a multicolor disk blackbody does not improve the fits.  The short exposures have only permitted limited sensitivity in the RGS, but the summed exposure from the full sequence of observations will enable tests of these models.<br> 
+<br> 
+Both exposures show interesting features in the Fe K band.  The observation obtained on 27 January shows evidence of weak emission lines at 6.15+/-0.03 keV and 6.55+/-0.05 keV (in the host frame).  This separation is too large for the pair to be red-shifted Fe XXV and Fe XXVI lines.   It is possible to partially account for the putative line pair using a neutral Fe K  disk line (E =6.4 keV; fixed) emitted from a narrow ring with R_in = 50+/-10 GM/c^2 and R_out = 1.2 R_in, seen at a low inclination (19 +/- 1 deg).  The observation on 29 January shows evidence of an emission line at 5.60+/-0.05 keV that can be fit with a simple Gaussian.<br>   
+<br> 
+In both spectra, the features in the Fe K band are only significant at the 3-4 sigma level (single-trial significance), but it is interesting to speculate on potential origins, especially given the unusual late-time X-ray rise of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021ehb>AT 2021ehb</a> (ATEL #<A href=https://www.astronomerstelegram.org/?read=15179>15179</A>).  Red-shifted lines can be observed momentarily as a flare of hard X-rays sweeps over the inner accretion disk.  A corona consisting of discrete flares that are asymmetrically distributed in azimuth might also be able to generate such line profiles.  Contributions from a variable background source are also possible.  Red-shifted lines are also expected if gravitational light bending is important (e.g., Wilkins et al. 2021) or in a lensing scenario (e.g., Krawczynski et al. 2019).  The increase in X-ray emission long after the disruption event in <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021ehb>AT 2021ehb</a> is qualitatively similar to the evolution of OGLE16aaa, which has been discussed in terms of a disruption event in a black hole binary system (Shu et al. 2020), though reduced obscuration or disk slimming at late times may also be viable (e.g., Wen et al. 2020).<br> 
+<br> 
+We thank Norbert Schartel and the XMM-Newton planning team for executing this program.<br> 
+<br> 
+Krawczynski, H., et al., 2019, ApJ, 870, 125<br> 
+Shu, X., et al., 2020, NatCO, 11, 5876<br> 
+Wen, S., et al., 2020, ApJ, 897, 80<br> 
+Wilkins, D. R., et al., 2021, Nature, 595, 675 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15217 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15217> Swift and NICER monitoring of AT2021ehb </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15206 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15206> Erratum: updated measurements for ATEL 15205 </a></TD>
+<TR  valign=top><TD class="rnum" > 15205 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15205> XMM-Newton Observations of the TDE AT 2021ehb </a></TD>
+<TR  valign=top><TD class="rnum" > 15179 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15179> Chandra spectroscopy of the TDE AT2021ehb: evidence of a relativistic outflow </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

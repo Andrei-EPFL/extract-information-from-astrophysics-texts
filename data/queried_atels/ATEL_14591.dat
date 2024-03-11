@@ -1,0 +1,156 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14591: Swift Detection of MAXI J1803-298 including an optical counterpart </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:37 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14590">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14592">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14591%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift Detection of MAXI J1803-298 including an optical counterpart</h1></CENTER>
+<P ALIGN=CENTER>ATel #14591; <EM> <STRONG><A HREF="mailto:jak51@psu.edu">J. D. Gropp (PSU), J. A. Kennea (PSU), A. Y. Lien (GSFC/UMBC), F. E. Marshall (NASA/GSFC), K. L. Page (U Leicester), D. M. Palmer (LANL), B. Sbarufatti (PSU), M. H. Siegel (PSU) and A. Tohuvavohu (U Toronto) report on behalf of the Neil Gehrels Swift Observatory Team:</A></STRONG><BR> on <STRONG>2 May 2021; 18:11 UT</STRONG><BR><EM>Credential Certification: Jamie A. Kennea (kennea@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14594">14594</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14597">14597</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14598">14598</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14601">14601</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14602">14602</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14606">14606</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14607">14607</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14609">14609</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14627">14627</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14629">14629</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14630">14630</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14660">14660</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14706">14706</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14994">14994</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>This is cross posted from GCN #<A href=http://gcn.nasa.gov/circulars/29925>29925</A>. 
+<p>At 17:39:33 UT, the Swift Burst Alert Telescope (BAT) triggered and 
+located MAXI J1803-298 (trigger=1046414). Swift slewed immediately to the source. 
+The BAT on-board calculated location is  
+RA, Dec 270.742, -29.818 which is  
+<br>   RA(J2000) = 18h 02m 58s 
+<br>   Dec(J2000) = -29d 49' 05" 
+<br>with an uncertainty of 3 arcmin (radius, 90% containment, including  
+systematic uncertainty).  As is usual with an image trigger,  
+the available BAT light curve shows no significant structure. 
+ 
+<p>The XRT began observing the field at 17:46:59.5 UT, 446.4 seconds after 
+the BAT trigger. XRT found a bright X-ray source located 
+at RA, Dec 270.7590, -29.8302 which is equivalent to: 
+<Br>   RA(J2000)  = 18h 03m 2.16s 
+<Br>   Dec(J2000) = -29d 49' 48.7" 
+<Br>with an uncertainty of 5.9 arcseconds (radius, 90% containment). This 
+location is 68 arcseconds from the BAT onboard position, within the BAT 
+error circle and consistent with being MAXI J1803-298. No event data are  
+yet available to determine the column density using X-ray spectroscopy. 
+ 
+<p>  The initial flux in the 2.5 s image was 7.51e-10 erg cm^-2 s^-1 (0.2-10 
+keV). 
+ 
+<p> UVOT took a finding chart exposure of 150 seconds with the White filter 
+starting 454 seconds after the BAT trigger. There is a candidate counterpart in 
+the rapidly available 2.7'x2.7' sub-image at 
+<br>  RA(J2000)  =	18:03:02.79 = 270.76162 
+<br>  DEC(J2000) = -29:49:49.7  = -29.83046 
+<br>with a 90%-confidence error radius of about 0.61 arc sec. This position is 8.2 
+arc sec. from the center of the XRT error circle. The estimated magnitude is 
+15.82 with a 1-sigma error of about  0.14. No correction has been made for the 
+large, but uncertain, extinction expected.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14994 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14994> NICER Detection of a Transition to the Hard State in MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 14706 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14706> XB-NEWS optical monitoring of MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 14660 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14660> NICER detection of Type-B QPOs in follow-up observations of MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 14650 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14650> A Disk Wind in the Black Hole Candidate MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 14630 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14630> Detection of low-frequency QPO in MAXI J1803-298 by AstroSat </a></TD>
+<TR  valign=top><TD class="rnum" > 14629 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14629> AstroSat Observation of X-ray Binary MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 14627 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14627> MAXI/GSC observes a hard-to-soft transition in MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 14613 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14613> Insight-HXMT detection of a QPO in 1-150 keV in MAXI J1803-298  </a></TD>
+<TR  valign=top><TD class="rnum" > 14609 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14609>  NuSTAR Observation of MAXI J1803-298 with Periodic Dips </a></TD>
+<TR  valign=top><TD class="rnum" > 14607 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14607> MeerKAT radio detection of MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 14606 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14606> NICER detection of possibly periodic X-ray absorption dips in MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 14602 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14602> NICER follow-up observations of MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 14601 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14601> INTEGRAL/JEM-X detection of MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 14598 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14598> MAXI J1810-298 detected by INTEGRAL at hard X-rays </a></TD>
+<TR  valign=top><TD class="rnum" > 14597 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14597> SALT spectroscopy of the optical counterpart to MAXI J1803-289 </a></TD>
+<TR  valign=top><TD class="rnum" > 14594 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14594> Optical follow-up of MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14591 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14591> Swift Detection of MAXI J1803-298 including an optical counterpart </a></TD>
+<TR  valign=top><TD class="rnum" > 14589 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14589> Correction to #14588 </a></TD>
+<TR  valign=top><TD class="rnum" > 14588 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14588> NICER detection of the new X-ray transient MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 14587 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14587> MAXI/GSC detection of a new X-ray transient MAXI J1803-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 1458 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1458> Binary period detected in new SMC X-ray transient SXP18.3 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

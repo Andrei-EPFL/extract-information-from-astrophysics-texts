@@ -1,0 +1,141 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14001: IRAM 30m telescope detection of the magnetar Swift J1818.0-1607 between 86 and 154 GHz </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:18 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14000">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14002">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14001%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">IRAM 30m telescope detection of the magnetar Swift J1818.0-1607 between 86 and 154 GHz</h1></CENTER>
+<P ALIGN=CENTER>ATel #14001; <EM> <STRONG><A HREF="mailto:torne@iram.es">Pablo Torne (Instituto de Radioastronomia Milimetrica, IRAM), Kuo Liu (Max-Planck-Institute for Radioastronomy, MPIfR), Ismael Cognard (CNRS &amp; Station Astronomy De Nancay), Gregory Desvignes (LESIA-Paris Observatory &amp; MPIfR), Ramesh Karuppusamy (MPIfR), Michael Kramer (MPIfR), Gabriel Paubert (IRAM), Andrew Lyne (JBCA, University of Manchester), Kaustubh Rajwade (JBCA, University of Manchester), Ben Stappers (JBCA, University of Manchester), Ralph Eatough (NAOC-Beijing), Salvador Sanchez (IRAM), Juan Macias-Perez (LPSC-Grenoble), Bilal Ladjelate (IRAM), Stefano Berta (IRAM), Miguel Sanchez-Portal (IRAM), Santiago Navarro (IRAM), Angel Bongiovanni (IRAM), Carsten Kramer (IRAM), and Karl Schuster (IRAM)</A></STRONG><BR> on <STRONG>8 Sep 2020; 22:09 UT</STRONG><BR><EM>Credential Certification: Pablo Torne (torne@iram.es)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Millimeter, X-ray, Neutron Star, Soft Gamma-ray Repeater, Transient, Pulsar, Young Stellar Object, Magnetar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14005">14005</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Swift J1818.0-1607 is a new pulsar discovered through a soft gamma-ray burst on 2020 March 12 (GCN Circular #<A href=http://gcn.nasa.gov/circulars/27373>27373</A>). A rapid follow up at X-ray and radio wavelengths resulted in early parameter estimation confirming the magnetar nature of the star (see e.g., ATels #<A href=https://www.astronomerstelegram.org/?read=13551>13551</A>, #<A href=https://www.astronomerstelegram.org/?read=13553>13553</A>, #<A href=https://www.astronomerstelegram.org/?read=13559>13559</A>). The initial detections derived a steep radio spectral index (ATels #<A href=https://www.astronomerstelegram.org/?read=13560>13560</A>, #<A href=https://www.astronomerstelegram.org/?read=13562>13562</A>, #<A href=https://www.astronomerstelegram.org/?read=13575>13575</A>), measured to -1.9(2) on 2020 April 8 (ATel #<A href=https://www.astronomerstelegram.org/?read=13649>13649</A>). The steep spectral index contrasted with the typical flat or slightly inverted radio spectrum of the other known radio magnetars. However, in 2020 July 15, Atel #<A href=https://www.astronomerstelegram.org/?read=13898>13898</A> reported a significant flattening of the radio spectrum of Swift J1818.0-1607 using simultaneous observations at 2.3 and 8.4 GHz, obtaining a new spectral index of +0.3(2). This spectral flattening was confirmed up to 31.9 GHz (ATel #<A href=https://www.astronomerstelegram.org/?read=13966>13966</A>), although with a slightly steeper spectral index of -0.4(2). ATel #<A href=https://www.astronomerstelegram.org/?read=13997>13997</A> reports a spectral index of -0.97(1) between 4 and 22 GHz just 11 hours after the observations of ATel #<A href=https://www.astronomerstelegram.org/?read=13966>13966</A>, supporting that in addition to the flattening tendency, there may be a short-term variability of J1818.0-1607's spectrum.</p> 
+ 
+<p>Here, we present detections of the magnetar Swift J1818.0-1607 at simultaneously-observed frequencies of 86, 101, 138 and 154 GHz. The observations were carried out on 2020 August 15 with the Eight Mixer Receiver (EMIR) at the IRAM 30-m Radio Telescope in Granada, Spain, between 18:25 and 21:55 UTC for a total on-source integration time of 2.17 hr. The receiver outputs were connected to a multi-channel broadband continuum backend sampling 8 GHz of bandwidth per frequency band every 100 us. The measured averaged flux density at the folding period of 0.7330382(6) Hz (derived from a lower-frequency ephemeris from Effelsberg observations) at the different frequency bands is S86=1.32(7), S101=1.30(8), S138=0.47(5) and S154=0.74(7) mJy. Assuming that the spectrum is described by a single power law, these values yield an averaged spectral index in the short millimetre band of -1.4(4). The IRAM 30-m observations overlap partly in time with L-band observations from the Nancay Radio Telescope in France at 1.47 GHz, measuring a flux density S1.47=2.01(1) mJy. Including the Nancay data, and assuming again a single power law to describe the radio spectrum, the fit between 1.47 and 154 GHz results in a spectral index -0.15(2).</p> 
+ 
+<p>The difference in spectral index measured between 86 and 154 GHz and when including a simultaneous L-band flux density measurement could be related with a proposed turnover at high frequencies (ATel #<A href=https://www.astronomerstelegram.org/?read=13966>13966</A>). An alternative explanation includes a short-term frequency-dependent variability of the magnetar intensity. These detections up to 154 GHz confirm in any case the frequency extent of the spectral flattening and shows that this new magnetar is also detectable in the short millimetre band.</p></P>
+<P ALIGN=CENTER><EM><A HREF="https://www.iram-institute.org/others/ATel/J1818-1607_IRAM30m_2020Aug15_Profiles.png">Link to IRAM 30-m pulse profiles of Swift J1818.0-1607 on 2020 August 15</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14005 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14005> VLBA detection of Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14001 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14001> IRAM 30m telescope detection of the magnetar Swift J1818.0-1607 between 86 and 154 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 13997 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13997> Polarimetric detection of the magnetar Swift J1818.0-1607 from 4 to 22 GHz with the Effelsberg 100-m Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 13966 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13966> Detection of Radio Pulsations from Swift J1818.0-1607 Simultaneously at 8.3 and 31.9 GHz with the Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 13898 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13898> Significant Flattening of Swift J1818.0-1607&#39;s Spectral Index via Dual Radio Frequency Observations with the Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 13737 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13737> No radio counterpart for IGR J18179-1621 detected during a serendipitous VLBA observation </a></TD>
+<TR  valign=top><TD class="rnum" > 13649 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13649> Dual Radio Frequency Observations of Swift J1818.0-1607 with the Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 13625 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13625> The obscured pulsar IGR J18179-1621 entered a bright state </a></TD>
+<TR  valign=top><TD class="rnum" > 13603 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13603> ULTRASPEC observations of Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13588 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13588> NICER follow-up observation and a candidate timing anomaly from Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13587 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13587> Multi-band observations of Swift J1818.0-1607 with Parkes </a></TD>
+<TR  valign=top><TD class="rnum" > 13580 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13580> Detection of pulsed radio emission from bursting Magnetar Swift J1818.0-1607 below 750 MHz with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13579 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13579> Correction in observing date &quot;4 - 11 GHz detection of Swift J1818.0-1607 with the Breakthrough Listen Instrument at the Robert C. Byrd Green Bank Telescope&quot; </a></TD>
+<TR  valign=top><TD class="rnum" > 13577 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13577> Detection of single pulses at 1.5 GHz from the new magnetar Swift J1818.0-1607 from Sardinia Radio Telescope L/P-band observations </a></TD>
+<TR  valign=top><TD class="rnum" > 13575 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13575> 4 - 11 GHz detection of Swift J1818.0-1607 with the Breakthrough Listen Instrument at the Robert C. Byrd Green Bank Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 13574 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13574> Lulin optical observations of the new magnetar Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13569 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13569> Swift J1818.0-1607: NuSTAR and INTEGRAL observations of the new magnetar </a></TD>
+<TR  valign=top><TD class="rnum" > 13562 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13562> MeerKAT observation of the radio magnetar candidate Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13560 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13560> Detection of the new magnetar Swift J1818.0-1607 in S-band using GBT </a></TD>
+<TR  valign=top><TD class="rnum" > 13559 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13559> Spin-evolution of the new magnetar J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13554 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13554> Confirmation of pulsed radio emission from Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13553 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13553> Detection of pulsed radio emission from new magnetar Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13551 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13551> NICER detection of 1.36 sec periodicity from a new magnetar, Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13382 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13382> Fermi LAT detection of renewed GeV gamma-ray flaring activity from OQ 334 (B2 1420+32) </a></TD>
+<TR  valign=top><TD class="rnum" > 13353 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13353> Increased X-ray activity of FSRQ OQ 334/B2 1420+32 and detection of hard spectrum by Swift-XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 12942 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12942> Fermi-LAT detection of a hard-spectrum gamma-ray flare from the FSRQ OQ 334/B2 1420+32 </a></TD>
+<TR  valign=top><TD class="rnum" > 12285 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12285> High-frequency observations of the radio magnetar XTE J1810-197 </a></TD>
+<TR  valign=top><TD class="rnum" > 5064 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5064> Polarisation profiles and rotation measure of PSR J1745-2900 measured at Effelsberg </a></TD>
+<TR  valign=top><TD class="rnum" > 5058 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5058> On-going radio observations of PSR J1745-2900 at Effelsberg, Nancay, and Jodrell Bank: flux density estimates, polarisation properties, spin-down measurement, and the highest dispersion measure measured. </a></TD>
+<TR  valign=top><TD class="rnum" > 5035 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5035> Detection of radio pulsations from the direction of the Galactic center Soft Gamma-ray Repeater with Parkes and the GBT </a></TD>
+<TR  valign=top><TD class="rnum" > 5020 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5020> NuSTAR discovery of a 3.76 second pulsar in the Sgr A* region </a></TD>
+<TR  valign=top><TD class="rnum" > 3988 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3988> A Chandra observation of IGR J18179-1621 </a></TD>
+<TR  valign=top><TD class="rnum" > 3950 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3950> Swift/XRT follow-up observation of IGR J18179-1621 </a></TD>
+<TR  valign=top><TD class="rnum" > 3949 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3949> Swift Detection of 11.82 s Pulsations from  IGR J18179-1621 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

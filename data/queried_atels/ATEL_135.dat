@@ -1,0 +1,126 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #135: Initial RXTE Observations of the 2003 Outburst of XTE J1550-564 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 16:59 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=134">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=136">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel..135%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Initial RXTE Observations of the 2003 Outburst of XTE J1550-564</h1></CENTER>
+<P ALIGN=CENTER>ATel #135; <EM> <STRONG><A HREF="mailto:jmmiller@cfa.harvard.edu">Jon M. Miller (CfA) and Jeroen Homan (Oss. di Brera, Merate), on behalf of a larger collaboration</A></STRONG><BR> on <STRONG>1 Apr 2003; 17:06 UT</STRONG><BR><EM>Credential Certification:  Jon M. Miller (jmm@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+At present, we have obtained four observations of the current outburst 
+of XTE J1550-564 with RXTE.  The observations occurred on 27 March 
+(2.2 ksec, 3.5 ksec), 29 March (2.9 ksec), and 30 March (1.9 ksec). 
+ 
+Strong flaring, on several time scales, was observed in the light curves 
+of all four observations. In the combined power spectrum of the four 
+observations this shows up as three broad components; around 0.02 Hz 
+(fractional rms amplitude of 28%), 0.5 Hz (25% rms), and 2.5 Hz (25% rms). 
+These components are present in each of the four observations. The 
+integrated rms variability between 0.001 and 100 Hz is 45 %, which is 
+typical for the low/hard state. The lowest frequency component in our 
+power spectrum could be related to the optical 1-2 min variability 
+detected by Woudt et al. (IAUC. 8102) on 27 March. The short optical flare 
+they reported may in turn be related to one of the short (<16 s) flares, 
+which we observed during our 27 March RXTE observations. 
+ 
+We examined background-subtracted spectra from the PCU-2 and 
+HEXTE-A detectors (in the 3-25 keV and 20-250 keV bands, respectively; we 
+also assumed N_H = 9.0 E+21 cm^-2). The time-averaged spectra are extremely hard, also consistent with the low/hard state.  The source is easily detected out to 250 keV even in these short exposures. We find no evidence for an accretion 
+disk component; this may only indicate that the disk is relatively cool in 
+this stage of the outburst.  Simple power-law and cut-off power-law 
+models do not give acceptable fits.  A model consisting of an Fe K line 
+(the "Laor" model; E = 6.4 keV, EW = 200 eV) and neutral reflection 
+("pexrav"; Gamma = 1.4, E_fold = 400 keV, Omega/2*pi = 0.3) gives 
+acceptable fits.  The unabsorbed 3-250 keV flux in the most recent 
+observation is 7.1 E-9 erg/cm2/s. 
+
+</P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

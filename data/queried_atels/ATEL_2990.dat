@@ -1,0 +1,120 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2990: Short X-ray Transient Detection by MAXI/GSC </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:34 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2989">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2991">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2990%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Short X-ray Transient Detection by MAXI/GSC</h1></CENTER>
+<P ALIGN=CENTER>ATel #2990; <EM> <STRONG><A HREF="mailto:tomida.hiroshi@jaxa.jp">H. Tomida (JAXA), T. Yamamoto (RIKEN), H. Negoro (Nihon U.), M. Serino, T. Mihara, M. Sugizaki, Y. E. Nakagawa, T. Sootome, M. Matsuoka (RIKEN), N. Kawai, M. Morii, K. Sugimori, R. Usui (Tokyo Tech), S. Ueno, M. Kohama, M. Ishikawa (JAXA), A. Yoshida, K. Yamaoka, S. Nakahira (AGU), H. Tsunemi, M. Kimura (Osaka U.), M. Nakajima, H. Ozawa, F. Suwa (Nihon U.), Y. Ueda, N. Isobe, S. Eguchi, K. Hiroi, M. Shidatsu (Kyoto U.), A. Daikyuji (Miyazaki U.), A. Uzawa, T. Matsumura, K. Yamazaki (Chuo U.) report on behalf of the MAXI team</A></STRONG><BR> on <STRONG>31 Oct 2010; 09:49 UT</STRONG><BR><EM>Credential Certification:  Hiroshi Tomida (tomida.hiroshi@jaxa.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+ At the scan transit, MAXI/GSC detected a transient X-ray source,  
+ which was present at least for 16 seconds within the 45 seconds triangular  transit response of  MAXI/GSC.  
+ The light curve without the triangular response correction shows a sharp rise (~2 s) and a slow decay (>14 s).  
+ The peak of the count rate was at UT 2010-10-30T10:09:07.  
+ Assuming constant flux over the transit,  
+ the source location is determined as <br><br>  
+  (R.A., Dec) = (+279.98 deg, 1.85 deg) = (18 39 55, +01 51 00) (J2000) <br><br>  
+ We obtain a rectangular error box with the following corners:<br><br>  
+  (R.A., Dec) = (+280.75 deg, +2.45 deg) = (18 43 00, +02 27 00)(J2000)<br>  
+  (R.A., Dec) = (+280.44 deg, +2.71 deg) = (18:41:46, +02 42 36)(J2000)<br>  
+  (R.A., Dec) = (+279.22 deg, +1.25 deg) = (18:36:53, +01 15 00)(J2000)<br>  
+  (R.A., Dec) = (+279.52 deg, +0.99 deg) = (18:38:05, +00 59 24)(J2000)<br><br>  
+ The preliminary flux (4-10keV) of the source is at least 250 mCrab,  
+ and the spectrum can be represented with an absorbed black-body model of ~1 keV.  
+ It is likely that this is an X-ray burst from a galactic source.  
+ There are at least two previously cataloged X-ray sources in the error region,  
+ 1RXS J183953.1+014250 and 1RXS J184107.2+015024.  
+ There was no significant detection at the transit location  
+ in the previous and  following orbits (92min before and after the detection)  
+ with an upper limit of 20mCrab.  
+
+</P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

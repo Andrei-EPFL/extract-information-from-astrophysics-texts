@@ -1,0 +1,150 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #8707: Classification of 17 DES supernovae by SALT </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:33 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=8706">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=8708">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.8707%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Classification of 17 DES supernovae by SALT</h1></CENTER>
+<P ALIGN=CENTER>ATel #8707; <EM> <STRONG><A HREF="mailto:mat.smith@soton.ac.uk">E. Kasai, B. Bassett (University of Cape Town, AIMS, SAAO), S. Crawford (SALT, SAAO), M. Childress, C. D&#39;Andrea, M. Smith, M. Sullivan (University of Southampton), R. Maartens (University of the Western Cape),R. Gupta, E. Kovacs, S. Kuhlmann, H. Spinka (Argonne National Laboratory), E. Ahn, D. A. Finley, J. Frieman, J. Marriner, W. Wester (Fermilab), G. Aldering, A. G. Kim, R. C. Thomas (Lawrence Berkeley National Laboratory), K. Barbary, J. S. Bloom, D. Goldstein, P. Nugent, S. Perlmutter (Lawrence Berkeley National Laboratory + University of California, Berkeley), R. J. Foley, Y.-C. Pan (University of Illinois), R. Casas, F. J. Castander (ICE, IEEC/CSIC, Barcelona), S. Desai, K. Paech (Ludwig Maximilians University, Munich), R. C. Smith (NOAO/CTIO), M. Schubnell (University of Michigan), R. Kessler, J. Lasker, D. Scolnic (University of Chicago), D. J. Brout, L. Gladney, M. Sako, R. C. Wolf (University of Pennsylvania), P. J. Brown, K. Krisciunas, N. Suntzeff (Texas A&amp;M University), R. Nichol, A. Papadopoulos (University of Portsmouth)</A></STRONG><BR> on <STRONG>18 Feb 2016; 10:44 UT</STRONG><BR>Distributed as an Instant Email Notice Supernovae<BR><EM>Credential Certification: Mathew Smith (matsmith2@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=8954">8954</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report optical spectroscopy of 17 supernovae discovered by the Dark Energy Survey (ATel #<A href=https://www.astronomerstelegram.org/?read=4668>4668</A>). The spectra (380-820nm) were obtained using the Robert Stobie Spectrograph (RSS) on the South African Large Telescope (SALT). Object classification was performed using SNID (Blondin & Tonry, 2007, ApJ, 666, 1024) and superfit (Howell et al, 2005, ApJ, 634, 119), the details of which are reported in the table below. 
+ 
+<pre><span style="font-size: 12px"> 
+Name       | RA (J2000)| Dec (J2000)|Discovery  |Discovery|Spectrum   |Redshift| Type | Phase  |Notes 
+           |           |            |Date (UT)  |Mag (r)  |Date (UT)  |        |      |        | 
+DES15C2sj  |03:41:03.42|-28:41:23.1 |2015 Aug 21|  21.5   |2015 Sep 08|  0.07  |  Ia? |+1 week |a 
+DES15C2eaz |03:40:21.44|-28:40:02.7 |2015 Sep 11|  20.0   |2015 Sep 15|  0.062 |  II  |  max   |b,c 
+DES15E2dzb |00:35:27.19|-44:55:01.5 |2015 Sep 07|  21.8   |2015 Sep 16|  0.26  |  Ia  |-3 days | 
+DES15S2dye |02:43:35.22|-01:07:47.7 |2015 Aug 30|  23.1   |2015 Sep 20|  0.25  |  Ia  |+1 week |d 
+DES15C3efn |03:30:59.18|-28:10:04.6 |2015 Sep 25|  19.2   |2015 Oct 04|  0.077 |  Ia  |+1 week |b,e 
+DES15E2kvn |00:33:07.19|-44:08:24.4 |2015 Oct 01|  21.5   |2015 Oct 12|  0.208 |  Ia  |-1 days |b,f 
+DES15S2eaq |02:42:07.48|-00:50:26.2 |2015 Sep 10|  22.2   |2015 Oct 15|  0.068 |  II  |plateau |b 
+DES15S2mau |02:46:56.16|-00:41:26.3 |2015 Oct 29|  21.2   |2015 Nov 13|  0.132 |  Ia  |+3 days |b 
+DES15S2max |02:44:02.01|-00:28:02.6 |2015 Oct 29|  21.8   |2015 Nov 13|  0.27  |  Ia  |  max   | 
+DES15X2mei |02:25:31.10|-05:52:44.4 |2015 Oct 31|  21.6   |2015 Nov 13|  0.232 |  Ia  |  max   |g 
+DES15S2mpg |02:43:52.74|-01:13:45.4 |2015 Nov 12|  22.1   |2015 Dec 03|  0.186 |  Ia  |  max   |b,h 
+DES15C3mpk |03:34:38.15|-28:23:52.3 |2015 Nov 12|  22.6   |2015 Dec 05|  0.18  |  Ia  |  max   |i 
+DES15S1mvv |02:53:37.06|+00:30:36.6 |2015 Nov 18|  23.3   |2015 Dec 09|  0.255 |  Ia  |  max   | 
+DES15S2ocv |02:42:58.43|-00:16:02.7 |2015 Dec 15|  23.1   |2016 Jan 09|  0.215 |  Ia  |  max   |  
+DES15S2okl |02:42:10.49|-00:54:54.6 |2015 Dec 28|  20.2   |2016 Jan 12|  0.17  |  Ia  |  max   | 
+DES15C3olc |03:32:33.16|-27.22:53.2 |2016 Jan 01|  21.5   |2016 Feb 05|  0.067 |  Ia  |+3 weeks|b,j 
+DES15C1pkx |03:39:13.49|-26:52:03.5 |2016 Jan 20|  21.1   |2016 Feb 11|  0.15  |  II  |post-max| 
+ 
+a). Spectroscopically similar to 1991bg.  
+b). Redshift from galaxy emission features 
+c). Previously classified as a SNIa in ATEL #<A href=https://www.astronomerstelegram.org/?read=8137>8137</A>. Redshift and type matches that reported previously.   
+d). Previously classified as a SNIa in ATELs #<A href=https://www.astronomerstelegram.org/?read=8137>8137</A> and #<A href=https://www.astronomerstelegram.org/?read=8658>8658</A>. Redshift and type matches that reported previously.   
+e). Previously classified as a SNIa in ATEL #<A href=https://www.astronomerstelegram.org/?read=8167>8167</A>. Redshift and type matches that reported previously.   
+f). Previously classified as a SNIa? in ATEL #<A href=https://www.astronomerstelegram.org/?read=8367>8367</A>.  
+g). Previously classified as a SNIa in ATELs #<A href=https://www.astronomerstelegram.org/?read=8367>8367</A> and #<A href=https://www.astronomerstelegram.org/?read=8658>8658</A>. Redshift and type matches that reported previously.   
+h). Previously classified as a SNIa in ATEL #<A href=https://www.astronomerstelegram.org/?read=8413>8413</A>. Redshift and type matches that reported previously.   
+i). Previously classified as a SNIa in ATEL #<A href=https://www.astronomerstelegram.org/?read=8464>8464</A>. Redshift and type matches that reported previously.   
+j). Previously classified as a SNIa in ATEL #<A href=https://www.astronomerstelegram.org/?read=8673>8673</A>. Redshift and type matches that reported previously.   
+</pre> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 8954 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8954> Classification of 20 DES supernovae by Magellan </a></TD>
+<TR  valign=top><TD class="rnum" > 8952 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8952> Classification of 5 DES supernovae by MMT </a></TD>
+<TR  valign=top><TD class="rnum" > 8797 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8797> Classification of 5 DES supernovae by Magellan </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 8707 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=8707> Classification of 17 DES supernovae by SALT </a></TD>
+<TR  valign=top><TD class="rnum" > 8673 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8673> Classification of 3 DES Supernovae with OzDES </a></TD>
+<TR  valign=top><TD class="rnum" > 8658 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8658> Classification of 14 DES supernovae by Magellan </a></TD>
+<TR  valign=top><TD class="rnum" > 8464 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8464> Classification of 15 DES supernovae by OzDES </a></TD>
+<TR  valign=top><TD class="rnum" > 8413 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8413> Classification of 4 DES supernovae by OzDES </a></TD>
+<TR  valign=top><TD class="rnum" > 8367 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8367> Classification of 20 DES Supernova with OzDES </a></TD>
+<TR  valign=top><TD class="rnum" > 8167 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8167> Classification of 6 DES Supernova with OzDES </a></TD>
+<TR  valign=top><TD class="rnum" > 8137 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8137>  Classification of 14 DES Supernova with OzDES </a></TD>
+<TR  valign=top><TD class="rnum" > 7913 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7913> NOT spectroscopic classification of supernova ASASSN-15od </a></TD>
+<TR  valign=top><TD class="rnum" > 7907 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7907> ASAS-SN Discovery of A Probable Supernova in MCG -01-07-004 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

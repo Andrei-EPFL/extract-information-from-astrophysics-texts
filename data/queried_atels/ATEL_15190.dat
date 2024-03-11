@@ -1,0 +1,141 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15190: Burst detection from FRB 20201124A using the Westerbork-RT1 25-m telescope </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:56 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15189">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15191">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15190%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Burst detection from FRB 20201124A using the Westerbork-RT1 25-m telescope</h1></CENTER>
+<P ALIGN=CENTER>ATel #15190; <EM> <STRONG><A HREF="mailto:j.w.t.hessels@uva.nl">O. S. Ould-Boukattine (UvA), F. Kirsten (ASTRON, Chalmers), K. Nimmo (ASTRON, UvA), M. P. Snelders (UvA), J. W.T. Hessels (ASTRON, UvA), R. Blaauw (ASTRON), M. Gawronski (NCU, Torun), J. J. Sluman (ASTRON)</A></STRONG><BR> on <STRONG>28 Jan 2022; 21:39 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Jason W.T. Hessels (j.w.t.hessels@uva.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Fast Radio Burst</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15192">15192</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15285">15285</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report the detection of a fast radio burst from FRB 20201124A using the Westerbork-RT1 25-m telescope. Observations were done at a central frequency of 1323.49 MHz using a bandwidth of 128 MHz. We use a DM of 410.775 pc cm^-3, as determined in our analysis of bursts discovered using the Onsala telescope (ATel #<A href=https://www.astronomerstelegram.org/?read=14605>14605</A>, Kirsten et al., in prep.). <br><br> 
+ 
+ 
+Fluence: 32 +/- 3 Jy ms <br> 
+Arrival Time (MJD): 59602.992809162 at infinite frequency at the solar system barycentre (in TDB) using a DM of 410.775 pc cm^-3 and DM constant 4.14880568679703 GHz^2 cm^3 pc^-1 ms. <br><br> 
+ 
+FRB 20201124A has been described as one of the most active FRB sources to date, having burst rates as high as ~45 bursts/hour (Lee et al. 2021). The source entered a period of high activity in February-April 2021 (Lanman et al. 2021), and multiple studies have already been published, including a host galaxy association (Fong et al. 2021; Ravi et al. 2021), milliarcsecond localization (Nimmo et al. 2021, arXiv:2111.01600) and studies of polarization in the bursts (Hilmarsson et al. 2021; Kumar et al. 2021). Later in September 2021, multiple bursts were reported by CHIME/FRB and Effelsberg, possibly indicating the start of a new activity phase (ATel #<A href=https://www.astronomerstelegram.org/?read=14933>14933</A>). <br><br> 
+ 
+The detection of a new burst from FRB 20201124A with Westerbork-RT1 at 1323.49 MHz could indicate that the source is again starting a new activity cycle. We therefore encourage follow-up observations at all wavelengths. <br><br> 
+ 
+ 
+The observation reported here is part of a high-cadence multi-wavelength observation campaign of FRB 20201124A using multiple, 25-30-m dishes that are also part of the European VLBI Network (EVN). Our observing strategy has been described earlier in ATel #<A href=https://www.astronomerstelegram.org/?read=14605>14605</A> and further details about our burst search pipeline can be found in Kirsten et al. (2021, DOI: 10.1038/s41550-020-01246-3). A detailed analysis of this burst and others detected in this campaign (ATel #<A href=https://www.astronomerstelegram.org/?read=14605>14605</A>) will be presented in a forthcoming paper (Kirsten et al., in prep.). 
+</P>
+<P ALIGN=CENTER><EM><A HREF="https://www.astron.nl/~hessels/AstroFlash/atel-220127-wb_r67.html">Dedispersed plot of the burst</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15285 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15285> A bright burst detected at 2 GHz from the repeating FRB 20201124A </a></TD>
+<TR  valign=top><TD class="rnum" > 15197 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15197> Detection of two bright bursts from FRB20201124A with Apertif at the Westerbork Synthesis Radio Telescope. </a></TD>
+<TR  valign=top><TD class="rnum" > 15192 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15192> Subsequent detection of three more bursts from FRB 20201124A using the Westerbork-RT1 25-m telescope </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15190 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15190> Burst detection from FRB 20201124A using the Westerbork-RT1 25-m telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 14933 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14933> Detection of 9 new bursts from FRB20201124A with the 100 m Effelsberg Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 14836 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14836> Further monitoring of FRB 20201124A with Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 14605 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14605> Two bright bursts from FRB 20201124A with the Onsala 25-m telescope at 1.4 GHz, with no simultaneous emission detected at 330 MHz with Westerbork 25-m </a></TD>
+<TR  valign=top><TD class="rnum" > 14603 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14603> VLBI localization of FRB 20201124A and absence of persistent emission on milliarcsecond scales </a></TD>
+<TR  valign=top><TD class="rnum" > 14592 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14592> ASKAP low-band interferometric localisation of the FRB 20201124A source </a></TD>
+<TR  valign=top><TD class="rnum" > 14556 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14556> Extremely bright pulse from FRB20201124A observed with the 25-m Stockert Radio Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 14549 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14549> Detection of a persistent radio source at the location of FRB20201124A with VLA </a></TD>
+<TR  valign=top><TD class="rnum" > 14538 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14538> uGMRT localization of FRB20201124A </a></TD>
+<TR  valign=top><TD class="rnum" > 14537 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14537> Radio observations of FRB20201124a at 4-8 GHz with the 100-m Effelsberg Radio Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 14532 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14532> MASTER follow-up optical observation of FRB201124A </a></TD>
+<TR  valign=top><TD class="rnum" > 14529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14529> uGMRT detection of a persistent radio source coincident with FRB20201124A </a></TD>
+<TR  valign=top><TD class="rnum" > 14526 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14526> VLA/realfast localization and deep imaging of FRB 20201124A </a></TD>
+<TR  valign=top><TD class="rnum" > 14525 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14525> Observations of FRB 20201124A with Swift/XRT and UVOT </a></TD>
+<TR  valign=top><TD class="rnum" > 14523 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14523> Swift observations of FRB20201124A </a></TD>
+<TR  valign=top><TD class="rnum" > 14519 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14519> High Frequency Radio Observations of FRB 20201124A at 2.26 GHz using the Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 14518 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14518> FAST detection and localization of FRB20201124A </a></TD>
+<TR  valign=top><TD class="rnum" > 14516 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14516> A redshift for the putative host galaxy of FRB20201124A </a></TD>
+<TR  valign=top><TD class="rnum" > 14515 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14515> ASKAP localisation of the FRB 20201124A source  </a></TD>
+<TR  valign=top><TD class="rnum" > 14509 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14509> Correction to ATel #14508 </a></TD>
+<TR  valign=top><TD class="rnum" > 14508 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14508> A second fast radio burst from the source of FRB 201124A detected by ASKAP </a></TD>
+<TR  valign=top><TD class="rnum" > 14502 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14502> ASKAP detection of a repeat burst from the FRB 20201124A source </a></TD>
+<TR  valign=top><TD class="rnum" > 14497 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14497> Recent high activity from a repeating Fast Radio Burst discovered by CHIME/FRB </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

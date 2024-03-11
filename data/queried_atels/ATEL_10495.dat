@@ -1,0 +1,133 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10495: MAXI/GSC observations of the gamma-ray/X-ray transient Fermi J1544-0649 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:28 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10494">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10496">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10495%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC observations of the gamma-ray/X-ray transient Fermi J1544-0649</h1></CENTER>
+<P ALIGN=CENTER>ATel #10495; <EM> <STRONG><A HREF="mailto:negoro@phys.cst.nihon-u.ac.jp">T. Kawase, H. Negoro, (Nihon U.), S. Ueno, H. Tomida, N. Isobe, M. Ishikawa, Y. Sugawara (JAXA),  T. Mihara, M. Sugizaki, M. Serino, S. Nakahira, W. Iwakiri, M. Shidatsu, K. Makishima, M. Matsuoka (RIKEN),  N. Kawai, S. Sugita, T. Yoshii, Y. Tachibana, S. Harita, K. Morita, Y. Muraki (Tokyo Tech),  A. Yoshida, T. Sakamoto, Y. Kawakubo, Y. Kitaoka (AGU),  H. Tsunemi, T. Yoneyama (Osaka U.), M. Nakajima, A. Sakamaki  (Nihon U.),  Y. Ueda, T. Hori, A. Tanimoto, S. Oda (Kyoto U.), Y. Tsuboi, Y. Nakamura, R. Sasaki (Chuo U.),  M. Yamauchi, C. Hanyu, K. Hidaka (Miyazaki U.), K. Yamaoka (Nagoya U.), T. Kawamuro (NAOJ)</A></STRONG><BR> on <STRONG>15 Jun 2017; 14:15 UT</STRONG><BR><EM>Credential Certification: Hitoshi Negoro (negoro@phys.cst.nihon-u.ac.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Blazar, Transient, Tidal Disruption Event</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=10642">10642</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report MAXI/GSC observations of the newly discovered high energy transient source Fermi J1544-0649 (Ciprini et al. ATel. #<A href=https://www.astronomerstelegram.org/?read=10482>10482</A>; Chornock & Margutti ATel. #<A href=https://www.astronomerstelegram.org/?read=10491>10491</A>). We investigating 2-4 keV and 4-10 keV X-ray light curves at the source position, obtained by applying the image fitting method (Morii et al. 2016, PASJ, 68, S11) to MAXI/GSC data since 2009 August 15. <br> 
+No significant variations were found before 2017 May 11 (MJD 57884). Slight enhancement was, however, once recognized around May 12-13. The 2-4 keV and 4-10 keV fluxes (Crab count ratios) averaged over 4-days from May 11 to May 14 were 
+3.8 +/- 1.3 mCrab and 3.2 +/- 1.4 mCrab, respectively. From May 21 (MJD 57894), the X-ray flux increased again, and the 4-10 keV flux peaked at 8.8 +/- 2.1 mCrab in the period from May 21 to May 25, and decayed to 2.8 +/- 1.1 mCrab from May 26 to June 4. On the other hand, the 2-4 keV flux was almost stable at 4.6 +/- 1.2 mCrab in the period from May 21 to June 4. Since June 5, no significant emission was detected in both energy bands.<br> 
+<br> 
+ 
+These observational properties are consistent with those of Fermi and Swift observations reported by Ciprini et al. (#10482) except for the slight enhancement before the Fermi/LAT detection from May 15. They considered that this flaring event was a BL Lac origin, but a possibility of a tidal disruption event (TDE) was also pointed out. No rapid and violent flares were observed in the MAXI data as were observed in Swift J164449.3+573451 (Burrows et al. 2011, Nature, 476, 421). This, however, does not exclude the possibility of the TDE (for TDE examples MAXI detected, see Kawamuro et al. 2016, PASJ, 68, 58).<br> 
+ 
+<br> 
+Finally, we note that MAXI so far detected similar flaring events from (not so bright) BL Lac objects 1ES 0033+595 (ATel. #<A href=https://www.astronomerstelegram.org/?read=4877>4877</A>), 2FGL J1931.1+0938 (ATel. #<A href=https://www.astronomerstelegram.org/?read=5943>5943</A>), and BZB J0244-5819 (ATel. #<A href=https://www.astronomerstelegram.org/?read=6012>6012</A>) just around the detection limit for 4 day data (8-10 mCrab, see Negoro et al. 2016, PASJ, 68, S1), implying that BL Lac objects sometimes exhibit very bright flares.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15448 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15448> Optical observations of the Accreting Millisecond X-ray Pulsar MAXI J1957+032 with LCO </a></TD>
+<TR  valign=top><TD class="rnum" > 15440 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15440> MAXI/GSC detection of the X-ray transient MAXI J1957+032 (J1956+035) </a></TD>
+<TR  valign=top><TD class="rnum" > 13946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13946> MAXI/GSC detection of a possible new short X-ray transient MAXI J1216-655 </a></TD>
+<TR  valign=top><TD class="rnum" > 11434 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11434> VLT, SALT and Swift observations confirm the blazar nature of OGLE18wc = AT2018wc </a></TD>
+<TR  valign=top><TD class="rnum" > 10642 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10642> Swift, Loiano and LCOGT observations of ASASSN-17gs/AT2017egv (Fermi J1544-0649) - awakening of a dormant high-energy peaked blazar? </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10495 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10495> MAXI/GSC observations of the gamma-ray/X-ray transient Fermi J1544-0649 </a></TD>
+<TR  valign=top><TD class="rnum" > 10491 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10491> MDM Redshift of the Host of ASASSN-17gs </a></TD>
+<TR  valign=top><TD class="rnum" > 10482 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10482> Fermi LAT detection and Swift X-ray follow-up of a new gamma-ray/X-ray transient source Fermi J1544-0649 (Swift 154419.7-064915) </a></TD>
+<TR  valign=top><TD class="rnum" > 9565 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9565> MAXI/GSC detection of renewed activity of the short X-ray transient MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 8529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8529> Recent short-term X-ray activity of MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 8197 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8197> Spectroscopy of the optical counterpart of MAXI J1957+032 (=IGR J19566+0326) </a></TD>
+<TR  valign=top><TD class="rnum" > 8143 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8143> MAXI/GSC detection of a new X-ray brightening of MAXI J1957+032/IGR J19566+0326 </a></TD>
+<TR  valign=top><TD class="rnum" > 7506 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7506> New hard X-ray source IGRJ19566+0326 discovered with INTEGRAL  </a></TD>
+<TR  valign=top><TD class="rnum" > 7504 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7504> MAXI/GSC detection of a faint X-ray transient MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 6186 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6186> MAXI J1932+091/Swift J193310.4+091141: Optical counterpart with emission lines </a></TD>
+<TR  valign=top><TD class="rnum" > 6184 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6184>  Refined position of MAXI J1932+091, ruling out the BL Lac object 2FGL J1931.1+0938 </a></TD>
+<TR  valign=top><TD class="rnum" > 6177 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6177> MAXI J1932+091: Swift/XRT Observations of the MAXI error circle </a></TD>
+<TR  valign=top><TD class="rnum" > 6174 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6174> MAXI/GSC detection of a possible bright X-ray flare from the BL Lac 2FGL J1931.1+0938 </a></TD>
+<TR  valign=top><TD class="rnum" > 6012 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6012> MAXI/GSC detection of an X-ray enhancement of MAXI J0243-582 (= BL Lac object BZB J0244-5819) </a></TD>
+<TR  valign=top><TD class="rnum" > 5946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5946> MAXI J1930+093: Likely a flare of the BL Lac 2FGL J1931.1+0938 </a></TD>
+<TR  valign=top><TD class="rnum" > 5943 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5943> MAXI/GSC detection of an X-ray transient MAXI J1930+093 </a></TD>
+<TR  valign=top><TD class="rnum" > 4877 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4877> MAXI/GSC detection of 1ES 0033+595 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

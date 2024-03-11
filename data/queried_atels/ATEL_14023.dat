@@ -1,0 +1,120 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14023: Discovery of 10 ASAS-SN Supernova Candidates, Including 4 in the TESS Field of View </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:19 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14022">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14024">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14023%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Discovery of 10 ASAS-SN Supernova Candidates, Including 4 in the TESS Field of View</h1></CENTER>
+<P ALIGN=CENTER>ATel #14023; <EM> <STRONG><A HREF="mailto:stanek.32@osu.edu">J. Brimacombe (Coral Towers Observatory), P. Cacella (DogsHeaven Observatory), N. Castro, A. Clocchiatti (PUC), P. Vallely, K. Z. Stanek, C. S. Kochanek, Z. Way, D. Desai, S. Bose, T. A. Thompson (Ohio State), B. J. Shappee (IfA-Hawaii), T. W.-S. Holoien (Carnegie Observatories), J. L. Prieto (Diego Portales; MAS), D. Bersier (LJMU), Subo Dong, Ping Chen (KIAA-PKU), M. Stritzinger, S. Holmbo (Aarhus), A. Gabuya (Al Sadeem Observatory), G. Masi (Virtual Telescope Project, Ceccano, Italy)</A></STRONG><BR> on <STRONG>17 Sep 2020; 18:05 UT</STRONG><BR>Distributed as an Instant Email Notice Supernovae<BR><EM>Credential Certification: Patrick Vallely (vallely.7@osu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>During the ongoing All Sky Automated Survey for SuperNovae (ASAS-SN, <a href="http://adsabs.harvard.edu/%61bs/2014ApJ...788...48S">Shappee et al. 2014</a>), using data from the quadruple 14-cm telescopes "Brutus" in Hawaii, "Leavitt" in Texas, and "Payne-Gaposchkin" in South Africa, we discovered several new transient sources. Properties of the supernovae, as well as associated finding charts showing the archival imaging (left) and a confirmation image (right) are included below:  
+ 
+<pre> 
+Object                     RA (J2000)     DEC (J2000)    Redshift     Disc. UT Date   Disc. g mag    Approx. Abs. Mag   Offset from Host (") 
+<a href=http://www.astronomy.ohio-state.edu/~assassin/followup/asassn-20lv.png>ASASSN-20lv</a>  (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020tnq>AT 2020tnq</a>)  08:34:33.048   -01:57:28.87   0.030334     2020-09-16.14       ~17.1          -18.6          10.6 
+<a href=http://www.astronomy.ohio-state.edu/~assassin/followup/asassn-20lu.png>ASASSN-20lu</a>* (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020tll>AT 2020tll</a>)  00:09:57.342   -57:01:28.45   0.031572     2020-09-16.06       ~16.8          -18.8          20.72 
+<a href=http://www.astronomy.ohio-state.edu/~assassin/followup/asassn-20ll.png>ASASSN-20ll</a>* (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020swi>AT 2020swi</a>)  00:58:44.987   -67:13:13.13   Unk          2020-09-08.86       ~17.8           ---           13.93 
+<a href=http://www.astronomy.ohio-state.edu/~assassin/followup/asassn-20lk.png>ASASSN-20lk</a>  (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020svp>AT 2020svp</a>)  13:50:32.663   -30:02:55.86   0.017886     2020-09-08.72       ~15.9          -18.8          0.99 
+<a href=http://www.astronomy.ohio-state.edu/~assassin/followup/asassn-20le.png>ASASSN-20le</a>* (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020svh>AT 2020svh</a>)  00:54:18.436   -61:53:34.60   0.027746     2020-09-07.87       ~16.5          -18.9          0.32 
+<a href=http://www.astronomy.ohio-state.edu/~assassin/followup/asassn-20ld.png>ASASSN-20ld</a>  (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020sjw>AT 2020sjw</a>)  18:37:09.041   -65:15:37.44   0.015491     2020-09-01.96       ~15.7          -18.6          10.78 
+<a href=http://www.astronomy.ohio-state.edu/~assassin/followup/asassn-20ky.png>ASASSN-20ky</a>* (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020sde>AT 2020sde</a>)  01:04:59.957   -46:04:33.09   0.029887     2020-08-26.81       ~16.8          -18.7          0.81 
+<a href=http://www.astronomy.ohio-state.edu/~assassin/followup/asassn-20ko.png>ASASSN-20ko</a>  (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020rvf>AT 2020rvf</a>)  03:54:15.996   +15:55:42.92   0.022222     2020-08-22.13       ~17.5          -18.5          1.3 
+<a href=http://www.astronomy.ohio-state.edu/~assassin/followup/asassn-20kn.png>ASASSN-20kn</a>  (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020ruq>AT 2020ruq</a>)  20:34:00.854   -44:16:50.36   0.022949     2020-08-19.95       ~17.2          -17.8          8.29 
+<a href=http://www.astronomy.ohio-state.edu/~assassin/followup/asassn-20jb.png>ASASSN-20jb</a>  (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020qes>AT 2020qes</a>)  00:13:26.153   -28:01:58.94   0.026095     2020-07-24.06       ~16.7          -18.5          0.76 
+* in TESS 
+</pre> 
+ 
+<p>Follow-up observations are encouraged, particularly of the 4 transients that lie within the TESS field. 
+ 
+<p>ASAS-SN is currently operating at limited capacity, as some observing sites have been closed due to the Covid-19 pandemic. While we are participating in the TNS system to minimize potential confusion, ASAS-SN will continue using ASASSN-20xx transient names as our primary nomenclature, and we encourage others to do the same. We prefer merging the names as ASASSN-20xx (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020xyz>AT 2020xyz</a>) to avoid anonymizing the origin of the transient. 
+ 
+<p>We would like to thank Las Cumbres Observatory and its staff for their continued support of ASAS-SN. ASAS-SN is funded in part by the Gordon and Betty Moore Foundation through grant GBMF5490 to the Ohio State University, NSF grants AST-1515927 and AST-1908570, the Mt. Cuba Astronomical Foundation, the Center for Cosmology and AstroParticle Physics at OSU, the Chinese Academy of Sciences South America Center for Astronomy, and the Villum Fonden (Denmark). For more information, see the <a href=http://www.astronomy.ohio-state.edu/~assassin/index.shtml>ASAS-SN Homepage</a> and the list of all <a href=http://www.astronomy.ohio-state.edu/~assassin/transients.html>ASAS-SN transients</a>.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,162 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14667: Low frequency view of profile change event in PSR J1713+0747 with the uGMRT </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:39 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14666">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14668">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14667%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Low frequency view of profile change event in PSR J1713+0747 with the uGMRT</h1></CENTER>
+<P ALIGN=CENTER>ATel #14667; <EM> <STRONG><A HREF="mailto:mjaikhomba@gmail.com,bcj@ncra.tifr.res.in">Jaikhomba Singha (IIT Roorkee), Bhal Chandra Joshi (NCRA-TIFR, Pune), Yogesh Maan (ASTRON-NIRA), Yashwant Gupta (NCRA-TIFR, Pune), Nikita Agarwal (MIT, Manipal), Manjari Bagchi (IMSc, Chennai), Neelam Dhanda Batra(IIT Delhi), Avishek Basu(JBCA, Manchester), Suryarao Bethapudi (UTRG, USA), Arpita Choudhary (IMSc, Chennai), Subhajit Dandapat (TIFR, Mumbai), Shantanu Desai (IIT Hyderabad), Kishalay De (Caltech, USA), Lankeswar Dey (TIFR, Mumbai), A.  Gopakumar (TIFR, Mumbai), Raghav Girgaonkar (IIT Hyderabad), M. A. Krishnakumar (Uni-Bielfield, Germany), P. K. Manoharan (University of Central Florida), Arun Kumar Naidu (University of Oxford), K. Nobleson (BITS, Hyderabad), Ashwin Pandey (IIT Hyderabad), Dhruv Pathak(IMsc, Chennai), T. Prabu (RRI, Bengaluru), Mayuresh P. Surnis (JBCA, Manchester), Sai Chaitanya Susarla (IISER, Thiruvananthapuram), Abhimanyu Susobhanan (TIFR Mumbai)</A></STRONG><BR> on <STRONG>28 May 2021; 10:46 UT</STRONG><BR><EM>Credential Certification: Bhal Chandra Joshi (bcj@ncra.tifr.res.in)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Neutron Star, Star, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15223">15223</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report observations at Band 3 
+(300-500 MHz) and Band 5 (1260-1460 MHz) of PSR 
+J1713+0747 before and after a recently reported 
+profile change event (ATELs #<A href=https://www.astronomerstelegram.org/?read=14642>14642</A> and #<A href=https://www.astronomerstelegram.org/?read=14652>14652</A>). 
+This pulsar is observed once every fortnight with 
+the uGMRT as a part of Indian Pulsar Timing Array 
+(InPTA) experiment. As the uGMRT was down for annual 
+maintenance between April 5 and May 6, 2021, the nearest 
+observations to the reported epoch of change were 
+carried out on April 5 and May 15, 2021. These were 
+simultaneous observations at Band 3 and Band 5 
+with 10 and 14 antenna phased array. The data at 
+Band 3 were coherently dedispersed over 200 MHz 
+band with a sampling time of 10/5 us, whereas the 
+data at Band 5 were incoherently dedispersed with 
+a sampling time of 40 us. 
+ 
+<br><br> 
+ 
+ 
+We confirm a clear change in the profile in both 
+the bands in observations before and after the 
+reported epoch of change (April 16, 2021). 
+The summary observations are shown in 
+Figures 1-4. 
+<P><EM><A HREF="http://www.ncra.tifr.res.in/~bcj/J1713+0747.beforeafter.pdf"> Profiles in Band 3 and Band 5 before and after April 16, 2021 </A></EM></P>  
+While there appear to be two components present 
+in both before and after observations in Band 3, 
+the trailing component is distinct and fainter than 
+the main peak on MJD 59348 compared to that in 
+the profile before the change (MJD 59309) and 
+a detailed analysis is required to determine if 
+a scattering event accompanied the profile change. 
+The after observations of MJD 59348 show a prominent 
+trailing component at Band 5 similar to L band 
+profile reported in ATEL  #<A href=https://www.astronomerstelegram.org/?read=14642>14642</A> as opposed to absence 
+of this component in before observations of MJD 59309. 
+A sustained change in profile was also noticed in more recent 
+observations on May 26, 2021 (MJD 59359). 
+ 
+<br><br> 
+ 
+ 
+Further higher cadence observations are planned to 
+investigate the evolution of this event with time. 
+ 
+<br><br> 
+ 
+ 
+We thank the staff of the GMRT who made our observations 
+possible. GMRT is run by the National Centre for Radio 
+Astrophysics of  the Tata Institute of Fundamental Research. 
+ 
+ 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://www.ncra.tifr.res.in/~bcj/J1713+0747.beforeafter.pdf">Profiles in Band 3 and Band 5 before and after April 16, 2021 </A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15223 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15223> Recovery of PSR J1713+0747 from a sustained pulse shape change </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14667 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14667> Low frequency view of profile change event in PSR J1713+0747 with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 14652 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14652> Confirmation of a change in the emission properties of PSR J1713+0747 </a></TD>
+<TR  valign=top><TD class="rnum" > 14642 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14642> A sustained pulse shape change in PSR J1713+0747 possibly associated with timing and DM events </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

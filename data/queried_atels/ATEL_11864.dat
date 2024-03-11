@@ -1,0 +1,138 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11864: Spectroscopic classification of 12 transients with du Pont </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:11 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11863">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11865">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11864%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Spectroscopic classification of 12 transients with du Pont</h1></CENTER>
+<P ALIGN=CENTER>ATel #11864; <EM> <STRONG><A HREF="mailto:jose.prietok@mail.udp.cl">L. Khlat (ENS-Lyon), J. L. Prieto (UDP/MAS), S. Dong (KIAA-PKU), T. W.-S. Holoien, M. Drout (Carnegie Observatories)</A></STRONG><BR> on <STRONG>17 Jul 2018; 18:18 UT</STRONG><BR><EM>Credential Certification: Jose L. Prieto (jose.prietok@mail.udp.cl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We obtained optical low-resolution spectra (range 3600-9300 Angstroms, FWHM res. ~ 8 Angstroms) of 12 supernovae candidates discovered mainly by ASAS-SN (Shappee et al. 2014, ApJ, 788, 48; ATel #<A href=https://www.astronomerstelegram.org/?read=11713>11713</A>, #<A href=https://www.astronomerstelegram.org/?read=11730>11730</A>, #<A href=https://www.astronomerstelegram.org/?read=11832>11832</A>, #<A href=https://www.astronomerstelegram.org/?read=11848>11848</A>), but also by ATLAS (Tonry et al. 2011, PASP, 123, 58), GAIA (http://gsaweb.ast.cam.ac.uk/alerts) and ZTF (ATel #<A href=https://www.astronomerstelegram.org/?read=11266>11266</A>). The observations were obtained on UT 2018 July 14-15 with WFCCD mounted on the du Pont 2.5m telescope at Las Campanas Observatory. We used SNID (Blondin & Tonry 2007, 666, 1024) to aid with the type, age and redshift identification from the transient spectra. All the spectra are available in the TNS.    
+ 
+<pre>  
+  Survey Name |  IAU Name |  RA (J2000) |  Dec (J2000) | Disc. date | Redshift | Epoch (SNID)|  Spec Type |   Spec date  | Notes |   
+------------- | --------- | ----------- | ------------ | ---------- | -------- | ----------- | ---------- | ------------ | ----- |   
+ ASASSN-18lv  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cgj>SN2018cgj</a> | 12:51:06.72 | -47:39:00.68 | 2018-06-05 | 0.012378 |        +45d |      SN II |   2018-07-14 |  (1)  |   
+ ASASSN-18mc  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cjd>SN2018cjd</a> | 14:58:20.02 | -37:33:25.16 | 2018-06-10 | 0.026068 |      +21.5d |      SN Ia |   2018-07-14 |  (1)  |   
+ ASASSN-18mm  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cmp>AT2018cmp</a> | 23:31:09.78 | -29:57:43.67 | 2018-06-11 | 	0.0504 |         N/A |        AGN |   2018-07-15 |  (1)  |   
+ ATLAS18qtd   | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cqj>SN2018cqj</a> | 09:40:21.46 | -06:59:19.76 | 2018-06-13 |    0.021 |      +26.2d |      SN Ia |   2018-07-14 |  (2)  |   
+ ASASSN-18nu  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cue>SN2018cue</a> | 19:31:59.95 | -62:40:17.10 | 2018-06-22 |    0.013 |        +18d |      SN II |   2018-07-14 |  (2)  |   
+ Gaia18bqm    | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cxe>SN2018cxe</a> | 17:21:01.63 | +26:09:07.31 | 2018-06-26 | 0.043811 |       +9.6d |      SN Ia |   2018-07-15 |  (1)  |   
+ ZTF18abdmlya | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018ddr>SN2018ddr</a> | 13:58:38.47 | +07:13:01.24 | 2018-07-03 |  0.01468 |      -11.6d |     SN IIb |   2018-07-15 |  (1)  |   
+ ASASSN-18om  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018ddx>SN2018ddx</a> | 22:04:59.86 | -56:04:57.29 | 2018-07-07 |   0.0229 |       -7.4d |      SN II |   2018-07-14 |  (1)  |   
+ ASASSN-18on  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018ddy>SN2018ddy</a> | 22:59:57.34 | -45:25:53.33 | 2018-07-07 |   0.0513 |       +9.2d |      SN Ia |   2018-07-15 |  (1)  |   
+ ASASSN-18oo  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018dei>SN2018dei</a> | 13:23:43.12 | -25:24:32.33 | 2018-07-05 |    0.041 |       +4.2d |      SN Ia |   2018-07-15 |  (2)  | 
+ ASASSN-18ou  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018dfh>SN2018dfh</a> | 05:11:33.44 | -21:16:09.66 | 2018-07-10 | 0.013836 |         +8d |      SN II |   2018-07-15 |(1) (3)| 
+ ASASSN-18pb  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018djd>SN2018djd</a> | 02:14:33.83 | -00:45:56.77 | 2018-07-12 | 0.026385 |       -2.3d |      SN Ia |   2018-07-14 |  (1)  |  
+ 
+(1) Redshift from the host galaxy (via NED or using emission lines identified in the SN spectra).  
+(2) Redshift from SNID. 
+(3) Peculiar Type II, similar to <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/1996L>SN1996L</a>.   
+</pre> 
+ 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12080 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12080> SOAR telescope spectroscopic classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 12063 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12063> Discovery of 7 ASAS-SN Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 12040 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12040> ePESSTO spectroscopic classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11864 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11864> Spectroscopic classification of 12 transients with du Pont </a></TD>
+<TR  valign=top><TD class="rnum" > 11848 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11848> ASASSN-18pb: Discovery of A Probable Supernova in Seyfert 1 AGN host Mrk 590 </a></TD>
+<TR  valign=top><TD class="rnum" > 11837 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11837> Spectroscopic Classification of two ASAS-SN Supernovae with MDM </a></TD>
+<TR  valign=top><TD class="rnum" > 11832 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11832> Discovery of 10 ASAS-SN Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 11816 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11816> SOAR spectroscopic classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 11730 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11730> Discovery of 8 ASAS-SN Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 11713 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11713> Discovery of 8 ASAS-SN Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 11686 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11686> Discovery of 7 ASAS-SN Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

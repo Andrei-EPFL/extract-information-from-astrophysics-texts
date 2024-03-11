@@ -1,0 +1,208 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #697: SWIFT/BAT Detections of Hard X-ray Sources: IV </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:21 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=696">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=698">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel..697%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">SWIFT/BAT Detections of Hard X-ray Sources: IV</h1></CENTER>
+<P ALIGN=CENTER>ATel #697; <EM> <STRONG><A HREF="mailto:majello@mpe.mpg.de">M. Ajello, J. Greiner, A. Rau (all MPE Garching), S. Barthelmy (GSFC), J. A. Kennea (PSU), A. Falcone (PSU), O. Godet (U. Leceister),D. Grupe (PSU), J. Tueller (GSFC), C. Markwardt (GSFC/UMD), R. Mushotsky (GSFC), T. Belloni (OAB), K. Mukai (GSFC), S. T. Holland (GSFC/USRA), N. Gehrels (GSFC) </A></STRONG><BR> on <STRONG>19 Jan 2006; 14:37 UT</STRONG><BR><EM>Credential Certification:  J. Greiner (jcg@mpe.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, AGN, Binary</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=720">720</a>,   <A HREF="https://www.astronomerstelegram.org/?read=735">735</a>,   <A HREF="https://www.astronomerstelegram.org/?read=757">757</a>,   <A HREF="https://www.astronomerstelegram.org/?read=760">760</a>,   <A HREF="https://www.astronomerstelegram.org/?read=763">763</a>,   <A HREF="https://www.astronomerstelegram.org/?read=765">765</a>,   <A HREF="https://www.astronomerstelegram.org/?read=767">767</a>,   <A HREF="https://www.astronomerstelegram.org/?read=859">859</a>,   <A HREF="https://www.astronomerstelegram.org/?read=864">864</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+We report on the first detection of hard X-rays (15-150 keV) from  
+further 3 sources with the Swift Burst Alert Telescope (BAT), and  
+subsequent follow-up observations with the Swift X-ray Telescope  
+(XRT; 0.5-10 keV). In contrast Tueller et al.  
+(ATEL #<A href=https://www.astronomerstelegram.org/?read=668>668</A>, #<A href=https://www.astronomerstelegram.org/?read=669>669</A>) and Kennea et al. (ATEL #<A href=https://www.astronomerstelegram.org/?read=677>677</A>), BAT data from  
+May-Nov 2005 have been used.  
+ 
+
+<BR>  
+Sources are named by their SWIFT/BAT name/position. The XRT position is  
+accurate to a few arcsec, but can be off the BAT position by about  
+3 arcmin (90%).  
+  
+<pre>  
+BAT Name            S/N     XRT position (2000)    D   Type     z  
+
+<BR>  
+                           RA          Dec   Err  
+
+<BR>  
+---------------------------------------------------------------------  
+
+<BR>  
+SWIFT J0732.5-1331  5.9  07 32 37.5 -13 31 04  4  1.5  CV?    0.0000   
+
+<BR>  
+SWIFT J0823.4-0457  6.7  08 23 01.2 -04 56 04  5  3.7  AGN    0.0218   
+
+<BR>  
+SWIFT J0918.5+1618  6.7  09 18 25.9 +16 18 22  5  2.6  Sy1.5  0.0292   
+
+<BR>  
+</pre>  
+  
+The XRT error is given in arcsec (90%), the distance D between  
+BAT and XRT position in arcmin. In all three cases, the XRT source  
+is the only X-ray source in the XRT field of view, centered  
+on the BAT position. Also, in all cases the extrapolation of the  
+XRT spectral model to the BAT range gives consistent BAT fluxes.  
+We therefore tentatively identify the BAT source with the XRT source.  
+ 
+
+<BR>  
+  
+<strong>SWIFT J0732.5-1331:</strong> In a 3400 sec XRT exposure we detect a bright source  
+(SWIFT J073237.5-133104) with 600 cts, coinciding in position with the  
+ROSAT all-sky survey source 1RXS J073237.6-133113. The X-ray spectrum can  
+be fit with either a power law with photon index 1.1, or a Raymond-Smith  
+model with a temperature of 60 keV. In both cases, the hydrogen  
+column density is below 10^-19 cm^-2 which implies a rather small  
+distance from Earth (bII= +2.8 deg). The X-ray  
+position falls on top of USNO B1 star J073237.64-133109.0,  
+which has B1=15.74, B2=14.56, R1=14.49 and R2=13.82 mag.  
+This is coincident with 2MASS J073237.64-133109.4 with J=12.9,  
+H=12.5 and K=12.4 mag. The 2MASS data suggest a K main-sequence star  
+at a distance of 400 pc. The soft X-ray luminosity at that distance  
+would be of order 10^31 erg/s. This, plus the implied B+R variability  
+and the colors suggest a CV identification. Spectroscopic identification  
+and search for orbital optical modulation are encouraged.  
+ 
+
+<BR>  
+<strong>SWIFT J0823.4-0457:</strong> The XRT position   
+(SWIFT J082301.2-045604) falls exactly  
+onto the center of FAIRALL 0272 = PGC 023515 = MCG -01-22-006. In a 1230 sec  
+XRT exposure we find only 24 photons. The admittedly low S/N spectrum is  
+surprisingly flat: assuming a power law of photon index 2.0 (1.7) requires  
+a neutral hydrogen column of 2.5(2.2)x10^23 cm^-2! At bII= +17.8 deg,   
+this cannot be foreground galactic. According to Fairall  
+(1979, Nat 279, 140) this (in NED unclassified) object shows strong  
+[OIII]5007+4959 as well as narrow H-beta emission lines which leads us,  
+in accordance with the strong X-ray absorption, to tentatively interpret  
+FAIRALL 0272 as a Sy2 type galaxy. Spectroscopic confirmation would be  
+valuable.  
+ 
+
+<BR>  
+  
+<strong>SWIFT 0918.5+1618:</strong> The XRT position (SWIFT J091825.9+161822) coincides with  
+Mrk 704 which has been detected earlier at soft X-rays as a bright ROSAT  
+source (1RXS J091826.2+161825 = RBS 764; Schwope et al. 2000, Astron.  
+Nachr. 321, 1). In a 660 sec exposure we detect 62 photons. The BAT spectrum  
+is best fit with a power law with photon index 1.1, but the XRT spectrum  
+is not. Archival  
+ASCA observations indicate the 0.5-10 keV spectrum to be either fit by a broken  
+power law with 1.3 below 2.5 kev and 0.7 at higher energies,  
+or a reflection model with all the emission being totally reflected,  
+thus being a Compton thick object. Optical spectroscopy to check the  
+classification as Sy1.5 seems worthwhile.
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 4151 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4151> AGN in the INTEGRAL/IBIS 9-year Galactic hard X-ray survey </a></TD>
+<TR  valign=top><TD class="rnum" > 869 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=869> new outburst of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 864 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=864> SWIFT/BAT detection of SWIFT J1009.3-4250: a probable Compton-Thick object </a></TD>
+<TR  valign=top><TD class="rnum" > 862 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=862> Spectroscopic confirmation of the AGN nature of Swift J1933.9+3258 (=1RXS J193347.6+325422) </a></TD>
+<TR  valign=top><TD class="rnum" > 859 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=859>  Swift Observations of Swift J1933.9+3258: a  probable radio-quiet AGN </a></TD>
+<TR  valign=top><TD class="rnum" > 847 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=847> Optical Classification of Three Swift BAT/XRT Sources at Low Galactic Latitude </a></TD>
+<TR  valign=top><TD class="rnum" > 785 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=785> Optical classification of 3 Swift southern hard X-ray sources </a></TD>
+<TR  valign=top><TD class="rnum" > 767 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=767> Orbital Period of Swift J0732.5-1331 </a></TD>
+<TR  valign=top><TD class="rnum" > 765 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=765> Periodic X-ray modulation in Swift J0732.5-1331 </a></TD>
+<TR  valign=top><TD class="rnum" > 763 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=763> Optical Spectroscopy of Swift J0732.5-1331 </a></TD>
+<TR  valign=top><TD class="rnum" > 760 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=760> Optical identification of Swift J0732.5-1331 </a></TD>
+<TR  valign=top><TD class="rnum" > 757 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=757> Periodic Optical Signal(s) from Swift J0732.5-1331 </a></TD>
+<TR  valign=top><TD class="rnum" > 735 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=735> Optical classification of 5 Swift hard X-ray sources  </a></TD>
+<TR  valign=top><TD class="rnum" > 720 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=720> Swift observations of Swift J0911.2+4533 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 697 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=697> SWIFT/BAT Detections of Hard X-ray Sources: IV </a></TD>
+<TR  valign=top><TD class="rnum" > 677 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=677> SWIFT/BAT Detections of Hard X-ray Sources III </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

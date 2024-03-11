@@ -1,0 +1,145 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #4789: Swift J1753.7-2544: Swift localization of a bright X-ray counterpart </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:31 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=4788">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=4790">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.4789%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift J1753.7-2544: Swift localization of a bright X-ray counterpart</h1></CENTER>
+<P ALIGN=CENTER>ATel #4789; <EM> <STRONG><A HREF="mailto:hans.krimm@nasa.gov">H. A. Krimm (CRESST/GSFC/USRA), J. A. Kennea (PSU),  S. T. Holland  (CRESST/GSFC/USRA), S. D. Barthelmy (GSFC), W. Baumgartner (CRESST/GSFC/UMBC),  J. Cummings (CRESST/GSFC/UMBC), N. Gehrels (GSFC), C. B. Markwardt (GSFC), D.  Palmer (LANL), T. Sakamoto (AGU), M. Stamatikos (OSU/GSFC), J. Tueller (GSFC),  T. Ukwatta (MSU)</A></STRONG><BR> on <STRONG>5 Feb 2013; 22:31 UT</STRONG><BR><EM>Credential Certification: Hans A. Krimm (Hans.Krimm@nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Black Hole, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=4802">4802</a>,   <A HREF="https://www.astronomerstelegram.org/?read=4804">4804</a>,   <A HREF="https://www.astronomerstelegram.org/?read=4818">4818</a>,   <A HREF="https://www.astronomerstelegram.org/?read=4899">4899</a>,   <A HREF="https://www.astronomerstelegram.org/?read=4904">4904</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report on Swift follow-up observations of Swift J1753.7-2544 (ATel #<A href=https://www.astronomerstelegram.org/?read=4769>4769</A>) 
+with the Swift X-ray Telescope (XRT). On February 4, 2013 (MJD 56327) at 11:15 
+UT Swift began a target of opportunity observation of the BAT error circle of 
+Swift J1753.7-2544. The XRT was configured into Photon Counting (PC) mode in 
+order to obtain an accurate localization. We detect a very bright, uncatalogued 
+X-ray source at the following location: RA/Dec (J2000) = 268.41615, -25.75355, 
+which is equivalent to: 
+<p> 
+RA(J2000) = 17h 53m 39.88s<br> 
+Dec(J2000) = -25d 45' 12''.8,<br> 
+<p> 
+with an estimated uncertainty of 2.3 arc-seconds radius (90% confidence). This  
+position lies 1.0 arc-minutes from the Swift/BAT position reported by Krimm et  
+al. (ATEL #<A href=https://www.astronomerstelegram.org/?read=4769>4769</A>), well within the BAT error circle. 
+<p> 
+The pile-up corrected PC mode spectrum can be well fitted by an absorbed 
+power-law model, with NH = 4.9 +/- 0.9 x 10^22 cm-2, and a photon index of 1.3 
++/- 0.3. The source flux in the 0.3-10 keV band is 5.7 +/- 0.5 x 10^-10 
+erg/s/cm2 (uncorrected for absorption). Pile-up corrected spectra were extracted 
+using the methods described by Evans et al (2009, MNRAS, 2009, 397, 1177). 
+<p> 
+A search of the Vizier catalogs reveals a star within the XRT error circle, with  
+the identification as 
+<p> 
+USNO-A2.0 0600-29362287, RA=268.416289, dec=-25.753628, B=17.2	R=15.9<br> 
+2MASS 17533994-2545129, RA=268.416419, dec=-25.753601,  J=14.095 +/- 0.036  
+H=13.433 +/- 0.068 K=12.85 
+<p> 
+UVOT observed the field in the UVW1 filter.  The UVOT image shows a faint source 
+at the position of the USNO/2MASS star.  We will report the magnitude and position  
+of the UVOT source in a future ATel.  An observation with the UVOT "B" filter has  
+been requested.  
+<p> 
+Swift J1753.7-2544 continues to be detected in the Swift/BAT monitor.  Its  
+current rate (5 Feb. 2013) is 0.016 +/- 0.0017 ct/s/cm^2 (15-50 keV), which is  
+the equivalent of 75 mCrab. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://swift.gsfc.nasa.gov/docs/swift/results/transients/weak/SWIFTJ1753.6-2545/">Swift/BAT Hard X-ray Transient light curve for Swift J1753.7-2544</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 4904 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4904> Swift J1753.6-2545: GROND discovery of a candidate counterpart  </a></TD>
+<TR  valign=top><TD class="rnum" > 4899 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4899> Chandra Localization of Swift J1753.7-2544  </a></TD>
+<TR  valign=top><TD class="rnum" > 4818 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4818> Swift J1753.7-2544:  Continued Swift observations </a></TD>
+<TR  valign=top><TD class="rnum" > 4802 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4802> VVV near-infrared observations of the Swift J1753.7-2544 field </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 4789 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=4789> Swift J1753.7-2544: Swift localization of a bright X-ray counterpart </a></TD>
+<TR  valign=top><TD class="rnum" > 4769 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4769> Swift reports the discovery of the galactic transient Swift J1753.7-2544 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

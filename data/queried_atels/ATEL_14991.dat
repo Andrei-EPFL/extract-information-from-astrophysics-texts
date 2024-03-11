@@ -1,0 +1,134 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14991: SRG/eROSITA observation of TXS 0646-176 during its gamma-ray flare </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:49 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14990">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14992">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14991%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">SRG/eROSITA observation of TXS 0646-176 during its gamma-ray flare</h1></CENTER>
+<P ALIGN=CENTER>ATel #14991; <EM> <STRONG><A HREF="mailto:steven.haemmerich@fau.de">S. Haemmerich (Remeis-Observatory/ECAP), A. Gokus (Remeis-Observatory/ECAP &amp; Uni Wuerzburg), I. Kreykenbohm (Remeis-Observatory/ECAP), A. Rau (MPE Garching), J. Wilms (Remeis-Observatory/ECAP)</A></STRONG><BR> on <STRONG>21 Oct 2021; 16:18 UT</STRONG><BR><EM>Credential Certification: Andrea Gokus (andrea.gokus@fau.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, AGN, Blazar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14999">14999</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15000">15000</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>The eROSITA telescope (Predehl et al. 2021, A&A 647, A1) on-board of Spectrum-X-Gamma (Sunyaev et al. 2021, arxiv:2104.1326) scanned the position of flaring FSRQ TXS 0646-176 (RA = 06:48:28.66, DEC = -17:44:04.07) as part of its fourth ongoing all-sky survey (eRASS4) during the state of enhanced gamma-ray activity detected by Fermi/LAT (La Mura, ATel#<A href=https://www.astronomerstelegram.org/?read=14980>14980</A>) and AGILE Pittori et al. , ATel#<A href=https://www.astronomerstelegram.org/?read=14981>14981</A>).  
+The source was observed during eight consecutive passages, spaced 4h apart, between 2021 October 14 17:27 UTC and 2021 October 15 21:27 UTC, with a total exposure time of 273s. Therefore, the eROSITA data covers the same time frame as the gamma-ray flare. The instrument detected ~230 photons.</p> 
+  
+<p>The X-ray spectrum of TXS 0646-176, during the flaring state is best described with an absorbed power-law (red. cash stat: 0.91). Fixing the equivalent neutral hydrogen column density along the line of sight to the value of N_H = 2.37 x 10^21 cm^(-2) (HI4PI Collaboration, N. Ben Bekhti, L. Floer, et al., 2016, A&A 594, A116), we find a photon-index of 1.26+/-0.23 and an observed absorbed flux (0.3-10.0 keV) of (9.8 +/- 1.2) x 10^-12 erg/cm^2/s. 
+Between the individual scans the count rate remained stable with an average of (0.83 +/- 0.06) counts/s.</p> 
+ 
+<p>The X-ray properties are similar to the ones reported for a Swift/XRT observation (ATel #<A href=https://www.astronomerstelegram.org/?read=14987>14987</A>) that was conducted on 2021 October 18. Therefore, it seems that the blazar stayed in an enhanced X-ray state for a few days and that the X-ray properties did not change significantly over this time span.</p> 
+ 
+<p>TXS 0646-176 was also detected in the first three eROSITA all-sky surveys, during which the flux was always lower than in the current state.</br> 
+The previous fluxes (0.3-10.0 keV) are:</br> 
+2020 April 13: (3.2 +/- 0.8) x 10^-12 erg/cm^2/s</br> 
+2020 October 16: (2.7 +/- 0.8) x 10^-12 erg/cm^2/s</br> 
+2021 April 12/13: (5.6 +/- 0.9) x 10^-12 erg/cm^2/s</br> 
+During all these observations no significant difference in spectral shape was seen (photon indices: 
+eRASS1: 1.2 +/- 0.5, eRASS2: 1.2 +/- 0.6, eRASS3: 1.1 +/- 0.4).</p> 
+ 
+<p>Further multi-wavelength follow-up observations, especially by other X-ray facilities, are encouraged in order to study the long term behavior of the source after the flare.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15000 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15000> NICER follow-up observations of the flaring blazar TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 14999 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14999> REM follow-up observations of the flaring flat spectrum radio quasar TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 14993 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14993> DAMPE detection of enhanced gamma-ray activity  from blazar TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14991 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14991> SRG/eROSITA observation of TXS 0646-176 during its gamma-ray flare </a></TD>
+<TR  valign=top><TD class="rnum" > 14987 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14987> Swift follow-up observations of the flaring blazar TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 14981 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14981> AGILE detection of gamma-ray flaring activity from the FSRQ TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 14980 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14980> Fermi-LAT detection of enhanced gamma-ray activity from the FSRQ source TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 14786 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14786> Fermi-LAT detection of renewed gamma-ray activity from the FSRQ TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 12327 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12327> Fermi LAT detection of the brightest ever gamma-ray flare from the FSRQ TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 12293 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12293> Optical flare observed in the flaring gamma-ray QSO TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 12252 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12252> Fermi LAT detection of long-duration enhanced GeV gamma-ray emission of PKS 1830-211 and a flare of TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 11706 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11706> Fermi-LAT detection of renewed gamma-ray activity from the FSRQ TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 8330 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8330> NIR photometry of the Blazars TXS0646-176 and TXS0908+416 </a></TD>
+<TR  valign=top><TD class="rnum" > 7833 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7833> Fermi-LAT detection of a GeV flare from blazar TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

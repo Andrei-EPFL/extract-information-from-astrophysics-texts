@@ -1,0 +1,136 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1371: 2S 1553-54: Swift/XRT position </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:42 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1370">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1372">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1371%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">2S 1553-54: Swift/XRT position</h1></CENTER>
+<P ALIGN=CENTER>ATel #1371; <EM> <STRONG><A HREF="mailto:hans.krimm@nasa.gov">P. T Boyd (NASA's GSFC), M. Still (UCL-MSSL), J. Kennea (Penn State) and H. A. Krimm (CRESST/GSFC/USRA)</A></STRONG><BR> on <STRONG>26 Jan 2008; 17:02 UT</STRONG><BR><EM>Credential Certification:  Hans A. Krimm (Hans.Krimm@nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1373">1373</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14335">14335</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+The transient accreting pulsar 2S 1553-54, discovered in outburst  
+by Swift/BAT on 2007 Dec 31 (Krimm, ATel #<A href=https://www.astronomerstelegram.org/?read=1345>1345</A>) was observed  
+by Swift XRT for 4081 seconds on 2008 January 24 to determine  
+a refined position. The pulsar, which is still detected by BAT at  
+a level of about 35 mCrab,  is a bright, marginally piled-up XRT  
+source with position:  
+<p><p>  
+RA (J2000) 15 57 47.75<br>  
+Dec (J2000) -54 24 52.4  
+<p><p>  
+with a 3.5 arc-second error (90% containment). The XRT error  
+circle lies within the SAS-3 35 arc-second aperture (Apparao,  
+1978, Nature, 271, 225.  
+<p><p>  
+No optical counterpart is detected in any UVOT filter down to the  
+following 3-sigma limiting magnitudes.  
+<p><p>  
+Filter	limiting Mag	exposure time (s)<br>  
+uvw2	19.8 	460<br>  
+uvm2	19.5 	342<br>  
+uvw1	19.3	230<br>  
+u	19.0	115<br>  
+b	19.4	115<br>  
+v	18.4	115<br>  
+<p><p>  
+This is the first detected outburst of this system since 1975 (SAS-3).
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14348 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14348> NuSTAR observation of the ongoing outburst of the accreting X-ray pulsar 2S 1553-542 </a></TD>
+<TR  valign=top><TD class="rnum" > 14335 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14335> INTEGRAL detection of 2S 1553-542 </a></TD>
+<TR  valign=top><TD class="rnum" > 14308 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14308> Swift/MAXI follow-up of recent outburst from X-ray pulsar 2S 1553-542 </a></TD>
+<TR  valign=top><TD class="rnum" > 14301 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14301> Fermi/GBM detects a new outburst from the transient Be/X-ray binary 2S 1553-54 </a></TD>
+<TR  valign=top><TD class="rnum" > 1373 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1373> RXTE observation of 2S 1553-542 at the time of recent flare </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1371 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1371> 2S 1553-54: Swift/XRT position </a></TD>
+<TR  valign=top><TD class="rnum" > 1345 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1345> Swift/BAT detects increased activity from accreting pulsar H 1553-542 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

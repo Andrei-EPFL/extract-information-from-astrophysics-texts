@@ -1,0 +1,119 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15724: NICER observations of the tidal disruption event AT2019teq &gt;3 years after optical discovery reveal X-ray spectral hardening and brightening indicative of an actively forming corona </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:12 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15723">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15725">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15724%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NICER observations of the tidal disruption event AT2019teq &gt;3 years after optical discovery reveal X-ray spectral hardening and brightening indicative of an actively forming corona</h1></CENTER>
+<P ALIGN=CENTER>ATel #15724; <EM> <STRONG><A HREF="mailto:drreddy@mit.edu">Yukta Ajay (IISER Tirupati), Dheeraj Pasham (MIT), Muryel Guolo (JHU)</A></STRONG><BR> on <STRONG>26 Oct 2022; 19:23 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Dheeraj Pasham (drreddy@mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, AGN, Black Hole, Transient, Tidal Disruption Event</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15728">15728</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019teq>AT2019teq</a>/ZTF19accmaxo is a tidal disruption event (TDE) at a redshift of 0.0878 identified by the Zwicky Transient Facility (ZTF) on 20 October 2019 02:47:36 UT. Swift-XRT observations between December 2019 to May 2020 (55 - 200 days post discovery) revealed a soft X-ray spectrum that can be  modeled with a powerlaw with an index of 3.52 (+0.53,-0.45; ATel#<A href=https://www.astronomerstelegram.org/?read=15657>15657</A>). Subsequent XMM-Newton  observations in September 2022 (roughly 1054 days after discovery) showed a similar X-ray spectrum with a best-fit powerlaw index of 2.99+-0.01 (ATel #<A href=https://www.astronomerstelegram.org/?read=15657>15657</A>).  
+ 
+<p> 
+NICER carried out two observations of the source on 18 October 2022 (MJD 59872.79 to 59872.99) and 21 October 2022 (MJD 59873.04 to 59873.57), approximately 1100 days after its optical discovery. The 4.5 ks of NICER data shows a  0.3 - 1.5 keV mean background-subtracted count rate of 0.69+/-0.02 cps, for which we performed a combined spectral fitting using a TBabs*zashift(clumin*powerlaw)+gaussian model in XSPEC. The TBabs nH value was fixed at 0.045e+22, and the centroid energy for the gaussian component  was constrained to be between 0.5 - 0.6 keV with a fixed width of 0.0 keV to model the Oxygen line in the Earthâs atmosphere (background feature). The best fit powerlaw index was 1.82+/-0.12, which indicates that the spectrum has significantly hardened within a  timespan of less than two months. The observed 0.3 - 10 keV NICER luminosity and flux were (3.95 +0.35 -0.23)e+43 ergs/s and (2.11 +0.16 -0.15)e-12 ergs/cm^2/s, respectively. In comparison to the previously observed values from Swift (6.9+/-0.4 e+42 ergs/cm^2/s, 3.6+/-0.2 e-13 ergs/s) and XMM (1.92+/-0.02 e+43 ergs/s, 1.0+/-0.1 e-12 ergs/cm^2/s), the latest 0.3-10 keV luminosity suggests an overall increasing trend.  
+ 
+<p> 
+The recent NICER data suggests that the X-ray corona may be actively forming now and presents a rare opportunity to capture the transition from an X-ray soft to an X-ray hard state. We encourage  multiwavelength observations, particularly in the radio. Further Swift (XRT+UVOT) and NICER observations are planned.  
+ 
+<p> 
+References: 
+Nordin J., Brinnel V., Giomi M., Santen J.~V., Gal-Yam A., Yaron O., Schulze S., 2019, TNSTR, 2019-2172 
+Yao Y., Guolo M., 2022, ATel, 15657 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15728 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15728> Radio Detection of AT2019teq with the Very Large Array (VLA) </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15724 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15724> NICER observations of the tidal disruption event AT2019teq &gt;3 years after optical discovery reveal X-ray spectral hardening and brightening indicative of an actively forming corona </a></TD>
+<TR  valign=top><TD class="rnum" > 15657 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15657> Discovery of a late-time X-ray brightening and spectral hardening in the TDE AT2019teq </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

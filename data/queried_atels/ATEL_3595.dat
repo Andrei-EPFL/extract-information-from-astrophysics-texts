@@ -1,0 +1,168 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3595: The transient IGR J17361-4441 in the globular cluster NGC 6388: an unusual very-faint transient X-ray binary or an outburst from an intermediate-mass black hole </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:53 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3594">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3596">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3595%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">The transient IGR J17361-4441 in the globular cluster NGC 6388: an unusual very-faint transient X-ray binary or an outburst from an intermediate-mass black hole</h1></CENTER>
+<P ALIGN=CENTER>ATel #3595; <EM> <STRONG><A HREF="mailto:r.a.d.wijnands@uva.nl">R. Wijnands, Y. J. Yang, N. Degenaar, D. Altamirano (University of Amsterdam), V. Tudose (ASTRON),  C. O. Heinke (University of Alberta)</A></STRONG><BR> on <STRONG>26 Aug 2011; 10:49 UT</STRONG><BR><EM>Credential Certification: Rudy Wijnands (rudy@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Request for Observations, Black Hole, Globular Cluster, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3627">3627</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Gibaud et al. (2011, ATel #<A href=https://www.astronomerstelegram.org/?read=3565>3565</A>) reported the INTEGRAL discovery of a 
+new transient, IGR J17361-4441, located in the Galactic globular 
+cluster NGC 6388 (Ferrigno et al. 2011, ATel #<A href=https://www.astronomerstelegram.org/?read=3566>3566</A>).  Swift/XRT has 
+monitored this source from 16 to 25 August on a nearly daily basis 
+(see ATel #<A href=https://www.astronomerstelegram.org/?read=3566>3566</A> for the first observation).  The 0.5-10 keV unabsorbed 
+flux in those observations was roughly constant, typically (4-6)e-11 
+erg/s/cm^2, corresponding to a 0.5-10 keV X-ray luminosity of (6-9)e35 
+erg/s (for a distance of 11.5 kpc), making this source a very-faint 
+X-ray transient (VFXT; see Wijnands et al. 2006, A&A, 449, 1117, 
+for a discussion about VFXTs).  The spectrum is very hard, with a  
+photon index of 0.6-1.0 (see also ATel #<A href=https://www.astronomerstelegram.org/?read=3566>3566</A>). 
+ 
+<p> 
+ 
+Considering its luminosity and location in a globular cluster, the 
+system is most probably a neutron-star low-mass X-ray binary 
+(NS-LMXB), although the hard X-ray spectrum is atypical for LMXB 
+transients, which normally show indices of 1.6-2.2 in this luminosity 
+range. However, there exist a small sub-group of NS-LMXBs with 
+similarly hard spectra: accreting X-ray pulsars with high magnetic 
+field (>1e12 Gauss) neutron stars (e.g., Her X-1, GRO J1744-28; see  
+Becker et al. 1977, ApJ, 214, 879;  Giles et al. 1996, ApJ, 469, L25).   
+Sensitive X-ray observations (e.g., Chandra, XMM-Newton) 
+could detect pulsations with periods above ~0.1 second as observed for 
+this class. This would be the first such transient found in a globular 
+cluster. 
+ 
+<p> 
+ 
+Alternatively, the source could be an LMXB with an ordinary, low 
+magnetic field (<1e10 Gauss) neutron star. In that case, long 
+observations might detect type-I X-ray bursts and high-sensitivity, 
+high-time resolution observations (e.g., with XMM-Newton) might detect 
+pulsations > 100 Hz. This source probably has a rather low 
+time-averaged accretion rate and it such systems often harbor accreting  
+millisecond X-ray pulsars (e.g. Wijnands 2008, AIPC, 1010, 382).  
+Detecting either fast pulsations or type-I X-ray bursts 
+from the system will prove it is an ordinary NS-LMXB, although its 
+enigmatic X-ray spectrum still needs to be explained. 
+ 
+<p> 
+ 
+Thirdly, NGC 6388 may harbor an intermediate mass black hole (of 
+(6-20)E3 solar masses, Lanzoni et al. 2007, ApJ, 670, 1065, Lutzgendorf et 
+al. 2011, A&A, 533, 36). This outburst could be an accretion outburst from an 
+intermediate mass black hole, as the X-ray position is currently 
+consistent with the cluster center. A scheduled Chandra observation of 
+this source will determine its position, and may rule out this 
+hypothesis. Alternatively, sensitive radio observations might detect 
+elevated radio emission at a level of a few tens of mJy (using the 
+results of Merloni et al. 2003, MNRAS, 345, 1057; Maccarone 2004, 
+MNRAS, 351, 1049, and the observed X-ray luminosity) which would also 
+provide support for this hypothesis. 
+ 
+<p> 
+ 
+Since this VFXT in NGC 6388 is very unusual in its behavior, we 
+strongly urge follow-up observations of this source at all wavelengths 
+to gain more insight in its nature. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 3958 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3958> IGR J17361-4441: ~200 days of monitoring with Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 3627 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3627> Chandra localisation of IGR J17361-4441 in the globular cluster NGC 6388  </a></TD>
+<TR  valign=top><TD class="rnum" > 3617 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3617> ATCA radio non-detection of IGR J17361-4441 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3595 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3595> The transient IGR J17361-4441 in the globular cluster NGC 6388: an unusual very-faint transient X-ray binary or an outburst from an intermediate-mass black hole </a></TD>
+<TR  valign=top><TD class="rnum" > 3566 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3566> Swift/XRT localization of IGR J17361-4441 in the globular cluster NGC 6388 </a></TD>
+<TR  valign=top><TD class="rnum" > 3565 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3565> A new hard X-ray transient discovered by INTEGRAL: IGR J17361-4441 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

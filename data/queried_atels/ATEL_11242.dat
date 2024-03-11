@@ -1,0 +1,139 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11242: LIGO/Virgo GW170817: Chandra X-ray Emission Continues to Rise ~156 Days Post-Merger </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:51 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11241">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11243">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11242%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">LIGO/Virgo GW170817: Chandra X-ray Emission Continues to Rise ~156 Days Post-Merger</h1></CENTER>
+<P ALIGN=CENTER>ATel #11242; <EM> <STRONG><A HREF="mailto:daryl.haggard@mcgill.ca">Daryl Haggard, Melania Nynka, John J. Ruan (McGill/MSI), Phil Evans (Leicester), Vicky Kalogera (Northwestern/CIERA)</A></STRONG><BR> on <STRONG>29 Jan 2018; 19:38 UT</STRONG><BR><EM>Credential Certification: Daryl Haggard (daryl.haggard@mcgill.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma-Ray Burst, Gravitational Waves, Neutron Star</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11243">11243</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We have obtained new X-ray observations of GW170817 via Chandra Director's Discretionary Time (PI: Wilkes, Program Number 19408607). The X-ray counterpart to GW170817/GRB170817A/SSS17a continues to be detected and the X-ray emission continues to brighten approximately 156 days after the neutron star merger. This contradicts previous claims of the X-ray fading of GW170817 in XMM-Newton observations at 135 days (D'Avanzo et al. 2018, arXiv: 1801.06164).<br><br> 
+ 
+This new Chandra program acquired several exposures of GRB170817A:<br><br> 
+ 
+ObsID,  ExpTime,  StartDate,           Days Post-Burst<br> 
+-----   -------   ---------            ---------------<br> 
+20936   31.75 ks  2018-01-17 21:55:17  153.5 days<br> 
+20938   15.86 ks  2018-01-21 13:45:18  157.1 days<br> 
+20939   22.25 ks  2018-01-24 08:18:48  159.9 days<br><br> 
+ 
+Since these new Chandra exposures are close in time and the X-ray emission of GRB170817A is not expected to vary significantly over <10 day timescales, we co-add these three data sets into one 69.86 ks exposure at 156.4 days post-burst.<br><br> 
+ 
+We perform spectral extractions assuming an absorbed power-law spectral model with fixed NH = 7.5e20 cm^-2 and find that the X-ray flux of GRB170817A has an absorbed flux of f(0.3-8 keV) = 1.93(+0.39/-0.32)e-14 erg s^-1 cm^-2  (with Gamma ~ 1.67) at 156.4 days post-burst, which corresponds to an unabsorbed luminosity of L(0.3-10 keV) = 5.23(+1.30/-0.95)e39 erg s^-1 (assuming a luminosity distance of 42.5 Mpc).<br><br> 
+ 
+This represents continued X-ray brightening compared to Chandra observations at 15.6 and 109.2 days post-burst, for which we find an absorbed flux of f(0.3-8 keV) = 0.36(+0.1/-0.07)e-14 erg s^-1 cm^-2 (with Gamma = 2.4 +/- 0.8, unabsorbed L(0.3-10 keV) = 10.4(+2.0/-1.6)e38 erg s^-1; Haggard et al. 2017) and f(0.3-8 keV) = 1.58(+0.14/-0.13)e-14 erg s^-1 cm^-2 (with Gamma = 1.6 +/- 0.3, unabsorbed L(0.3-10 keV) = 42.5(+3.7/-3.5)e38 erg s^-1; Ruan et al. 2018), respectively.<br><br> 
+ 
+Our findings here contradict recent reports of dimming in the X-ray flux from XMM Newton at 135 days (D'Avanzo et al. 2018), which was reported to be 2.1(+0.7/-0.5)e-15 erg s^-1 cm^-2 (0.3-10 keV unabsorbed). However, this reported flux value is a typo, and should be 2.1(+0.7/-0.5)e-14 erg s^-1 cm^-2 (D'Avanzo 2018, private communication). Taking this corrected flux and rescaling to a 0.3-8 keV absorbed flux for comparison to the previous Chandra measurements above gives 1.67(+0.87/-0.64)e-14 erg s^-1 cm^-2. Thus, the recent X-ray data at 15.6 days (Chandra), 109.2 days (Chandra), 135 days (XMM), and 156.4 days (Chandra) are all consistent with continued X-ray brightening. We provide a light curve table summarizing these measurements:<br><br> 
+ 
+Days,  Telescope,  Flux* (0.3-8 abs),     Ref<br> 
+----   ---------   ----------------       ---<br> 
+15.6   Chandra     0.36(+0.10/-0.07)e-14  Haggard et al. (2017)<br> 
+109.2  Chandra     1.58(+0.14/-0.13)e-14  Ruan et al. (2018)<br> 
+135    XMM         1.67(+0.87/-0.64)e-14  D'Avanzo et al. (2018)<br> 
+156.4  Chandra     1.93(+0.39/-0.32)e-14  This work<br><br> 
+ 
+*Flux units: erg s^-1 cm^-2; all uncertainties are 90% confidence interval<br><br> 
+ 
+Current post-merger models suggest that the origin of the X-rays could be afterglow emission from either a mildly-relativistic cocoon or a structured jet. For a cocoon, the continued rise of X-ray emission suggest that the cocoon has not yet reached a deceleration phase. For a structured jet, the rising X-ray emission suggest emission from the jet core has not yet entered the observed line of sight. Continued monitoring of GW170817 will be critical for discriminating between these and other models.<br><br> 
+ 
+NB: Another ~30 ks of Chandra observations are forthcoming.<br><br> 
+ 
+We thank Belinda Wilkes and the Chandra scheduling, data processing, and archive teams for making these observations possible.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11245 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11245> GW170817/GRB170817A: Updated results from the full Chandra dataset </a></TD>
+<TR  valign=top><TD class="rnum" > 11243 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11243> GW170817/GRB170817A: Preliminary results of Chandra monitoring </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11242 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11242> LIGO/Virgo GW170817: Chandra X-ray Emission Continues to Rise ~156 Days Post-Merger </a></TD>
+<TR  valign=top><TD class="rnum" > 11037 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11037> LIGO/Virgo GW170817: Chandra X-ray brightening of the counterpart 108 days since merger </a></TD>
+<TR  valign=top><TD class="rnum" > 10856 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10856> Catalina limits for prior outbursts from GW170817 counterpart SSS17a </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

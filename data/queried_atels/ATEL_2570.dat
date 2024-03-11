@@ -1,0 +1,144 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2570: A 4.2 Day Period in the X-ray Pulsar IGR J16393-4643 from Swift/BAT and RXTE/PCA Observations </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:20 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2569">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2571">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2570%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">A 4.2 Day Period in the X-ray Pulsar IGR J16393-4643 from Swift/BAT and RXTE/PCA Observations</h1></CENTER>
+<P ALIGN=CENTER>ATel #2570; <EM> <STRONG><A HREF="mailto:corbet@umbc.edu">R. H.D. Corbet (UMBC/NASA GSFC), H. A. Krimm (USRA/NASA GSFC), S. D. Barthelmy (NASA GSFC), W. H. Baumgartner (UMBC/NASA GSFC), C. B. Markwardt (UMCP/NASA GSFC), G. K. Skinner (UMCP/NASA GSFC), J. Tueller (NASA GSFC)</A></STRONG><BR> on <STRONG>16 Apr 2010; 23:37 UT</STRONG><BR><EM>Credential Certification:  Robin Corbet (Robin.Corbet@nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Star</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+The 910s X-ray pulsar IGR J16393-4643 was reported by Thompson et  
+al. (2006, ApJ 649, 373) to have a 3.6875 +/-0.0006 day orbital period  
+from a pulse timing analysis, although other solutions with orbital  
+periods of 50.2 and 8.1 days could not be excluded. Thompson et  
+al. proposed, on the basis of their orbital parameters, that IGR  
+J16393-4643 is a supergiant wind-accretion powered HMXB. Nespoli et  
+al. (2010, A&A in press, arXiv:0910.0990) instead suggest that this is  
+a symbiotic X-ray binary with a 50 day period.  
+<p>  
+  
+We have analyzed light curves of IGR J16393-4643 obtained with: (i)  
+the Swift BAT (15 - 50 keV) obtained between 2005-02-12 and 2010-04-13  
+(MJD 53,413 - 55,299); and (ii) RXTE PCA Galactic bulge scans (2 - 10  
+keV) obtained between 2004-06-07 and 2010-04-11 (MJD 53,163 - 55,297).  
+No modulation is seen in either light curve at any of the possible  
+orbital periods reported by Thompson et al. (2006). Instead, highly  
+significant modulation at a period near 4.24 days is seen in both  
+light curves.  
+<p>  
+In order to characterize the modulation we fitted sine waves   
+to the two light curves independently and derived:<br>  
+Tmax (BAT) = MJD 54,352.50 (+/- 0.09) + n x 4.2368 (+/- 0.0007)<br>  
+Tmax (PCA) = MJD 54,352.39 (+/- 0.11) + n x 4.2371 (+/- 0.0007)<br>  
+where Tmax is the time of maximum flux.  
+<p>  
+The mean count rates are 0.0013 cts/cm2/s for the BAT (approximately 6  
+mCrab) and 22.9 +/- 0.4 cts/s for the RXTE PCA. For both light curves,  
+the semi-amplitude of the modulation divided by the mean flux is  
+approximately 25%.  
+<p>  
+The 4.24 day period is likely to be the orbital period of this  
+system. This period is sufficiently close to the 3.7 day period of  
+Thompson et al. (2006) that the source's location in the HMXB orbital  
+period/pulse period diagram (Corbet 1986, MNRAS, 220, 1047) is  
+essentially unchanged. IGR J16393-4643 is therefore still likely to be  
+a supergiant HMXB and a symbiotic system can be excluded.  Our period  
+does not coincide with any of the periods suggested by Thompson et  
+al. (2006). However, the pulse timing analysis performed by these  
+authors was challenging due to the ambiguities in orbital parameters  
+that came from the use of three widely separated observations, and an  
+unknown pulse period change between the observations.  
+<p>  
+This telegram made use of Swift/BAT transient monitor results provided  
+by the Swift/BAT team.
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://heasarc.gsfc.nasa.gov/docs/swift/results/transients/weak/IGRJ16393-4643/">Scaled Map Transient Analysis for IGR J16393-4643</A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

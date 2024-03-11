@@ -1,0 +1,127 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3237: MAXI/GSC detection of brightening of a transient LMXB 4U1608-52 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:42 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3236">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3238">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3237%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC detection of brightening of a transient LMXB 4U1608-52</h1></CENTER>
+<P ALIGN=CENTER>ATel #3237; <EM> <STRONG><A HREF="mailto:nkawai@phys.titech.ac.jp">M. Suguzaki(RIKEN), H. Negoro(Nihon U.), N. Kawai(Tokyo Tech), S. Ueno, H. Tomida, M. Kohama, M. Ishikawa (JAXA), T. Mihara, Y. E. Nakagawa, M. Serino, T. Yamamoto, T. Sootome, M. Matsuoka, S. Ishikawa (RIKEN),  M. Morii, K. Sugimori, R. Usui, T. Toizumi (Tokyo Tech), A. Yoshida, K. Yamaoka, S. Nakahira (AGU), H. Tsunemi, M. Kimura, H. Kitayama (Osaka U.),  M. Nakajima, H. Ozawa, F. Suwa (Nihon U.),  Y. Ueda, N. Isobe, S. Eguchi, K. Hiroi, M. Shidatsu (Kyoto U.), A. Daikyuji (Miyazaki U.), Y. Tsuboi, A. Uzawa,  T. Matsumura, K. Yamazaki (Chuo U.) report on behalf of the MAXI team</A></STRONG><BR> on <STRONG>26 Mar 2011; 04:18 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Nobuyuki Kawai (nkawai@phys.titech.ac.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3248">3248</a>,   <A HREF="https://www.astronomerstelegram.org/?read=6550">6550</a>,   <A HREF="https://www.astronomerstelegram.org/?read=9330">9330</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>MAXI/GSC detected X-ray brightening of a LMXB, 4U1608-52.  
+The source flux began to increase steeply on 2011 March 24.0 (MJD=55644.0), 
+and reached about 0.5 Crab (4-10 keV) on 2011 March 25 (MJD 55645). 
+It indicates that the source has entered a new active state.  
+Swift/BAT also detected the beginning of this outburst on March 23 
+(http://swift.gsfc.nasa.gov/docs/swift/results/transients/H1608-522/). 
+The latest flux on March 26.0, ~ 0.8 Crab (4-10 keV), is comparable to 
+the maximum flux in the last outburst observed in 2010 March (ATEL #<A href=https://www.astronomerstelegram.org/?read=2462>2462</A>). 
+The latest light curve and image will be placed at the following URL:<A href="http://maxi.riken.jp/top/index.php?cid=1&jname=J1612-524"> http://maxi.riken.jp/top/index.php?cid=1&jname=J1612-524 </A> </P>
+<P ALIGN=CENTER><EM><A HREF="http://maxi.riken.jp/top/index.php?cid=1&amp;jname=J1612-524">4U1608-52 MAXI/GSC Light Curve</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 9356 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9356> Three transient X-ray sources during the INTEGRAL revolution 1710 </a></TD>
+<TR  valign=top><TD class="rnum" > 9330 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9330> MAXI/GSC detection of a new X-ray outburst from the LMXB 4U 1608-52 </a></TD>
+<TR  valign=top><TD class="rnum" > 6550 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6550> MAXI/GSC detection of a new X-ray outburst from the LMXB 4U 1608-52 </a></TD>
+<TR  valign=top><TD class="rnum" > 5990 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5990> The neutron star LMXB transient 4U 1608-52 is evolving towards the hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 5135 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5135> The neutron star system 4U 1608-52 has returned to the hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 5113 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5113> A possible radio counterpart to the neutron star X-ray binary 4U1608-52 </a></TD>
+<TR  valign=top><TD class="rnum" > 5094 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5094> The neutron star transient 4U 1608-52 has left the hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 4478 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4478> MAXI/GSC detection of brightening of a transient LMXB 4U1608-52 </a></TD>
+<TR  valign=top><TD class="rnum" > 3248 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3248> INTEGRAL detection of 4U 1608-522 during the ongoing outburst </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3237 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3237> MAXI/GSC detection of brightening of a transient LMXB 4U1608-52 </a></TD>
+<TR  valign=top><TD class="rnum" > 2467 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2467> Spectral transition of 4U 1608-522 during the undergoing 2010  outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2464 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2464> INTEGRAL observation of renewed activity from 4U 1608-522 </a></TD>
+<TR  valign=top><TD class="rnum" > 2462 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2462> MAXI/GSC detection of brightening of a transient LMXB 4U 1608-522 </a></TD>
+<TR  valign=top><TD class="rnum" > 2461 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2461> SuperAGILE detection of an X-ray burst from 4U 1608-522 </a></TD>
+<TR  valign=top><TD class="rnum" > 2264 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2264> 4U 1608-52 is back to quiescence after its 2007-2009 outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1113 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1113> 4U 1608-522 in X-ray outburst </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

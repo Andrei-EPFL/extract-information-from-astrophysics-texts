@@ -1,0 +1,142 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14382: Upper limits on the radio fluence of the most recent X-ray bursts from SGR1935+2154 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:30 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14381">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14383">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14382%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Upper limits on the radio fluence of the most recent X-ray bursts from SGR1935+2154</h1></CENTER>
+<P ALIGN=CENTER>ATel #14382; <EM> <STRONG><A HREF="mailto:franz.kirsten@chalmers.se">Franz Kirsten (Chalmers/OSO, Sweden), Jakob van den Eijnden (U. of Oxford, England), Mark Snelders (U. of Amsterdam, The Netherlands), Kenzie Nimmo (ASTRON, U. of Amsterdam, The Netherlands), Jason Hessels (ASTRON, U. of Amsterdam, The Netherlands), Marcin Gawronski (NCU, Torun, Poland), Jun Yang (Chalmers/OSO, Sweden), Roman Feiler (NCU, Torun, Poland)</A></STRONG><BR> on <STRONG>9 Feb 2021; 20:50 UT</STRONG><BR><EM>Credential Certification: Franz Kirsten (franz.kirsten@chalmers.se)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Transient, Fast Radio Burst, Magnetar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14395">14395</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>All of Fermi GBM, Konus Wind, GECAM, and Swift-BAT reported several bright bursts during the recent X-ray activity of SGR1935+2154 (GCN circulars GCN #<A href=http://gcn.nasa.gov/circulars/29363>29363</A>, #<A href=http://gcn.nasa.gov/circulars/29365>29365</A>, #<A href=http://gcn.nasa.gov/circulars/29373>29373</A>, #<A href=http://gcn.nasa.gov/circulars/29374>29374</A>, #<A href=http://gcn.nasa.gov/circulars/29388>29388</A> and ATel #<A href=https://www.astronomerstelegram.org/?read=14359>14359</A>). We were observing the source at multiple radio frequencies during the following bursts:<br> 
+<br> 
+29 Jan 2021 07:00:00.99 UTC (ATel #<A href=https://www.astronomerstelegram.org/?read=14359>14359</A>, GCN #<A href=http://gcn.nasa.gov/circulars/29373>29373</A>)<br> 
+29 Jan 2021 10:35:39.94 UTC (ATel #<A href=https://www.astronomerstelegram.org/?read=14359>14359</A>)<br> 
+29 Jan 2021 15:23:29.92 UTC (ATel #<A href=https://www.astronomerstelegram.org/?read=14359>14359</A>)<br> 
+02 Feb 2021 12:54:27.00 UTC (GCN #<A href=http://gcn.nasa.gov/circulars/29388>29388</A>)<br> 
+<br> 
+During the three bursts on 29 Jan 2021 we observed with the Westerbork (Wb) single 25-m dish RT1 (P-band, 300.0-364.0 MHz) and the Onsala (O8) 25-m telescope (L-band, 1360-1488 MHz). On 2 Feb 2021 we observed also with the Torun 32-m telescope (C-band, 4550-4806 MHz) in addition to Wb and O8.<br>  
+<br> 
+We used a custom built pipeline to search the baseband recordings. This pipeline first creates channelised filterbank files (Stokes I) which are then searched for bursts with Heimdall (using the DM-range 332.7 +/- 50 pc/cm^3). Potential candidates are classified with FETCH (Agarwal et al. 2020). Neither the automated pipeline nor a manual search around -10/+30 seconds of the reported X-ray burst times lead to a detection. Thus we can constrain the fluence of any potential bursts coincident with the X-ray bursts to be lower than 78 Jy ms, 8 Jy ms and 3 Jy ms at P-, L-, and C-band, respectively (7-sigma detection threshold for the automated pipeline).<br> 
+<br> 
+We also performed a preliminary analysis of the overlapping Fermi/GBM bursts on 29 Jan 2021. We find that the spectral parameters, when fitting each burst with a double blackbody model, are consistent with typical X-ray bursts seen from SGR 1935+2154 (Lin et al. 2020). They are, on the contrary, not consistent with the spectrum seen during the anomalous, hard X-ray burst with contemporaneous radio burst emission (Mereghetti et al. 2020). The same holds for the spectral parameters reported for the 02 Feb 2021 Fermi/GBM bursts (GCN #<A href=http://gcn.nasa.gov/circulars/29388>29388</A>). The fluences of all four X-ray bursts are similar to that of the anomalous, hard X-ray burst; if a contemporaneous radio burst of similar fluence (1.5 MJy ms; Bochenek et al. 2020) had occurred, it would have been detected given our sensitivity.<br> 
+<br> 
+We also observed the source during the following times <br> 
+30 Jan 2021 0530-1245 UTC<br> 
+31 Jan 2021 0530-1045 UTC<br> 
+01 Feb 2021 0515-1345 UTC<br> 
+02 Feb 2021 0430-1800 UTC<br> 
+03 Feb 2021 0430-1800 UTC<br> 
+<br> 
+No radio bursts have been found as of yet. We will continue to monitor the source regularly. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14396 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14396> Erratum to ATEL 14395 </a></TD>
+<TR  valign=top><TD class="rnum" > 14395 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14395> Upper limits on the continuum radio emission of SGR J1935+2154 from uGMRT observations </a></TD>
+<TR  valign=top><TD class="rnum" > 14388 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14388> Swift observation of the magnetar SGR 1935+2154 following the detection of several bursts </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14382 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14382> Upper limits on the radio fluence of the most recent X-ray bursts from SGR1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 14359 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14359> Fermi GBM Observations of SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13816 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13816> MWA low-frequency radio imaging of SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13799 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13799> Radio pulsation and imaging study of SGR J1935+2154 with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13777 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13777> Radio pulsation and imaging study of SGR J1935+2154 with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13769 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13769> A search for radio pulsations from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13739 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13739> Search for radio bursts from SGR 1935+2154 at 408 MHz with the Northern Cross </a></TD>
+<TR  valign=top><TD class="rnum" > 13726 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13726> Arecibo search for radio bursts following a previous SGR-like activity from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13713 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13713> A Search for Radio Bursts and Periodic Emission from SGR 1935+214 at High Radio Frequencies using the Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 13707 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13707> A LOFAR high time resolution search for radio bursts from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13699 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13699> A highly polarised radio burst detected from SGR 1935+2154 by FAST </a></TD>
+<TR  valign=top><TD class="rnum" > 13684 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13684> Independent detection of the radio burst reported in ATel #13681 with STARE2 </a></TD>
+<TR  valign=top><TD class="rnum" > 13681 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13681> A bright millisecond-timescale radio burst from the direction of the Galactic magnetar SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 13678 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13678> Burst forest from SGR 1935+2154 as detected with NICER </a></TD>
+<TR  valign=top><TD class="rnum" > 13675 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13675> A Forest of Bursts from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

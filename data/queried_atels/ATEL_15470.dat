@@ -1,0 +1,129 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15470: Detection of X-ray reflection in MAXI J1816-195 with the NuSTAR </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:04 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15469">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15471">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15470%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Detection of X-ray reflection in MAXI J1816-195 with the NuSTAR</h1></CENTER>
+<P ALIGN=CENTER>ATel #15470; <EM> <STRONG><A HREF="mailto:jaiverdhan.chauhan@montana.edu">Jaiverdhan Chauhan, Anne Lohfink (Montana State University), Priya Bharali (MGGAC, Mahe, Puducherry, India), Manoj Mandal (Midnapore City College, India), Paul Draghis (University of Michigan), Sabyasachi Pal (Midnapore City College, India),  Andrea Sanna (University of Cagliari)</A></STRONG><BR> on <STRONG>25 Jun 2022; 00:51 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Jaiverdhan Chauhan (jaiverdhan.chauhan@montana.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>On 2022 June 7, an uncatalogued X-ray transient was detected by MAXI (ATel #<A href=https://www.astronomerstelegram.org/?read=15418>15418</A>), and its location was then determined by Swift (ATel #<A href=https://www.astronomerstelegram.org/?read=15421>15421</A>). NICER has detected 528 Hz pulsations and a thermonuclear burst, leading to the source being classified as an accretion-powered millisecond pulsar (ATel #<A href=https://www.astronomerstelegram.org/?read=15425>15425</A>). Further, NICER also measured the binary orbital period of the source to be 17402.27 s (ATel #<A href=https://www.astronomerstelegram.org/?read=15431>15431</A>). MAXI J1816-195 was not detected in the radio frequency band (6.86 and 8.45 GHz) with the Yamaguchi Interferometer (ATel #<A href=https://www.astronomerstelegram.org/?read=15437>15437</A>). The source has not been detected in the optical and NIR band (ATel #<A href=https://www.astronomerstelegram.org/?read=15427>15427</A>, #<A href=https://www.astronomerstelegram.org/?read=15445>15445</A>, #<A href=https://www.astronomerstelegram.org/?read=15458>15458</A>) but a probable IR counterpart was reported in ATel #<A href=https://www.astronomerstelegram.org/?read=15467>15467</A>. 
+ 
+NuSTAR observed MAXI J1816-195 on 2022 June 23 beginning at 10:31:52.000 (UTC) for a total exposure time of 40 ks. The source was detected at the location of RA (J2000) = 18h 16m 52.1256s, Dec (J2000) = â19d 37m 58.727s. The average background-subtracted NuSTAR count rate was 97+/-2 cts/s (both detectors combined). We detected the 528 Hz pulsation in the NuSTAR data and we also observed two thermonuclear bursts, where the maximum count rate of the bursts was ~2656 cts/s (background-subtracted).  
+ 
+A preliminary spectral analysis revealed a spectrum describable by a disk blackbody and cut-off power-law with X-ray reflection features. We include low-energy Swift/XRT data (ATel #<A href=https://www.astronomerstelegram.org/?read=15467>15467</A>), and model our initial spectra with the blackbody accretion disk model and the self-consistent ionized reflection model. We found an absorption column of NH=2.65+/-0.13 x 10^22 cm^-2, a disk temperature of 0.49+/-0.03 keV, a photon index of 1.76+/-0.07, and a high energy cut-off of 32+/-4 keV. We calculated the unabsorbed total X-ray flux and disk flux to be ~3.5e-9 erg/s/cm^2  and ~5.3e-10 erg/s/cm^2, respectively, in the energy band 0.5 â 65.0 keV. For our initial fitting the reduced chi2/dof = 1.06/1714. 
+ 
+We thank the NuSTAR SOC Team for making these observations possible. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15769 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15769> Radio and X-ray observations of the AMXP MAXI J1816-195 in quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 15506 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15506> MAXI J1816-195: Swift/XRT detection of a dust scattered halo </a></TD>
+<TR  valign=top><TD class="rnum" > 15501 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15501> Near-IR observations of the accreting millisecond X-ray pulsar MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15484 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15484> Further radio detections of the AMXP MAXI J1816-195 from MeerKAT and ATCA </a></TD>
+<TR  valign=top><TD class="rnum" > 15481 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15481> VLA Radio Detection of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15479 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15479> New optical and IR counterpart of MAXIJ1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15471 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15471> Insight-HXMT detects hard X-ray pulsation from MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15470 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15470> Detection of X-ray reflection in MAXI J1816-195 with the NuSTAR </a></TD>
+<TR  valign=top><TD class="rnum" > 15468 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15468> Optical observations of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15467 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15467> MAXI J1816-195: Corrected Swift/XRT localization and IR counterpart </a></TD>
+<TR  valign=top><TD class="rnum" > 15458 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15458> Search for near-infrared counterpart of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15445 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15445> Search for an optical and NIR counterpart of the newly discovered Accreting Millisecond X-ray Pulsar MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15437 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15437> Search for a radio counterpart of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15431 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15431> NICER measures the binary orbit of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15427 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15427> Search for an optical counterpart of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15426 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15426> Swift follow-up of the newly discovered accreting millisecond X-ray pulsar MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15425 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15425> NICER detects 528 Hz pulsations and a thermonuclear X-ray burst from MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15421 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15421> MAXI J1816-195: Swift Localization of this new transient  </a></TD>
+<TR  valign=top><TD class="rnum" > 15418 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15418> MAXI/GSC discovered a new X-ray transient MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

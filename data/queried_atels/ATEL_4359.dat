@@ -1,0 +1,148 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #4359: New outburst of X-ray transient in M 31 GC Bol 128 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:17 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=4358">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=4360">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.4359%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">New outburst of X-ray transient in M 31 GC Bol 128</h1></CENTER>
+<P ALIGN=CENTER>ATel #4359; <EM> <STRONG><A HREF="mailto:wnp@mpe.mpg.de">F. Hofmann, W. Pietsch, J. Greiner, F. Haberl, M. Henze (Max-Planck-Institut fuer extraterrestrische Physik, MPE)</A></STRONG><BR> on <STRONG>7 Sep 2012; 17:22 UT</STRONG><BR><EM>Credential Certification: Wolfgang Pietsch (wnp@mpe.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Monitoring observations of the M 31 central region with the X-ray telescope 
+(XRT) on board the Swift satellite show a new outburst of an X-ray transient. 
+The position of the transient was derived from the brightest observation after correcting 
+systematic offsets (using the catalog of Kaaret 2002, ApJ, 578, 114)  
+to RA = 00h42m47.96s, Dec = 
++41d11'14.9" (&plusmn 5", J2000, 90% confidence level). The transient is first 
+detected in observation 0035336064, starting on 2012-08-12.48 UT. In earlier 
+observations in 2012 with XMM-Newton EPIC, Chandra HRC I, and Swift XRT, the 
+transient is not visible. We only give a 3&sigma upper limit for the last Swift 
+observation seven days before the outburst. After this Swift observation, the  
+source brightened at least by a factor of 3. Compared to the last Chandra HRC I  
+upper limit (ObsID 13281, starting on 2012-06-01.90 UT) the transient brightened  
+by at least a factor  
+of 40. Absorption corrected luminosities in the 0.5-8.0 keV 
+band have been calculated using a foreground column density of  
+N<sub>H</sub> = 1.1 &times; 10<SUP>21</SUP> cm<SUP>-2</SUP>, assuming a power 
+law spectrum with a photon index of 1.61 and a distance of 780 kpc to M 31 (see 
+below). 
+<br> 
+<pre>  
+Swift ObsID Exposure  MJD        Count rate     Luminosity 
+            [s]       [d]        [10<SUP>-2</SUP> ct/s]    [10<SUP>37</SUP> erg/s] 
+             
+0035336063  2043      56144.13  < 0.59        < 1.91 
+0035336064   904      56151.48    0.91 &plusmn 0.4    2.95 &plusmn 1.29 
+0035336065  2058      56159.90    0.55 &plusmn 0.2    1.77 &plusmn 0.68 
+0035336066   959      56167.58    1.32 &plusmn 0.5    4.27 &plusmn 1.49 
+0035336067  1558      56171.58    1.29 &plusmn 0.4    4.17 &plusmn 1.20 
+0035336068  1566      56175.54    1.93 &plusmn 0.4    6.26 &plusmn 1.39 
+</pre> 
+<br> 
+In ObsID 0035336068 we detect about 30 counts from the source extending to 
+energies of about 5 keV, indicating a hard X-ray spectrum. The source position 
+correlates well within the errors with GC candidate Bol 128 from  
+the Revised Bologna Catalog of M 31 globular clusters (Galleti et. al. 2004, A&A, 416, 917). <br> 
+<br> 
+Previous X-ray detections of a transient in Bol 128 are reported for 1990, 
+1995 and 2004 (see Stiele et. al. 2008, A&A, 480, 599). A hard X-ray spectrum was derived 
+from XMM-Newton observations with parameters used for the luminosity estimates above. The detections in 1990 and 1995 
+were obtained from ROSAT HRI data (1RXH J004247.8+411107, 
+source number 51 in Primini et. al. 1993, ApJ, 410, 615). The outburst in 2004 
+is covered by XMM-Newton EPIC and Chandra ACIS observations (see also Voss & 
+Gilfanov 2007, A&A, 468, 49). We interpret our detection as the fourth detected outburst 
+of a low mass X-ray binary in Bol 128. The maximum luminosity during the 2012 outburst  
+maximum is similar as in previous ones. The recurrence time of outbursts is about five years. 
+<br> 
+<br> 
+We would like to thank the Swift Team for making these observations possible, in 
+particular N. Gehrels, the duty scientists as well as the science planners. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

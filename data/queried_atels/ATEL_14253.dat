@@ -1,0 +1,131 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14253: Las Campanas spectroscopic classification of young optical transients </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:26 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14252">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14254">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14253%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Las Campanas spectroscopic classification of young optical transients</h1></CENTER>
+<P ALIGN=CENTER>ATel #14253; <EM> <STRONG><A HREF="mailto:ccontreras@carnegiescience.edu">Regis Cartier (CTIO/NOIRLab), Carlos Contreras(LCO), Alberto Pasten(LCO) and Carla Fuentes (LCO)</A></STRONG><BR> on <STRONG>9 Dec 2020; 06:10 UT</STRONG><BR>Distributed as an Instant Email Notice Supernovae<BR><EM>Credential Certification: Carlos Contreras (ccontreras@carnegiescience.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We report the spectroscopic classification of transients discovered by Zwicky Transient Facility (https://www.ztf.caltech.edu/; Kulkarni et al. 2018, ATel #<A href=https://www.astronomerstelegram.org/?read=11266>11266</A>) and by the All Sky Automated Survey for SuperNovae ASAS-SN (see Shappee et al. 2014, ApJ, 788, 48 and<A href="http://www.astronomy.ohio-state.edu/~assassin/index.shtml"> http://www.astronomy.ohio-state.edu/~assassin/index.shtml </A> ). The ZTF data stream was processed through ALeRCe(https://snhunter.alerce.online/). The observations were performed with the IMACS spectrograph mounted on Walter Baade 6.5-m Magellan telescope on Las Campanas Observatory. 
+ 
+We used SNID (Blondin and Tonry, 2007, ApJ, 666, 1024) cross-correlation software to classify the SN candidates spectra. 
+We found ZTF20acuxihb and ZTF20acuxrzj spectra match SNe II-P around maximum light. 
+ZTF20acuwwcx, ZTF20acuxpwz, ZTF20acuzfpk and ASASSN-20pf spectra match young SNe-Ia before maximum light. 
+ZTF20acuxjus does a good fit a SN-Ic around maximum, while the nature of ZTF20acvmzfv keeps unclear. 
+ 
+</p> 
+ 
+<pre> 
+Survey name  |  RA (J2000)   |  Dec (J(2000)|    UT    |  z     | Type     | Phase(SNID) | Notes 
+<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020abqj>AT2020abqj</a>   |  07:21:16.112 | +22:20:53.73 | Dec07.31 |  ---   | Var. Star|    ---      |  --- 
+ASASSN-20pf  |  08:21:32.626 | -80:34:01.06 | Dec07.33 | 0.024  | SN Ia    |  -7 to -4 d | (2,5) 
+ZTF20acuxihb |  23:59:57.081 | +04:54:06.62 | Dec07.09 | 0.031  | SN II    |   young     | (1) 
+ZTF20acuwwcx |  22:11:07.095 | -13:57:46.4  | Dec07.07 | 0.088  | SN Ia    |  -7 to -4 d | (1,5) 
+ZTF20acuxjus |  00:47:18.922 | +00:24:18.15 | Dec07.12 | 0.058  | SN Ic    |   near max. | (1,3,5) 
+ZTF20acuxpwz |  02:40:25.485 | -01:11:48.65 | Dec07.19 | 0.139  | SN Ia    |  -7 to -4 d | (1,5) 
+ZTF20acuxrzj |  00:37:44.655 | -05:12:22.42 | Dec07.16 | 0.045  | SN II    |   young     | (1) 
+ZTF20acuzfpk |  05:13:33.682 | -19:30:05.66 | Dec07.29 | 0.057  | SN Ia    |   young     | (2) 
+ZTF20acvbvyb |  03:04:50.724 | -01:10:50.10 | Dec07.22 | 0.111  | SN Ia-91T|   near max. | (2,5) 
+ZTF20acvmzfv |  01:00:34.040 | -08:07:00.67 | Dec08.08 | 0.060  | SN?      |   young     | (1,4) 
+</pre> 
+ 
+<pre> 
+(1) Redshift measured from host galaxy narrow emission lines. 
+(2) Host galaxy redshift from NED. 
+(3) Similar to <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2004aw>SN 2004aw</a> near maximum light. 
+(4) The object shows a blue spectrum with very broad spectral features. In particular, a broad  spectral feature between 613 and 680 nm could be attributed to Halpha. The object is located in a faint host at z=0.060. At this redshift the absolute magnitude at the discovery was -17.9. A deep non-detection is reported by ZTF two days prior discovery. Follow-up observations are encouraged. 
+(5) Phase relative to maximum light estimated using SNID. 
+ 
+</pre> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

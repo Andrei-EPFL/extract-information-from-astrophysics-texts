@@ -1,0 +1,113 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13752: Fermi-LAT detection of the first bright gamma-ray flare from the FSRQ TXS 2032+117 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:10 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13751">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13753">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13752%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Fermi-LAT detection of the first bright gamma-ray flare from the FSRQ TXS 2032+117</h1></CENTER>
+<P ALIGN=CENTER>ATel #13752; <EM> <STRONG><A HREF="mailto:sara.buson@gmail.com">G. Principe (INAF - Istituto di Radioastronomia),  on behalf of the Fermi Large Area Telescope Collaboration</A></STRONG><BR> on <STRONG>22 May 2020; 16:08 UT</STRONG><BR><EM>Credential Certification: Sara Buson (sara.buson@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Gamma Ray, >GeV, AGN, Blazar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13796">13796</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+The Large Area Telescope (LAT), one of the two instruments on the Fermi Gamma-ray Space Telescope, has observed gamma-ray flaring activity from a source positionally consistent with the flat-spectrum radio quasar TXS 2032+117, also known as 4FGL J2034.6+1154 (The Fermi-LAT collaboration 2020, ApJS, 247, 33), with coordinates R.A. = 308.6546 deg, Decl. = +11.9087 deg (J2000; Beasley et al. 2002, ApJS, 141, 1), and redshift z=0.607 (Sowards-Emmerd et al. 2003, ApJ, 590, 1).   
+<p> 
+Preliminary analysis indicates that this source was in an elevated gamma-ray emission state on 21 May 2020, with a daily averaged gamma-ray flux (E>100MeV) of (1.7+/-0.3) X 10^-6 photons cm^-2 s^-1 (statistical uncertainty only). The latter corresponds to a flux increase of a factor of 70 relative to the average flux reported in the fourth Fermi-LAT catalog (4FGL). This is the highest LAT daily flux ever observed for this source. The corresponding photon index is 2.2+/-0.1, and is significantly smaller than the 4FGL value of 2.5+/-0.1.  
+<p> 
+Because Fermi normally operates in an all-sky scanning mode, regular gamma-ray monitoring of this source will continue. This source is being added to the "LAT Monitored Sources" and consequently, a preliminary estimation of the daily gamma-ray flux observed by Fermi-LAT will be publicly available (<A href="http://fermi.gsfc.nasa.gov/ssc/data/access/lat/msl_lc/"> http://fermi.gsfc.nasa.gov/ssc/data/access/lat/msl_lc/ </A>  ). We encourage multifrequency observations of this source. For this source, the Fermi-LAT contact person is Giacomo Principe (giacomo.principe@inaf.it). 
+<p> 
+The Fermi-LAT is a pair conversion telescope designed to cover the energy band from 20 MeV to greater than 300 GeV. It is the product of an international collaboration between NASA and DOE in the U.S. and many scientific institutions across France, Italy, Japan and Sweden. 
+<p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13796 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13796> Optical Flare in the gamma-ray active FSRQ PKS 2032+117 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13752 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13752> Fermi-LAT detection of the first bright gamma-ray flare from the FSRQ TXS 2032+117 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

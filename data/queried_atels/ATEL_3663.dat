@@ -1,0 +1,160 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3663: Swift Detection of an Intermediate Duration Burst from SAX J1712.6-3739  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:56 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3662">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3664">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3663%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift Detection of an Intermediate Duration Burst from SAX J1712.6-3739 </h1></CENTER>
+<P ALIGN=CENTER>ATel #3663; <EM> <STRONG><A HREF="mailto:palmer@lanl.gov">David Palmer (LANL) on behalf of the Swift team</A></STRONG><BR> on <STRONG>27 Sep 2011; 03:42 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: David M. Palmer (palmer@lanl.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Neutron Star, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>On September 26, 2011, 20:11:28 UT, BAT detected high flux from a 
+location consistent  SAX J1712.6-3739, an LMXB.  Swift 
+slewed immediately to the source.  The BAT on-board calculated 
+location is  
+
+<P> 
+(RA, Dec) = (258.161, -37.649) = (17h 12m 39s, -37d 38' 56") (J2000) 
+
+<P>with an uncertainty of 3 arcmin (radius, 90% containment, including 
+systematic uncertainty). 
+
+<P> 
+Based on downlinked BAT data from T-120s to T+300s, the emission started 
+at T-75s, rising smoothly to a peak at T+100s, and declining to near 
+zero at T+200s.  The counts are almost all in the 15-25 keV band.  Over 
+the time interval T-74s to T+188s the data are well-fit by OTTB  
+(T~4.7 keV) or Blackbody (T~2.7 keV) models with fluence above  
+15 keV of ~1.7x10^-6 erg/cm^2 
+
+<P> 
+The XRT began observing the field at 20:13:25.9 UT, 117.4 seconds 
+after the BAT trigger. XRT found a bright X-ray source located at  
+
+<P> 
+(RA, Dec) = (258.1528, -37.6469) = (17h 12m 36.67s, Dec(J2000) = -37d 38' 48.8")  (J2000) 
+
+<P> 
+with an uncertainty of 5.9 arcseconds (radius, 90% containment). This 
+position is 15.6 arcseconds from the catalogued location of a known  
+X-ray source: 1RXS J171237.1-373834 in the ROSAT RASSBSC catalogue  
+(identified by SIMBAD with SAX J1712.6-3739 and positionally consistent  
+within the joint ROSAT-XRT uncertainty). 
+
+<P> 
+The XRT light curve shows near-constant emission until ~T+220s, followed 
+by high-amplitude variation on multiple timescales for at least 7 
+minutes.  Over T+120s to T+800s, the XRT spectrum is well fit by an 
+absorbed black-body, kT=2.18 +/- 0.07 keV and  
+N_H = 1.69 +/- 0.14 x 10^22 cm^-2.  The average absorption-corrected  
+flux is ~2x10^-8 erg/s/cm^2. 
+
+<P> 
+This timescale indicates that event is an intermediate duration burst 
+(typical timescale ~30 minutes), not a superburst (typical timescale ~10 
+hours), and not an ordinary Type I burst (typical timescale ~10 
+seconds).  (See Cumming et al. 2006, ApJ 646, 429.) 
+
+<P> 
+The history of this source includes an ordinary Type I burst seen by 
+BAT in July 2010 (ATel #<A href=https://www.astronomerstelegram.org/?read=2717>2717</A>; Strohmeyer & Baumgartner, 2010) and an 
+intermediate duration burst in 1999 found in RXTE/ASM archival data 
+(ATEL #<A href=https://www.astronomerstelegram.org/?read=2141>2141</A>; Kuulkers, 2009). 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 9882 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9882> MAXI/GSC detections of new superbursts from Ser X-1 and 4U 1705-44 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3663 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3663> Swift Detection of an Intermediate Duration Burst from SAX J1712.6-3739  </a></TD>
+<TR  valign=top><TD class="rnum" > 2717 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2717> Swift/BAT Observes a Thermonuclear X-ray Burst from SAX J1712.6-3739 </a></TD>
+<TR  valign=top><TD class="rnum" > 2141 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2141> RXTE/ASM observations of an intermediate-duration burst from SAX J1712.6-3739 </a></TD>
+<TR  valign=top><TD class="rnum" > 2140 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2140> RXTE/ASM observations of new superbursts from Ser X-1 and 4U 1636-536 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,141 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6457: AGILE detects enhanced gamma-ray emission from the FSRQ PKS 0502+049 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:23 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6456">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6458">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6457%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">AGILE detects enhanced gamma-ray emission from the FSRQ PKS 0502+049</h1></CENTER>
+<P ALIGN=CENTER>ATel #6457; <EM> <STRONG><A HREF="mailto:fabrizio.lucarelli@asdc.asi.it">F. Lucarelli (ASDC and INAF/OAR), C. Pittori and F. Verrecchia (ASDC and INAF/OAR), M. Tavani (INAF/IAPS and Univ. Roma Tor Vergata), A. Bulgarelli, V. Fioretti (INAF/IASF-Bo), E. Striani (CIFS and INAF/IAPS), S. Vercellone (INAF/IASF-Pa), G. Piano, I. Donnarumma (INAF/IAPS), M. Cardillo (INAF/OA-Arcetri and INAF/IAPS), F. Gianotti, M. Trifoglio (INAF/IASF-Bo), A. Giuliani, S. Mereghetti, P. Caraveo, F. Perotti (INAF/IASF-Mi), A. Chen (Wits University), A. Argan, E. Costa, E. Del Monte, Y. Evangelista, M. Feroci, F. Lazzarotto, I. Lapshov, L. Pacciani,  P. Soffitta, S. Sabatini, V. Vittorini (INAF/IAPS), G. Pucella, M. Rapisarda (ENEA-Frascati), G. Di Cocco, F. Fuschino, M. Galli, C. Labanti, M. Marisaldi (INAF/IASF-Bo), A. Pellizzoni, A. Trois (INAF/OA-Cagliari), M. Pilia (ASTRON, the Netherlands), G. Barbiellini, E. Vallazza (INFN Trieste), F. Longo (Univ. Trieste and INFN Trieste), A. Morselli, P. Picozza (INFN and Univ. Roma Tor Vergata), M. Prest (Univ. dell&#39;Insubria), P. Lipari, D. Zanello (INFN and Univ. Roma Sapienza), P. W. Cattaneo, A. Rappoldi (INFN Pavia), S. Colafrancesco (INAF/OAR and Wits University), N. Parmiggiani (University of Modena and Reggio Emilia), A. Ferrari (Univ. Torino and CIFS), P. Giommi (ASDC), L. Salotti, and G. Valentini (ASI)</A></STRONG><BR> on <STRONG>10 Sep 2014; 12:37 UT</STRONG><BR><EM>Credential Certification: Fabrizio Lucarelli (fabrizio.lucarelli@asdc.asi.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Gamma Ray, >GeV, Blazar, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=10801">10801</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>AGILE is detecting increased gamma-ray emission above 100 MeV from a source positionally consistent with the flat spectrum radio quasar PKS 0502+049. 
+<p> 
+Integrating from 2014-09-08 03:00 UT to 2014-09-10 03:00 UT, a preliminary maximum likelihood analysis yields a detection above 100 MeV positioned at Galactic coordinates (l,b) = (195.47, -20.81) +/- 0.6 (stat.) +/- 0.1 (syst.). The gamma-ray flux is F =(3.9 +/- 1.0) x 10E-6 ph/cm2/sec with a significance level above 6.0 sigma. 
+<p> 
+Flaring activity from this source has been recently reported by Fermi-LAT and Swift in ATel #<A href=https://www.astronomerstelegram.org/?read=6425>6425</A>. 
+<p> 
+This measurement was obtained with AGILE observing a large portion of the sky in spinning mode. Multifrequency observations of the source are strongly encouraged. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12260 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12260> MAGIC detects enhanced flux of VHE gamma rays from TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 11489 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11489> Optical and near-infrared polarimetric observations of the IceCube-170922A counterpart candidate TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 11430 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11430> Optical polarimetry of TXS 0506+056 (possible counterpart of IceCube-170922A) </a></TD>
+<TR  valign=top><TD class="rnum" > 11419 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11419> Fermi-LAT detection of enhanced gamma-ray activity and hard spectrum of TXS 0506+056, located inside the IceCube-170922A error region </a></TD>
+<TR  valign=top><TD class="rnum" > 10942 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10942> IceCube-171106A: Swift observations </a></TD>
+<TR  valign=top><TD class="rnum" > 10890 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10890> Subaru/FOCAS Optical Spectroscopy for a possible IceCube-170922A counterpart TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10861 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10861> VLA Radio Observations of the blazar TXS 0506+056 associated with the IceCube-170922A neutrino event </a></TD>
+<TR  valign=top><TD class="rnum" > 10845 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10845> Joint Swift XRT and NuSTAR Observations of TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10844 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10844> Kanata optical imaging and polarimetric follow-ups for possible IceCube counterpart TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10840 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10840> VLT/X-Shooter spectrum of the blazar TXS 0506+056 (located inside the IceCube-170922A error box) </a></TD>
+<TR  valign=top><TD class="rnum" > 10838 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10838> MAXI/GSC observations of IceCube-170922A and TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10833 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10833> VERITAS follow-up observations of IceCube neutrino event 170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10831 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10831> Optical photometry of TX0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10830 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10830> SALT-HRS observation of the blazar TXS 0506+056 associated with IceCube-170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10817 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10817> First-time detection of VHE gamma rays by MAGIC from a direction consistent with the recent EHE neutrino event IceCube-170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10802 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10802> HAWC gamma ray data prior to IceCube-170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10801 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10801> AGILE confirmation of gamma-ray activity from the IceCube-170922A error region </a></TD>
+<TR  valign=top><TD class="rnum" > 10799 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10799> Optical Spectrum of TXS 0506+056 (possible counterpart to IceCube-170922A) </a></TD>
+<TR  valign=top><TD class="rnum" > 10794 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10794> ASAS-SN optical light-curve of blazar TXS 0506+056, located inside the IceCube-170922A error region, shows increased optical activity </a></TD>
+<TR  valign=top><TD class="rnum" > 10792 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10792> Further Swift-XRT observations of IceCube 170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10791 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10791> Fermi-LAT detection of increased gamma-ray activity of TXS 0506+056, located inside the IceCube-170922A error region. </a></TD>
+<TR  valign=top><TD class="rnum" > 10787 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10787> H.E.S.S. follow-up of IceCube-170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10773 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10773> Search for counterpart to IceCube-170922A with ANTARES </a></TD>
+<TR  valign=top><TD class="rnum" > 7279 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7279> SMARTS Reports O/IR Flare of Blazar PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 6457 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6457> AGILE detects enhanced gamma-ray emission from the FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 6425 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6425> Fermi and Swift Observations of High Activity in the FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 4905 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4905> Swift detection of an X-ray flare from the flaring blazar PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 4870 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4870> NIR flare of FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 4868 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4868> Elevated radio fluxes in flaring FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 4858 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4858> Fermi LAT detection of a new gamma-ray flare from FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 3573 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3573> Fermi LAT detection of a GeV flare from MG1 J050533+0415 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

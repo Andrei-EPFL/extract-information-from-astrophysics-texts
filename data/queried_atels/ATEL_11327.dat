@@ -1,0 +1,115 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11327: NICER follow-up observations of the magnetar 1E 1048.1-5937 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11326">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11328">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11327%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NICER follow-up observations of the magnetar 1E 1048.1-5937</h1></CENTER>
+<P ALIGN=CENTER>ATel #11327; <EM> <STRONG><A HREF="mailto:tolga.guver@istanbul.edu.tr">T. Guver (Istanbul Univ.), T. Enoto (Kyoto Univ.), Z. Arzoumanian (NASA/GSFC), A. Harding (NASA/GSFC), K. Gendreau (NASA/GSFC), and the NICER Magnetars &amp; Magnetospheres Working Group</A></STRONG><BR> on <STRONG>21 Feb 2018; 05:25 UT</STRONG><BR><EM>Credential Certification: Tolga Guver (tolga.guver@istanbul.edu.tr)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Pulsar, Magnetar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Monitoring with the Gehrels <i>Swift</i> observatory's X-Ray Telescope detected an X-ray flux increase from the magnetar 1E 1048.1-5937 in January 2018 (Archibald et al., ATEL #<A href=https://www.astronomerstelegram.org/?read=11241>11241</A>). The Neutron star Interior Composition Explorer (NICER; Gendreau et al. 2012, SPIE Conference Series, Vol. 8443) performed two follow-up X-ray observations on January 30 (ObsID 1020240126) and February 6 (ObsID 1020240127), 2018, with exposures of 728 and 2520 seconds, respectively. </p> 
+ 
+<p>The recently acquired 0.7-8.0 keV NICER spectra were fit jointly with earlier data, including an 8.9 ks NICER dataset from late July and early August 2017, as well as an XMM-<i>Newton</i> EPIC-pn 0.3-8.0 keV observation from December 28, 2000 (ObsID 0112780401; Tiengo et al. 2002, A&A 383, 182). The spectra are successfully modeled (chi2/d.o.f. = 1.052 at 1079 d.o.f.) by a blackbody plus a power-law component, with independent parameters at each epoch, attenuated by interstellar absorption ('phabs' in XSPEC, Anders & Grevesse 1989 abundance), with the absorbing column-density linked across all datasets. We confirmed the increase in flux, to (2.2-2.3)E-11 erg/s/cm2 (absorbed) in the 0.5-10 keV band, during the last two NICER observations. Preliminary best-fit blackbody temperatures are 0.64-0.69 keV, with column density NH = (0.85+/-0.06)E22 cm-2 (1-sigma statistical uncertainty) and power-law photon index 2.2-3.9. In each observation, typical statistical uncertainties of the spectral parameters are at the level of a few percent.</p> 
+ 
+<p>The NICER observations of July-August 2017 show that, compared to its quiescent level in 2000, the source was already in a higher flux state, by almost a factor of three. In 2018, the flux increased further so that the source was approximately four times brighter than in quiescence. In contrast to conclusions drawn from past brightening episodes, where the dominant spectral change was found (Tam et al. 2008, ApJ 677, 573) to be in the power-law component, the derived 2018 spectral parameters suggest that this activation is mainly due to an increase in the blackbody emitting radius, which changed from ~1.6 km to ~3.4 km assuming a distance of 9 kpc (Durant & van Kerkwijk 2006, ApJ, 650, 1070).  In the 0.7-8.0 keV range, we also computed the pulsed fraction [defined as PF = (max - min)/(max + min) of the pulse profile folded with period 6.4629755 s] for the last NICER observation on February 6, 2018, and found PF ~48%, significantly lower than the 81% measured in the December 2000 XMM-<i>Newton</i> observation. A similar anticorrelation between flux and pulsed fraction has been reported several times for this source (Tiengo et al. 2005, A&A 437, 997; Gavriil et al. 2006, ApJ 641, 418; Tam et al. 2008, ApJ 677, 573; Dib, Kaspi, & Gavriil 2009, ApJ 702, 614).</p> 
+ 
+<p>These results are in agreement with the findings of Guver et al. (2015; ApJ 801, 48), where the authors modeled pulse profiles for this source using neutron star atmosphere models and inferred that the size of the hot spot changed from 80 degrees to 30 degrees from an outburst state in 2007 to quiescence in 2011. Such a change in the spot size was also suggested by Tam et al. (2008, ApJ 677, 573) as a reason for the observed anticorrelation between flux and pulsed fraction.</p> 
+ 
+<p>This work was supported by NASA through the NICER mission and the Astrophysics Explorers Program. It made use of data and software provided by the High Energy Astrophysics Science Archive Research Center (HEASARC), a service of the Astrophysics Science Division at NASA/GSFC and the High Energy Astrophysics Division of the Smithsonian Astrophysical Observatory.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 11327 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11327> NICER follow-up observations of the magnetar 1E 1048.1-5937 </a></TD>
+<TR  valign=top><TD class="rnum" > 11241 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11241> A Further Outburst from the Magnetar 1E 1048.1-5937 </a></TD>
+<TR  valign=top><TD class="rnum" > 9316 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9316> New Outburst of the Magnetar 1E 1048.1-5937 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

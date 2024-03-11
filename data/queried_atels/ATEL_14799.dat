@@ -1,0 +1,117 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14799: Low frequency observations of  magnetar Swift J1555.2-5402 with the uGMRT </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:43 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14798">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14800">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14799%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Low frequency observations of  magnetar Swift J1555.2-5402 with the uGMRT</h1></CENTER>
+<P ALIGN=CENTER>ATel #14799; <EM> <STRONG><A HREF="mailto:ssingh@ncra.tifr.res.in">Shubham Singh (NCRA-TIFR), Jayanta Roy (NCRA-TIFR)</A></STRONG><BR> on <STRONG>19 Jul 2021; 13:35 UT</STRONG><BR><EM>Credential Certification: Jayanta Roy (jroy@ncra.tifr.res.in)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Neutron Star, Soft Gamma-ray Repeater, Pulsar, Fast Radio Burst, Magnetar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>A new magnetar Swift J1555.2-5402, was discovered by Swift/BAT on 3rd June (Palmer et al. GCN #<A href=http://gcn.nasa.gov/circulars/30120>30120</A>). Further observations with Swift and NICER found a rotation period of 3.861 seconds for this new source ( ATel #<A href=https://www.astronomerstelegram.org/?read=14674>14674</A>). A slow down rate of 6.0E-11 s/s for this magnetar was reported by Israel et al. (ATel # <A href=https://www.astronomerstelegram.org/?read=14679>14679</A>). Magnetic field strength inferred from this slow down rate is 5E14 G. Earlier radio follow up with NASA DSN radio dish centred at 2.3 GHz and 8.4 GHz (ATel #<A href=https://www.astronomerstelegram.org/?read=14678>14678</A>) and Parkes UWL over 0.7 to 4 GHz (ATel #<A href=https://www.astronomerstelegram.org/?read=14680>14680</A>) reported non-detection limits for pulsations and bursts. We report results from a search of pulsation and burst with the uGMRT in band-4 (550-750 MHz). 
+ 
+We observed the source on 16th June (16:54:39-17:52:39 UT for 58 mins) and  30th June (15:53:54-17:09:54 UT for 76 mins). The band-4 filterbank was with 4096 channels over 200 MHz band-width sampled at 81.92 micro-second time-resolution.  Since the uGMRT can not observe sky below -54 degrees declination, the beam centre was off from the phase centre (set to the source coordinates 15h55m08.56s, -54d03m38.7s). Thus the offset of magnetar location from the pointing centre was varying during the scan from ~0.7-times of HPBW (~36' at 650 MHz) to ~1.8-times of HPBW. We searched for radio pulsations and bursts over a DM range of 0 to 2000 pc cm^-3. We used Fast Folding Algorithm (FFA, V. Morello et al. (2020)) for periodicity search and AstroAccelerate (Adamek and Armour 2020) for single pulse search. We did not find any radio emission, either pulsation or burst above a SNR of 5. We used detection of a nearby known pulsar J1602-5100 to calibrate the gain of the phased array beam. The corresponding 5-sigma upper limit of flux density for pulsation is 0.2 mJy (assuming 10% duty-cycle) and for burst is 0.9 Jy ms. 
+ 
+We thank the staff of the GMRT who have made these observations possible. GMRT is run by the National Centre for Radio Astrophysics of the Tata Institute of Fundamental Research. </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14887 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14887> Swift J1555.2-5402 : More SGR bursts seen by BAT </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14799 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14799> Low frequency observations of  magnetar Swift J1555.2-5402 with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 14690 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14690> SGR Swift J1555.2-5402 : Swift-BAT detects two additional bursts </a></TD>
+<TR  valign=top><TD class="rnum" > 14685 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14685> Update on the spin-down rate of Swift J1555.2-5402 </a></TD>
+<TR  valign=top><TD class="rnum" > 14684 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14684> NICER measurement of the period derivative of magnetar Swift J1555.2-5402 </a></TD>
+<TR  valign=top><TD class="rnum" > 14680 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14680> Ultra Wideband radio observations of magnetar Swift J1555.2-5402 at Parkes </a></TD>
+<TR  valign=top><TD class="rnum" > 14679 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14679> The spin-down rate of the newly discovered magnetar Swift J1555.2-5402 </a></TD>
+<TR  valign=top><TD class="rnum" > 14678 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14678> Radio observations of new magnetar Swift J1555.2-5402 using the NASA Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 14675 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14675> Swift J1555.2-5402: Swift XRT refined analysis of the new SGR </a></TD>
+<TR  valign=top><TD class="rnum" > 14674 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14674> NICER discovery of 3.86 s pulsations from a new magnetar: SGR J1555.2-5402 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

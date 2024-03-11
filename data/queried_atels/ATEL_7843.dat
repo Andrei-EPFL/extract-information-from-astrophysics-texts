@@ -1,0 +1,132 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7843: Optical broad-band photometry and reference image for APMUKS(BJ) B215839.70-615403.9 / ASASSN-15lh from the Dark Energy Survey </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:06 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7842">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7844">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7843%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Optical broad-band photometry and reference image for APMUKS(BJ) B215839.70-615403.9 / ASASSN-15lh from the Dark Energy Survey</h1></CENTER>
+<P ALIGN=CENTER>ATel #7843; <EM> <STRONG><A HREF="mailto:melchior.12@osu.edu">Peter Melchior (CCAPP/The Ohio State University), Alexander Drlica-Wagner (Fermi National Accelerator Laboratory), Keith Bechtol (WIPAC/University of Wisconsin), Eli Rykoff (SLAC National Accelerator Laboratory), William Hartley (ETH Zurich) for the Dark Energy Survey (http://www. darkenergysurvey. org/)</A></STRONG><BR> on <STRONG>26 Jul 2015; 04:18 UT</STRONG><BR><EM>Credential Certification: Peter Melchior (melchior.12@osu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We report optical broad-band photometry of the host galaxy APMUKS(BJ) B215839.70-615403.9 of SLSN ASASSN-15lh (ATel #<A href=https://www.astronomerstelegram.org/?read=7642>7642</A>; Dong et al., arXiv:1507.03010). The images were obtained using the DECam imager on the Blanco 4-m telescope at NOAOâs Cerro Tololo Inter-American Observatory during Year-2 observations of the Dark Energy Survey (DES). A preliminary reduction of the images was performed by the DES Data Management pipeline (Mohr et al. 2012, SPIE Conference Series, 84510D; Desai et al. 2012, ApJ, 757, 83). The photometry was measured using SExtractor with additional calibration via stellar locus regression to provide magnitude zero points with 2-3% calibration uncertainty for point sources (relative to 2MASS) and mildly increased uncertainties for extended sources.</p> 
+ 
+<pre> 
+DATE       TIME     BAND FLUX_AUTO FLUXERR_AUTO MAG_ZERO MAG_AUTO 
+2014-10-21 00:21:06 g    11246.50  188.82       29.9136  19.7861 
+2014-10-22 01:36:15 g    10822.80  159.36       29.9470  19.8612 
+2014-09-30 02:00:34 r    48037.40  328.52       30.1500  18.4460 
+2014-10-21 00:19:08 r    48670.40  332.94       30.1573  18.4391 
+2014-10-22 01:38:13 r    48431.70  320.94       30.1733  18.4604 
+2014-09-03 04:07:50 i    53504.31  607.53       29.8298  18.0089 
+2014-10-21 01:05:57 i    71295.50  481.46       30.1054  17.9728 
+2014-10-23 01:59:59 i    70043.20  482.51       30.0893  17.9759 
+2014-09-30 02:02:32 z    67086.50  546.36       29.7606  17.6940 
+2014-10-21 00:23:06 z    71313.20  639.76       29.7784  17.6455 
+2014-09-30 02:06:28 Y    14626.40  338.19       27.9374  17.5245 
+2014-10-02 01:24:43 Y    14308.70  320.13       27.9395  17.5505 
+</pre> 
+ 
+<p>We fit the DES g-r, r-i, and i-z colors to a red-sequence model from redMaPPer (Rykoff et al. 2014, ApJ, 785, 104) and obtain a redshift 0.25&plusmn;0.02, consistent with the spectroscopic redshift of z = 0.2326 (ATel #<A href=https://www.astronomerstelegram.org/?read=7774>7774</A>). Fixed to that redshift, the host photometry is fully consistent with a red-sequence galaxy. We combine photometry from DES grizY with VHS NIR (ATel #<A href=https://www.astronomerstelegram.org/?read=7776>7776</A>) and WISE IR and fit a linear combination of single stellar populations with a variety of ages. We find that the fit is dominated by an old (5 Gyr) component, consistent with those of elliptical galaxies. We further compare with dusty SEDs taken from the latest set of templates in EAZY (Brammer, van Dokkum & Coppi, 2008, ApJ, 686, 1503). The combined host photometry is not well described by any of the dusty templates.</p> 
+ 
+<p>We also release a <a href="http://www.physics.ohio-state.edu/~melchior.12/data/ATel/ASAS-SN15lh_color.png">multi-color cutout</a> around the host, utilizing all DES exposures listed above, and the <a href="http://www.physics.ohio-state.edu/~melchior.12/data/ATel/D00370151_r_c09_r1116p01.fits">FITS image</a> of a single DECam CCD from the r-band exposure taken on 2014-10-22 for further studies. The relative astrometric error is expected to be approximately 55 mas.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 8388 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8388> Radio Non-Detection of ASASSN-15lh = SN2015L </a></TD>
+<TR  valign=top><TD class="rnum" > 8216 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8216> Optical spectroscopy of ASASSN-15lh reveal no clear signs of interaction with an H-rich circumstellar environment </a></TD>
+<TR  valign=top><TD class="rnum" > 8089 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8089> No X-ray detection of Superluminous Supernova ASASSN-15lh by Swift during the UV re-brightening </a></TD>
+<TR  valign=top><TD class="rnum" > 8086 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8086> Ultraviolet Rebrightening of Superluminous Supernova ASASSN-15lh </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7843 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7843> Optical broad-band photometry and reference image for APMUKS(BJ) B215839.70-615403.9 / ASASSN-15lh from the Dark Energy Survey </a></TD>
+<TR  valign=top><TD class="rnum" > 7776 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7776> APMUKS(BJ) B215839.70-615403.9: The massive host galaxy candidate of ASASSN-15lh </a></TD>
+<TR  valign=top><TD class="rnum" > 7774 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7774> Follow-up observations of ASASSN-15lh establish it as the most luminous supernova ever discovered </a></TD>
+<TR  valign=top><TD class="rnum" > 7642 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7642> ASAS-SN Discovery of A Probable Supernova in APMUKS(BJ) B215839.70-615403.9 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

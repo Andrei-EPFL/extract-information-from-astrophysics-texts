@@ -1,0 +1,140 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3761: 2XMM J010247.4-720449 is a Be/X-ray binary, detected in outburst with Swift </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:59 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3760">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3762">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3761%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">2XMM J010247.4-720449 is a Be/X-ray binary, detected in outburst with Swift</h1></CENTER>
+<P ALIGN=CENTER>ATel #3761; <EM> <STRONG><A HREF="mailto:rsturm@mpe.mpg.de">R. Sturm, F. Haberl, W. Pietsch (all Max-Planck-Institut fuer extraterrestrische Physik), A. Udalski (Warsaw University Observatory)</A></STRONG><BR> on <STRONG>14 Nov 2011; 12:42 UT</STRONG><BR><EM>Credential Certification: Richard Sturm (rsturm@mpe.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=4648">4648</a>,   <A HREF="https://www.astronomerstelegram.org/?read=4719">4719</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>2XMM J010247.4-720449 was classified as candidate for a Be/X-ray binary in the Small Magellanic Cloud  
+due to X-ray hardness-ratio criteria (HR2 = 0.31 and HR3 = 0.25) and correlation with an early-type star (Eger 2008, diploma thesis TU Munich). 
+In our XMM-Newton SMC-survey data analysis the source was detected six times.  
+We obtain a boresight-corrected best-fit position of R.A.= 01:02:47.5 and Dec. =-72:04:50.8 (J2000, uncertainty 0.84 arcsec). 
+Searching the Swift/XRT archive, we found an X-ray transient consistent with this position, proofing the Be/X-ray binary nature of this source. 
+<br>  
+<br>  
+Swift detected the source serendipitously in outburst on 2010 Mar. 27 from 05:03 to 19:34 (UT) in a 7586 s exposure (ObsID 00050050072) at a count rate of 0.0059 cts s<SUP>-1</SUP>. 
+The best-fit position is R.A.= 01:02:46.8 and Dec. =-72:04:55.7 (J2000, uncertainty 4.6 arcsec). 
+Fitting an absorbed power law with C-statistics yields a photon index of &Gamma;=0.9&plusmn;0.5, typical for neutron-star high-mass X-ray binaries. 
+For the SMC column density, we obtain an upper limit of N<sub>H</sub>< 1.5 &times; 10<SUP>22</SUP> cm<SUP>-2</SUP>. 
+The SMC absorption was modelled with abundances set to 0.2 for elements heavier than helium.  
+An additional Galactic foreground absorption was set to 6 &times; 10<SUP>20</SUP> cm<SUP>-2</SUP>. 
+The detected flux is (6.0&plusmn;2.6) &times; 10<SUP>-13</SUP> erg cm<SUP>-2</SUP> s<SUP>-1</SUP> in the (0.2-10.0) keV band,  
+which translates into an unabsorbed luminosity of 2.8 &times; 10<SUP>35</SUP> erg s<SUP>-1</SUP> by assuming a distance of 60 kpc.  
+Using an XMM-Newton observation on 2005 Apr. 17 from 22:44 to Apr. 18 08:33 (ObsID 0135722501) where the source was not detected,  
+we derive an upper limit of 1.2 &times; 10<SUP>-14</SUP> erg cm<SUP>-2</SUP> s<SUP>-1</SUP> in the (0.2-10.0) keV band for the spectral model from above. 
+This yields an X-ray variability of the source of at least a factor of 30. 
+The XMM-Newton detections have fluxes between 2 and 3 &times; 10<SUP>-14</SUP> erg cm<SUP>-2</SUP> s<SUP>-1</SUP>. 
+<br>  
+<br>  
+The optical counterpart at R.A.= 01:02:47.61 and Dec. =-72:04:51.2  
+has U = 14.69 mag, B = 15.75 mag, V = 16.0 mag, and I = 16.3 mag (Zaritsky et al. 2002, AJ 123, 855). 
+The near infrared magnitudes are J = 16.58 mag, H = 16.52, and K<sub>s</sub> = 16.61 mag (Kato et al. 2007, PASJ 59, 615). 
+The I-band light curve from OGLE II and III shows a constant behaviour till the end of 2008 at I &asymp; 16.25 mag followed by a brightening observed till 2009 May 2 to I = 15.7 mag. 
+OGLE IV data will reveal if this is an transition to a high state or an outburst. 
+The brightness, colours, and variability are typical for a donor in a Be/X-ray binary in the SMC. 
+<br>  
+In a deep merged Chandra image of this region we found a clear source at a position consistent with the optical coordinates from above. 
+Therefore, we reject a second more distant candidate optical counterpart at R.A.= 01:02:47.94 and Dec. = -72:04:49.8 with similar colours and constant OGLE light curve. 
+<br>  
+<br>  
+We acknowledge the use of public data from the Swift data archive. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 4719 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4719> Confirmation of the spin period and coordinates of SXP523 with XMM-Newton </a></TD>
+<TR  valign=top><TD class="rnum" > 4648 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4648> SXP523 = Suzaku J0102-7204 = 2XMM J010247.4-720449, a Be/X-ray binary pulsar in the SMC </a></TD>
+<TR  valign=top><TD class="rnum" > 4628 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4628> Discovery of a new X-ray Transient Pulsar Suzaku J0102-7204 in the SMC </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3761 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3761> 2XMM J010247.4-720449 is a Be/X-ray binary, detected in outburst with Swift </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

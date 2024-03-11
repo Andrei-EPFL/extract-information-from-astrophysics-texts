@@ -1,0 +1,156 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10029: Swift observations of Gaia17acy/2017it </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:14 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10028">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10030">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10029%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift observations of Gaia17acy/2017it</h1></CENTER>
+<P ALIGN=CENTER>ATel #10029; <EM> <STRONG><A HREF="mailto:kirx@noa.gr">K. Sokolovsky (IAASARS NOA/ASC Lebedev/SAI MSU), L. Wyrzykowski, A. Hamanowicz, M. Gromadzki (Warsaw Observatory)</A></STRONG><BR> on <STRONG>31 Jan 2017; 10:54 UT</STRONG><BR><EM>Credential Certification: Kirill Sokolovsky (kirx@scan.sai.msu.ru)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, AGN, Supernovae, Tidal Disruption Event</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+The optical transient Gaia17acy was discovered on 2017-01-14  
+coinciding with an uncataloged galaxy. Follow-up spectroscopic  
+observations by NOT (ATel #<A href=https://www.astronomerstelegram.org/?read=9990>9990</A>) and PESSTO (ATel #<A href=https://www.astronomerstelegram.org/?read=10012>10012</A>) show blue  
+continuum and emission lines at z = 0.175. There is an indication  
+of a broad H-alpha emission component hinting this might be  
+a luminous Type IIn supernova (ATel #<A href=https://www.astronomerstelegram.org/?read=10012>10012</A>).  
+</p> 
+ 
+<p> 
+Swift observed Gaia17acy for 2.5ks spread across two visits between  
+2017-01-27 13:40 and 2017-01-28 09:12 UT. No X-ray source is  
+detected down to the upper limit of about  
+0.0004+/-0.0004 XRT counts/sec (a single photon counted within  
+the source region). Assuming power law emission with the photon  
+index of 2 and HI column density of 8.78x10^20 cm^-2 (Kalberla &  
+Haud 2015, A&A, 578, A78) this translates to the unabsorbed  
+0.3-10 keV flux limit of 1.5x10^-14 ergs/cm^2/s.  
+</p> 
+ 
+<p> 
+An optical-UV source is detected at the position of the transient  
+with the following UVOT magnitudes (Vega system): <pre> 
+Filter  mag   err 
+  V    18.55 0.21 
+  B    19.15 0.15 
+  U    18.61 0.14 
+ W1    18.75 0.17 
+ M2    18.78 0.15 
+ W2    19.32 0.16 
+</pre> 
+</p> 
+ 
+<p> 
+Accounting for the Galactic reddening of E(B-V)=0.089 (Schlafly et  
+al. 2011, ApJ, 737, 103) and assuming no additional extinction from  
+the host galaxy, the measured magnitudes are consistent with  
+a T=11000K black-body radiation expected for a luminous supernova.  
+Further optical (photometry and spectroscopy) and UV observations  
+are necessary to observe the temperature evolution.  
+In the supernova scenario the temperature should eventually drop  
+below 10000K, while if this is a tidal disruption event or an AGN  
+flare, but diminished by internal extinction, the temperature would  
+remain high for weeks or months. 
+<p> 
+ 
+<p> 
+We thank the Swift team for rapid execution of this observation.  
+We acknowledge <a href='http://cosmos.esa.int/gaia'>ESA Gaia</a>,  
+DPAC and the Photometric Science Alerts Team (Rixon et al, 2014, ATel #<A href=https://www.astronomerstelegram.org/?read=6593>6593</A>).</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://gsaweb.ast.cam.ac.uk/alerts">Gaia Photometric Science Alerts</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 10029 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10029> Swift observations of Gaia17acy/2017it </a></TD>
+<TR  valign=top><TD class="rnum" > 10014 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10014> Classifications of Three ASAS-SN Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 10012 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10012> PESSTO spectroscopic classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 9990 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9990> Spectroscopic observations of four transients by NUTS (NOT Un-biased Transient Survey) </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

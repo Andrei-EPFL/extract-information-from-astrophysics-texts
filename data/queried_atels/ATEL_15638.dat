@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15638: Confirmation of glitch event observed in PSR J0742-2822 at the Argentine Institute of Radioastronomy (IAR) </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:10 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15637">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15639">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15638%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Confirmation of glitch event observed in PSR J0742-2822 at the Argentine Institute of Radioastronomy (IAR)</h1></CENTER>
+<P ALIGN=CENTER>ATel #15638; <EM> <STRONG><A HREF="mailto:fgarcia@iar.unlp.edu.ar">E. Zubieta (IAR), S. del Palacio (Chalmers University of Technology, IAR), F. Garcia (IAR), G. Gancio (IAR), C. O. Lousto (RIT), J. A. Combi (IAR, FCAGLP, UJA), L. Combi (IAR), E. Gutierrez (IAR), F. A. Lopez-Armengol (RIT), A. Simaz Bunzel (IAR), V. Sosa-Fiscella (IAR, RIT), on behalf of the PuMA Collaboration</A></STRONG><BR> on <STRONG>30 Sep 2022; 00:37 UT</STRONG><BR><EM>Credential Certification: Federico Garcia (fgarcia@iar.unlp.edu.ar)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Neutron Star, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>At the Argentine Institute of Radioastronomy (IAR), we carry out a pulsar-timing program in which we observe 10 pulsars with up to daily cadence, as part of the <a href="https://puma.iar.unlp.edu.ar">PuMA project (Gancio et al. 2020)</a>. Observations are performed at a central frequency of 1400 MHz with the two 30 m antennas, with a bandwidth of 112 MHz and a single polarization on Antenna 1 (A1) and a bandwidth of 56 MHz and two polarizations on Antenna 2 (A2). 
+ 
+</p>  
+ 
+Here we confirm the detection of a glitch in PSR J0742-2822, recently reported by Shaw et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=15622>15622</A>), Grover et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=15629>15629</A>), and Dunn et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=15631>15631</A>). We observed PSR J0742-2822 with A1 during 27 minutes on MJD 59848.4 (2022-09-26 UTC) and with A2 during 210 minutes on MJD 59851.3 (2022-09-29 UTC). Our preliminary analysis yields a relative change in its rotation period of deltaP/P = (4.28+/-0.18)E-6 with respect to the timing solution fitted with observations performed before MJD 59835.4 (2022-09-13 UTC), thus confirming the reported glitch and its magnitude. Unfortunately, our observations do not allow us to constrain the glitch epoch more tightly, though they are consistent with the reported epoch (MJD 59389.4). 
+ 
+</p>  
+ 
+We will continue to monitor PSR J0742-2822 to improve the post-glitch timing solution. 
+ 
+</p>  
+ 
+References: 
+ 
+</p> 
+ 
+G. Gancio, C. O. Lousto, L. Combi, S. del Palacio, F. G. L. Armengol, J. A. Combi, F. Garcia, P. Kornecki, A. L. Muller and E. Gutierrez, et al., 2020, <a href="https://ui.adsabs.harvard.edu/abs/2020A%26A...633A..84G">Upgraded antennas for pulsar observations in the Argentine Institute of Radio astronomy</a>, Astronomy and Astrophysics 633, A84 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15638 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15638> Confirmation of glitch event observed in PSR J0742-2822 at the Argentine Institute of Radioastronomy (IAR) </a></TD>
+<TR  valign=top><TD class="rnum" > 15631 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15631> Confirmation of glitch event observed in PSR J0742-2822 </a></TD>
+<TR  valign=top><TD class="rnum" > 15629 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15629> Detection of a glitch event in PSR J0742-2822 observed using the Automated Glitch Detection Pipeline implemented at the Ooty Radio Telescope (ORT) </a></TD>
+<TR  valign=top><TD class="rnum" > 15622 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15622> A very large glitch in the radio pulsar PSR B0740-28 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

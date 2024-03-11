@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15366: MAXI/GSC data analysis for H 1145-619 was corrected </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:01 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15365">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15367">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15366%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC data analysis for H 1145-619 was corrected</h1></CENTER>
+<P ALIGN=CENTER>ATel #15366; <EM> <STRONG><A HREF="mailto:tmihara@riken.jp">T. Mihara (RIKEN), H. Negoro, M. Nakajima, K. Kobayashi, K. Asakura, K. Seino (Nihon U.),  T. Kawamuro, S. Yamada, T. Tamagawa, M. Matsuoka (RIKEN),  T. Sakamoto, M. Serino, S. Sugita, H. Hiramatsu, A. Yoshida (AGU),  Y. Tsuboi, W. Iwakiri,  H. Kawai, Y. Okamoto, S. Kitakoga, J. Kohara (Chuo U.),  M. Shidatsu, M. Iwasaki (Ehime U.), N. Kawai, M. Niwano, R. Hosokawa, Y. Imai, N. Ito, Y. Takamatsu (Tokyo Tech),  S. Nakahira,  S. Ueno, H. Tomida, M. Ishikawa, M. Tominaga, T. Nagatsuka, T. Kurihara (JAXA),  Y. Ueda, S. Ogawa, K. Setoguchi, T. Yoshitake, Y. Goto, R. Uematsu, K. Inaba (Kyoto U.),  H. Tsunemi (Osaka U.),  M. Yamauchi, Y. Nonaka, T. Sato, R. Hatsuda, R. Fukuoka (Miyazaki U.),  K. Yamaoka (Nagoya U.), Y. Kawakubo (LSU), M. Sugizaki (NAOC)  report on behalf of the MAXI team:</A></STRONG><BR> on <STRONG>6 May 2022; 13:51 UT</STRONG><BR><EM>Credential Certification: Tatehiro Mihara (mihara@crab.riken.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Triggered by the outburst report of H 1145-619 (ATel #<A href=https://www.astronomerstelegram.org/?read=15359>15359</A>), we checked the MAXI data and found that the background subtractions were improper. 
+When the region files are not set, regions just before and after the scan are taken as the background. If there is no other source nearby, it is the best method. However, in the case of H 1145-619 there are   
+bright sources nearby, Cen X-3 and GX 301-2, which contaminated to H 1145-619. 
+The contaminating amount depends on the MAXI scan direction and changes with the 70-day precessing period of ISS orbit. 
+We correctly set the source and background regions to avoid nearby sources and reanalyzed the data. 
+<br><A href="http://maxi.riken.jp/pubdata/v7lrkn/J1148-622"> http://maxi.riken.jp/pubdata/v7lrkn/J1148-622 </A>  
+<br> 
+The light curve is flat at the persistent 10 mCrab of 1E 1145.1-6141. H 1145-619 is not outbursting. 
+The MAXI FOV contains not only H 1145-619 (BeXRB) but also 1E 1145.1-6141 (sgHMXB) and IGR J11435-6109 (BeXRB). 
+MAXI data shows none of them are in outburst. 
+We apologize misleading by unsuitable data analysis. 
+<br> 
+It is consistent with that both H 1145-619 and 1E 1145.1-6141 are below detection limit in Swift/BAT page. 
+<br> 
+MAXI's previous detection of an outburst from 4U 1145-619 was ATel #<A href=https://www.astronomerstelegram.org/?read=7215>7215</A> (2015 March), 
+ATel #<A href=https://www.astronomerstelegram.org/?read=8007>8007</A> (2015 September), and ATel #<A href=https://www.astronomerstelegram.org/?read=10203>10203</A> (2017 March). It is about 50 mCrab in the normal outburst. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15366 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15366> MAXI/GSC data analysis for H 1145-619 was corrected </a></TD>
+<TR  valign=top><TD class="rnum" > 15359 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15359> MAXI/GSC detection of a new X-ray outburst from the Be/X-ray binary pulsar H1145-619 </a></TD>
+<TR  valign=top><TD class="rnum" > 10203 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10203> MAXI/GSC detection of X-ray outburst from Be/X-ray binary pulsar H1145-619 </a></TD>
+<TR  valign=top><TD class="rnum" > 8007 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8007> MAXI/GSC detection of X-ray outburst from Be/X-ray binary pulsar H1145-619 </a></TD>
+<TR  valign=top><TD class="rnum" > 7215 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7215> MAXI/GSC and Swift/BAT detection of an outburst from the Be/X-ray binary pulsar H 1145-619 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

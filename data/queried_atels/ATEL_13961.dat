@@ -1,0 +1,153 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13961: Swift/XRT Detects Hard-State X-ray Emission from the 2020 Outburst of Aquila X-1 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:17 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13960">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13962">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13961%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT Detects Hard-State X-ray Emission from the 2020 Outburst of Aquila X-1</h1></CENTER>
+<P ALIGN=CENTER>ATel #13961; <EM> <STRONG><A HREF="mailto:sivakoff@ualberta.ca">Arash Bahramian (Curtin University/ICRAR), Payaswini Saikia (NYU Abu Dhabi), Gregory Sivakoff (U. Alberta), David Russell (NYU Abu Dhabi) on behalf of a larger multi-team collaboration</A></STRONG><BR> on <STRONG>21 Aug 2020; 18:46 UT</STRONG><BR><EM>Credential Certification: Gregory R Sivakoff (sivakoff@ualberta.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14437">14437</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>The XB-NEWS team recently reported optical emission from Aquila X-1 (Aql X-1), the prototypical recurrent neutron star low-mass X-ray binary (distance d=5.2+/-0.7 kpc; Jonker &amp; Nelemans 2004, MNRAS, 354, 355), that indicated a new outburst of Aql X-1 was beginning (ATel #<A href=https://www.astronomerstelegram.org/?read=13953>13953</A>). We thus arranged X-ray, UV, and optical observations with the Neil Gehrels Swift Observatory using its X-ray telescope (XRT) and UV/optical telescope (UVOT). Here, we report preliminary results from an observation on 2020 Aug 20 at 16:25-16:30 (MJD 59081.684-59081.688). We clearly detect X-ray emission from the source consistent with the beginning of a new outburst of Aql X-1.</p> 
+ 
+<p>The XRT observed the source for 598 seconds in Auto mode. Since the source was bright, the observations remained in Windowed Timing mode. From initial analysis of the X-ray data, we clearly detect the source, at a count rate of 12.19+/-0.15 cnt s^-1 in the 0.3-10 keV range. There was no clear evidence of a strongly variable light curve, suggesting that no Type I bursts occurred and a single spectral fit is sufficient for measuring the source flux. After grouping 50 counts per bin of grade 0 events, we find a count rate of 10.42 +/- 0.13 cnt s^-1 in the 0.5-10 keV. The spectra of these data are fit well (chi-square of 80.9 for 99 degrees of freedom) by an absorbed (TBABS) power-law with a column density of (3.5 +0.3 / -0.4) *1e21 cm^-2, a photon index of 1.99+/-0.07, and a 2-10 keV flux of (3.22+0.16/-0.15)*1e-10 erg cm^-2 s^-1. The errors in the spectra represent 90% confidence intervals. At 5.2+/-0.7 kpc, this corresponds to an approximate 2-10 keV luminosity of (1.0 +/- 0.3)*1e36 erg s^-1. This flux also corresponds to about 13 mCrab. The source is clearly in the early stages of a hard accretion state, as expected for the beginning of an outburst.</p> 
+ 
+<p>The UVOT observed the source in the U, B, UVW1, and UVW2 filters for exposures of 78.5, 78.5, 157.2, and 255.86 seconds, respectively. Using a 3â aperture centered on the GAIA DR2 position (19:11:16.057 +00:35:05.876), and a circular source-free region with a 15â radius for background correction, we see marginal evidence of emission in the B filter (4.6 sigma), but no other filter detects emission at more than a 2.3 sigma significance. We therefore conservatively place 5-sigma upper limits of >19.73, >19.01, >19.95, and >20.48 in AB mag (>18.71, >19.14, >18.44, >18.75 in Vega mag) for U, B, UVW1, and UVW2, respectively. This radius captures light from the donor, accretion disk, and an interloper star approximately 0.5â from the source.</p> 
+ 
+<p>This 2020 outburst at optical was detected about 380 days after Swift/BAT detected the second-to-last outburst at X-ray wavelengths (ATel #<A href=https://www.astronomerstelegram.org/?read=13016>13016</A>, #<A href=https://www.astronomerstelegram.org/?read=13953>13953</A>) and about 390 days after Las Cumbres Observatory (LCO) detected the start of the latter outburst at optical wavelengths (ATel #<A href=https://www.astronomerstelegram.org/?read=13953>13953</A>). The beginning of the last outburst was not observed by LCO. Based on past outbursts, the XB-NEWS team predicted that the first MAXI (X-ray) detection of this outburst around 2020 Aug 20.6 +/- 2.2. Given typical MAXI daily sensitivity, a 5-sigma detection corresponds to around 20 mCrab and 16 mCrab in the 2-20 and 2-4 keV bands, respectively. With our Swift/XRT detection at 13 mCrab, it is very likely that MAXI will detect the source in the predicted window. The source may take a few days to reach the 30 mCrab, 7-sigma limit typically used by Swift/BAT at 15-50 keV.</p> 
+ 
+<p>Further multiwavelength observations are encouraged to trace the evolution of this relatively-early detected rise of the system.</p> 
+ 
+<p>We thank the staff of the Neil Gehrels Swift Observatory for rapidly approving and scheduling these observations.</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16284 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16284> Optical and X-ray observations of Aql X-1 indicate its return to quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 16187 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16187> Aql X-1 reaches the peak of its 2023 outburst making it the brightest outburst since 2016 </a></TD>
+<TR  valign=top><TD class="rnum" > 16174 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16174> Aql X-1: Neil Gehrels Swift Observatory XRT observations </a></TD>
+<TR  valign=top><TD class="rnum" > 16170 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16170> Aql X-1: the X-rays in recent outburst keep brightening indicated by LEIA observations </a></TD>
+<TR  valign=top><TD class="rnum" > 16169 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16169> Aql X-1 --- on the way to absolute record  </a></TD>
+<TR  valign=top><TD class="rnum" > 16158 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16158> LEIA observations of the outburst from Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 16153 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16153> NICER observations of the new outburst from Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 16147 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16147> New outburst of Aql X-1 detected with XB-NEWS and MAXI </a></TD>
+<TR  valign=top><TD class="rnum" > 15403 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15403> X-ray Outburst of Aql X-1 indicated by the The Neil Gehrels Swift Observatory </a></TD>
+<TR  valign=top><TD class="rnum" > 15401 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15401> Aql X-1: indicators of optical outburst in 2022 </a></TD>
+<TR  valign=top><TD class="rnum" > 15056 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15056> Optical outburst of Aql X-1 detected by Murikabushi telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 14563 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14563> Aquila X-1 returns to quiescence : optical monitoring of the 2021 outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 14437 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14437> Optical brightening of Aql X-1 detected by ZTF </a></TD>
+<TR  valign=top><TD class="rnum" > 14079 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14079> MAXI/GSC detections of a new superburst from Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 13981 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13981> Aql X-1: new optical outburst  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13961 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13961> Swift/XRT Detects Hard-State X-ray Emission from the 2020 Outburst of Aquila X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 13953 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13953> XB-NEWS detects a new outburst from Aquila X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 13020 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13020> Aql X-1: a new outburst is in progress </a></TD>
+<TR  valign=top><TD class="rnum" > 13016 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13016> Aquila X-1 in outburst: radio detection with AMI-LA </a></TD>
+<TR  valign=top><TD class="rnum" > 9306 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9306> Faulkes Telescope observations of the optical rise of a bright outburst of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 9293 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9293> Optical Observations of the New Outburst of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 9292 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9292> Swift/XRT confirms the new outburst of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 9287 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9287> SWIFT/BAT possible detection of a new outburst from Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2911 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2911> Radio non-detection of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2902 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2902> RXTE/PCA detection of QPO near 0.22 Hz in Aql X-1 during ongoing outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2891 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2891> Optical Monitoring Observations of AQL X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2871 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2871> Aql X-1 in brightest outburst since 2003 </a></TD>
+<TR  valign=top><TD class="rnum" > 2850 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2850> Outburst of Aql X-1 as observed by RXTE and Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 2748 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2748> Further Optical Observations of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2744 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2744> X-ray, UV, Optical and NIR Observations of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2742 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2742> New X-ray Activity from Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2547 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2547> Optical/IR flux fading rapidly in GX 339-4: OIR jet quenching </a></TD>
+<TR  valign=top><TD class="rnum" > 2288 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2288> Aql X-1 back in outburst: multi-wavelength observations </a></TD>
+<TR  valign=top><TD class="rnum" > 1970 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1970> Optical and hard X-ray detections of an outburst from Aquila X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 1557 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1557> Hard X-ray activity from Aquila X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 1229 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1229> Possible transition of Aquila X-1 to a hard state seen with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 1218 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1218> Optical and Near-IR Observations of the Current Outburst of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 1216 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1216> RXTE ASM Detection of an Outburst from Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 1080 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1080> Optical/IR Confirmation of Outburst of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 1079 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1079> INTEGRAL  detects an early stage of a new outburst of Aql X-1 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

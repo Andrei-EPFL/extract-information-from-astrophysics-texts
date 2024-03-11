@@ -1,0 +1,146 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #9955: Swift follow-up of the recent gamma-ray transient AGL J1035-6055 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:12 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=9954">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=9956">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.9955%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift follow-up of the recent gamma-ray transient AGL J1035-6055</h1></CENTER>
+<P ALIGN=CENTER>ATel #9955; <EM> <STRONG><A HREF="mailto:fabrizio.lucarelli@asdc.asi.it">F. Lucarelli, C. Pittori, F. Verrecchia (ASDC and INAF/OAR), M. Tavani (INAF/IAPS, and Univ. Roma Tor Vergata)</A></STRONG><BR> on <STRONG>10 Jan 2017; 23:09 UT</STRONG><BR><EM>Credential Certification: Fabrizio Lucarelli (fabrizio.lucarelli@asdc.asi.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=9960">9960</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Swift-XRT has performed follow-up observations of the error region of the AGILE transient AGL J1035-6055 (Lucarelli et al., ATel #<A href=https://www.astronomerstelegram.org/?read=9947>9947</A>) in a series of observations tiled on the sky. The total exposure time was 6.035 ks, distributed over 7 tiles; the maximum exposure at a single sky location was 0.94 ks. The 7-tiled SWIFT observations have fully covered the AGL J1035-6055 error circle (0.4 deg, 95% C.L. stat. only). 
+<p> 
+The data were collected between 2017-01-08T03:07:20 UT and 2017-01-08T09:36:42 UT (approximately two days later than the period of highest gamma-ray activity reported by AGILE in ATel #<A href=https://www.astronomerstelegram.org/?read=9947>9947</A>), and are entirely in Photon Counting (PC) mode. 
+<p> 
+Six uncatalogued X-ray sources have been detected within the AGILE error circle (centered at R.A., Dec= 158.96, -60.92 deg, J2000) in the 0.3-10 keV band: 
+<p> 
+Source 1: <p> 
+&nbsp;&nbsp;&nbsp;R.A., Dec  (J2000): 158.6952, -60.7890 deg<br> 
+&nbsp;&nbsp;&nbsp;Error: 5.8 arcsec (radius, 90% conf.lev.)<br> 
+&nbsp;&nbsp;&nbsp;Count-rate: (40.5 +- 8.8)E-03 cts/s<br> 
+<p> 
+Source 2:<p> 
+&nbsp;&nbsp;&nbsp;R.A., Dec  (J2000): 159.8552, -61.0845 deg<br> 
+&nbsp;&nbsp;&nbsp;Error: 9.6 arcsec (radius, 90% conf.lev.)<br> 
+&nbsp;&nbsp;&nbsp;Count-rate: (10.1 +- 4.4)E-03 cts/s<br> 
+<p> 
+Source 3:<p> 
+&nbsp;&nbsp;&nbsp;R.A., Dec  (J2000): 159.0120, -61.1721 deg<br> 
+&nbsp;&nbsp;&nbsp;Error: 9.1 arcsec (radius, 90% conf.lev.)<br> 
+&nbsp;&nbsp;&nbsp;Count-rate: (8.5 +- 3.8)E-03 cts/s<br> 
+<p> 
+Source 4:<p> 
+&nbsp;&nbsp;&nbsp;R.A., Dec  (J2000): 158.4467, -61.0806 deg<br> 
+&nbsp;&nbsp;&nbsp;Error: 11.0 arcsec (radius, 90% conf.lev.)<br> 
+&nbsp;&nbsp;&nbsp;Count-rate: (8.5 +- 4.1)E-03 cts/s<br> 
+<p> 
+Source 5:<p> 
+&nbsp;&nbsp;&nbsp;R.A., Dec  (J2000): 159.8710, -60.9844 deg<br> 
+&nbsp;&nbsp;&nbsp;Error: 9.1 arcsec (radius, 90% conf.lev.)<br> 
+&nbsp;&nbsp;&nbsp;Count-rate: (8.3 +- 3.7)E-03 cts/s<br> 
+<p> 
+Source 6:<p> 
+&nbsp;&nbsp;&nbsp;R.A., Dec  (J2000): 158.0859, -60.9434 deg<br> 
+&nbsp;&nbsp;&nbsp;Error: 9.6 arcsec (radius, 90% conf.lev.)<br> 
+&nbsp;&nbsp;&nbsp;Count-rate: (8.1 +- 3.5)E-03 cts/s<br> 
+<p> 
+No significant 0.3-10 keV emission is detected in coincidence of the 1RXS J103640.6-603610 X-ray source (R.A., Dec = (159.1692, -60.6029 deg, J2000) (RASS-FSC, cf. IAUC <a href="http://cfa-www.harvard.edu/iauc/07400/07432.html"> 7432 </a>, Voges et al. 2000), which is within the AGILE error circle (0.33 degrees from the AGL J1035-6055 source centroid). A three-sigma upper limit of 1.65E-02 cts/s is obtained in the 0.3-10 keV XRT band on the 1RXS J103640.6 position, which translates into an UL of 8.9E-03 cts/s in the ROSAT PSPC (0.1-2.4) keV band, well below the quoted RASS-FSC count rate for this source (0.05 cts/s). 
+<p> 
+Part of this work is based on archival data, software or online services provided by the ASI SCIENCE DATA CENTER (ASDC) and data and/or software provided by the High Energy Astrophysics Science Archive Research Center (HEASARC), which is a service of the Astrophysics Science Division at NASA/GSFC and the High Energy Astrophysics Division of the Smithsonian Astrophysical Observatory. 
+<p> 
+We thank the Swift Team for making these observations possible, in particular Dr. B. Sbarufatti as the Swift Observatory Duty Scientist.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 9960 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9960> INTEGRAL upper limits on the gamma-ray  transient AGL J1035-6055  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 9955 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=9955> Swift follow-up of the recent gamma-ray transient AGL J1035-6055 </a></TD>
+<TR  valign=top><TD class="rnum" > 9947 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9947> AGILE detects enhanced gamma-ray emission above 100 MeV from the 3FGL J1037.2-6052 source region </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

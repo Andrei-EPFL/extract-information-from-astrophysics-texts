@@ -1,0 +1,165 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2249: Discovery of supernovae in the PS1 sky survey  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:10 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2248">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2250">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2249%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Discovery of supernovae in the PS1 sky survey </h1></CENTER>
+<P ALIGN=CENTER>ATel #2249; <EM> <STRONG><A HREF="mailto:s.smartt@qub.ac.uk">D. Young, S. Valenti (Queen's University Belfast), A. Rest, G. Narayan (Harvard/CfA), M. Huber, S. Gezari (JHU), S. Rodney (IfA, Univ. of Hawaii), C. Trundle, K. Smith, S. Smartt (QUB), P. Price (IfA), C. Stubbs (Harvard) J. Tonry (IfA), A. Riess (JHU), W. M. Wood-Vasey (Univ. of Pittsburgh), M. T. Botticella, A. Pastorello, R. Kotak, M. Fraser, D. Hunter, K. Maguire (QUB), R. Foley (CfA)</A></STRONG><BR> on <STRONG>20 Oct 2009; 15:55 UT</STRONG><BR>Distributed as an Instant Email Notice Supernovae<BR><EM>Credential Certification:  Stephen Smartt (s.smartt@qub.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=2397">2397</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+<p>On behalf of the PS1 Science Consortium, we report the discovery of 9   
+supernovae in the Pan-STARRS Telescope #1 (PS1) sky survey. Images   
+from PS1 Medium-Deep-Fields 7 and 8 were processed and differenced   
+by the PS1 Image Processing Pipeline and detections were filtered   
+with prototype modules of the Transient Science Server at CfA and QUB.</p>  
+  
+<table border='1'>  
+<tr>  
+<td>SN</td>  <td>2009UT</td> <td>RA   DEC</td>	 <td>Mag(r)</td>  <td>Host</td>     <td>z</td>      <td>Offset</td>   
+</tr>  
+<tr>  
+<td>PS1-0905001</td><td>May 12.54</td><td> 16:12:08.54  +55:07:41.3</td><td> 21.2</td><td> SDSSJ161208.67+550742.2   </td><td>0.44p </td><td>1.35"S  1.44"E               </td>  
+</tr>  
+<tr><td>PS1-0906001</td><td>Jun 10.95</td><td> 16:12:54.00  +55:38:13.8</td><td> 21.8</td><td> SDSSJ161254.18+553814.4   </td><td>0.182 </td><td>0.99" S 1.10" W		</td></tr>  
+<tr><td>PS1-0906002</td><td>Jun 16.90</td><td> 14:13:25.21  +52:51:31.0</td><td> 21.0</td><td> SDSSJ141325.31+525131.7   </td><td>0.60p </td><td>1.00" S 1.60" W		  </td></tr>  
+<tr><td>PS1-0906003</td><td>Jun 10.96</td><td> 16:13:20.25  +53:58:42.2</td><td> 21.7</td><td> SDSSJ161320.35+535842.2   </td><td>0.49p </td><td>0.61" N 1.60" W	    </td></tr>  
+<tr><td>PS1-0906004</td><td>Jun 10.95</td><td> 16:17:56.05  +54:58:01.3</td><td> 21.9</td><td> SDSSJ161755.88+545801.6   </td><td>0.34p </td><td>0.84" S 1.78" E		  </td></tr>  
+<tr><td>PS1-0906005</td><td>Jun 10.85</td><td> 12:23:20.35  +46:18:14.4</td><td> 21.9</td><td> SDSSJ122320.29+461815.1   </td><td>0.31p </td><td>Coincident with faint host	  </td></tr>  
+<tr><td>PS1-0906006</td><td>Jun 10.85</td><td> 12:25:08.49  +46:59:44.2</td><td> 22.0</td><td> SDSSJ122508.46+465943.6   </td><td>0.28p </td><td>Coincident with faint host	  </td></tr>  
+<tr><td>PS1-0906007</td><td>Jun 10.95</td><td> 16:07:24.69  +54:00:17.9</td><td> 21.3</td><td> ELAIS09(R) J160724.7+5400 </td><td> ...  </td><td>Coincident with faint host   </td></tr>  
+<tr><td>PS1-0906008</td><td>Jun 14.46</td><td> 16:14:08.64  +55:41:41.9</td><td> 21.0</td><td> SDSSJ161408.64+554141.6   </td><td>0.107 </td><td>0.23"S 0.06"E		      </td></tr>  
+</table>  
+  
+<p>  
+p = SDSS photometric redshift of host galaxy  
+</p>  
+  
+  
+<p>  
+Spectra were taken of PS1-0906001, PS1-0906008 and PS1-0905001 on the  
+GMOS spectrograph with the Gemini-North-8m telescope on Aug 19.34,  
+July 31.28 and July 30.31 by S. Rodney, C. Trundle, S. Valenti,  
+A. Pastorello, PS1-0906001 is a type II-P SN at z=0.18, showing  
+expansion velocity from the P-Cygni H-alpha absorption of ~9,300 km/s.  
+PS1 lightcurve data supplemented with images from the William Herschel  
+Telescope and the Liverpool Telescope indicate a peak magnitude of M_r  
+~ -18.3 (assuming no reddening) suggesting it is likely to be one of  
+the most luminous SNe II-P known.  PS1-0906001 was detected in the NUV  
+by GALEX Time Domain Survey (TDS) observations 10 to 20 days after the  
+SN discovery, with a peak brightness of NUV = 22.34 +/- 0.17.  The  
+host galaxy is detected in pre-SN GALEX TDS observations with NUV =  
+21.58 +/- 0.15. The GALEX FUV detector was temporarily not operational  
+during the observations. Further observations and analysis are  
+ongoing. The host galaxy of PS1-0906008 was detected with narrow  
+emission lines confirming a redshift at z=0.107. The host galaxy  
+signal was detected for PS1-0905001, but no redshift could be  
+determined. All of the objects are associated (i.e. within 2 arcsec)  
+with a host galaxy detected in SDSS DR7 images, apart from PS1-0906007  
+which initially appeared hostless. The deep PS1 stacked image before  
+detection on Jun 10.95 shows a faint host galaxy, which has been   
+catalogued as a galaxy in the KPNO ELIAS field R-band survey of   
+Fadda et al. (2004, AJ, 128, 1). All redshifts listed  
+above are photometric redshifts apart from PS1-0906001 and  
+PS1-0906008.  These discoveries were made with the PS1 System,   
+see  
+</p>
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 2448 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2448> Pan-STARRS1 Medium Deep Survey Discovery of a SN Ia at z=0.031 </a></TD>
+<TR  valign=top><TD class="rnum" > 2398 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2398> Additional Supernova Discoveries from the Pan-STARRS1 Medium Deep Survey </a></TD>
+<TR  valign=top><TD class="rnum" > 2397 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2397> Supernova Discoveries from the Pan-STARRS1 Medium Deep Survey </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2249 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2249> Discovery of supernovae in the PS1 sky survey  </a></TD>
+<TR  valign=top><TD class="rnum" > 2229 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2229> Discovery and Classification of Pan-STARRS Transient PS10909010 </a></TD>
+<TR  valign=top><TD class="rnum" > 2214 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2214> Discovery and Classification of Pan-STARRS Transient PS10909006 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>
