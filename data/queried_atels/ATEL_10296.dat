@@ -1,0 +1,173 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10296: Chandra Spectroscopy of the Black Hole GRS 1716-249 (X-ray Nova Ophiuchi 1993) </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:22 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10295">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10297">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10296%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Chandra Spectroscopy of the Black Hole GRS 1716-249 (X-ray Nova Ophiuchi 1993)</h1></CENTER>
+<P ALIGN=CENTER>ATel #10296; <EM> <STRONG><A HREF="mailto:jonmm@umich.edu">J. M. Miller (Univ. of Michigan), A. Fabian (Cambridge), J. Kaastra (SRON), T. Kallman (NASA/GSFC), A. L. King (Stanford), M. Nowak (MIT), D. Proga (UNLV), J. Raymond (SAO), C. Reynolds (Univ. of Maryland), M. Reynolds (Univ. of Michigan), A. Zoghbi (Univ. of Michigan)</A></STRONG><BR> on <STRONG>20 Apr 2017; 17:46 UT</STRONG><BR><EM>Credential Certification: Jon Miller (jonmm@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=10371">10371</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report on a Chandra/HETGS observation of the black hole X-ray 
+binary GRS 1716-249 (Nova Ophiuchi 1993) made after the hard X-ray 
+peak of its ongoing outburst (see ATEL #<A href=https://www.astronomerstelegram.org/?read=9876>9876</A>, #<A href=https://www.astronomerstelegram.org/?read=9895>9895</A>, #<A href=https://www.astronomerstelegram.org/?read=10036>10036</A>, #<A href=https://www.astronomerstelegram.org/?read=10196>10196</A>, 
+#<A href=https://www.astronomerstelegram.org/?read=10236>10236</A>).<p> 
+<p> 
+The source was observed for 30 ks starting on 2017 February 06, at 
+12:00:56 UT (obsID 20008).  The ACIS-S array was operated in 
+continuous clocking mode to prevent photon pile-up.  Combined 
+first-order MEG and HEG spectra and responses were created using CIAO 
+4.7 and corresponding calibration files.  The MEG and HEG spectra were 
+fit jointly, allowing a constant to float between them.  The MEG was 
+considered over the 0.7-6.0 keV band, and the HEG over the 1.2-8.5 keV 
+band, determined by the location of chip gaps and sensitivity.<p> 
+<p> 
+A simple power-law continuum, modified by ISM absorption via "tbabs" 
+(with recommended cross sections and abundances; Wilms et al. 2000) 
+gives N_H = 7.3(1) E+21 cm^-2, Gamma = 1.78(1), K_pow = 1.31(1), and 
+chi^2/nu = 7641.78/6731 = 1.135 (1-sigma errors; numbers in 
+parentheses indicate the error in the last digit).  This model 
+predicts an unabsorbed flux of 7.64(4) E-9 erg cm^-2 s^-1 (0.5-10 
+keV).<p> 
+<p> 
+The addition of a disk blackbody component yields a significant 
+improvement (chi^2/nu = 7441.57/6729 = 1.106).  With this model, N_H = 
+6.5(1) E+21 cm^-2, kT = 0.59(1) keV, K_dbb = 83(9), Gamma = 1.53(3), 
+and K_pow = 0.80(4).  This model gives an unabsorbed flux of 7.1(3) 
+E-9 erg cm^-2 s^-1 (0.5-10.0 keV).<p> 
+<p> 
+It is notable that the column density is a few times higher than 
+predicted by the HEASARC "nH" tool, based on Dickey & Lockman (N_H = 
+2.5 E+21 cm^-2, Dickey & Lockman 1990).  No plausible continuum model 
+is able to fit the spectra well when the predicted column density is 
+enforced.<p> 
+<p> 
+For a distance of 2.4 kpc (Della Valle et al. 1994), the fluxes 
+translate to luminosities in the 4.9-5.3 E+36 erg s^-1 range.  If this 
+distance estimate is robust, the apparent disk temperature is 
+anomalously high, and would ordinarily be observed at a luminosity 
+about 100 times higher.  The anomalous temperature may be physical, 
+and it could also instead be an artifact of fitting a more complex 
+Comptonization spectrum with simple components.<p> 
+<p> 
+In our view, the disk component should likely be viewed with caution. 
+Opposing orders in the MEG and HEG are found to have local flux 
+variations that differ at the 10 percent level.  Such effects are 
+known to be more pronounced for very hard spectra, and smaller for 
+thermal spectra.  In this observation, the effect is particularly 
+strong near to 2 keV, which makes the disk component suspicious since 
+blackbody fluxes peak at 2.8*kT.  At higher energy, weak features 
+consistent with narrow ionized Fe emission lines in the HEG+1 spectrum 
+are inconsistent with the HEG-1 spectrum, possibly also owing to CTI.<p> 
+<p> 
+We thank Chandra director Belinda Wilkes for executing this 
+observation, and Norbert Schulz and David Huenemoerder for insights 
+regarding the observation particulars.<p> 
+<p> 
+ 
+ 
+References<p> 
+ 
+Delle Valle, M., et al., 1994, A&A, 290, 803<p> 
+Dickey, J., & Lockman, F., 1990, ARAA, 28, 215<p> 
+Wilms, J., et al., 2000, ApJ, 542, 914<p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 10371 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10371> GRS 1716-249 is going back to the hard state </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10296 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10296> Chandra Spectroscopy of the Black Hole GRS 1716-249 (X-ray Nova Ophiuchi 1993) </a></TD>
+<TR  valign=top><TD class="rnum" > 10236 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10236> GRS 1716-249 is transitioning to the soft state. </a></TD>
+<TR  valign=top><TD class="rnum" > 10196 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10196> Near-infrared observations of the black hole transient GRS 1716-249. </a></TD>
+<TR  valign=top><TD class="rnum" > 10069 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10069> INTEGRAL and ATCA observations of the black hole transient GRS 1716-249 </a></TD>
+<TR  valign=top><TD class="rnum" > 10036 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10036> Swift broad band observations of the Black Hole transient GRS 1716-249 </a></TD>
+<TR  valign=top><TD class="rnum" > 9895 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9895> Further MAXI/GSC observations show that  GRS 1716-249/GRO J1719-24 is in outburst and currently in the hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 9876 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9876> MAXI/GSC detection of a new outburst from GRS 1716-249/GRO J1719-24 or a new X-ray transient MAXI J1719-254 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

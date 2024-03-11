@@ -1,0 +1,157 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10106: Radio luminosity upper limits of the transient neutron star low-mass X-ray binary GRO J1744-28 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:16 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10105">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10107">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10106%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Radio luminosity upper limits of the transient neutron star low-mass X-ray binary GRO J1744-28</h1></CENTER>
+<P ALIGN=CENTER>ATel #10106; <EM> <STRONG><A HREF="mailto:t.d.russell@uva.nl">Thomas Russell (UvA), Nathalie Degenaar (UvA), James Miller-Jones (ICRAR-Curtin), Vlad Tudor (ICRAR-Curtin)</A></STRONG><BR> on <STRONG>21 Feb 2017; 15:44 UT</STRONG><BR><EM>Credential Certification: Nathalie Degenaar (degenaar@uva.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+<P> 
+Following the new outburst of the Galactic neutron star low-mass X-ray binary and 2.1 Hz X-ray pulsar GRO J1744-28 (ATels #<A href=https://www.astronomerstelegram.org/?read=10073>10073</A>, #<A href=https://www.astronomerstelegram.org/?read=10079>10079</A>), we performed target of opportunity observations of this source with the Australia Telescope Compact Array (ATCA).  
+</P> 
+ 
+
+<P> 
+We observed GRO J1744-28 between 16:49 UT and 20:26 UT on 2017 Feb 17 (MJD 57801.78 +/- 0.08) at 5.5 and 9 GHz, with a bandwidth of 2 GHz at each frequency. The array was in its extended 6D configuration, providing angular resolutions of 6.7"x1.3" and 5.1"x1.0" at 5.5 and 9 GHz, respectively. Data were reduced in Miriad (Sault et al. 1995, ASPC 77, 433S) following standard procedures. 
+</P> 
+ 
+
+<P> 
+To minimise effects from the Galactic centre (22' away), the shortest ATCA baselines were not included in the images (where uv-distances <18 klambda at 5GHz and <10 klambda at 9 GHz were removed). We did not detect any significant radio emission at the position of GRO J1744-28 at either frequency, with 3-sigma upper limits of 45 uJy/beam (5.5 GHz) and 33 uJy/beam (9 GHz), corresponding to radio luminosity upper limits of 1.9E28 erg/s and 2.3E28 erg/s (assuming 8 kpc), respectively. By stacking the two images we reach a 3-sigma upper limit of 30 microJy/beam (1.7E27 erg/s at 8 kpc).  
+</P> 
+ 
+
+<P> 
+To determine the X-ray luminosity of GRO J1744-28 close to the time of our ATCA radio observations, we used Swift/XRT (WT mode) data obtained on February 17 (03:28-03:33 UT; ~300 s exposure time) and 18 (00:05-01:46; ~750 s exposure time). The two individual XRT light curves show a constant count rate during the observations (i.e. there were no X-ray bursts detected). The X-ray spectra, extracted using the online XRT repository (Evans et al. 2009, MNRAS 397, 1177), can be described by a simple power law with NH=(8.7+/-0.7)E22 cm-2 and a photon index of gamma=1.2+/-0.2. The resulting unabsorbed 2-10 keV fluxes translate into X-ray luminosities of (2.9+/-0.2)E36 and (1.9+/-0.1)E36 erg/s (8 kpc) on February 17 and 18, respectively.  
+</P> 
+ 
+
+<P> 
+At similar X-ray luminosities neutron star X-ray binaries generally exhibit radio luminosities between ~5E27 erg/s and ~6E28 erg/s (see e.g. Tetarenko+2016, MNRAS 460, 345, for a recent overview). Therefore, while GRO J1744-28 was not detected in our radio observations, our limits lie within the expected luminosity range. This was the first deep search for the radio counterpart of GRO J1744-28 during outburst, where the only other radio observations taken during outburst (GCNs #<A href=http://gcn.nasa.gov/circulars/6307>6307</A> #<A href=http://gcn.nasa.gov/circulars/6323>6323</A>) appeared to be inconsistent with the current Chandra source position (Wijnands & Wang 2002, ApJ 568, L93; offset by 1.43'). 
+</P> 
+ 
+
+<P> 
+We have one further ATCA observation planned, which will occur at the anticipated peak of the outburst (~1E38 erg/s, assuming that the source will become as bright as during its previous outbursts). 
+</P> 
+ 
+
+<P> 
+We would like to thank the ATCA schedulers for making these observations possible. 
+</P></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14695 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14695> NICER detection of the X-ray pulsation of Bursting Pulsar GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum" > 14689 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14689> New outburst from the bursting pulsar GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10106 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10106> Radio luminosity upper limits of the transient neutron star low-mass X-ray binary GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum" > 10079 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10079> Swift-XRT confirms the renewed X-ray activity of the Bursting Pulsar &quot;GRO J1744-28&quot; </a></TD>
+<TR  valign=top><TD class="rnum" > 10073 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10073> The new X-ray outburst of GRO J1744-28 detected with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 5999 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5999> The near-infrared counterpart of GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum" > 5997 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5997> Broadband X-ray observations of GRO J1744-28 during outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 5963 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5963> MAXI/GSC observations of the bursting pulsar GRO J1744-28 close to the Eddington luminosity </a></TD>
+<TR  valign=top><TD class="rnum" > 5910 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5910> Phase shift during an X-ray burst in GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum" > 5906 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5906> ERRATUM: Detection of a spin derivative in GRO J1744-28 with Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 5904 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5904> GRO J1744-28: search for radio counterpart with the GMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 5901 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5901> Detection of a spin derivative in GRO J1744-28 with Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 5896 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5896> Correction on Chandra Detection of Pulsations from GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum" > 5895 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5895> Chandra Localization and Detection of a Burst and Pulsations from GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum" > 5883 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5883> Swift detects bursting activity from GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum" > 5858 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5858> GRO J1744-28 active as X-ray pulsar </a></TD>
+<TR  valign=top><TD class="rnum" > 5845 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5845> GRO J1744-28: Swift XRT confirmation of outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 5810 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5810> Fermi/GBM  Detection of 0.467s Pulsation from GRO J1744-28 </a></TD>
+<TR  valign=top><TD class="rnum" > 5790 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5790> MAXI/GSC and Swift/BAT detection of enhanced hard X-ray emission from the Galactic center region, renewed activity of GRO J1744-28 ? </a></TD>
+<TR  valign=top><TD class="rnum" > 2236 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2236> Swift/XRT detection of GRS 1741.9-2853 in outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 2235 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2235> INTEGRAL sees transient activity in the Galactic Bulge: XTE J1751-305 and GRS 1741.9-2853 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

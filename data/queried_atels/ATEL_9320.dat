@@ -1,0 +1,134 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #9320: Nonradial Pulsations in SXP202A </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:52 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=9319">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=9321">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.9320%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Nonradial Pulsations in SXP202A</h1></CENTER>
+<P ALIGN=CENTER>ATel #9320; <EM> <STRONG><A HREF="mailto:Paul.Schmidtke@asu.edu">P. C. Schmidtke (Arizona State University), A. P. Cowley (Arizona State University), A. Udalski (Warsaw University Observatory)</A></STRONG><BR> on <STRONG>4 Aug 2016; 21:14 UT</STRONG><BR><EM>Credential Certification: Paul Schmidtke (Paul.Schmidtke@asu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Binary</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=9348">9348</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The X-ray pulsar SXP202A (00:59:21, -72:23:17) was discovered by Majid et al. (2004, ApJ 609, 133) but still little is known about the system's basic properties. Galache et al. (2008, ApJS, 177, 189), linking the times of 6 X-ray outbursts, noted a possible ~91-d periodocity. Optical studies using MACHO, OGLE-II, and OGLE-III data, however, have not confirmed this period (see summary by Schmidtke et al. 2013, MNRAS, 431, 252). The only reported optical periodicity is a weak ~71.9-d signal that was suggested by Rajoelimanana et al. (2011, MNRAS, 413, 1600). 
+ 
+<p> 
+Prompted by the recent announcement (Coe et al., ATel #<A href=https://www.astronomerstelegram.org/?read=9307>9307</A>) of the detection of a very bright X-ray outburst from SXP202A, we have undertaken a new period analysis of the optical counterpart using OGLE-IV photometry. Six full seasons of I-band measurements are available. The mean brightness is I~14.5, with long-term variations of about 0.1 mag. Visual examination of seasons 2-6 shows slightly enhanced scatter and some minor brightenings, suggesting there might be an underlying periodicity. We removed the long-term variations by subtracting a quadratic fit to the observations. A periodogram of flattened data shows a prominent peak near 36.2 d and its aliases at 1.025, 0.971, 0.506 d, etc. A sinewave fit to each of these reveals a low-amplitude (~0.012 mag) signal. Examination of individual seasons shows small changes in the mostly likely period (from 0.971 to 0.994 d). Although the power at 36.2 d is slightly stronger than that at 0.971 d (37.7 vs. 31.6) in the combined data set, we argue that the shorter period (formally, P=0.9706 +/- 0.0006 d) is preferred and represents nonradial pulsations (NRPs) of the primary star. The low amplitude and sinusoidal shape of the folded light curve is most consistent with pulsations. Furthermore, Schmidtke et al. have shown that small variations in NRP signals over multiple observing seasons result in artificially enhanced power at the longest period. We note the 71.9-d periodocity suggested by Rajoelimanana et al. is approximately double the 36.2-d period present in the most recent OGLE observations. 
+ 
+<p> 
+A periodogram of OGLE-IV data from seasons 2-6 and a light curve of these data folded on the 0.9706-d period is given at the URL below. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://www.public.asu.edu/~atpcs/SXP/SXP202A_OGLEIV.pdf">OGLE-IV light curve for SXP202A</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 9731 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9731> Follow-up Swift observations of SMC X-3 during its Type II outburst: no torque reversal yet </a></TD>
+<TR  valign=top><TD class="rnum" > 9677 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9677> SMC X-3 - an exceptionally bright extended outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 9414 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9414> Probable new AGN identified in S-CUBE SMC survey </a></TD>
+<TR  valign=top><TD class="rnum" > 9370 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9370> SMC X-3 in outburst: Swift XRT Timing and Spectroscopy </a></TD>
+<TR  valign=top><TD class="rnum" > 9362 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9362> SMC X-3: S-CUBED detection of turn-on, brightening and identification with MAXI J0058-721 </a></TD>
+<TR  valign=top><TD class="rnum" > 9348 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9348> MAXI/GSC detection of a hard X-ray transient MAXI J0058-721 in the SMC </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 9320 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=9320> Nonradial Pulsations in SXP202A </a></TD>
+<TR  valign=top><TD class="rnum" > 9307 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9307> Swift detection of an X-ray outburst from the SMC transient SXP 202A  </a></TD>
+<TR  valign=top><TD class="rnum" > 9299 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9299> Swift detection of active X-ray transients in the SMC </a></TD>
+<TR  valign=top><TD class="rnum" > 9229 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9229> X-ray outburst of XMMU J004855.5-734946: confirmation as a Be/X-ray binary pulsar </a></TD>
+<TR  valign=top><TD class="rnum" > 9197 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9197> Swift detects an outburst from XMMU J004855.5-734946 </a></TD>
+<TR  valign=top><TD class="rnum" > 8305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8305> Identification of IGR J01217-7257 with the transient pulsar XTE J0119-731 (SXP2.16) using XMM-Newton </a></TD>
+<TR  valign=top><TD class="rnum" > 7481 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7481> INTEGRAL detects a new outburst from the Be/X-ray binary SXP6.85 in the Small Magellanic Cloud </a></TD>
+<TR  valign=top><TD class="rnum" > 5930 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5930> MAXI J0057-720: Swift observations, SXP 46.6 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 5925 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5925> MAXI/GSC detection of a hard X-ray SMC transient MAXI J0057-720 </a></TD>
+<TR  valign=top><TD class="rnum" > 5806 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5806> Detection of an X-ray outburst by INTEGRAL from a previously unknown SMC source IGR J01217-7257 </a></TD>
+<TR  valign=top><TD class="rnum" > 5778 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5778> Swift J010745.0-722740, a new SMC Be/X-ray binary with possibly a very long orbital period </a></TD>
+<TR  valign=top><TD class="rnum" > 5773 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5773> Swift/XRT Observations of RX J0059.2-7138 (formatting corrected) </a></TD>
+<TR  valign=top><TD class="rnum" > 5766 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5766> Confirmation of large X-ray outburst from SMC source RX J0059.2-7138 also seen by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 5756 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5756> Swift/BAT detects a new outburst likely from RX J0059.2-7138  </a></TD>
+<TR  valign=top><TD class="rnum" > 5553 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5553> Swift/XRT localization of IGR J00569-7226, a likely new Be/X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 5547 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5547> Detection of a new, bright X-ray source in the Small Magellanic Cloud </a></TD>
+<TR  valign=top><TD class="rnum" > 2876 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2876> SWIFT observation of the SMC Be/X-ray pulsar SXP46.6 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 225 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=225> SMC X-3 Identified with RXTE 7.78s Pulsar from Archive Chandra Data. </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

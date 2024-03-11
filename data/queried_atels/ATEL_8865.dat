@@ -1,0 +1,114 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #8865: EVN limits to compact milliarcsecond-scale radio emission from the proposed galaxy counterpart to FRB 150418 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:38 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=8864">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=8866">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.8865%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">EVN limits to compact milliarcsecond-scale radio emission from the proposed galaxy counterpart to FRB 150418</h1></CENTER>
+<P ALIGN=CENTER>ATel #8865; <EM> <STRONG><A HREF="mailto:marcote@jive.eu">B. Marcote (JIVE), M. Giroletti (INAF), M. Garrett (ASTRON), J. Yang (OSO), Z. Paragi (JIVE), K. Hada (NAOJ), C. C. Cheung (NRL)</A></STRONG><BR> on <STRONG>24 Mar 2016; 22:29 UT</STRONG><BR><EM>Credential Certification: Benito Marcote (marcote@jive.eu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, AGN, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=8938">8938</a>,   <A HREF="https://www.astronomerstelegram.org/?read=8946">8946</a>,   <A HREF="https://www.astronomerstelegram.org/?read=8959">8959</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The fast radio burst FRB 150418 reported by Keane et al. (2016, Nature 530 453) was associated with a radio transient coincident with the galaxy WISE J071634.59-190039.2 at z ~ 0.49. However, Williams & Berger (2016, arXiv:1602.08434; see also ATel #<A href=https://www.astronomerstelegram.org/?read=8752>8752</A>) and Vedantham et al. (2016, arXiv:1603.04421) argue that the claimed transient is actually a variable radio source from an active galactic nucleus (AGN) and unrelated to the FRB 150418. The measured flux densities for this source range between 105 and 225 &#956;Jy up to 328 days after the observed FRB. Since a radio-variable AGN is naturally very compact, it would be detectable with the very long baseline interferometry (VLBI) technique at milliarcsecond resolution.<br/><br/> 
+ 
+We have conducted an EVN observation on 2016 March 16 from 16:30 to 22:00 UTC at 5.0 GHz centered on the WISE J071634.59-190039.2 galaxy. The observation was conducted at a bitrate of 1024 Mbps, with a total bandwidth of 128 MHz divided in 8 IFs of 16 channels each. The total on-source time was 2.18 hr.<br/><br/> 
+ 
+We do not detect any radio emission above five times the rms noise level of 28 &#956;Jy/beam in a region of 2 x 2 arcsec^2 around the provided coordinates. A natural weighting was used, obtaining a synthesized beam of 5.6 x 10.1 mas, PA = 9.8 degrees. Therefore, we exclude the presence of a compact radio source brighter than 170 &#956;Jy/beam at a 6-sigma rms noise level in the field. This non-detection threshold is in agreement with the mean flux density value of ~150 &#956;Jy observed in WISE J071634.59-190039.2 during the previous weeks with the VLA (Williams & Berger 2016; Vedantham et al. 2016). Deeper observations are planned.<br/><br/> 
+ 
+We thank the EVN PC for approving the 9-hr e-EVN ToO observation during the e-EVN session. The participating telescopes were Effelsberg (Germany), Westerbork Single Telescope (Netherlands), Jodrell Bank Mk2 Telescope (UK), Medicina (Italy), Noto (Italy), Onsala (Sweden), Torun (Poland), Yebes (Spain), and Hartebeesthoek (South Africa). The European VLBI Network (EVN) is a joint facility of independent European, African, Asian, and North American radio astronomy institutes. The observations presented here were obtained under the project code RG008A.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 8959 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8959> EVN measurement of the FRB 150418 host galaxy candidate and its stability on VLBI scales </a></TD>
+<TR  valign=top><TD class="rnum" > 8946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8946> Final results of VLA monitoring of the FRB 150418 host galaxy candidate spanning 35 days </a></TD>
+<TR  valign=top><TD class="rnum" > 8938 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8938> e-MERLIN, VLBA and Subaru astrometry of the proposed host galaxy of FRB 150418 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 8865 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=8865> EVN limits to compact milliarcsecond-scale radio emission from the proposed galaxy counterpart to FRB 150418 </a></TD>
+<TR  valign=top><TD class="rnum" > 8752 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8752> Radio brightening of FRB 150418 host galaxy candidate </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

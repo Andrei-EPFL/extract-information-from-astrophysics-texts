@@ -1,0 +1,177 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #4191: Chandra Spectroscopy of MAXI J1305-704 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:12 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=4190">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=4192">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.4191%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Chandra Spectroscopy of MAXI J1305-704</h1></CENTER>
+<P ALIGN=CENTER>ATel #4191; <EM> <STRONG><A HREF="mailto:jonmm@umich.edu">J. M. Miller (Michigan), J. Raymond (SAO), J. Kennea (Swift/PSU), A. Beardmore (Swift/Leicester), M. T. Reynolds (Michigan), D. Maitra (Michigan), N. Degenaar (Michigan), E. M. Cackett (Wayne State), A. C. Fabian (Cambridge), C. S. Reynolds (Maryland)</A></STRONG><BR> on <STRONG>20 Jun 2012; 13:22 UT</STRONG><BR><EM>Credential Certification: Jon Miller (jonmm@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole, Neutron Star, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We briefly report on a Chandra observation of the new X-ray transient 
+MAXI J1305-704, obtained on 29 April 2012.  The source was observed 
+using the High Energy Transmission Grating Spectrometer, for 30 ksec. 
+There are no prominent dips nor flares in the observation, and so we 
+analyzed the time-averaged, combined, first-order MEG spectrum.<br> 
+<br> 
+ATEL #<A href=https://www.astronomerstelegram.org/?read=4070>4070</A> noted an absorption line in the Fe K band, likely due to 
+He-like Fe XXV, in a Swift/XRT observation of MAXI J1305-704.  Fits 
+with an XSTAR photoionization grid (developed for IGR J17091-3624, see 
+King et al. 2012) were able to account for the Fe XXV line and much of 
+the spectral complexity in the low energy part of the Swift spectrum, 
+especially the broad negative flux trough at 1 keV.  This suggested 
+that the spectral complexity could be due to a combination of Fe L 
+absorption lines.<br> 
+<br> 
+The Chandra/MEG spectrum reveals a number of strong Fe L shell 
+absorption lines in the region around 1 keV (12.39852 Angstroms). 
+Fits with a dedicated XSTAR grid assuming a blackbody input spectrum 
+are able to model most of the absorption lines well.  The 
+density-sensitive Fe XXII line pair (11.77 and 11.92 Angstroms) 
+implied an hydrogen number density of n = 1 E+14 cm^-3 in GRO J1655-40 
+(e.g. Miller et al. 2006, 2008), and was instrumental in requiring a 
+magnetically-driven wind in that source.  These lines also appear to 
+be detected in MAXI J1305-704.  XSTAR models with a density of n = 1 
+E+12 cm^-3 are unable to match the line ratio; a density of at least n 
+= 1 E+15 cm^-3 matches the pair much better.  Assuming this high 
+density and a luminosity of 1 E+36 erg/s, an ionization parameter of 
+log(xi) = 2.8 and a column density of N = 8 E+21 cm^-2 are found.<br> 
+<br> 
+The distance to MAXI J1305-704 is currently unknown, but for 
+reasonable values of the luminosity, density, and ionization 
+parameter, the absorption originates close to the compact object.  The 
+fits also suggest a statistically significant red shift of 
+approximately 500 km/s, which would be particularly interesting. 
+However, the actual source position differed substantially from the 
+Chandra pointing position (based on MAXI coordinates); it is possible 
+that the apparent velocity shift derives from the offset pointing. 
+The resolution of the dispersed spectra is also reduced owing to the 
+offset.  Line identification and relative flux levels are likely not 
+affected, however.  These issues will be addressed in a forthcoming 
+journal paper.<br> 
+<br> 
+We note that the low energy spectral complexity seen in MAXI J1305-704 
+is not unlike that seen in some ultra-compact X-ray binaries (e.g. 4U 
+1850-087; see Juett & Chakrabarty 2005).  This observation of MAXI 
+J1305-704 may have simply obtained a more sensitive spectrum, owing to 
+a high flux level and low line of sight column density.  It is 
+possible that the low energy spectral complexity in such sources is 
+not exclusively due to ISM edges or broad emission lines (e.g. Madej & 
+Jonker 2011), but may be partially due to complex absorption in e.g. a 
+dense disk wind or disk atmosphere.<br> 
+<br> 
+A plot of the MEG spectrum fit with a the XSTAR model described above is available <a href="http://www.astro.lsa.umich.edu/~jonmm/maxi1305_atel.pdf">here</a>.<br> 
+<br> 
+<br> 
+References<br> 
+<br> 
+Juett, A. M., & Chakrabarty, D., 2005, ApJ, 627, 926<br> 
+King, A. L., et al., 2012, ApJ, 746, L20<br> 
+Madej, O., & Jonker, P. G., 2011, MNRAS, 412, L11<br> 
+Miller, J. M., et al., 2006, Nature, 441, 953<br> 
+Miller, J. M., et al., 2008, ApJ, 680, 1359</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 4191 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=4191> Chandra Spectroscopy of MAXI J1305-704 </a></TD>
+<TR  valign=top><TD class="rnum" > 4105 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4105> MAXI J1305-704: Optical Spectroscopy with SALT </a></TD>
+<TR  valign=top><TD class="rnum" > 4073 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4073> On the absorption dips in MAXI J1305-704  </a></TD>
+<TR  valign=top><TD class="rnum" > 4071 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4071> MAXI J1305-704 may be an Eclipsing Source </a></TD>
+<TR  valign=top><TD class="rnum" > 4070 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4070> Swift Detection of Ionized X-ray Absorption in MAXI J1305-704 </a></TD>
+<TR  valign=top><TD class="rnum" > 4067 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4067> Radio detection of MAXI J1305-704 with the ATCA </a></TD>
+<TR  valign=top><TD class="rnum" > 4060 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4060> Multiwavelength observations of the X-ray transient MAXI J1305-704  </a></TD>
+<TR  valign=top><TD class="rnum" > 4044 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4044> MAXI J1305-704: Swift/XRT detection of dips, possible 1.5 hour period  </a></TD>
+<TR  valign=top><TD class="rnum" > 4035 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4035> State transitions in the early stage of the outburst from the new  X-ray transient MAXI J1305-704 </a></TD>
+<TR  valign=top><TD class="rnum" > 4034 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4034> MAXI J1305-704: Swift follow-up observations  </a></TD>
+<TR  valign=top><TD class="rnum" > 4030 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4030> MAXI J1305-704: bright candidate counterpart from Swift and GROND  </a></TD>
+<TR  valign=top><TD class="rnum" > 4024 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4024> MAXI/GSC detection of a new X-ray transient MAXI J1305-704 </a></TD>
+<TR  valign=top><TD class="rnum" > 2912 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2912> MAXI J1659-152: the shortest period black-hole binary?  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,133 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14664: X-ray dimming and hardening, a newly launched X-ray outflow, and optical dimming of the nuclear transient AT2019avd/eRASStJ082337+042303/ZTF19aaiqmgl: NICER observations </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:39 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14663">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14665">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14664%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">X-ray dimming and hardening, a newly launched X-ray outflow, and optical dimming of the nuclear transient AT2019avd/eRASStJ082337+042303/ZTF19aaiqmgl: NICER observations</h1></CENTER>
+<P ALIGN=CENTER>ATel #14664; <EM> <STRONG><A HREF="mailto:drreddy@mit.edu">Dheeraj R. Pasham (MIT), Yanan Wang (Southampton), Ron Remillard (MIT), Keith Gendreau, Zaven Arzoumanian (NASA/GSFC), Diego Altamirano (Southampton), Michael Loewenstein (UMCP, NASA/GSFC)</A></STRONG><BR> on <STRONG>27 May 2021; 16:00 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Dheeraj Pasham (drreddy@mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, AGN, Transient, Tidal Disruption Event</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019avd>AT2019avd</a> (also known as eRASStJ082337+042303 or ZTF19aaiqmgl) is an ongoing peculiar optical and X-ray transient originating from the nucleus of a galaxy at a redshift of 0.0296 (ATel #<A href=https://www.astronomerstelegram.org/?read=13712>13712</A>; Malyali et al. 2021). It has a double peaked optical light curve extending over a temporal baseline of 815 days (see ZTF light curve link below) and has been X-ray active for at least the past year (since MJD 58967.7 or 28 April 2020; Malyali et al. 2021).  
+ 
+<p> 
+NICER has been performing high-cadence monitoring observations of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019avd>AT2019avd</a> since 19 September 2020, a few days after it was detected with Swift/XRT with a flux of roughly 8e-12 erg/s/cm^2 (Malyali et al. 2021). NICER has been obtaining exposures daily and, occasionally, multiple times per day.  
+ 
+<p> 
+Over the last 8 months NICER finds <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019avd>AT2019avd</a> to be highly variable on timescales of a day, with the most extreme flare recording a factor of 12 change in flux over less than 4 hours. <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019avd>AT2019avd</a>'s  unabsorbed 0.3-2.0 keV flux varied between 7e-13 erg/s/cm^2 and 2e-11 erg/s/cm^2 between 19 September 2020 and 22 May 2021. We fit NICER's 0.3-2.0 keV X-ray spectra with two models: 1) a blackbody plus a power law modified by absorption (tbabs*zashift(bbody+pow) in XSPEC) and 2) two blackbodies (tbabs * zashift (bbody+bbody) in XSPEC). Both models give similar reduced chi-squared values between 0.5 and 2.3, although the inferred power-law index with the former model is steep, with a value between 1.5 and 4.5. Under both models the occasional presence of strong emission and absorption lines in the energy range of 0.8-1.2 keV is evident. This could represent the newly launched outflow accompanying the X-ray spectral change. At present, the line energy of this outflow is steadily increasing while its strength is decreasing.  
+ 
+<p>  
+ 
+Over the last two months the source X-ray flux has been dropping in conjunction with its optical flux. The X-ray flux has remained highly variable during the decline phase, unlike the optical flux which is observed to show a smooth decline. The most recently measured unabsorbed 0.3-2.0 keV X-ray flux is roughly 2e-12 erg/s/cm^2. Optical spectra and radio observations are encouraged to uncover the true nature of this transient. Further NICER observations are planned in the coming weeks and the observing schedule may be found here: 
+ 
+<p> 
+ 
+https://heasarc.gsfc.nasa.gov/docs/nicer/schedule/nicer_sts_current.html 
+  
+<p> 
+NICER carries out prompt follow-up observations of transients based on multi-messenger alerts. NICER is a 0.25-12 keV X-ray telescope operating on the International Space Station. The NICER mission and portions of the NICER science team activities are funded by NASA.  
+ 
+<p> 
+ZTF optical light curve: https://alerce.online/object/ZTF19aaiqmgl 
+ 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 14664 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14664> X-ray dimming and hardening, a newly launched X-ray outflow, and optical dimming of the nuclear transient AT2019avd/eRASStJ082337+042303/ZTF19aaiqmgl: NICER observations </a></TD>
+<TR  valign=top><TD class="rnum" > 14036 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14036> X-ray flaring of the nuclear transient AT2019avd/eRASStJ082337+042303/ZTF19aaiqmgl: Swift and NICER observations </a></TD>
+<TR  valign=top><TD class="rnum" > 13718 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13718> Erratum to ATel #13717 </a></TD>
+<TR  valign=top><TD class="rnum" > 13717 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13717> Spectroscopic classification of AT2019avd/ZTF19aaiqmgl/eRASSt J082337+042303 as a NLSy1 </a></TD>
+<TR  valign=top><TD class="rnum" > 13716 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13716> VLA radio detection of the new X-ray transient SRGt J071522.1-191609 </a></TD>
+<TR  valign=top><TD class="rnum" > 13712 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13712> eRASSt J082337+042303: A bright, ultra-soft, high-amplitude transient in the direction of 2MASX J08233674+042300 </a></TD>
+<TR  valign=top><TD class="rnum" > 13127 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13127> X-ray Bright Nuclear Transient with Bowen Fluorescence Lines </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,145 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14907: Fermi GBM observation of a bright flare in the direction of SGR 1935+2154 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:47 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14906">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14908">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14907%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Fermi GBM observation of a bright flare in the direction of SGR 1935+2154</h1></CENTER>
+<P ALIGN=CENTER>ATel #14907; <EM> <STRONG><A HREF="mailto:oliver.roberts@nasa.gov">Roberts, O. J. (USRA/NASA-MSFC) and Wood, Joshua (USRA/NASA-MSFC)</A></STRONG><BR> on <STRONG>11 Sep 2021; 00:15 UT</STRONG><BR><EM>Credential Certification: Oliver Roberts (oliver.roberts@nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Gamma Ray, Soft Gamma-ray Repeater, Magnetar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14916">14916</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14946">14946</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>At 00:45:46.94 UT on 10 September 2021, the Fermi Gamma-Ray Burst Monitor (GBM) 
+triggered and located a bright, SGR-like flare from the direction of 
+the magnetar SGR 1935+2154 (trigger 652927551/210910032).<br> 
+<br> 
+The flare was also observed by Konus Wind (Ridnaia et al., GCN 30804) and 
+triangulated to an annulus incorporating the SGR position by the IPN (Ridnaia et al., GCN 30803). 
+The on-ground calculated location using the Fermi GBM trigger data, is consistent 
+with the known position of the SGR and the IPN localization.<br> 
+<br> 
+The angle from the Fermi LAT boresight at the GBM trigger time is 102 degrees.<br> 
+<br> 
+The burst has a duration (T90) of about 1.4 s (10-1000 keV).<br> 
+<br> 
+It is best fit by a double-blackbody model with temperatures of 
+kT1 = 8.51 +/- 0.08 keV and kT2 = 16.55 +/- 0.18 keV.<br> 
+<br> 
+The event fluence (10-1000 keV) from T0-0.064s to T0+1.328s is 
+(3.858 +/- 0.011)E-05 erg/cm^2. The average photon flux in the 
+10-1000 keV band during this period is 522.7 +/- 1.5 ph/s/cm^2.<br> 
+<br> 
+Fermi GBM has also triggered on 14 other bursts from the direction of SGR 1935+2154 over  
+the last 4 days, indicating it has entered a stage of heightened activity in this latest outburst:<br> 
+<br> 
+Date and Time in UTC  &nbsp;&nbsp;&nbsp;&nbsp;     &nbsp;&nbsp;    Fermi MET (s)     <br>                            
+2021-09-06T01:44:30.10&nbsp;&nbsp;&nbsp;&nbsp;	652585475<br> 
+2021-09-09T18:57:14.86&nbsp;&nbsp;&nbsp;&nbsp;	652906639<br> 
+2021-09-09T20:21:28.37&nbsp;&nbsp;&nbsp;&nbsp;	652911693<br> 
+2021-09-10T00:45:46.94&nbsp;&nbsp;&nbsp;&nbsp;	652927551<br> 
+2021-09-10T01:00:43.71&nbsp;&nbsp;&nbsp;&nbsp;	652928448<br> 
+2021-09-10T01:13:17.40&nbsp;&nbsp;&nbsp;&nbsp;	652929202<br> 
+2021-09-10T01:27:05.60&nbsp;&nbsp;&nbsp;&nbsp;	652930030<br> 
+2021-09-10T02:21:06.44&nbsp;&nbsp;&nbsp;&nbsp;	652933271<br> 
+2021-09-10T02:36:38.24&nbsp;&nbsp;&nbsp;&nbsp;	652934203<br> 
+2021-09-10T02:55:10.17&nbsp;&nbsp;&nbsp;&nbsp;	652935315<br> 
+2021-09-10T05:35:55.51&nbsp;&nbsp;&nbsp;&nbsp;	652944960<br> 
+2021-09-10T09:12:48.91 &nbsp;&nbsp;   652957973<br> 
+2021-09-10T15:50:56.89&nbsp;&nbsp;&nbsp;&nbsp;	652981861<br> 
+2021-09-10T23:40:34.46 &nbsp;&nbsp;&nbsp;   653010039<br> 
+<br>  
+The spectral analysis results presented above are preliminary. We encourage multi-wavelength observations to follow-up this most recent activation. For Fermi GBM data and info, please visit the official Fermi GBM Support Page: 
+https://fermi.gsfc.nasa.gov/ssc/data/access/gbm/"</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14946> Low-frequency follow-up of SGR 1935+2154 with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 14916 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14916> Follow-up observations of SGR 1935+2154 with NICER </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14907 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14907> Fermi GBM observation of a bright flare in the direction of SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

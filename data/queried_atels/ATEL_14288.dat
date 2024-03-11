@@ -1,0 +1,128 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14288: VLASS identifies possible radio counterparts to IceCube-201221A, including 4 blazar candidates </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:27 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14287">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14289">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14288%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">VLASS identifies possible radio counterparts to IceCube-201221A, including 4 blazar candidates</h1></CENTER>
+<P ALIGN=CENTER>ATel #14288; <EM> <STRONG><A HREF="mailto:sivakoff@ualberta.ca">Gregory R. Sivakoff (University of Alberta)</A></STRONG><BR> on <STRONG>23 Dec 2020; 22:13 UT</STRONG><BR><EM>Credential Certification: Gregory R Sivakoff (sivakoff@ualberta.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Neutrinos, Request for Observations, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>IceCube-201221A is a recently detected (gold-track) astrophysical neutrino (GCN #<A href=http://gcn.nasa.gov/circulars/29102>29102</A>), localized at 90% PSF containment to (J2000):</br> 
+RA:  261.69 (+2.29/- 2.50)</br> 
+Dec: 41.81 (+1.29/-1.20)</br> 
+This source has the lowest False Alarm Probability rate of any AMON ICECUBE_GOLD/BRONZE EVENT; however, it has a relatively large localization. 
+ 
+<p>Here, we present potential counterparts with precursor (2019 May 6) radio emission at 2-4 GHz from the Components table of the Very Large Array Sky Survey Epoch 1 Quick Look catalog (Gordon et al. 2020, RNAAS, 4, 175). We identify 553 components in the above (90% PSF containment) region, excluding components with "Duplicate_flag" >=2 and "Quality" !=0. 
+ 
+<p>We highlight five radio components, including 4 matches to candidate blazars. All radio flux densities below are the peak 2-4 GHz radio flux density, unless otherwise noted. Despite catalog errors of ~0.14 mJy, the likely peak flux density accuracy is about 8%. Even at the brightest flux density below, the sources could easily be unrelated sources in the large IceCube containment region. All positions listed below are J2000. 
+ 
+<p>VLASS1QLCIR J172325.27+420608.0 (FIRST J172325.2+420608) is the brightest VLASS component (106 mJy) and may be a Galactic source given a potential proper motion. It is also the closest of the matches discussed here (within 0.34 times the 90% containment region, compared to 0.87-0.94). This unresolved source has no clear optical counterpart, but it has a catWISE detection with Vega mag of W1=16.93+/-0.03 and W2=16.31+/-0.06 (Eisenhardt et al 2020, ApJS, 247, 69). Although its color is consistent with the peak of the candidate KDE BL Lacs of D'Abrusco et al. 2019 (ApJS, 242, 4), catWISE measures a proper motions of -0.02+/-0.03 in RA and 0.14+/-0.04 in Dec. We adopt the FIRST position, noting that the mean first epoch is 1996.189.</br> 
+RA: 260.8552083 +/- 0.0000007 deg</br> 
+Dec: 42.1022333 +/- 0.0000005 deg. 
+ 
+<p>VLASS1QLCIR J171719.22+422659.9 (FIRST J171719.2+422659) is the 2nd brightest VLASS1 component (103 mJy) and is identified in the 5th version of the ROMA BZCAT (2015, Ap&amp;SS, 357, 75) as a BL Lac-galaxy dominated class blazar. The associated galaxy is within 5 arcseconds of the center of the galaxy cluster WHL J171719.2+422655 at z = 0.1792 (Wen and Han 2015, ApJ, 807, 178). This galaxy cluster has a relatively large richness / mass (RL_500*~87; M_500 ~ (5+3/-2)x1e14 M_solar). We adopt the FIRST (J2000) position.</br> 
+RA: 259.33004583 +/- 0.0000007 deg</br> 
+Dec: 42.44991944 +/- 0.0000005 deg. 
+ 
+<p>VLASS1QLCIR J171815.21+422818.3 (aka FIRST J171815.2+422818) is the 6th brightest VLASS1 component (58 mJy) and is also a BL Lac-galaxy dominated class blazar in ROMA BZCAT. The associated galaxy is the central galaxy of the cluster WHL J171815.2+422819, also at z = 0.1793 (Wen and Han 2015). This galaxy cluster has a relatively modest richness / mass (RL_500*~26; M_500 ~ (8+5/-3)x1e13 M_solar), and could be associated with WHL J171719.2+422655. We adopt the Gaia DR2 position.</br> 
+RA: 259.563298578+/-0.000000006 deg</br> 
+Dec: 42.471765501+/-0.000000004 deg. 
+ 
+<p>VLASS1QLCIR J172552.11+404214.8 (aka FIRST J172552.0+404214) is the 14th brightest VLASS1 component (31 mJy) and is one of two matches to WISE Blazar-like Radio-Loud Sources in the catalog of D'Abrusco et al. 2019 (ApJS, 242, 4). We adopt the Gaia DR2 position.</br> 
+RA: 261.467057931+/-0.000000006 deg</br> 
+Dec: 40.704164054+/-0.000000003 deg. 
+ 
+<p>VLASS1QLCIR J171424.81+413401.3 (aka FIRST J171424.6+413402) peaks at 23 mJy/bm and is the slightly extended core of a multi-component radio source that matches to the second WISE Blazar-like Radio-Loud Source. Even at this lower radio flux, the source would still be classified as radio-loud. We adopt the Gaia DR2 position of</br> 
+RA: 258.6023854530+/-0.0000000010 deg</br> 
+Dec: 41.5677788744+/-0.0000000008. 
+ 
+<p>We strongly suggest multi-wavelength observations of these sources.</P>
+<P ALIGN=CENTER><EM><A HREF="http://cirada.ca/">Link to site for CIRADA cutout service and VLASS QL1 catalog</A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

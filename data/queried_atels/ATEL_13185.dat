@@ -1,0 +1,171 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13185: VLITE/VLA Detection of Nova V3890 Sgr Reveals Sub-GHz Turnover </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:52 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13184">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13186">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13185%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">VLITE/VLA Detection of Nova V3890 Sgr Reveals Sub-GHz Turnover</h1></CENTER>
+<P ALIGN=CENTER>ATel #13185; <EM> <STRONG><A HREF="mailto:emil.polisensky@nrl.navy.mil">E. Polisensky (NRL), J. D. Linford (NRAO), S. Giacintucci (NRL), T. Clarke (NRL), N. Kassim (NRL), K. V. Sokolovsky (MSU),  A. J. van der Horst (GWU), M. Rupen (NRC-HIA), L. Chomiuk (MSU), J. L. Sokoloski (Columbia), K. Mukai (UMBC/NASA GSFC), A. Mioduszewski (NRAO), E. Aydi (MSU), P. Barrett (GWU), A. Babul (Columbia) and A. Kawash (MSU)</A></STRONG><BR> on <STRONG>11 Oct 2019; 21:24 UT</STRONG><BR><EM>Credential Certification: Emil Polisensky (Emil.Polisensky@nrl.navy.mil)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Nova, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We report a detection of the known recurrent nova V3890 Sgr (e.g., ATel #<A href=https://www.astronomerstelegram.org/?read=13047>13047</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13050>13050</A>)<br>  
+with the Karl G. Janksy Very Large Array (VLA) and the VLA Low-band Ionosphere and Transient<br>  
+Experiment (VLITE), a commensal system capable of continuously accessing the new 236-492 MHz<br>  
+low band system deployed on the VLA. Previous radio detections of V3890 Sgr were reported with<br>  
+MeerKAT at 1.28 GHz (ATel #<A href=https://www.astronomerstelegram.org/?read=13089>13089</A>) and GMRT at 1.4 GHz (ATel #<A href=https://www.astronomerstelegram.org/?read=13092>13092</A>). The first joint detection<br>  
+with both VLA and VLITE occurred on 2019 September 22. The center frequency for the VLITE<br>  
+observation was 340 MHz with a bandwidth of 34 MHz. The VLA observed the nova at both L-band<br>  
+(1-2 GHz) and C-band (4-8 GHz). Our bandwidth at L-band is 1 GHz and our bandwidth at C-band is<br>  
+4 GHz. We split each VLA band into 2 side-bands for better spectral coverage. The total time on<br>  
+source for the VLA observations was about 8 minutes in each band, leading to about 16 minutes<br>  
+on-source for VLITE.</p> 
+ 
+<p>The VLA observations were calibrated using the VLA CASA pipeline. The VLITE observations were<br>  
+calibrated with the NRL VLITE pipeline. Both the VLITE and VLA calibrations used the Perley &<br>  
+Butler 2017 flux density scale.</p> 
+ 
+<p>The resulting flux densities were as follows:<br> 
+0.340 GHz: 15 &plusmn 5 mJy <br> 
+1.260 GHz: 39 &plusmn 1 mJy <br> 
+1.780 GHz: 34 &plusmn 1 mJy <br> 
+5.000 GHz: 27 &plusmn 1 mJy <br> 
+7.000 GHz: 23 &plusmn 1 mJy </p> 
+ 
+<p>The spectrum from 0.34 to 8 GHz is broadly consistent with self-absorbed synchrotron emission<br>  
+with a 1.26-7.0 GHz spectral index of -0.3, turning over to a 0.34-1.26 GHz spectral index of +0.7.<br>  
+The radio synchrotron emission is likely associated with a shock. This same shock is likely<br>  
+responsible for creating the population of accelerated particles needed to generate the gamma-ray<br>  
+photons (ATel #<A href=https://www.astronomerstelegram.org/?read=13114>13114</A>). As the nova evolves and the shock front emerges from the surrounding<br>  
+medium, we expect the radio spectrum to evolve as well.</p> 
+ 
+<p>We will continue to monitor this source at radio wavelengths. We encourage additional<br> monitoring at all possible wavelengths.</p></P>
+<P ALIGN=CENTER><EM><A HREF="https://www.nrl.navy.mil/rsd/7210/7213/vlite">VLA Low-band Ionosphere and Transient Experiment</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13852 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13852> Further IRTF SpeX infrared Spectroscopy of  nova N Sgr 2020#2:   CO first overtone seen in emission </a></TD>
+<TR  valign=top><TD class="rnum" > 13764 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13764> V3890 Sgr- Near-infrared spectrum reveals a return to quiescence </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13185 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13185> VLITE/VLA Detection of Nova V3890 Sgr Reveals Sub-GHz Turnover </a></TD>
+<TR  valign=top><TD class="rnum" > 13137 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13137> The end of the super-soft X-ray phase of Nova V3890 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13124 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13124> A highly variable XMM-Newton X-ray light curve of the recurrent nova V3890 Sgr. </a></TD>
+<TR  valign=top><TD class="rnum" > 13114 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13114> Fermi-LAT Gamma-ray Detection of Symbiotic Recurrent Nova V3890 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13108 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13108> Continuing  optical spectroscopic observations by the ARAS Group of the symbiotic-like recurrent nova V3890 Sgr  </a></TD>
+<TR  valign=top><TD class="rnum" > 13104 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13104> Confirmation of a highly variable Super Soft Source  phase in the recurrent Nova V3890 Sgr by the Swift-XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13102 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13102> AstroSat SXT observations of V3890Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13099 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13099> V3890 Sgr: no deceleration of the ejecta after all ? </a></TD>
+<TR  valign=top><TD class="rnum" > 13096 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13096> Emergence of Infrared CO bands in V3890 Sgr and further narrowing of the emission lines.  </a></TD>
+<TR  valign=top><TD class="rnum" > 13092 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13092> GMRT observations of the recurrent nova V3890 Sagittarii </a></TD>
+<TR  valign=top><TD class="rnum" > 13089 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13089> Radio detection of the recurrent nova V3890 Sgr with MeerKAT at 1.28 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 13088 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13088> Near-infrared observations of recurrent nova V3890 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13086 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13086> NICER detection of a 83 s periodicity in the super-soft source emission from V3890 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13084 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13084> Swift detection of super-soft X-ray emission from V3890 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13083 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13083> High resolution X-ray spectroscopy of V3890 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13081 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13081> Rapid line sharpening and ionization increase in V3890 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13072 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13072> Swift UVOT UV spectrum and photometry of V3890 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13069 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13069> The reddening and distance to recurrent nova V3890 Sgr from interstellar features </a></TD>
+<TR  valign=top><TD class="rnum" > 13062 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13062> Optical spectroscopy of V3890 Sagittarii </a></TD>
+<TR  valign=top><TD class="rnum" > 13060 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13060> Optical spectroscopy of the recurrent nova V3890 Sagittarii  </a></TD>
+<TR  valign=top><TD class="rnum" > 13059 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13059> 0.38-2.5 micron spectroscopy of the recurrent nova V3890 Sagittarii </a></TD>
+<TR  valign=top><TD class="rnum" > 13050 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13050> Swift X-ray detection during the optical peak of the recurrent nova V3890 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13047 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13047> SOAR spectroscopic confirmation of a new eruption of the recurrent nova V3890 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 5302 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5302> Detection of gamma rays from Nova Delphini 2013 </a></TD>
+<TR  valign=top><TD class="rnum" > 4408 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4408> Nova Mon 2012 resolved as a double radio source  </a></TD>
+<TR  valign=top><TD class="rnum" > 4310 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4310> Possible Association of the Gamma-ray Transient Fermi J0639+0548 with Nova Mon 2012   </a></TD>
+<TR  valign=top><TD class="rnum" > 4284 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4284> Fermi LAT Detection of a New Galactic Bulge Gamma-ray Transient in the Scorpius Region: Fermi J1750-3243, and its Possible Association with Nova Sco 2012 </a></TD>
+<TR  valign=top><TD class="rnum" > 2905 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2905> OCRA monitoring of V407 Cyg at 30GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 2741 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2741> EVLA monitoring of V407 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 2546 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2546> Discovery of coronal emission lines in V407 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 2536 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2536> VLBI detection of V407 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 2529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2529> V407 Cyg: Allen Telescope Array Observations </a></TD>
+<TR  valign=top><TD class="rnum" > 2511 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2511> Radio detection of V407 Cyg at 30GHz with OCRA-p on the Torun telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 2506 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2506> Radio detection of V407 Cyg - the possible counterpart of the new Fermi LAT Gamma-ray Transient J2102+4542 with the Effelsberg 100-m, OVRO 40-m and IRAM 30-m telescopes </a></TD>
+<TR  valign=top><TD class="rnum" > 2498 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2498> INTEGRAL view of the sky field containing Fermi J2102+4542 </a></TD>
+<TR  valign=top><TD class="rnum" > 2487 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2487> Fermi LAT Detection of a New Galactic Plane Gamma-ray Transient in the Cygnus Region: Fermi J2102+4542, and its Possible Association with V407 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

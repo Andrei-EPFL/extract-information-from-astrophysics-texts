@@ -1,0 +1,118 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15736: Swift observations of the Neutron Star binary candidate  2MASS J15274848+3536572 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:13 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15735">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15737">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15736%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift observations of the Neutron Star binary candidate  2MASS J15274848+3536572</h1></CENTER>
+<P ALIGN=CENTER>ATel #15736; <EM> <STRONG><A HREF="mailto:boris.sbarufatti@inaf.it">Sandro Mereghetti (INAF/ IASF-Milano),  Boris Sbarufatti (INAF/OAB),  Aldo Treves (UniversitÃ  dellâInsubria)</A></STRONG><BR> on <STRONG>2 Nov 2022; 16:37 UT</STRONG><BR><EM>Credential Certification: Boris Sbarufatti (boris.sbarufatti@inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Swift has observed the nearby (d~118 pc) single-line spectroscopic binary 2MASS J15274848+3536572,  which, according to  Lin et al. 2022 (arXiv:2210.11360), might consist of a main-sequence K type star with a radio-quiet and X-ray dim neutron star companion.  
+ 
+ 
+The XRT data have been taken from 2022-10-30T10:56:29 to 2022-10-31T00:01:52 UT in Photon Counting mode  (total exposure 3.2 ks). Inside the error circle of the ROSAT source 1RXS J152748.8+353658 (error radius 19â) only one X-ray source is detected, with a count rate of 8.8e-3 counts/s in the 0.3 - 10 keV energy range. 
+ 
+ 
+The coordinates  of the XRT source,  (R.A=15h 27m 48.52s, DEC.=+35Âº 36' 58.8", with uncertainty of 3.6") are at 1.6"  from the position of 2MASS J15274848+3536572, confirming that the X-ray emission previously detected by ROSAT is associated with this binary system. 
+ 
+ 
+Due to the small number of detected counts the spectrum is poorly constrained. With the interstellar absorption fixed to NH=1e19 cm^-2 and using the Cash statistics, we obtained a good fit with a power law of photon index 2.0+/-0.5  and flux 3.4(+1.6,-1.1)e -13 ergs/cm^2/s (29.9 cstat using 25 bins). 
+ 
+ 
+A slightly worse, but still acceptable fit, was obtained with a thermal plasma model (Mekal) with kT = 2.1(+5.4,-0.8) keV and flux 2.7(+1.2,-0.9) ergs/cm^2/s (31.2 cstat, 25 bins). 
+ 
+ 
+All the fluxes given above refer to the 0.3 - 10 keV energy range. All quote errors are at a 90% confidence level. 
+ 
+ 
+We note that the flux of the Swift/XRT source is consistent with coronal emission from the K type star present in the system, however, also in view of the rather hard X-ray spectrum, the presence of emission from the putative compact companion cannot be excluded.  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

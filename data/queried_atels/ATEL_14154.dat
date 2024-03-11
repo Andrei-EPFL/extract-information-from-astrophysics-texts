@@ -1,0 +1,123 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14154: Chandra detection of X-ray emission at the location of FBOT AT2020xnd  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:23 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14153">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14155">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14154%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Chandra detection of X-ray emission at the location of FBOT AT2020xnd </h1></CENTER>
+<P ALIGN=CENTER>ATel #14154; <EM> <STRONG><A HREF="mailto:david.matthews@northwestern.edu">David Matthews (Northwestern), Raffaella Margutti (Northwestern), Daniel Brethauer (Northwestern), Joe Bright (Northwestern), Deanne Coppejans (Northwestern), Kate D. Alexander (Northwestern), Tanmoy Laskar (Bath), Lindsay DeMarchi (Northwestern), Wynn Jacobson-Galan (Northwestern), Giulia Migliori (INAF/IRA), Adriano Baldeschi (Northwestern), Michael C. Stroh (Northwestern), Katie Auchettl (University of Melbourne/UCSC)</A></STRONG><BR> on <STRONG>5 Nov 2020; 23:14 UT</STRONG><BR><EM>Credential Certification: Raffaella Margutti (rafmargutti@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Supernovae, Tidal Disruption Event</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14156">14156</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We report observations of the Fast Blue Optical Transient (FBOT) <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020xnd>AT2020xnd</a> (ATel #<A href=https://www.astronomerstelegram.org/?read=14105>14105</A>, AstroNote #<A href=https://www.astronomerstelegram.org/?read=2020>2020</A>-199) with the Chandra X-ray Observatory (CXO). We observed <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020xnd>AT2020xnd</a> on November 4th, 2020 (t=21-27 days since explosion) with the ACIS instrument for a total exposure of 20 ks (OBS ID: 23547, Proposal 22500192 PI: D. Matthews).</p> 
+<p>We detect significant X-ray emission from the location of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020xnd>AT2020xnd</a>, and we infer an absorbed flux of  ~3.5E-14 erg/s/cm^2 (0.3-10 keV) for a power law spectral model with a photon index of 1.3 (+0.5, -0.4) 1 sigma c.l.  The Galactic neutral hydrogen column density along the line of sight of the transient is 5.12E+20 cm^-2 (Kalberla+ 2005).</p> 
+<p>At a redshift of z=0.2442 (d~1.24 Gpc) this corresponds to a luminosity of ~6.4E+42 erg/s (0.3-10 keV), which is comparable to the luminosity of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cow>AT2018cow</a> at similar times (Margutti+ 2019, Sandoval+ 2019). We emphasize that this would make <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020xnd>AT2020xnd</a> the highest-z detection of a FBOT in X-rays, the second FBOT with X-rays detected at such an early epoch, and the third FBOT ever detected in X-rays, alongside <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cow>AT2018cow</a> and CSS161010 (Coppejans+ 2020). Further observations are planned. </p> 
+<p>We thank the entire CXO team for carrying out these observations.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14249 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14249> Further ATCA Observations of AT2020xnd at 18 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 14242 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14242> Continued detection of AT2020xnd at 34 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 14163 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14163> Detection of AT2020xnd at 34 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 14156 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14156> NuSTAR constraints on the hard X-ray emission from FBOT AT2020xnd  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14154 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14154> Chandra detection of X-ray emission at the location of FBOT AT2020xnd  </a></TD>
+<TR  valign=top><TD class="rnum" > 14148 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14148> An 18 GHz ATCA detection of AT2020xnd </a></TD>
+<TR  valign=top><TD class="rnum" > 14139 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14139> Non-detection of AT2020xnd at 34 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 14128 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14128> Erratum to ATel #14125 </a></TD>
+<TR  valign=top><TD class="rnum" > 14125 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14125> ATCA observations of the fast transient AT2020xnd </a></TD>
+<TR  valign=top><TD class="rnum" > 14105 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14105> Discovery of a fast, luminous transient at z=0.244 with the Zwicky Transient Facility, the Liverpool Telescope, and Keck Observatory </a></TD>
+<TR  valign=top><TD class="rnum" > 2131 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2131> Gemini-NIRI K-band observations of the sites of two recent radio transients in M82. </a></TD>
+<TR  valign=top><TD class="rnum" > 2080 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2080> Archival Chandra observations of the new radio transient in M82 </a></TD>
+<TR  valign=top><TD class="rnum" > 2078 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2078> Observations of the new transient radio source in the central region of M82 </a></TD>
+<TR  valign=top><TD class="rnum" > 2073 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2073> Discovery of a new transient radio source in the central region of M82 </a></TD>
+<TR  valign=top><TD class="rnum" > 2060 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2060> Observations of the bright radio transient in M82: a new radio supernova? </a></TD>
+<TR  valign=top><TD class="rnum" > 2020 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2020> Discovery of a bright radio transient in M82: a new radio supernova? </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

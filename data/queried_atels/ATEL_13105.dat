@@ -1,0 +1,187 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13105: Mass-loss rate constraints from e-MERLIN observations of the Type Iax SN 2019muj </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:50 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13104">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13106">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13105%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Mass-loss rate constraints from e-MERLIN observations of the Type Iax SN 2019muj</h1></CENTER>
+<P ALIGN=CENTER>ATel #13105; <EM> <STRONG><A HREF="mailto:torres@iaa.es">M. Perez-Torres (IAA-CSIC, Granada), P. Lundqvist (Stockholm University), J. Moldon (IAA-CSIC), E. Kundu (ICRAR/Curtin University), R. Beswick (JBCA, Manchester), E. Varenius (OSO, Onsala), A. Alberdi (IAA-CSIC), S.  Ryder (Macquarie University), C.-I. Bjornsson (Stockholm Univ.), C.  Fransson (Stockholm Univ.).</A></STRONG><BR> on <STRONG>13 Sep 2019; 18:07 UT</STRONG><BR><EM>Credential Certification: Miguel A. Perez-Torres (torres@iaa.es)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Supernovae</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We observed the young Type Iax supernova 2019muj with the electronic 
+Multi-Element Radio Linked Interferometer Network (e-MERLIN).  <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019muj>SN2019muj</a> was 
+discovered on 7 August 2019 (UT 09:36:00) in the nearby (z=0.007035) galaxy VV 
+525 (Stanek et al., TNS discovery report #43337).  An optical spectrum of 
+<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019muj>SN2019muj</a> on 7 August 2019 (UT 18:57:17) showed a good fit to the Type Iax <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2005hk>SN 
+2005hk</a> around a week before maximum (Hiramatsu, TNS classification report 
+#4759). Since <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2005hk>SN 2005hk</a> exploded most likely 15 days before maximum (Phillips 
+et al. 2007, PASP 119, 369), this implies that the spectrum of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019muj>SN 2019muj</a> was 
+taken 8 days after explosion. 
+ 
+<p> 
+Our e-MERLIN observations were conducted on 11 August 2019 (centered on MJD 
+58706.27083 with a duration of 10h at 5.08 GHz)  and 13 August 2019 (centered 
+on MJD 58708.23265 with a duration of 9h at 1.51 GHz), when the age of 
+the SN was of about 11 and 13 days. We observed at both frequencies using a 
+bandwidth of 512 MHz, and centered our observations at RA = 02:26:18.490 DEC = 
+-09:50:09.65 (J2000.0).  We find no evidence of radio emission in a circular 
+region of 5.0 arcsec of radius surrounding <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019muj>SN 2019muj</a>, down to a 3-sigma upper 
+limit of 96 and 126 microJy/beam at 5.08 and 1.51 GHz, respectively.   
+ 
+<p>  
+The corresponding upper limits in the monochromatic luminosity are 7.64E25 
+and 1.00E26 erg/s/Hz (3-sigma) at 5.08 and 1.51 GHz, respectively, for an 
+assumed distance of 25.8 Mpc.  Using the same radio modelling as in ATels 
+#<A href=https://www.astronomerstelegram.org/?read=11324>11324</A> and #<A href=https://www.astronomerstelegram.org/?read=12960>12960</A> for <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018pv>SN 2018pv</a> and <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019np>SN 2019np</a>, we place upper limits on the 
+mass-loss rate of the supernova progenitor of 6.1E-8  and 5.6E-8 solar masses 
+per year (3-sigma) at 5.08 and 1.51 GHz, respectively, for an assumed wind 
+speed of 100 km/s and optically thin emission. We note that, while the 
+assumption of optically thin emission is correct for the 5.08 GHz observations, 
+this is not necessarily the case at 1.51 GHz, as the non-detection at this 
+lower frequency can also be explained by optically thick synchrotron 
+self-absorption. In this case, the implied mass-loss rate would be larger than 
+1.2E-7 solar masses per year. Fortunately, our 5.08 GHz e-MERLIN observations 
+rule out such a high mass-loss rate, and so the upper limit at 1.51 GHz can only 
+be explained by optically thin emission.  These results show the importance of 
+a combined set of frequencies, and cautions against too early observations of 
+Type Ia SNe at low frequencies (<= 2 GHz).  We thank the e-MERLIN staff for 
+supporting our ToO program in search for radio emission from Type Ia 
+supernovae.  
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15077 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15077> Mass-loss rate constraint on the Type Ia SN 2021aefx from ATCA radio observations  </a></TD>
+<TR  valign=top><TD class="rnum" > 14595 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14595> Stringent upper limits to the mass-loss rate of the Type Ia SN 2021hiz from e-MERLIN radio observations </a></TD>
+<TR  valign=top><TD class="rnum" > 14500 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14500> Spectroscopic Classification of AT 2021hiz with SOAR </a></TD>
+<TR  valign=top><TD class="rnum" > 14325 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14325> A very stringent upper limit to the mass-loss rate of the Type Ia SN2021J from e-MERLIN radio observations  </a></TD>
+<TR  valign=top><TD class="rnum" > 13648 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13648> X-ray brightening of 2SXPS J173508.4-292958, a candidate symbiotic star </a></TD>
+<TR  valign=top><TD class="rnum" > 13356 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13356> Low-frequency detection of Tidal Disruption Event  AT2019azh with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13221 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13221> NICER observations of late-time X-ray brightening of the tidal disruption event candidate AT2019azh </a></TD>
+<TR  valign=top><TD class="rnum" > 13160 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13160> Candidate Counterparts to IceCube-191001A with ZTF </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13105 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13105> Mass-loss rate constraints from e-MERLIN observations of the Type Iax SN 2019muj </a></TD>
+<TR  valign=top><TD class="rnum" > 12960 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12960> Unambiguous radio detection of the tidal disruption event AT2019dsg with e-MERLIN </a></TD>
+<TR  valign=top><TD class="rnum" > 12932 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12932> New Galactic Center Transient is a nearby late-type dwarf star flare </a></TD>
+<TR  valign=top><TD class="rnum" > 12870 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12870> Radio detection of the tidal disruption event AT2019azh </a></TD>
+<TR  valign=top><TD class="rnum" > 12843 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12843> Swift Bulge Survey: X-ray activity of bursters KS 1741-293, IGR J17445-2747, SAX J1750.8-2900, and symbiotic X-ray binary XMMU J174445.5-295044 </a></TD>
+<TR  valign=top><TD class="rnum" > 12825 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12825> NICER X-ray observations of the young tidal disruption flare candidate AT2019dsg </a></TD>
+<TR  valign=top><TD class="rnum" > 12798 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12798> A possible radio detection of the TDE candidate AT2019DSG by AMI-LA </a></TD>
+<TR  valign=top><TD class="rnum" > 12777 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12777> Swift discovers X-rays from the newly discovered tidal disruption flare candidate AT2019dsg </a></TD>
+<TR  valign=top><TD class="rnum" > 12752 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12752> ePESSTO+ classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 12751 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12751> Swift Bulge Survey detections of the X-ray transients SAX J1750.8-2900 and IGR J17445-2747 </a></TD>
+<TR  valign=top><TD class="rnum" > 12568 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12568> Classification of AT2019azh as an Eddington-limited tidal disruption flare </a></TD>
+<TR  valign=top><TD class="rnum" > 12530 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12530> ePESSTO spectroscopic classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 12529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12529> Spectroscopic observation of AT 2019azh by NUTS (NOT Un-biased Transient Survey) </a></TD>
+<TR  valign=top><TD class="rnum" > 12526 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12526> Discovery of 10 ASAS-SN Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 12415 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12415> erratum to ATel #12411: Radio constraints on the mass-loss rate of the Type Ia SN 2019np </a></TD>
+<TR  valign=top><TD class="rnum" > 12411 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12411> Radio constraints on the mass-loss rate of the Type Ia SN 2019np  </a></TD>
+<TR  valign=top><TD class="rnum" > 12048 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12048> INTEGRAL detects a new outburst from the NS LMXB SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" > 11324 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11324> Mass-loss rate constraints on the Type Ia SN 2018pv from e-MERLIN observations </a></TD>
+<TR  valign=top><TD class="rnum" > 11211 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11211> Radio constraints on the mass-loss rate of the Type Ia SN 2018gv </a></TD>
+<TR  valign=top><TD class="rnum" > 11177 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11177> ePESSTO spectroscopic classification of optical transients: SN2018gv a very young SN Ia </a></TD>
+<TR  valign=top><TD class="rnum" > 11175 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11175> Spectroscopic Classification of SN 2018gv with Keck I/LRIS </a></TD>
+<TR  valign=top><TD class="rnum" > 10428 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10428> Chandra follow-up  </a></TD>
+<TR  valign=top><TD class="rnum" > 10422 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10422> Radio Non-Detection of the New Swift Bulge Survey Transient, Swift J175233.9-290952 </a></TD>
+<TR  valign=top><TD class="rnum" > 10419 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10419> Variability from 1SXPS  J1742150-291453: a very nearby X-ray source? </a></TD>
+<TR  valign=top><TD class="rnum" > 10395 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10395> Chandra Localization of IGR J17445-2447 </a></TD>
+<TR  valign=top><TD class="rnum" > 10355 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10355> Discovery of a new X-ray transient, Swift J175233.9-290952, in the Swift Bulge Survey </a></TD>
+<TR  valign=top><TD class="rnum" > 10305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10305> NIR follow-up observations of the IGR J17445-2747 field </a></TD>
+<TR  valign=top><TD class="rnum" > 10273 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10273> IGR J17445-2747: Updated Swift position </a></TD>
+<TR  valign=top><TD class="rnum" > 10272 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10272> Discovery of SWIFT J174429.9-274557 - a soft X-ray counterpart of the X-ray burster IGR J17445-2747 </a></TD>
+<TR  valign=top><TD class="rnum" > 10265 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10265> Activity of IGR J17445-2747 and SAX J1747.0-2853 in the Swift Bulge Survey </a></TD>
+<TR  valign=top><TD class="rnum" > 10256 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10256> First detection of a thermonuclear X-ray burst from IGR J17445-2747 (with INTEGRAL/JEM-X)  </a></TD>
+<TR  valign=top><TD class="rnum" > 10168 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10168> Tight constraints on the mass-loss rate of the Type Ia SN 2016coj with e-MERLIN </a></TD>
+<TR  valign=top><TD class="rnum" > 9193 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9193> AMI 15 GHz upper limits for the nearby Type Ia supernova SN 2016coj  </a></TD>
+<TR  valign=top><TD class="rnum" > 9095 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9095> KAIT Discovery and Classification of a Young Type Ia Supernova in NGC 4125: SN2016coj=KAIT-16X </a></TD>
+<TR  valign=top><TD class="rnum" > 1490 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1490> Chandra Positions for the Neutron Star X-ray Transients XTE J1810-189 and SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

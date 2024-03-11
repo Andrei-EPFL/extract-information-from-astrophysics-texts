@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1909: ESO-VLT discovery of the variable nIR counterpart to the AXP 1E1547.0-5408 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:59 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1908">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1910">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1909%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ESO-VLT discovery of the variable nIR counterpart to the AXP 1E1547.0-5408</h1></CENTER>
+<P ALIGN=CENTER>ATel #1909; <EM> <STRONG><A HREF="mailto:n.rea@uva.nl">G. L. Israel (INAF-OAR), N. Rea, E. Rol (U. of Amsterdam), R. Mignani (MSSL), V. Testa, L. Stella (INAF-OAR), P. Esposito, S. Mereghetti, A. Tiengo (INAF-IASF, MI), G. Marconi (ESO), M. Burgay, A. Possenti (INAF-AOC), S. Zane (MSSL), on behalf of a larger collaboration</A></STRONG><BR> on <STRONG>26 Jan 2009; 21:54 UT</STRONG><BR>Distributed as an Instant Email Notice Request For Observations<BR><EM>Credential Certification:  Nanda Rea (N.Rea@sron.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Infra-Red, Request for Observations, Neutron Star, Soft Gamma-ray Repeater, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+On 2009 January 22nd, Swift-BAT, INTEGRAL-ACS, Fermi-GBM, and other satellites triggered on several short and long bursts from the direction of the Anomalous X-ray Pulsar (AXP) 1E1547.0-5408 (GCNs #<A href=http://gcn.nasa.gov/circulars/8833>8833</A>, #<A href=http://gcn.nasa.gov/circulars/8835>8835</A>, #<A href=http://gcn.nasa.gov/circulars/8837>8837</A>, #<A href=http://gcn.nasa.gov/circulars/8838>8838</A>, #<A href=http://gcn.nasa.gov/circulars/8841>8841</A>, #<A href=http://gcn.nasa.gov/circulars/8845>8845</A>, #<A href=http://gcn.nasa.gov/circulars/8848>8848</A>), a transient AXP which showed a few weaker outbursts in the past two years (Gelfand & Gaensler 2007; Halpern et al. 2008; GCN #<A href=http://gcn.nasa.gov/circulars/8312>8312</A>; #<A href=http://gcn.nasa.gov/circulars/8313>8313</A>; #<A href=http://gcn.nasa.gov/circulars/8321>8321</A>) and radio pulsations (Camilo et al. 2007).  
+<p>  
+Prompted by the AXP reactivation, we triggered our ToO program at ESO-VLT, and observed on January 22nd, 24th and 25th, in the Ks-band, the field of 1E1547.0-5408 with the NAOS -CONICA (NACO) instrument mounted on UT4-Yepun.  
+<p>  
+A nIR source, not present in our first epoch, has been detected in the second and third epochs within the 1 sigma radio error circle of the AXP (~0.2"; Camilo et al. 2007). The source has a magnitude of about Ks=18.5+/-0.3 (w.r.t. the 2MASS star at RA=237.72328, Dec= -54.30807) both during the second and third observation.  
+<p>  
+This AXP has been searched in the past for nIR emission without a conclusive detection (Mignani et al. 2008, arXiV:0901.3576; ATel #<A href=https://www.astronomerstelegram.org/?read=1758>1758</A>; ATel #<A href=https://www.astronomerstelegram.org/?read=1904>1904</A>). Â Note that this new transient source was not present in our past nIR observations of this AXP (upper limit of about Ks=21 inferred on July 2007).  
+<p>  
+Further observations from VLT are planned for the next few days. We acknowledge excellent support from the observing staff at ESO-Paranal.
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 1913 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1913> Back to radio: Parkes detection of radio pulses from the transient AXP 1E1547.0-5408 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1909 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1909> ESO-VLT discovery of the variable nIR counterpart to the AXP 1E1547.0-5408 </a></TD>
+<TR  valign=top><TD class="rnum" > 1907 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1907> Radio pulsations not detected from AXP/SGR 1E1547.0-5408 following recent outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 1904 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1904> Magellan Near-IR Ks Imaging of the AXP 1E1547.0-5408 Field on 2009 Jan. 18 </a></TD>
+<TR  valign=top><TD class="rnum" > 1770 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1770> Swift phase-coherent P-Pdot solution for the 1E1547.0-5408 outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 1769 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1769> X-ray Pulsations from AXP 1E 1547-5407 Detected with RXTE </a></TD>
+<TR  valign=top><TD class="rnum" > 1763 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1763> Swift XRT follow-up of the transient AXP 1E1547.0-5408 in outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 1758 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1758> Possible NIR counterpart to the AXP 1E 1547.0-5408 </a></TD>
+<TR  valign=top><TD class="rnum" > 1756 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1756> The new SGR 1550-5418 is the old AXP 1E1547.0-5408 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

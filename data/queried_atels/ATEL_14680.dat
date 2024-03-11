@@ -1,0 +1,119 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14680: Ultra Wideband radio observations of magnetar Swift J1555.2-5402 at Parkes </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:39 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14679">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14681">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14680%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Ultra Wideband radio observations of magnetar Swift J1555.2-5402 at Parkes</h1></CENTER>
+<P ALIGN=CENTER>ATel #14680; <EM> <STRONG><A HREF="mailto:marta.burgay@inaf.it">M. Burgay, M. Pilia, A. Possenti (INAF - OACagliari), A. Borghese, F. Coti-Zelati, N. Rea (ICE-CSIC) P. Esposito (IUSS Pavia), G. L. Israel (INAF - OARoma), E. Keane (National University of Ireland), on behalf of a larger collaboration</A></STRONG><BR> on <STRONG>6 Jun 2021; 21:26 UT</STRONG><BR><EM>Credential Certification: Marta Burgay (burgay@oa-cagliari.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Neutron Star, Transient, Pulsar, Magnetar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14799">14799</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We report on a search for radio pulsations from the newly discovered magnetar Swift J1555.2-5402 (GCN #<A href=http://gcn.nasa.gov/circulars/30120>30120</A>), for which a periodicity of ~3.861 s was detected by NICER (ATel #<A href=https://www.astronomerstelegram.org/?read=14674>14674</A>) and a spin period derivative was derived combining Swift/XRT, NuSTAR and NICER data (ATel #<A href=https://www.astronomerstelegram.org/?read=14679>14679</A>). The source was observed using the Ultra Wideband Low-frequency receiver (UWL) of the 64-m Parkes Radio telescope on June 4th from 8:08 UT for 2.16 hrs, and on June 5th from 10:17 UT for 3.16 hr. Data were acquired with the Medusa backend over a 3.3 GHz bandwidth centred at 2.4 GHz, using a frequency resolution of 1 MHz and a sampling time of 0.128 ms. The time-series was 2-bit digitized. Coarser data, recorded over smaller frequency bands, were also acquired using the DFB backend, for a prompt and quicker analysis. In particular, 256 MHz of data centred at a frequency of 1369 MHz were acquired on June 4th, with a frequency resolution of 0.5 MHz, while 1024 MHz centred at 3100 MHz were recorded the following day, with a frequency resolution of 2 MHz. The DFB time series were 2-bit sampled every 0.256 ms.</p> 
+ 
+<p>All the data were folded using the X-ray ephemeris from Israel et al. 2021 (ATel #<A href=https://www.astronomerstelegram.org/?read=14679>14679</A>) and searched over a period range spanning +/- 0.3 ms around the nominal spin period at the time of the radio observations, and over a dispersion measure range from 0 to 1500 pc/cm3. UWL data were also split into three sub-bands, from 0.7 to 1 GHz, from 1 to 2 GHz and from 2 to 4 GHz, and folded independently. No periodic pulsations at the X-ray spin period were found in either dataset. Adopting a threshold signal-to-noise ratio (S/N) of 7 and a duty cycle of 10%, and taking into account the difference in sky and system temperature at different frequencies, this translates into the following flux density upper limits for the three aforementioned sub-bands: 0.13 mJy (at 850 MHz), 0.027 mJy (at 1.5 GHz), 0.015 mJy (at 3 GHz), for the longer observation of June 5th.</p> 
+ 
+<p>A preliminary search for single pulses in the DFB data was also carried out and resulted in no good candidates above a S/N of 7, corresponding to a peak flux density upper limit of 0.6 Jy and 0.2 Jy respectively for the 1.3 and 3.1. GHz datasets, for a pulse of duration 1 ms. A more thorough search for single de-dispersed pulses over the full UWL bandwidth, and for simultaneous X-ray flares, is underway and will be reported separately.</p> 
+ 
+<p>We would like to thank the Parkes Observatory director for the prompt scheduling of our NAPA proposal P1083.</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14887 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14887> Swift J1555.2-5402 : More SGR bursts seen by BAT </a></TD>
+<TR  valign=top><TD class="rnum" > 14799 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14799> Low frequency observations of  magnetar Swift J1555.2-5402 with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 14690 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14690> SGR Swift J1555.2-5402 : Swift-BAT detects two additional bursts </a></TD>
+<TR  valign=top><TD class="rnum" > 14685 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14685> Update on the spin-down rate of Swift J1555.2-5402 </a></TD>
+<TR  valign=top><TD class="rnum" > 14684 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14684> NICER measurement of the period derivative of magnetar Swift J1555.2-5402 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14680 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14680> Ultra Wideband radio observations of magnetar Swift J1555.2-5402 at Parkes </a></TD>
+<TR  valign=top><TD class="rnum" > 14679 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14679> The spin-down rate of the newly discovered magnetar Swift J1555.2-5402 </a></TD>
+<TR  valign=top><TD class="rnum" > 14678 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14678> Radio observations of new magnetar Swift J1555.2-5402 using the NASA Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 14675 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14675> Swift J1555.2-5402: Swift XRT refined analysis of the new SGR </a></TD>
+<TR  valign=top><TD class="rnum" > 14674 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14674> NICER discovery of 3.86 s pulsations from a new magnetar: SGR J1555.2-5402 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

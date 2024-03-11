@@ -1,0 +1,202 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #8825: XMM-Newton X-ray detections of M31 novae in January 2016 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:37 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=8824">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=8826">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.8825%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">XMM-Newton X-ray detections of M31 novae in January 2016</h1></CENTER>
+<P ALIGN=CENTER>ATel #8825; <EM> <STRONG><A HREF="mailto:henze@ice.cat">M. Henze (IEEC/CSIC), M. Sasaki (IAAT), F. Haberl (MPE), B. F. Williams (U. Washington), D. Hatzidimitriou (U. Athens / NOA), for a larger collaboration</A></STRONG><BR> on <STRONG>16 Mar 2016; 12:42 UT</STRONG><BR><EM>Credential Certification: Martin Henze (henze@ice.cat)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Nova, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=8826">8826</a>,   <A HREF="https://www.astronomerstelegram.org/?read=8827">8827</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report the X-ray detections of three novae in observations of the M31 northern disk by XMM-Newton in January 2016. In continuation of earlier observations described in ATels #<A href=https://www.astronomerstelegram.org/?read=8227>8227</A> and #<A href=https://www.astronomerstelegram.org/?read=8228>8228</A>, a further two 100-ks observations were carried out on 2016-01-01 (ObsID 0763120401) and 2016-01-21 (ObsID 0763120201). The EPIC data were analysed using the standard reduction software. All count rates are given in the 0.2-4.5 keV band. The supersoft X-ray source (SSS) counterparts of two novae were already described in ATel #<A href=https://www.astronomerstelegram.org/?read=8228>8228</A>. The other nova was detected for the first time in X-rays. In follow-up ATels we will report on other new and recurrent X-ray transients detected in these observations. 
+<p> 
+<i>Nova M31N 2006-08a</i>, discovered on 2006-08-16.518 UT by <a href="http://www.cbat.eps.harvard.edu/CBAT_M31.html#2006-08a">K. Itagaki</a>, was still faintly detected on Jan 21, 9.4 years (3445 d) after eruption. We estimated an EPIC count rate of (1.4&plusmn;0.4) &times; 10<SUP>-3</SUP> ct s<SUP>-1</SUP> which is consistent with ATel #<A href=https://www.astronomerstelegram.org/?read=8228>8228</A>. All uncertainties are 1&sigma; unless otherwise noted. A combined spectral analysis of all counts detected in 2015 and 2016 confirmed the SSS nature of the source and suggested the best-fit blackbody parameters kT = 45<SUP>+15</SUP><sub>-10</sub> eV and N<sub>H</sub> = (0.4&plusmn;0.4) &times; 10<SUP>21</SUP> cm<SUP>-2</SUP>. Based on the M31 nova population properties (<a href="http://adsabs.harvard.edu/abs/2014A%26A...563A...2H">Henze et al. 2014</a>) the long SSS phase would suggest a blackbody temperature towards the lower end of the uncertainty range. 
+<br><br> 
+<i>Nova M31N 2013-11d</i>, which was discovered on 2013-11-25.3 UT (ATel #<A href=https://www.astronomerstelegram.org/?read=5605>5605</A>; see also ATel #<A href=https://www.astronomerstelegram.org/?read=5744>5744</A>), was still clearly detected on Jan 21, 2.2 years (788 d) after eruption. The EPIC count rate of (5.3&plusmn;0.5) &times; 10<SUP>-3</SUP> ct s<SUP>-1</SUP> is consistent with the rates reported in ATel #<A href=https://www.astronomerstelegram.org/?read=8228>8228</A>. The X-ray spectrum of the nova appears to be unchanged. We estimated absorbed blackbody best-fit parameters of kT = 54<SUP>+6</SUP><sub>-9</sub> eV and N<sub>H</sub> = 1.6 <SUP>+0.8</SUP><sub>-0.2</sub> &times; 10<SUP>21</SUP> cm<SUP>-2</SUP>, consistent with ATel #<A href=https://www.astronomerstelegram.org/?read=8228>8228</A>. 
+<br><br> 
+<i>Nova M31N 2015-08c</i> was discovered on 2015-08-27.07 UT (ATel #<A href=https://www.astronomerstelegram.org/?read=7963>7963</A>). It was spectroscopically classified as an Fe II nova with an H-alpha FWHM of 1560 km/s (ATel #<A href=https://www.astronomerstelegram.org/?read=8033>8033</A>). An X-ray counterpart was first detected on Jan 21, 0.4 years (148 d) after discovery, with an EPIC count rate of (4.2&plusmn;0.4) &times; 10<SUP>-3</SUP> ct s<SUP>-1</SUP>. The X-ray spectrum can be parametrised using an absorbed blackbody with best-fit values kT = 35&plusmn;6 eV and N<sub>H</sub> = (0.4&plusmn;0.4) &times; 10<SUP>21</SUP> cm<SUP>-2</SUP>. The source is clearly an SSS. The correlations of Henze et al. <a href="http://adsabs.harvard.edu/abs/2014A%26A...563A...2H">2014</a> suggest that the SSS phase will have a duration of several years. 
+<br><br> 
+The position of nova M31N 2012-06a, which was first detected in X-rays in 2014 (ATel #<A href=https://www.astronomerstelegram.org/?read=6564>6564</A>) and was still visible during our Jun 2015 observation (ATel #<A href=https://www.astronomerstelegram.org/?read=8228>8228</A>), was just outside the field of view of the recent observations.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15050 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15050> Recurrent nova M31N 2008-12a: Swift/XRT detection of the 2021 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 15034 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15034> Recurrent Nova M31N 2008-12a: discovery of the 2021 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 14152 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14152> Recurrent nova M31N 2008-12a: Swift/XRT detection of the 2020 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 14130 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14130> Recurrent Nova M31N 2008-12a: discovery of the 2020 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 13290 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13290> Recurrent nova M31N 2008-12a: Swift/XRT detection of the 2019 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 13279 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13279> Recurrent nova M31N 2008-12a: Early multicolour optical photometry of the 2019 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 13273 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13273> Recurrent Nova M31N 2008-12a: spectroscopic confirmation of the 2019 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 13269 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13269> Recurrent Nova M31N 2008-12a: discovery of the 2019 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 12241 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12241> Recurrent nova M31N 2008-12a: The 2018 X-ray turn-off seen by Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 12207 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12207> Recurrent nova M31N 2008-12a: Swift/XRT detection of the 2018 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 12179 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12179> Recurrent Nova M31N 2008-12a: spectroscopic confirmation of the 2018 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 12177 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12177> Recurrent Nova M31N 2008-12a: discovery of the 2018 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 11214 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11214> Recurrent nova M31N 2008-12a: The 2017-eruption X-ray turn-off seen by Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 11130 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11130> Recurrent nova M31N 2008-12a: Swift/XRT detection of the 2017 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 11124 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11124> Recurrent nova M31N 2008-12a: Multicolor optical photometry of the 2017 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 11116 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11116> Recurrent Nova M31N 2008-12a: discovery of the 2017 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 10749 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10749> Detection of a 9.4 min periodicity in the XMM-Newton and Chandra X-ray light curves of V407 Lup (Nova Lup 2016) </a></TD>
+<TR  valign=top><TD class="rnum" > 10722 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10722> Nova Lup 2016 during the X-ray decay phase </a></TD>
+<TR  valign=top><TD class="rnum" > 10040 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10040> Swift UV/X-ray non-detection of the recurrent nova M31N 2007-11f </a></TD>
+<TR  valign=top><TD class="rnum" > 9907 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9907> Recurrent nova M31N 2008-12a: The surprisingly early 2016 supersoft X-ray turn-off seen by Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 9872 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9872> Recurrent nova M31N 2008-12a: Swift/XRT detection of the 2016 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 9848 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9848> Recurrent Nova M31N 2008-12a: discovery and constraints of the 2016 eruption  </a></TD>
+<TR  valign=top><TD class="rnum" > 9554 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9554> Spectroscopy and photometry of MASTER OT J004126.22+414350.0 in the Andromeda direction </a></TD>
+<TR  valign=top><TD class="rnum" > 9470 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9470> MASTER discoveries: dwarf novae, PSN, OT in Andromeda direction </a></TD>
+<TR  valign=top><TD class="rnum" > 9386 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9386> Optical follow-up light curve of the recurrent nova M31N 1990-10a during its 2016 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 8827 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8827> New and recurrent X-ray transients in M31 observed with XMM-Newton in January 2016 - part 2 </a></TD>
+<TR  valign=top><TD class="rnum" > 8826 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8826> New and recurrent X-ray transients in M31 observed with XMM-Newton in January 2016 - part 1 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 8825 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=8825> XMM-Newton X-ray detections of M31 novae in January 2016 </a></TD>
+<TR  valign=top><TD class="rnum" > 8228 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8228> Supersoft X-ray detections of M31 Novae with XMM-Newton </a></TD>
+<TR  valign=top><TD class="rnum" > 8227 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8227> Recent X-ray transients in the M31 disk found with XMM-Newton </a></TD>
+<TR  valign=top><TD class="rnum" > 8062 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8062> Recurrent nova M31N 2008-12a: Swift XRT observes the end of the 2015 supersoft X-ray phase </a></TD>
+<TR  valign=top><TD class="rnum" > 8038 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8038> Correction to ATEL #8033 (photometry of the recurrent nova M31N 2008-12a) </a></TD>
+<TR  valign=top><TD class="rnum" > 8033 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8033> Spectroscopy and photometry of the nova M31N 2015-08c and photometry of the recurrent nova M31N 2008-12a </a></TD>
+<TR  valign=top><TD class="rnum" > 8029 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8029> Recurrent nova M31N 2008-12a: deep Liverpool Telescope and Swift photometry of the 2015 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 7984 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7984> Recurrent nova M31N 2008-12a: the 2015 outburst detected in X-rays with Swift XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 7980 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7980> Recurrent Nova M31N 2008-12a: on-going Liverpool Telescope photometry of the 2015 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 7979 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7979> Optical Photometric Observations of M31N 2008-12a: Pre- and Post-maximum of the 2015 Eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 7976 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7976> Late-time Optical Photometry of the 2015 Eruption of M31N 2008-12a </a></TD>
+<TR  valign=top><TD class="rnum" > 7974 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7974> Recent Optical Photometry of M31N 2008-12a of the 2015 Eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 7969 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7969> Optical Photometry of M31N 2008-12a After Maximum Light of the 2015 Eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 7968 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7968> Erratum to ATel #7967 </a></TD>
+<TR  valign=top><TD class="rnum" > 7967 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7967> Optical Photometry of M31N 2008-12a Near Maximum Light </a></TD>
+<TR  valign=top><TD class="rnum" > 7965 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7965> Recurrent Nova M31N 2008-12a: spectroscopic confirmation of the 2015 eruption and additional photometry </a></TD>
+<TR  valign=top><TD class="rnum" > 7964 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7964> Recurrent Nova M31N 2008-12a: discovery of the 2015 eruption </a></TD>
+<TR  valign=top><TD class="rnum" > 7963 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7963> New optical nova candidate in the disk of M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 6564 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6564> M 31 novae M31N 2012-06a and M31N 2014-02a detected in X-rays with XMM-Newton </a></TD>
+<TR  valign=top><TD class="rnum" > 6374 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6374> X-ray emission of nova M31N 2014-02a detected with Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 5852 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5852> Spectroscopic Confirmation of Three M31 Novae from iPTF </a></TD>
+<TR  valign=top><TD class="rnum" > 5844 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5844> iPTF Discovery of an Apparent Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 5754 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5754> Spectroscopy and photometry of the nova M31N 2014-01a at maximum </a></TD>
+<TR  valign=top><TD class="rnum" > 5745 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5745> Spectroscopy and photometry of novae M31N 2013-12a and M31N 2013-12b </a></TD>
+<TR  valign=top><TD class="rnum" > 5744 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5744> BVR-band photometry of six novae in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 5723 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5723> Spectroscopic Classification of the M31 Nova Candidate PNV J00425172+4118142 </a></TD>
+<TR  valign=top><TD class="rnum" > 5677 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5677> Confirmation of Swift J004249.9+411457 in the Optical </a></TD>
+<TR  valign=top><TD class="rnum" > 5671 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5671> Discovery of an Apparent Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 5669 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5669> Swift UVOT transient in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 5640 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5640> M31N 2013-11b is Likely a Red LPV </a></TD>
+<TR  valign=top><TD class="rnum" > 5633 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5633> A Candidate Recurrent Nova in M31: X-ray and UV short-term variability with Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 5605 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5605> iPTF Discovery of an Apparent Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 5569 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5569> Probable nova and R-band photometry of another four novae in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 5564 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5564> Optical photometry of B2 2308+34 and MASTER OT J234843.23+250250.4 </a></TD>
+<TR  valign=top><TD class="rnum" > 5558 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5558> Optical photometry of BL Lac </a></TD>
+<TR  valign=top><TD class="rnum" > 5554 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5554> Spectra of luminous nova M31N 2013-10h (= Swift J004304.9+411630) in brightening </a></TD>
+<TR  valign=top><TD class="rnum" > 5550 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5550> NIR brightening of BL LAC </a></TD>
+<TR  valign=top><TD class="rnum" > 5543 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5543> Spectroscopy and photometry of novae M31N 2013-10d and M31N 2013-10g </a></TD>
+<TR  valign=top><TD class="rnum" > 5539 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5539> iPTF Discovery of a Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 5528 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5528> Swift UVOT transient in M 31 </a></TD>
+<TR  valign=top><TD class="rnum" > 5522 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5522> Prediscovery Detection and Photometry of PNV J00432496+4121219 </a></TD>
+<TR  valign=top><TD class="rnum" > 5518 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5518> NIR brightening of BL LAC </a></TD>
+<TR  valign=top><TD class="rnum" > 5502 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5502> iPTF Independent Discovery of an Apparent Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 5475 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5475> Prediscovery of a nova and BVR photometry of three other novae in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 4988 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4988> Swift UVOT light curves of recent M 31 nova candidates </a></TD>
+<TR  valign=top><TD class="rnum" > 4757 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4757> Swift UV light curves of recent M 31 novae </a></TD>
+<TR  valign=top><TD class="rnum" > 4727 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4727> Nova Mon 2012: High soft X-ray variability and probable 7.1 hour UV/X-ray period </a></TD>
+<TR  valign=top><TD class="rnum" > 4281 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4281> Swift UV light curves of recent M 31 novae </a></TD>
+<TR  valign=top><TD class="rnum" > 4216 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4216> Spectroscopic identification of two M31 novae </a></TD>
+<TR  valign=top><TD class="rnum" > 4205 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4205> Discovery of a Probable Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 4186 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4186> Discovery of an Apparent Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 4096 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4096> Discovery of Four Probable Novae in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 3976 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3976> Discovery of a Possible Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 3755 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3755> Identification of TCP J00423987+4114355 and TCP J00423876+4110453 with known optical objects in M 31 </a></TD>
+<TR  valign=top><TD class="rnum" > 3712 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3712> Swift Ultraviolet detection of three Novae and two new transients in M 31 </a></TD>
+<TR  valign=top><TD class="rnum" > 3039 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3039> M31N 2010-10b: A Slowly-Evolving, Fe II Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1870 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1870> Amendment to ATel 1859: CXOM31 J004245.9+411036 is Previously Reported XMMU J004245.9+411036 </a></TD>
+<TR  valign=top><TD class="rnum" > 1671 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1671> Swift detection of X-ray transients in M 31  </a></TD>
+<TR  valign=top><TD class="rnum" > 1658 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1658> Chandra Observations of the M31 X-Ray Transients XMMU J004245.9+411036 and XMMU J004241.2+411821 </a></TD>
+<TR  valign=top><TD class="rnum" > 1647 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1647> XMM-Newton detection of X-ray transients in M 31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1344 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1344> Swift Monitoring Observations of the Supersoft X-ray Transient in the M31 Globular Cluster Bol 111 </a></TD>
+<TR  valign=top><TD class="rnum" > 1333 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1333> Swift Observations of the Supersoft X-ray Transient in the M31 Globular Cluster Bol 111 </a></TD>
+<TR  valign=top><TD class="rnum" > 1294 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1294> Detection of supersoft X-ray emission from the He/N nova M31N 2007-06b in the  globular cluster in M 31  </a></TD>
+<TR  valign=top><TD class="rnum" > 1118 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1118> Discovery of a Nova in the M31 Globular Cluster Bol 111 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

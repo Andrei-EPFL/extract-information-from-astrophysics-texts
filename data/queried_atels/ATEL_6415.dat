@@ -1,0 +1,137 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6415: ATCA search for a radio counterpart of the GeV transient near TXS 1731+152A </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:21 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6414">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6416">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6415%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ATCA search for a radio counterpart of the GeV transient near TXS 1731+152A</h1></CENTER>
+<P ALIGN=CENTER>ATel #6415; <EM> <STRONG><A HREF="mailto:kirx@scan.sai.msu.ru">Leonid Petrov (Astrogeo Center), Kirill Sokolovsky (ASC Lebedev/SAI MSU), Jamie Stevens (CSIRO)</A></STRONG><BR> on <STRONG>25 Aug 2014; 06:39 UT</STRONG><BR><EM>Credential Certification: Kirill Sokolovsky (kirx@scan.sai.msu.ru)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Gamma Ray, >GeV, AGN, Blazar, Quasar, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=6449">6449</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Following the Fermi/LAT detection of a new flaring gamma-ray source 
+on August 13, 2014 (ATel #<A href=https://www.astronomerstelegram.org/?read=6393>6393</A>, #<A href=https://www.astronomerstelegram.org/?read=6410>6410</A>) we performed a search for 
+its possible radio counterpart with the Australia Telescope Compact 
+Array (ATCA) on August 21 08-12h UT. ATCA in its 6B configuration 
+performed 4.5-6.5 and 8-10 GHz mosaic observations covering a 12' 
+radius field centered at 17:32:51.8 +15:15:27 J2000. 
+Three radio sources are detected in this field:</p> 
+<pre>           Right ascension     Declination       Flux density mJy            Spectral 
+                                                  5.5GHz         9.0 GHz      Index     Dist 
+J1733+1513 17:33:21.71 -+0.4  +15:13:23.1 -+10.0  191.6 -+0.2  134.4 -+0.4  -0.7 +-0.1  7.5' 
+J1732+1517 17:32:20.89 -+0.4  +15:17.48.4 -+10.0    1.7 -+0.1    1.3 -+0.1  -0.5 +-0.2  7.8' 
+J1732+1515 17:32:16.71 -+0.4  +15:15:03.0 -+10.0    0.7 -+0.1    0.5 -+0.1  -0.7 +-0.5  8.5' 
+(Spectral index is defined as S^{+alpha})</pre> 
+<p>All sources have NVSS counterparts at 1.4 GHz 
+(Condon et al. 1998 AJ, 115, 1693): 
+<pre>173322+151321  227.6 +-6.8 mJy 
+173220+151738    2.3 +-0.4 mJy 
+173217+151458    3.1 +-0.4 mJy</pre> 
+Comparison of J1733+1513 flux density at 5.5 GHz with historic 
+single dish observations in October 1987 (Gregory & Condon 1991 
+ApJS, 75, 1011), 141 +-20 mJy at 4.85 GHz, suggests its 
+slight variability.</p> 
+<p>We detect no other source brighter than 0.5 mJy, including 
+no radio counterpart of the unidentified X-ray source 
+1RXS J173230.1+151612. Although according to the ATCA observations 
+J1733+1513 (also known as TXS 1731+152A) does not fit a criterion 
+of a flat spectrum source, it remains the most plausible candidate 
+to association. Detection of parsec (VLBI) scale radio emission 
+(typically found in GeV-bright AGN) would help one to confirm 
+the association.</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 6449 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6449> Monitoring  of the gamma-ray source TXT 1731+152A  with RATAN-600 radio telescope </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 6415 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6415> ATCA search for a radio counterpart of the GeV transient near TXS 1731+152A </a></TD>
+<TR  valign=top><TD class="rnum" > 6410 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6410> Swift Follow-up of the New Gamma-ray Detection of TXS 1731+152A </a></TD>
+<TR  valign=top><TD class="rnum" > 6395 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6395> Erratum Title Correction ATEL #6393: Fermi LAT Detection of a New Gamma-ray Source TXS 1731+152A </a></TD>
+<TR  valign=top><TD class="rnum" > 6393 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6393> J. Becerra (NASA/GSFC/UMCP/CRESST), D. Thompson (GSFC/NASA) on behalf of the Fermi Large Area Telescope Collaboration </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

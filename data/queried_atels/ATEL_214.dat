@@ -1,0 +1,135 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #214: A New Transient X-ray Pulsar in the SMC (XTE J0055-727) </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:01 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=213">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=215">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel..214%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">A New Transient X-ray Pulsar in the SMC (XTE J0055-727)</h1></CENTER>
+<P ALIGN=CENTER>ATel #214; <EM> <STRONG><A HREF="mailto:corbet@gsfc.nasa.gov"> R. H.D. Corbet (GSFC and USRA), C. B. Markwardt (GSFC and University of Maryland), M. J. Coe &amp; W. R.T. Edge (Southampton University), S. Laycock (CfA), F. E. Marshall (GSFC)</A></STRONG><BR> on <STRONG>16 Dec 2003; 21:33 UT</STRONG><BR><EM>Credential Certification:  Robin Corbet (corbet@gsfc.nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=219">219</a>,   <A HREF="https://www.astronomerstelegram.org/?read=347">347</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1453">1453</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+We have detected a new transient X-ray pulsar in the direction of the 
+Small Magellanic Cloud with the RXTE Proportional Counter Array. The 
+source was detected within the  2 degree FWZI field of view of the PCA 
+while pointed at R.A. = 00h53m53s, Decl. = -72o26m42s (equinox 2000.0). 
+Pulsations with periods of 18.37s +/- 0.01, 18.36s +/- 0.01, and 
+18.37s +/- 0.1 were seen on 2003 November 26, December 4 and December 
+11 respectively.  From slews made over this region in all observations 
+we derive a position of R.A. = 13.84, Decl. = -72.70 (equinox 2000). 
+The error box is ellipsoidal with maximum extent 2 sigma statistical 
+errors of approximately 0.1 degrees (arc length) in R.A. and 0.06 
+degrees in declination. Systematic errors on the source position are 
+unknown but may well be significant as the region contains a complex 
+superposition of transient sources. The statistical error box is available 
+at<A href="http://lheawww.gsfc.nasa.gov/users/corbet/pulsars/xtej0055-727_ebox.ps."> http://lheawww.gsfc.nasa.gov/users/corbet/pulsars/xtej0055-727_ebox.ps. </A>  
+Collimator response corrected count rates of 4.4 +/- 0.1 (2.2 mCrab), 
+5.1 +/- 0.1 (2.6 mCrab), and 3.9 +/- 0.1 (2.0 mCrab) counts/s/Proportional 
+Counter Unit were obtained respectively.  The source was not detected in 
+observations made on November 18. We note the presence of the emission 
+line objects AzV164 and [MA93] 829 close to the center of our error box 
+for this source. 
+ 
+<p> 
+A list of known X-ray pulsars in the SMC is provided at:<A href="http://lheawww.gsfc.nasa.gov/users/corbet/pulsars"> http://lheawww.gsfc.nasa.gov/users/corbet/pulsars </A>  
+
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://lheawww.gsfc.nasa.gov/users/corbet/pulsars">X-ray Pulsars in the SMC</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 1529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1529> XMMU J005527.6-721059 = CXOU J005527.9-721058: Be/X-ray binary pulsar in the SMC or background AGN? </a></TD>
+<TR  valign=top><TD class="rnum" > 1453 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1453> Identification of the Be/X-ray binary transient XMMU J004911.4-724939 in the SMC with the pulsar XTE J0055-727 </a></TD>
+<TR  valign=top><TD class="rnum" > 426 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=426> Binary period in Optical counterpart to CXOU J005455.6-724510 = RXJ0054.9-7245 = AX J0054.8-7244 = SXP504 </a></TD>
+<TR  valign=top><TD class="rnum" > 347 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=347> The Orbital Period of the SMC X-ray Pulsar XTE J0055-727 </a></TD>
+<TR  valign=top><TD class="rnum" > 219 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=219> XMM-Newton TOO observation of the SMC field around XTE J0055-727: Two transient X-ray pulsars in outburst (XMMU J005455.4-724512 and XMMU J005517.9-723853). </a></TD>
+<TR  valign=top><TD class="rnum" > 217 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=217> Two new X-ray pulsars detected in the SMC using archive Chandra data (CXOU J005527.9-721058 and CXOU J005455.6-724510). </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 214 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=214> A New Transient X-ray Pulsar in the SMC (XTE J0055-727) </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

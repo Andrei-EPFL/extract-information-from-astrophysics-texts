@@ -1,0 +1,135 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11975:  Swift follow-up of a bright optical outburst from SS 433  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:14 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11974">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11976">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11975%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title"> Swift follow-up of a bright optical outburst from SS 433 </h1></CENTER>
+<P ALIGN=CENTER>ATel #11975; <EM> <STRONG><A HREF="mailto:khabibullin@iki.rssi.ru"> I. Khabibullin (MPA, IKI RAS), A. Semena, P. Medvedev, I. Mereminskiy (IKI RAS)</A></STRONG><BR> on <STRONG>21 Aug 2018; 16:00 UT</STRONG><BR><EM>Credential Certification: Ilya Mereminskiy (i.a.mereminskiy@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11989">11989</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We present results of the Swift observation of SS 433 performed in follow-up of a bright optical outburst reported in ATel#<A href=https://www.astronomerstelegram.org/?read=11870>11870</A>.  
+<br> 
+The observation started at 2018-07-25 07:19:01T (MJD=58324.30567, ObsID 00035190036), i.e. 7.534d after the outburst. The observation consisted of two segments separated by 0.397d (34.3ks). Total exposure time with the Swift/XRT for two segments equals 1030.5s collected in Photon Counting mode, 353.5s for the first segment and 677s for the second one. The UVOT accumulated image in U-filter during the single exposure with 350s duration started 87s after the beginning of the first XRT segment. 
+<br> 
+The light curve and spectra were extracted from the 50'' circular aperture, the background was extracted from the annulus surrounding the source with 96'' inner radius and 480'' outer radius. Data reduction and processing have been performed using the standard Swift routines (XRTDAS) and XSELECT tool of the heasoft package (v6.24) and most recent calibration data.  
+<br> 
+The source has been detected in 0.3-10 keV band by XRT and in U band by UVOT with the mean background-corrected count rates 0.48&plusmn;0.02 cts/s and 3.01&plusmn;0.16 cts/s, respectively. The latter corresponds to the flux density F<sub>&lambda;</sub>=4.8&plusmn;0.24 erg/s/cm<sup>2</sup> /&#8491;=180&plusmn;1  &micro;Jy (17.51 Vega magnitude) in the U band, consistent with previous Swift observations of Dolan et al. 2007 and ATel#<A href=https://www.astronomerstelegram.org/?read=6364>6364</A>. 
+<br> 
+The 0.5-10 keV light curve shows significant variation between the two segments, with the first one being on average a factor of 1.5 brighter then the second one. There is no significant variation in relative contributions of narrower bands, which indicates absence of strong variation in the absorbing column density or relative contribution of the jets and the hard (cold reflection) component (see Khabibullin et al. 2016). The only exception might be a significant increase in [6-10] keV count rate during the second segment of the observation. This conclusion is confirmed by analysis of the spectra extracted from the full observation and individual segments.  
+<br> 
+We fit the spectra with with a model consisting of bremsstrahlung continuum and line emission from the pair of baryonic relativistic jets (as described in Medvedev et al. 2018). The spectral shape of all three datasets appeared to be consistent with the latest XMM-Newton observation, but with the overall normalization 0.23&plusmn;0.03, N<sub>H</sub>=1.25&plusmn;0.15&times;10<sup>22</sup> cm<sup>-2</sup>, and redshift of the blue jet z<sub>b</sub>=-0.034&plusmn;0.026 (redshift of the other jet is not constrained). This is consistent with the expectation for the SS 433's precession phase at the moment of the observation (0.22).  
+<br> 
+Importantly, fitting of the spectrum with simpler models (e.g. absorbed powerlaw or bremsstrahlung) results in significantly lower values of N<sub>H</sub> because of the dominant contribution of jets spectral line emission below 2 keV. The bremsstrahlung continuum has temperature 30 keV and unabsorbed 0.5-10 keV flux 4.0&times;10<sup>-11</sup> erg/s/cm<sup>-2</sup>. The jets line emission gives unabsorbed 0.5-10 keV flux at level 2.6&times;10<sup>-11</sup> erg/s/cm<sup>-2</sup> (1.8&times;10<sup>-11</sup> erg/s/cm<sup>-2</sup> below 2 keV).  
+<br> 
+The detected X-ray emission corresponds to the class of SS 433's low X-ray states, which are 3-5 times dimmer then the more common normal out-of-eclipse states (Marshall et al. 2013). This is illustrated by comparison of the current observation with Chandra/HETGS data of another low-state spectrum (ObsID 1020). The latter indeed has similar overall intensity, however, with a slight excess at low energies.  
+<br> 
+Noteworthy, according to the RATAN-600 radio light curve, SS 433 experienced another bright radio outburst at the moment of the X-ray observation reported here.  
+<br> 
+We are grateful for Swift team for rapid scheduling of our observations. 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://hea133.iki.rssi.ru/public/ss433/swift">Data products and supplementary materials</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11989 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11989> A giant radio flare from SS433 again </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11975 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11975>  Swift follow-up of a bright optical outburst from SS 433  </a></TD>
+<TR  valign=top><TD class="rnum" > 11870 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11870> One more powerful outburst of SS 433 </a></TD>
+<TR  valign=top><TD class="rnum" > 7772 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7772> V404 Cyg optical spectroscopic evolution with BOOTES-2/TELMA (+COLORES) </a></TD>
+<TR  valign=top><TD class="rnum" > 6504 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6504> Giant radio flare of SS 433 recorded in optical range </a></TD>
+<TR  valign=top><TD class="rnum" > 6492 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6492> Continued activity of SS433: a new giant radio flare </a></TD>
+<TR  valign=top><TD class="rnum" > 6385 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6385> Outburst from SS 433 observed with BOOTES-2/COLORES </a></TD>
+<TR  valign=top><TD class="rnum" > 6364 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6364> X-ray to radio observations of SS 433 following the bright optical flare </a></TD>
+<TR  valign=top><TD class="rnum" > 6355 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6355> Observations of rapid line variations of the Halpha line of SS 433 following a large optical flare </a></TD>
+<TR  valign=top><TD class="rnum" > 6347 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6347> Extreme outburst of SS 433 observed in eclipse </a></TD>
+<TR  valign=top><TD class="rnum" > 4490 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4490> Swift/XRT follow-up of the strong radio flare reported from SS 433 </a></TD>
+<TR  valign=top><TD class="rnum" > 4484 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4484> A giant radio flare from SS433 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

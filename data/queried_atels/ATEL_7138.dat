@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7138: Swift/XRT early time observations of SGR 1935+2154 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:44 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7137">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7139">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7138%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT early time observations of SGR 1935+2154</h1></CENTER>
+<P ALIGN=CENTER>ATel #7138; <EM> <STRONG><A HREF="mailto:paolo.davanzo@brera.inaf.it">P. D&#39;Avanzo, S. Campana,  F. Coti Zelati (INAF-OAB), D. M. Palmer (LANL)</A></STRONG><BR> on <STRONG>25 Feb 2015; 11:39 UT</STRONG><BR><EM>Credential Certification: Paolo D'Avanzo (paolo.davanzo@brera.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Soft Gamma-ray Repeater</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report on Swift/XRT observations of the 2015 Feb 22 outburst of SGR 1935+2154 (D'Avanzo et al., ATel #<A href=https://www.astronomerstelegram.org/?read=7123>7123</A>). We have analysed 15.3 ks of XRT data in Photon Counting (PC) mode from 93 s to 100.0 ks after the first BAT trigger reported in D'Avanzo et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=7123>7123</A>). The XRT light curve is constant around 0.04 cts/s. 
+<p> 
+During the Swift/XRT observations four short (<32 ms) bursts occurred at times (UT): 
+<br> 
+2015-02-22 12:31:11.4 
+<br> 
+2015-02-22 14:23:47.9 
+<br> 
+2015-02-22 20:47:02.2 
+<br> 
+2015-02-23 12:27:52.6 
+<br> 
+The Swift/XRT detected these bursts during a single frame with a peak rate of 8 cts/s (not corrected for pile-up). 
+<p> 
+We fitted the spectrum with an absorbed power-law model (using C-statistics) and obtained a column density NH=(3.7+/-0.9)x10^22 cm^-2 (using TBABS) and a photon index Gamma=2.6+/-0.4. The 1-10 keV unabsorbed flux is F=(6+/-1)x10^-12 erg s^-1 cm^-2. 
+A fit with an absorbed blackbody model provides NH=(1.3+/-0.5)x10^22 cm^-2 (using TBABS) and a temperature of kT=0.9+/-0.1 keV. The 1-10 keV unabsorbed flux is F=(2.8+/-0.3)x10^-12 erg s^-1 cm^-2. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13758 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13758> SGR 1935+2154: A complete catalog of X-ray burst times from Swift/BAT imaging </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7138 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7138> Swift/XRT early time observations of SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 7123 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7123> Swift detection of an outburst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 6299 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6299> SGR 1935+2154 Swift-BAT archival data search </a></TD>
+<TR  valign=top><TD class="rnum" > 6294 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6294> Newly discovered SGR 1935+2154: Swift observations </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

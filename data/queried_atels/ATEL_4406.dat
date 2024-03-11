@@ -1,0 +1,128 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #4406: Comment to ATEL #4395: MAXI/GSC X-ray light curve of 4U 1630-472 updated with the latest calibration shows no drop in soft X-ray (2-4 keV) band on 2012 September 18 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:19 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=4405">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=4407">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.4406%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Comment to ATEL #4395: MAXI/GSC X-ray light curve of 4U 1630-472 updated with the latest calibration shows no drop in soft X-ray (2-4 keV) band on 2012 September 18</h1></CENTER>
+<P ALIGN=CENTER>ATel #4406; <EM> <STRONG><A HREF="mailto:sugizaki@riken.jp">M. Sugizaki (RIKEN), S. Ueno, H. Tomida, S. Nakahira, M. Ishikawa (JAXA), T. Mihara, M. Serino, T. Yamamoto, J. Sugimoto, M. Matsuoka (RIKEN),  N. Kawai, M. Morii, R. Usui, K. Ishikawa (Tokyo Tech), A. Yoshida (AGU), H. Tsunemi, M. Kimura (Osaka U.),  H. Negoro, M. Nakajima, M. Asada, H. Sakakibara, N. Serita (Nihon U.),  Y. Ueda, K. Hiroi, M. Shidatsu, R. Sato (Kyoto U.), Y. Tsuboi, M. Higa (Chuo U.) M. Yamauchi, Y. Nishimura, T. Hanayama, K. Yoshidome (Miyazaki U.),  K. Yamaoka (Waseda U.) report on behalf of the MAXI team:</A></STRONG><BR> on <STRONG>21 Sep 2012; 09:30 UT</STRONG><BR><EM>Credential Certification: Mutsumi Sugizaki (sugizaki@riken.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We reprocessed the MAXI/GSC data using the latest calibration data, 
+then found that the sharp soft-X-ray drop in 2-4 keV band as seen in 
+the past archived files at<A href="http://maxi.riken.jp/top/index.php?cid=1&jname=J1634-473"> http://maxi.riken.jp/top/index.php?cid=1&jname=J1634-473 </A>   
+and reported in ATEL #<A href=https://www.astronomerstelegram.org/?read=4395>4395</A> was due to the calibration issue in the 
+quick-look analysis process.   
+<p> 
+The drop of the 2-4 keV band cannot be seen in the light curve 
+processed using the latest calibration files.  The issue could appear in 
+QL light curves of several sources covered by the GSC-2 detector after 
+2012 April 17 on which the detector high voltage was changed. The QL 
+light curves were replaced one day later every day with the corrected 
+DL results. We fixed the calibration files in the QL process and 
+the archived data in the MAXI web site. 
+<p> 
+We also comment that the X-ray flux of 4U 1630-472 began to increase 
+on 2012 September 5 (MJD=56175) again and now at 0.8 Crab in 4-10 keV 
+band. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 4992 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4992> MAXI/GSC detection of a hard X-ray re-brightening from the BHC 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 4406 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=4406> Comment to ATEL #4395: MAXI/GSC X-ray light curve of 4U 1630-472 updated with the latest calibration shows no drop in soft X-ray (2-4 keV) band on 2012 September 18 </a></TD>
+<TR  valign=top><TD class="rnum" > 4395 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4395> A rapid decline of the black hole transient 4U 1630-472 in soft X-rays: approaching the hard state ? </a></TD>
+<TR  valign=top><TD class="rnum" > 4360 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4360> Hard X-ray detection of the black hole candidates 4U 1630-47 and IGR J17091-3624 up to 200 keV with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 4077 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4077> Swift detects an increase in the hard X-ray emission from the BHC 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 4075 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4075> MAXI/GSC detection of a rapid X-ray spectral change in the black hole candidate 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 3945 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3945> INTEGRAL detects the hard X-ray brightening of 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 3830 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3830> MAXI/GSC detection of an outburst from a black hole candidate 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

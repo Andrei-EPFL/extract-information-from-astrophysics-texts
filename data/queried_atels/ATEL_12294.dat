@@ -1,0 +1,146 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12294: Swift/XRT detection of a bright X-ray transient associated with ASASSN-18abj = AT 2018jro </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:24 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12293">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12295">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12294%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT detection of a bright X-ray transient associated with ASASSN-18abj = AT 2018jro</h1></CENTER>
+<P ALIGN=CENTER>ATel #12294; <EM> <STRONG><A HREF="mailto:kirx@kirx.net">Kirill Sokolovsky, Elias Aydi, Laura Chomiuk (Michigan State University), Koji Mukai (GSFC)</A></STRONG><BR> on <STRONG>14 Dec 2018; 01:32 UT</STRONG><BR><EM>Credential Certification: Kirill Sokolovsky (kirx@scan.sai.msu.ru)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, Cataclysmic Variable, Nova, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12295">12295</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12305">12305</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12311">12311</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+The g=11.2 optical transient ASASSN-18abj (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018jro>AT 2018jro</a>) was  
+discovered on 2018-12-12.109 UT by the ASAS-SN survey and reported  
+to the Transient Name Server. R. Fidrich confirmed the object on  
+2018-12-12.292 UT at V=10.8 (vsnet-alert 22827). T. Vanmunster  
+found fast irregular variability with ~0.05mag amplitude based  
+on a 3.6hr-long time series (vsnet-alert 22828).  
+</p> 
+<p> 
+We observed ASASSN-18abj with Swift for 2 ks on 2018-12-13.363 UT.  
+Swift/XRT detected a bright (0.101 +/-0.007 cts/s) X-ray source at  
+the position of the transient. The source spectrum is soft implying  
+negligible Galactic absorption and can be fit by the thermal  
+plasma model (APEC) with kT=10 +/-5 keV. The power-law model with  
+the photon index of 1.5 +/-0.1 also provides an acceptable fit.  
+The integrated 0.3-10 keV fluxes are (4.0 +/-0.4)x10^-12 and  
+(4.2 +/-0.4)x10^-12 ergs/cm^2/s for the APEC and power-law models,  
+respectively. Introducing an absorption component with free n_H1  
+into the model results in n_H1<10^21 cm^-2, consistent with zero  
+within the uncertainties. The source is saturated in the UVOT  
+ultraviolet image suggesting its magnitude UVW2<11 (Vega system).  
+</p> 
+<p> 
+The total Galactic absorbing column in the direction of this source  
+is n_H1 = 5.33x10^21 cm^-2 (Kalberla et al. 2005 A&A, 440, 775)  
+and the optical extinction is E(B-V)=0.824 (Schlafly & Finkbeiner  
+2011, ApJ, 737, 103), implying a UVW2 band extinction of 6.8mag  
+(Roming et al. 2009, ApJ, 690, 163). Both the absence of detectable  
+X-ray absorption and UV brightness of the source suggest that  
+ASASSN-18abj is nearby, foreground to much of the Galactic column.  
+Therefore, this object is unlikely to be a classical nova but may  
+be a high-amplitude, WZ Sge-type, dwarf nova, perhaps similar to,  
+but more distant than, GW Lib (Hiroi et al. 2009 PASJ, 61, 697 and  
+Byckling et al. 2009, MNRAS, 399, 1567). Spectroscopic observations  
+are needed to test this hypothesis.  
+</p> 
+<p> 
+We thank the Neil Gehrels Swift Observatory team and PI, Brad Cenko,  
+for rapid scheduling of this ToO observation.  
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="https://wis-tns.weizmann.ac.il/object/2018jro">ASASSN-18abj = AT 2018jro at the Transient Name Server</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12311 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12311> SALT high-resolution optical spectroscopy of ASASSN-18abj </a></TD>
+<TR  valign=top><TD class="rnum" > 12305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12305> Palomar Gattini-IR J band detections of AT 2018jro </a></TD>
+<TR  valign=top><TD class="rnum" > 12295 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12295> ASASSN-18abj is a Dwarf Nova </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12294 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12294> Swift/XRT detection of a bright X-ray transient associated with ASASSN-18abj = AT 2018jro </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

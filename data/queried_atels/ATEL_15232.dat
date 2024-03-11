@@ -1,0 +1,125 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15232: High-cadence NICER X-ray observations of AT2022cmc/ZTF22aaajecpc: flux variability and spectral evolution suggest it could be a relativistic tidal disruption event  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:57 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15231">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15233">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15232%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">High-cadence NICER X-ray observations of AT2022cmc/ZTF22aaajecpc: flux variability and spectral evolution suggest it could be a relativistic tidal disruption event </h1></CENTER>
+<P ALIGN=CENTER>ATel #15232; <EM> <STRONG><A HREF="mailto:drreddy@mit.edu">Dheeraj Pasham (MIT), Yuhan Yao (Caltech), Keith Gendreau (NASA/GSFC), Dan Perley (Liverpool John Moores University), Brad Cenko (NASA/GSFC), Zaven Arzoumanian (NASA/GSFC), and Elizabeth Ferrara (NASA/GSFC)</A></STRONG><BR> on <STRONG>21 Feb 2022; 21:08 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Dheeraj Pasham (drreddy@mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma-Ray Burst, Transient, Tidal Disruption Event</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15239">15239</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15269">15269</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15349">15349</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022cmc>AT2022cmc</a>/ZTF22aaajecp was identified by the Zwicky Transient Facility (ZTF) on 11 February 2022 10:42:40 UT as a fast and red transient (Andreoni et al, GCN 31590). A follow-up optical spectrum taken roughly six days after discovery revealed its redshift to be 1.193 (Tanvir et al, GCN 31602). This was independently confirmed by Lundquist et al. GCN 31612 using Keck observations on 17 February 2022. <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022cmc>AT2022cmc</a> has several intriguing properties including rapidly fading optical emission and red optical color (Pankov et al., GCN 31593; Perley et al., GCN 31594; Kumar et al., GCN 31597), luminous radio emission (Perley et al. GCN 31592) and an extremely luminous and long-lived (compared to GRB afterglows) X-ray emission (Pasham et al., GCN 31601).      
+ 
+<p> 
+Encouraged by NICER detection of strong X-ray emission on 16 February 2022 (Pasham et al., GCN 31601) we continued to perform high-cadence monitoring observations (one visit every few hours)  through 21 February 2022. Here we report on data collected until 19 February. NICER detected the source all throughout between 0.3-6 keV with an observed 0.3-6 keV count rate varying between 3.3 and 15.6 counts/sec. While the X-ray emission is variable on hours timescale the overall observed 0.3-6 keV flux [luminosity] decreased from a mean value of 3.19(+0.02,-0.02)E-11 erg/s/cm^2 [1.52(+0.01,-0.01)E47 erg/s] on 16 Feb to 8.66(+0.11,-0.13)E-12 erg/s/cm^2 [4.68(+0.05,-0.05)E46 erg/s] on 19 February. The best-fit unabsorbed 0.3-6 keV luminosities on the 16th and 19th were (6.2+-0.2)E47 erg/s and (2.3+-0.1)E47 erg/s, respectively.  
+ 
+<p> 
+We divided the NICER data on a per day basis and extracted four spectra corresponding to 16 through 19 February 2022. All the spectra can be well-fit with a powerlaw modified by Galactic and host absorption. The X-ray spectral powerlaw index is variable with time and appears to be anticorrelated with the observed luminosity, i.e., the powerlaw index has a higher value at lower fluxes. Interestingly, this is similar to the behavior of the relativistic tidal disruption event SwJ1644+57 (e.g., Burrows et al., 2011), but atypical for GRB afterglows. 
+ 
+<p> 
+Based on hours timescale variability in both soft (0.3-6 keV) and hard (3-30 keV) X-rays (Yao et al., ATEL#<A href=https://www.astronomerstelegram.org/?read=15230>15230</A>) and spectral variations, we suggest that <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022cmc>AT2022cmc</a> may be an analog of SwJ1644+57. This would make it the first relativistic TDE identified in more than a decade. Further panchromatic monitoring is necessary for a robust classification. We strongly encourage multi-wavelength observations of this extreme event especially at radio and high energies.  
+ 
+ 
+<p> 
+NICER is planning to continue to monitor <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022cmc>AT2022cmc</a> as part of a GO program from cycle 3 (PI: Pasham) and with additional DDT observations. A weekly updated schedule can be found here: https://heasarc.gsfc.nasa.gov/docs/nicer/schedule/nicer_sts_current.html. To coordinate multi-wavelength observations please contact drreddy@mit.edu 
+ 
+<p> 
+NICER carries out prompt follow-up observations of X-ray-bright extragalactic transients and tracks alerts from LIGO/VIRGO and other facilities. NICER is a 0.2-12 keV X-ray telescope operating on the International Space Station. The NICER mission and portions of the NICER science team activities are funded by NASA.  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15349 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15349> Late Time Swift Observations of the Relativistic TDE candidate AT2022cmc </a></TD>
+<TR  valign=top><TD class="rnum" > 15269 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15269> GBT/MUSTANG-2 90 GHz Observations of AT2022cmc </a></TD>
+<TR  valign=top><TD class="rnum" > 15239 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15239> AT2022cmc/ZTF22aaajecpc: IceCube neutrino search </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15232 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15232> High-cadence NICER X-ray observations of AT2022cmc/ZTF22aaajecpc: flux variability and spectral evolution suggest it could be a relativistic tidal disruption event  </a></TD>
+<TR  valign=top><TD class="rnum" > 15230 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15230> NuSTAR observation of AT2022cmc, and joint spectral fitting with NICER </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

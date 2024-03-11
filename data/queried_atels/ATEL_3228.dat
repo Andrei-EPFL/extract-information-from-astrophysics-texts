@@ -1,0 +1,176 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3228: Chandra and XMM-Newton Observations of the Gamma-ray Binary 1FGL J1018.6-5856 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:42 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3227">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3229">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3228%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Chandra and XMM-Newton Observations of the Gamma-ray Binary 1FGL J1018.6-5856</h1></CENTER>
+<P ALIGN=CENTER>ATel #3228; <EM> <STRONG><A HREF="mailto:pavlov@astro.psu.edu">G. G. Pavlov (Penn State Univ.), Z. Misanovic (Monash Univ.), O. Kargaltsev (Univ. of Florida), G. P. Garmire (Penn State Univ.)</A></STRONG><BR> on <STRONG>21 Mar 2011; 21:09 UT</STRONG><BR><EM>Credential Certification: Derek B. Fox (dfox@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Gamma Ray, >GeV, Binary, Neutron Star</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The Fermi LAT source 1FGL J1018.6-5856 has been recently identified as a 
+high-mass gamma-ray binary (Corbet et al., ATel #<A href=https://www.astronomerstelegram.org/?read=3221>3221</A>). The source was 
+observed with Chandra ACIS-I (ObsID 11831) on 2010-08-17 from 01:17 to 
+04:04 UTC, which corresponds to the binary phase interval from 0.312 to 
+0.319 (phase uncertainty +/-0.024; zero phase corresponds to the 
+gamma-ray flux maximum at the reference epoch MJD 55403.3+/-0.4, period 
+16.58+/-0.04 d, according to ATel #<A href=https://www.astronomerstelegram.org/?read=3221>3221</A>). The target was imaged 2.3 
+arcmin off-axis on the ACIS-I3 chip, the centroid coordinates are 
+<p> 
+RA(2000) = 10:18:55.618, decl.(2000) = -58:56:46.09 
+<p> 
+(statistical uncertainty 0.04 arcsec per coordinate, at the 68% level). 
+In the 9.926 ks useful exposure time we collected 674 counts in the 2" 
+radius aperture, 0.3-8 keV band, which corresponds to the source count 
+rate of 0.0679+/-0.0026 cps. The source spectrum fits the absorbed 
+power-law model with 
+<p> 
+N_H = 0.64(+0.19,-0.17) 10^{22} cm^{-2}<br> 
+Gamma = 1.36(+0.17,-0.16)<br> 
+Norm = 1.85(+0.53,-0.41) 10^{-4} photons/cm^2/s/keV at 1 keV<br> 
+Flux(0.3-10 keV) = (1.45+/-0.15) 10^{-12} erg/s/cm^2 
+<p> 
+(reduced chi^2 = 0.89 for 38 dof; errors at 68% level; the flux is 
+aperture corrected). 
+<p> 
+The field of 1FGL J1018.6-5856 was observed with XMM-Newton (ObsID 
+0604700101) on 2009-08-22 from 16:44 to 22:33 UTC, which corresponds to 
+the binary phase interval from 0.638 to 0.653 (phase uncertainty 
+0.055). In the useful exposures of 20.41, 19.24 and 14.85 ks for the 
+MOS1, MOS2 and pn detectors we found 746, 789 and 1787 counts in the 
+25" radius aperture, which corresponds to the background-subtracted 
+count rates of 0.0340+/-0.0013, 0.0383+/-0.0015 and 0.1091+/-0.0029 
+cps, respectively. The joint fit of the MOS1+MOS2+pn spectra with the 
+absorbed power-law model gives 
+<p> 
+N_H = 0.646(+0.048,-0.039) 10^{22} cm^{-2}<br> 
+Gamma = 1.62(+0.059,-0.050)<br> 
+Norm = 1.43(+0.12,-0.10) 10^{-4} photons/cm^2/s/keV at 1 keV<br> 
+Flux(0.3-10 keV) = 0.892(-0.016,+0.039) 10^{-12} erg/s/cm^2 
+<p> 
+(reduced chi^2 = 0.93 for 136 dof, errors at 68% level, the flux is 
+aperture corrected). Notice that XMM-Newton detected a factor of 1.6 
+lower flux and perhaps a softer spectrum, but the same hydrogen column 
+density, which is a factor of 2 lower than the HI column density 
+through the entire Galaxy in this direction (l = 284.3 deg, b=-1.7 
+deg). The inferred spectral parameters are very close to those of the 
+LS 5039 and LSI +61 303 high-mass gamma-ray binaries. The X-ray 
+emission is likely produced by collision of the high-mass star wind 
+with the pulsar wind or magnetosphere of a neutron star companion, 
+similar to the high-mass binary RSR B1259-63/SS 2883. 
+<p> 
+The 2MASS image of this region shows a star of magnitudes 
+<p> 
+J = 10.436+/-0.022, H = 10.144+/-0.022, K = 10.016+/-0.019 
+<p> 
+at R.A.(2000) = 10:18:55.604, decl.(2000) = -58:56:45.95 
+<p> 
+(differs from the Chandra position by only 0.18 arcsec), the high-mass companion of the compact object. The hydrogen 
+column density determined from the X-ray data corresponds to the color 
+index E(B-V) ~ 1.1. For an O6V star (ATel #<A href=https://www.astronomerstelegram.org/?read=3221>3221</A>), the observed 
+magnitudes and extinction correspond to the distance of 6-12 kpc, 
+larger than the distances to the similar systems LS 5039 and LSI +61 
+303. For d = 9 kpc, the 0.3-10 keV unabsorbed luminosity of our target 
+was 1.8 and 1.3 10^{34} erg/s at the epochs of the Chandra and 
+XMM-Newton observations, respectively, while the average 0.1-100 GeV 
+luminosity is 3.2 10^{36} erg/s. Although the source is projected close 
+to the center of the 10 kyr old radio SNR G284.3-1.8 (MSH 10-53; Milne 
+et al. 1989, Proc. ASA, 8, 2), the SNR is apparently closer to the Sun 
+(2.9 kpc, according to Ruiz & May 1986, ApJ, 309, 667). The binary 
+is also projected onto the TeV source HESS J1018-589 (de Ona Wilhelmi 
+et al., contribution to COSPAR 2010), but the actual source of the TeV 
+emission has not been established yet.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 3228 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3228> Chandra and XMM-Newton Observations of the Gamma-ray Binary 1FGL J1018.6-5856 </a></TD>
+<TR  valign=top><TD class="rnum" > 3221 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3221> 1FGL J1018.6-5856: a New Gamma-ray Binary </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

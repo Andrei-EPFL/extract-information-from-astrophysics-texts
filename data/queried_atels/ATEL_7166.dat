@@ -1,0 +1,147 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7166: GRB 150301C: XRT detection of a potential counterpart of BAT trigger 633105 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:44 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7165">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7167">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7166%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">GRB 150301C: XRT detection of a potential counterpart of BAT trigger 633105</h1></CENTER>
+<P ALIGN=CENTER>ATel #7166; <EM> <STRONG><A HREF="mailto:marshall@milkyway.gsfc.nasa.gov">Phil Evans (U. Leicester) , Alessandro Maselli (INAF-IASFPA), David Burrows (PSU),  Sergio Campana (INAF-OAB), Neil Gehrels (GSFC), Jamie Kennea (PSU),  Amy Lien (GSFC/UMBC), Lea Hagen (PSU), Daniele Malesani (DARK/NBI),  Frank Marshall (GSFC), Julian Osborne (U. Leicester), Kim L. Page (U Leicester),  Massimiliano De Pasquale (INAF-IASFPA)  on behalf of the Swift team</A></STRONG><BR> on <STRONG>2 Mar 2015; 23:21 UT</STRONG><BR><EM>Credential Certification: F.E. Marshall (marshall@milkyway.gsfc.nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Gamma-Ray Burst, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=7181">7181</a>,   <A HREF="https://www.astronomerstelegram.org/?read=7185">7185</a>,   <A HREF="https://www.astronomerstelegram.org/?read=7187">7187</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report further XRT observations of the highly unusual transient or GRB detected  
+by BAT on March 1 ( trigger 633105 or GRB150301C; Lien et al., GCN #<A href=http://gcn.nasa.gov/circulars/17512>17512</A>;  
+Stamatikos et al., GCN #<A href=http://gcn.nasa.gov/circulars/17516>17516</A>).  It lasted about 20 seconds in BAT and has a  
+location in M31, but had very weak X-ray emission. The XRT found a single source  
+within the BAT error circle, which is coincident with the known X-ray source [PFH2005] 622.  
+This source was previously reported in an XMM-Newton survey of M31 (Pietsch et al.,  
+A&A, 434, 483, 2005), and was classified as a "hard" source based on the hardness ratio (see  
+definition in Pietsch et al. 2005). The paper suggests that these "hard" sources  may be 
+X-ray binaries, Crab-like SNRs, or AGNs. 
+ 
+Using the faint-source-optimized detection system from the 1SXPS catalogue (Evans et al.,  
+ApJS 210, 8, 2014), the XRT source is detected with a likelihood of 18.3 in the first observation  
+of the BAT error region. This corresponds to a "Good"-flagged object, i.e. a >3-sigma detection. 
+ 
+The refined XRT position is RA, Dec = 11.3107, +41.8431 degrees which corresponds to 
+ 
+RA (J2000):   00h 45m 14.57s 
+Dec (J2000): +41d 50' 35.1" 
+ 
+with an uncertainty of 5.7 arcsec (radius, 90% confidence). This is 4 arcsec from the catalogued  
+position of [PFH2005] 622, which is at RA=00h 45m 14.87, Dec=+41d 50' 33'' with an uncertainty  
+of 1.5 arcsec. Hence, the XRT position is consistent with the position of [PFH2005] 622. 
+ 
+During the first XRT observation, starting at T0+105s and lasting 1.9 ks, the source is detected with  
+a count-rate of 6.0 (+2.3, -1.8) x10^-3 ct/sec. In the subsequent observations, from T0+44.9 ks and  
+totalling 6ks exposure, the source is undetected, with an upper limit of 1.2 x10^-3 ct/sec, consistent  
+with fading. 
+ 
+Swift-XRT has previously observed this location for a total of ~4ks, corresponding to "Stacked image  
+7598" in the 1SXPS catalogue. The source was not detected in this dataset, with an upper limit of  
+2.2x10^-3 ct/sec, significantly below the level at which we have detected it in this observation.  
+Additionally, XMM-Newton observations (Pietsch et al., 2005) detected this X-ray source in 2005  
+with a flux of 6.9x10^-15 erg/cm^2/s. The peak rate in our observations corresponds to  
+~2x10^-13 erg/cm^2/s, i.e. ~35 times brighter than the XMM detection. At the distance of M31,  
+these fluxes correspond to a luminosity of ~5x10^35 erg/s (0.2-4.5 keV) in the XMM-Newton observations,  
+and ~1.4x10^37 erg/s (0.3-10 keV) in the XRT observations. For comparison, the average luminosity  
+in BAT at this distance was 1.25x10^42 erg/s in 15-150 keV (Stamatikos et al., GCN #<A href=http://gcn.nasa.gov/circulars/17516>17516</A>). 
+ 
+We therefore conclude that XRT has detected a bursting source that is likely the  
+counterpart to BAT trigger 633105.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 7187 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7187> Archival Chandra and HST observations of Swift J0045.2+4151 </a></TD>
+<TR  valign=top><TD class="rnum" > 7185 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7185> Chandra X-ray observations of SWIFT J0045.2+4151 (aka Sw J0045 aka GRB 150301C aka p[PFH2005] 622) </a></TD>
+<TR  valign=top><TD class="rnum" > 7181 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7181> Swift J0045.2+4151: analysis of XMM-Newton archival data </a></TD>
+<TR  valign=top><TD class="rnum" > 7176 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7176> Further X-ray observations of  Swift J0045.2+4151 (aka Sw J0045 aka GRB 150301C aka [PFH2005] 622) </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7166 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7166> GRB 150301C: XRT detection of a potential counterpart of BAT trigger 633105 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15686: Konus-Wind detection of a short X-ray burst coincident with a bright radio burst from SGR 1935+2154 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:11 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15685">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15687">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15686%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Konus-Wind detection of a short X-ray burst coincident with a bright radio burst from SGR 1935+2154</h1></CENTER>
+<P ALIGN=CENTER>ATel #15686; <EM> <STRONG><A HREF="mailto:fred@mail.ioffe.ru">D. Frederiks, A. Ridnaia, D. Svinkin, A. Lysenko, M. Ulanov (all - Ioffe Institute), and A. Tsvetkova (Ioffe Institute/University of Cagliari)</A></STRONG><BR> on <STRONG>16 Oct 2022; 15:51 UT</STRONG><BR><EM>Credential Certification: Dmitry Frederiks (fred@mail.ioffe.ru)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Neutron Star, Soft Gamma-ray Repeater, Fast Radio Burst, Magnetar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15698">15698</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Konus-Wind (KW) detected a short X-ray burst on 2022-10-14 in time interval from 19:21:39.205 UTC to 19:21:42.149 UTC. Corrected for the propagation from low-Earth orbit to Wind (~1.05 s), the burst arrival time is consistent with the detection time of a bright short X-ray burst from SGR 1935+2154, 
+reported by GECAM and HEBS (Atel #<A href=https://www.astronomerstelegram.org/?read=15682>15682</A>), which, in turn, is consistent with the dedispersed topocentric time of a bright radio burst detected from SGR 1935+2154 by CHIME (Atel #<A href=https://www.astronomerstelegram.org/?read=15681>15681</A>). 
+ 
+The event was detected by KW in the waiting mode and no detailed information on its temporal structure is available. The emission is seen in two instrument's energy bands: G1(20-80 keV) and G2 (80-320 keV), while no statistically significant signal is visible above 320 keV. 
+A time-averaged spectrum of the burst can be described in the 20-1300 keV range by a power law with exponential cutoff model: dN/dE ~ (E^alpha)*exp(-E*(2+alpha)/Ep) with the peak energy Ep of (40 Â± 6) keV, which is slightly higher than a typical Ep of multiple bright SGR 1935+2154 bursts detected by KW recently (GCN Circ. 32768). We also note that the October 14 burst Ep is about twice as lower as the peak energy (~85 keV) measured by KW for the much radio-brighter event SGR/FRB200428 from the same magnetar (Ridnaia et al. 2021, NatAstr. 5, 372). From the KW detection, we estimate the total 20-500 keV fluence of the burst to (5.7 Â± 0.6)x10^-7 erg/cm2, about two times lower than that of SGR/FRB200428. </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15794 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15794> GBM detection of a faint magnetar-like burst temporally coincident with a CHIME/FRB radio burst </a></TD>
+<TR  valign=top><TD class="rnum" > 15792 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15792> CHIME/FRB Detection of Another Bright Radio Burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15745 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15745> XMM-Newton and NuSTAR observations of SGR 1935+2154 during its latest activation in 2022 October </a></TD>
+<TR  valign=top><TD class="rnum" > 15714 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15714> Addendum to ATel 15708 </a></TD>
+<TR  valign=top><TD class="rnum" > 15708 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15708> Insight-HXMT detection of an X-ray burst from SGR J1935+2154 coinciding with the radio burst on 2022-10-21 </a></TD>
+<TR  valign=top><TD class="rnum" > 15707 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15707> An intermediately bright radio burst detected from SGR 1935+2154 in S-band by Yunnan 40m radio telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15701 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15701> SGR 1935+2154 bursts: Upper limits from a neutrino search with IceCube </a></TD>
+<TR  valign=top><TD class="rnum" > 15698 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15698>  Insight-HXMT ToO observations of X-ray bursts of SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15697 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15697> GBT detection of bright 5 GHz radio bursts from SGR 1935+2154, coincident with X-ray and 600 MHz bursts </a></TD>
+<TR  valign=top><TD class="rnum" > 15690 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15690> NICER and NuSTAR observations of SGR 1935+2154 bracketing the time of the bright radio burst </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15686 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15686> Konus-Wind detection of a short X-ray burst coincident with a bright radio burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15682 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15682> GECAM and HEBS detection of a short X-ray burst from SGR J1935+2154 associated with radio burst </a></TD>
+<TR  valign=top><TD class="rnum" > 15681 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15681> CHIME/FRB Detection of a Bright Radio Burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15674 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15674> NICER detection of over 100 bursts and enhanced persistent emission from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15672 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15672> Fermi-GBM Observations of High Bursting Activity from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15667 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15667> Multiple Bursts from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15141 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15141> Additional Bursts from SGR 1935+2154 Seen by Swift BAT </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

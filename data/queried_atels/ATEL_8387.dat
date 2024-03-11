@@ -1,0 +1,109 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #8387: Swift UV and X-rays from TCP J05002724+1334199 / CSS J050027.2+133420  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:23 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=8386">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=8388">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.8387%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift UV and X-rays from TCP J05002724+1334199 / CSS J050027.2+133420 </h1></CENTER>
+<P ALIGN=CENTER>ATel #8387; <EM> <STRONG><A HREF="mailto:Erik.Kuulkers@esa.int">E. Kuulkers (ESA/ESAC, Spain),  K. L. Page  &amp; J. P. Osborne (U. Leicester, UK)</A></STRONG><BR> on <STRONG>8 Dec 2015; 20:41 UT</STRONG><BR><EM>Credential Certification: Erik Kuulkers (Erik.Kuulkers@sciops.esa.int)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, X-ray, Cataclysmic Variable, Transient, Variables</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>TCP J05002724+1334199 (or CSS J050027.2+133420) was discovered on UT 28 Nov 2015 13:22, at an optical magnitude of ~12.3. This source is coincident with a known ROSAT X-ray source, 1RXS J050027.7+133415 (as well as SDSS J050027.24+133419.9, GALEX J050027.2+133420). It is also present in the 1st Swift XRT Point Source Catalogue as 1SXPS J050027.1+133418. Optical spectral features suggest that the variable is likely a dwarf nova in outburst (CBET #<a href="http://www.cbat.eps.harvard.edu/iau/cbet/004200/CBET004207.txt">4207</a>). On UT 30 Nov 2015 11:20 it was at V~13.8, so fading over a couple of days (see<A href="http://www.cbat.eps.harvard.edu/unconf/followups/J05002724+1334199.html"> http://www.cbat.eps.harvard.edu/unconf/followups/J05002724+1334199.html </A> ). T. Kato (vsnet-outburst #18949), however, noted it as an unusual outbursting object: the SDSS colours seemed too red for a dwarf nova. 
+<p> 
+We followed up the outburst with Swift observations on UT 2 Dec 2015 16:54-17:07, 18:29-18:43, and 19:57-20:10 for a total of 2 ksec. We find a mean XRT PC mode 0.3-10 keV count rate of (6.3 +1.8/-1.5)e-3 count s^-1, i.e., a total of 10 counts which all fall below ~1.2 keV. The UVOT uvm2 magnitude is 14.77 +/- 0.03. 
+<p> 
+Swift observations of the same field were performed on UT 25 and 31 July 2008, for a total of 5.3 ksec. The X-ray source was less soft at that time, with a XRT count rate of about 0.05 count s^-1, and a uvm2 magnitude of 17.27 +/- 0.04. 
+<p> 
+Fitting the 2008 X-ray spectrum with the optically thin plasma emission model APEC (Astrophysical Plasma Emission Code), typically used to characterise dwarf novae, we find kT = 5.1 (+5.4, -1.7) keV and N_H = 8 (+9, -7) x 10^20 cm^-2, with observed 0.3-10 keV X-ray fluxes of 2.0e-12 (absorbed) and 2.2e-12 (unabsorbed) erg cm^-2 s^-1. Fixing the parameters at the fit values from the 2008 data, we find 0.3-10 keV fluxes of 5.3e-13 (absorbed) and 5.9e-13 (unabsorbed) erg cm^-2 s^-1 on 2 Dec 2015, i.e., about a factor of 4 lower than in 2008. 
+<p> 
+The behaviour seen by Swift, i.e., the anti-correlation of X-ray and optical/UV flux between outburst and quiescence, is typical for a dwarf nova, and confirms the earlier suggested identification. 
+<p> 
+We thank the Swift team for the observations of source. </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

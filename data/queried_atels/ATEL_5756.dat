@@ -1,0 +1,137 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5756: Swift/BAT detects a new outburst likely from RX J0059.2-7138  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:01 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5755">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5757">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5756%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/BAT detects a new outburst likely from RX J0059.2-7138 </h1></CENTER>
+<P ALIGN=CENTER>ATel #5756; <EM> <STRONG><A HREF="mailto:hans.krimm@nasa.gov">H. A. Krimm (CRESST/GSFC/USRA), S. D. Barthelmy (GSFC), W. Baumgartner (CRESST/GSFC/UMBC), R. H. D. Corbet (UMBC/GSFC),  J. Cummings (CRESST/GSFC/UMBC), N. Gehrels (GSFC), A. Y. Lien (NASA/GSFC/ORAU), C. B. Markwardt (GSFC), D. Palmer (LANL), T. Sakamoto (Aoyama Gakuin Univ.), M. Stamatikos (OSU/GSFC), T. Ukwatta (MSU) </A></STRONG><BR> on <STRONG>11 Jan 2014; 03:41 UT</STRONG><BR><EM>Credential Certification: Hans A. Krimm (Hans.Krimm@nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=5766">5766</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5772">5772</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5773">5773</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5925">5925</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5930">5930</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The Be/X-ray binary and transient pulsar RX J0059.2-7138 (also known as SXP 2.76) in the Small Magellanic Cloud has been detected in the 15-50 keV band in the Swift/BAT hard X-ray transient monitor. The source was detected in the BAT monitor starting on 2013 December 26 (MJD 56652) with a count rate of 0.002 +/- 0.0006 ct/s/cm^2 (~10 mCrab). The source has remained detectable since that time with a slowly rising flux, reaching 0.005 +/- 0.001 ct/s/cm^2 (~25 mCrab) on 2014 January 9. 
+<p> 
+RX J0059.2-7138 was discovered by ROSAT (Hughes, ApJ 427, L25, 1994) and confirmed as a Be/X-ray binary by Southwell & Charles (MNRAS 281, L63, 1996). Spectral analysis from ASCA and ROSAT by Kohno, Yokogawa & Koyama (PASJ 52, 299, 2000) confirmed the pulsar nature of the source and showed that it had a soft excess in addition to a power-law spectral component. 
+<p> 
+The source RX J0059.2-7138 is ~2 arc minutes from the best BAT position, so within positional uncertainty.  However, since there have been, as far as we can tell from the literature, no other reported outbursts or hard X-ray detections, we cannot rule out this being a previously unknown transient source positionally coincident with RX J0059.2-7138.  An observation with a telescope with finer angular resolution will be required to determine the true location of the BAT source.  We will request a Swift target of opportunity observation for this purpose. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://swift.gsfc.nasa.gov/results/transients/weak/RXJ0059.2-7138/">Swift/BAT transient monitor light curve for RX J00059.2-7138</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15837 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15837> Changes in the OGLE Light Curve for SXP 5.05 </a></TD>
+<TR  valign=top><TD class="rnum" > 14724 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14724> Long-term Monitoring of Non-radial Pulsations in Swift J010745.0-722740 </a></TD>
+<TR  valign=top><TD class="rnum" > 9731 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9731> Follow-up Swift observations of SMC X-3 during its Type II outburst: no torque reversal yet </a></TD>
+<TR  valign=top><TD class="rnum" > 9677 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9677> SMC X-3 - an exceptionally bright extended outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 9362 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9362> SMC X-3: S-CUBED detection of turn-on, brightening and identification with MAXI J0058-721 </a></TD>
+<TR  valign=top><TD class="rnum" > 9348 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9348> MAXI/GSC detection of a hard X-ray transient MAXI J0058-721 in the SMC </a></TD>
+<TR  valign=top><TD class="rnum" > 9320 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9320> Nonradial Pulsations in SXP202A </a></TD>
+<TR  valign=top><TD class="rnum" > 9307 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9307> Swift detection of an X-ray outburst from the SMC transient SXP 202A  </a></TD>
+<TR  valign=top><TD class="rnum" > 9299 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9299> Swift detection of active X-ray transients in the SMC </a></TD>
+<TR  valign=top><TD class="rnum" > 8312 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8312> Swift BAT Observations of IGR J01217-7257 </a></TD>
+<TR  valign=top><TD class="rnum" > 8305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8305> Identification of IGR J01217-7257 with the transient pulsar XTE J0119-731 (SXP2.16) using XMM-Newton </a></TD>
+<TR  valign=top><TD class="rnum" > 8246 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8246> SMC transient X-ray source IGR J01217-7257 detected by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 5930 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5930> MAXI J0057-720: Swift observations, SXP 46.6 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 5925 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5925> MAXI/GSC detection of a hard X-ray SMC transient MAXI J0057-720 </a></TD>
+<TR  valign=top><TD class="rnum" > 5889 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5889> Identification of Short-period Optical Pulsations in IGR J01217-7257 </a></TD>
+<TR  valign=top><TD class="rnum" > 5806 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5806> Detection of an X-ray outburst by INTEGRAL from a previously unknown SMC source IGR J01217-7257 </a></TD>
+<TR  valign=top><TD class="rnum" > 5781 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5781> Short-period Optical Pulsations in Swift J010745.0-722740 </a></TD>
+<TR  valign=top><TD class="rnum" > 5778 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5778> Swift J010745.0-722740, a new SMC Be/X-ray binary with possibly a very long orbital period </a></TD>
+<TR  valign=top><TD class="rnum" > 5773 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5773> Swift/XRT Observations of RX J0059.2-7138 (formatting corrected) </a></TD>
+<TR  valign=top><TD class="rnum" > 5772 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5772> Swift/XRT Observations of RX J0059.2-7138  </a></TD>
+<TR  valign=top><TD class="rnum" > 5766 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5766> Confirmation of large X-ray outburst from SMC source RX J0059.2-7138 also seen by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5756 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5756> Swift/BAT detects a new outburst likely from RX J0059.2-7138  </a></TD>
+<TR  valign=top><TD class="rnum" > 5662 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5662> 5.05s probable spin period detected in X-rays from IGR J00569-7226 = SXP5.05 </a></TD>
+<TR  valign=top><TD class="rnum" > 5631 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5631> 17d optical period confirmed in X-rays from IGR J00569-7226 </a></TD>
+<TR  valign=top><TD class="rnum" > 5557 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5557> Discovery of Optical Periods for IGR J00569-7226 </a></TD>
+<TR  valign=top><TD class="rnum" > 5553 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5553> Swift/XRT localization of IGR J00569-7226, a likely new Be/X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 5552 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5552> A new transient X-ray pulsar in the Small Magellanic Cloud </a></TD>
+<TR  valign=top><TD class="rnum" > 5547 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5547> Detection of a new, bright X-ray source in the Small Magellanic Cloud </a></TD>
+<TR  valign=top><TD class="rnum" > 2876 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2876> SWIFT observation of the SMC Be/X-ray pulsar SXP46.6 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

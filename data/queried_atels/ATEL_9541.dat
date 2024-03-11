@@ -1,0 +1,117 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #9541: Swift Observations of GRS 1739-278 in Outburst </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:59 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=9540">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=9542">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.9541%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift Observations of GRS 1739-278 in Outburst</h1></CENTER>
+<P ALIGN=CENTER>ATel #9541; <EM> <STRONG><A HREF="mailto:jneilsen@space.mit.edu">J. Neilsen (MIT), S. Motta (Oxford), G. Ponti (MPE), M. Coriat (IRAP), R. Fender (Oxford), S. Corbel (CEA Saclay)</A></STRONG><BR> on <STRONG>24 Sep 2016; 19:03 UT</STRONG><BR><EM>Credential Certification: Joey Neilsen (jneilsen@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Request for Observations, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=10137">10137</a>,   <A HREF="https://www.astronomerstelegram.org/?read=16097">16097</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the report of an increased flux from the black hole candidate GRS 1739-278 in INTEGRAL observations of the Galactic Center (ATel #<A href=https://www.astronomerstelegram.org/?read=9517>9517</A>), we triggered a Swift monitoring campaign to track the evolution of this new outburst. We are grateful to Neil Gehrels and the Swift team for rapidly executing our first observation.<br><br> 
+Swift observed the source starting on 2016-09-21 at 23:18:58 UT, with a good exposure time of 972 seconds. Using the tools available at<A href="http://www.swift.ac.uk/user_objects"> http://www.swift.ac.uk/user_objects </A>  (Evans et al. 2009, MNRAS, 397, 1177), we extracted a light curve and spectrum. GRS 1739-278 is clearly detected, with an average count rate of 2.55 count s^-1, and exhibits ~20% variability over the course of the observation. The online spectral analysis tool indicates that the spectrum is consistent with an absorbed power law with photon index 1.44 +/- 0.27 and total hydrogen column density (3.3 +/- 0.6) x 10^22 cm^-2 (assuming Anders and Grevesse (1989) abundances and using the phabs absorption model). The absorbed 0.3-10 keV flux is (2.1 +/- 0.2) x 10^-10 erg s^-1 cm^-2. Our results are consistent with a black hole in the hard state.<br><br> 
+Swift will continue to monitor the evolution of the outburst for the next 40 days. In addition, we have triggered a coordinated Chandra/HETGS, NuSTAR, and JVLA campaign, which will provide further details on the behavior of the accretion flow, jet, and any other outflows launched by the black hole. The first Chandra observation will begin on 2016-09-24 20:40:59 UT, and will last 30 ks. Observations at other wavelengths are strongly encouraged.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16116 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16116> MeerKAT radio detection of GRS 1739-278 during its recent outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 16108 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16108> LEIA detected a new X-ray outburst from MAXI J1810-222, and several outbursts from nearby sources in the Galactic center region </a></TD>
+<TR  valign=top><TD class="rnum" > 16105 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16105> Erratum to ATel #16102: GRS 1739-278 has been at an outburst state since 2023 June 22, as detected with LEIA </a></TD>
+<TR  valign=top><TD class="rnum" > 16102 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16102> GRS 1739-278 has been at an outburst state since 2023 June 22, as detected with LEIA </a></TD>
+<TR  valign=top><TD class="rnum" > 16100 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16100> Swift XRT confirms outburst of GRS 1739-278 </a></TD>
+<TR  valign=top><TD class="rnum" > 16097 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16097> MAXI/GSC detection of renewed X-ray activity in the black hole X-ray binary GRS 1739-278 or a new soft X-ray transient MAXI J1741-276 </a></TD>
+<TR  valign=top><TD class="rnum" > 11869 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11869> Black hole candidate GRS 1739-278 is exhibiting an unusual, long-duration quasi-steady hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 10137 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10137> The black hole X-ray transient GRS 1739-278 is still active </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 9541 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=9541> Swift Observations of GRS 1739-278 in Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 9517 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9517> INTEGRAL sees a rising flux from the historical X-ray nova GRS 1739-278  </a></TD>
+<TR  valign=top><TD class="rnum" > 5991 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5991> INTEGRAL observation of GRS 1739-278 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 5986 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5986> Swift/BAT detects an outburst from the X-ray nova and black hole candidate GRS 1739-278  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

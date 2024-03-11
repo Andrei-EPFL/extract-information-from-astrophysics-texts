@@ -1,0 +1,127 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5628: XMM-Newton X-ray pre-nova detection and current Swift non-detection of PNV J13544700-5909080 (= Nova Cen 2013)  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:57 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5627">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5629">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5628%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">XMM-Newton X-ray pre-nova detection and current Swift non-detection of PNV J13544700-5909080 (= Nova Cen 2013) </h1></CENTER>
+<P ALIGN=CENTER>ATel #5628; <EM> <STRONG><A HREF="mailto:Erik.Kuulkers@esa.int">E. Kuulkers, J.-U. Ness, A. Ibarra, R. D. Saxton (ESA/ESAC), K. L. Page, J. P. Osborne (Univ. of Leicester), B. Skiff (Lowell Observatory), S. Starrfield (Arizona State Univ.), G. Schwarz (AAS)</A></STRONG><BR> on <STRONG>4 Dec 2013; 16:59 UT</STRONG><BR><EM>Credential Certification: Erik Kuulkers (Erik.Kuulkers@sciops.esa.int)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Nova, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=5966">5966</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>A bright new nova in Centaurus, PNV J13544700-5909080, was discovered on UT December 2.692 (mag 5.5; CBET #<a href="http://www.cbat.eps.harvard.edu/iau/cbet/003700/CBET003732.txt">3732</a>, see also ATel #<A href=https://www.astronomerstelegram.org/?read=5621>5621</A>). The nova, dubbed Nova Cen 2013 (CBET #<a href="http://www.cbat.eps.harvard.edu/iau/cbet/003700/CBET003732.txt">3732</a>), was observed by Swift (ObsID 00033048) on UT December 3, 20:37-20:56, for a total of 1 ks. No X-ray source at the position of the nova is seen with the XRT in WT mode, with a 3-sigma upper limit of 0.03 cts/s (0.3-10 keV). Because of the source brightness the UVOT was in Blocked mode. 
+<p> 
+As noted by Skiff (vsnet-alert 16675), there is an X-ray source in the XMM-Newton Serendipitous Source Catalogue at RA, Dec (J2000) = 13h 54m 45.5s,-59d 09' 04" (with an estimated positional error of 1.5"), only 2" away. This source, 3XMM J135445.1-590904, was detected during a Galactic Plane observation between UT 2002 February 20 16:57 and 21:08, for an exposure of 12 ks (ObsID 0007421501). 
+<p> 
+The X-ray light curve shows variability between 0.1 and 0.5 EPIC-pn cts/s. The average EPIC-pn X-ray spectrum is bright enough to test spectral models and we can exclude the shape of an absorbed black-body. A two-temperature absorbed APEC model is consistent with the X-ray spectrum yielding a reduced Chi^2 of about 1, with an absorbed flux of 0.3-10 keV flux of (1.0+/-0.1)x10^-12 erg/s/cm^2 and N_H of (2+/-1)x10^21 atoms cm^-2, and we conclude that we are dealing with a non-isothermal collisional plasma.  
+<p> 
+The Swift/XRT count-rate limit corresponds to an absorbed flux limit of about 1x10^-12 erg/s (0.3-10 keV) assuming a 3 keV optically thin X-ray spectrum, absorbed by 2e21 atoms cm^-2. This is consistent with the XMM-Newton detection. 
+<p> 
+We further note that the source was covered during an XMM-Newton slew on UT 2011 February 14 with an effective exposure time of 3.3 seconds. No source was seen with a 0.2-12 keV upper limit of 2.7x10^-12 erg/cm^2/s, consistent with the previous XMM-Newton detection. 
+<p> 
+We thank the Swift PI, Neil Gehrels, and the Swift mission operations team for the prompt Swift observations. </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15310 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15310> Dimming of classical nova V1369 Cen (Nova Centauri 2013) from ATCA and ASKAP radio observations </a></TD>
+<TR  valign=top><TD class="rnum" > 7744 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7744> First Radio Detections of the Two 2015 Novae in Sagittarius </a></TD>
+<TR  valign=top><TD class="rnum" > 7283 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7283> Fermi-LAT Gamma-ray Observations of Nova Sagittarii 2015 No. 2 </a></TD>
+<TR  valign=top><TD class="rnum" > 6413 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6413> First high resolution ultraviolet (HST/STIS) and supporting optical spectroscopy  (CHIRON/SMARTS, HRS/SALT) of V1369 Cen = Nova Cen 2013  </a></TD>
+<TR  valign=top><TD class="rnum" > 6058 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6058>  Nova Centauri 2013 brightens to 160 mJy at 35 GHz  </a></TD>
+<TR  valign=top><TD class="rnum" > 6004 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6004> Progress Report of the Monitor of Sgr A* with Japanese VLBI Network at 22 GHz until 2014/76 </a></TD>
+<TR  valign=top><TD class="rnum" > 5966 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5966> Swift-XRT detection of V1369 Cen  </a></TD>
+<TR  valign=top><TD class="rnum" > 5685 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5685>  ATCA detection of Nova Centauri 2013 </a></TD>
+<TR  valign=top><TD class="rnum" > 5653 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5653> Fermi-LAT Observations of Nova V1369 Centauri 2013 Brightening in Gamma rays </a></TD>
+<TR  valign=top><TD class="rnum" > 5649 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5649> Fermi-LAT Gamma-ray Observations of Nova Centauri 2013 </a></TD>
+<TR  valign=top><TD class="rnum" > 5639 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5639> Spectroscopic observations of Nova Cen 2013 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5628 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5628> XMM-Newton X-ray pre-nova detection and current Swift non-detection of PNV J13544700-5909080 (= Nova Cen 2013)  </a></TD>
+<TR  valign=top><TD class="rnum" > 5621 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5621> Confirmation of PNV J13544700-5909080 and Identification of a Probable Progenitor </a></TD>
+<TR  valign=top><TD class="rnum" > 5302 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5302> Detection of gamma rays from Nova Delphini 2013 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,128 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11689: NICER detection of the new X-ray transient MAXI J1727-203 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:05 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11688">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11690">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11689%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NICER detection of the new X-ray transient MAXI J1727-203</h1></CENTER>
+<P ALIGN=CENTER>ATel #11689; <EM> <STRONG><A HREF="mailto:rmludlam@umich.edu">R. M. Ludlam (U. Michigan), P. M. Bult,  K. C. Gendreau, Z. Arzoumanian, C. B. Markwardt, T. E. Strohmayer, S. Mahmoodifar (NASA/GSFC), P. S. Ray (NRL), J. Neilsen (Villanova), W. Iwakiri (Chuo U.), S. Guillot (IRAP/CNRS/CNES), D. Altamirano (U. of Southampton), G. K. Jaisawal (DTU Space), T. Enoto (Kyoto U.), A. L. Stevens (Michigan State U.), S. Eikenberry (U. Florida), J. Homan (Eureka Scientific &amp; SRON), J. Steiner (MIT)  </A></STRONG><BR> on <STRONG>6 Jun 2018; 04:12 UT</STRONG><BR><EM>Credential Certification: Renee Ludlam (rmludlam@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Request for Observations, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11690">11690</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11696">11696</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11697">11697</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11701">11701</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11718">11718</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11881">11881</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+Following the MAXI/GSC nova alert of a possible new transient (ATel #<A href=https://www.astronomerstelegram.org/?read=11683>11683</A>), NICER attempted to observe the source at 2018-06-05T15:40 (UTC), within 75 minutes of the alert. Starting at the nominal coordinates reported by MAXI (with ~20 arcmin error radius), NICER performed a series of offset pointings, resulting in a preliminary improved source position of <br> 
+R.A. = 262.112 deg <br> 
+Dec = -20.385 deg <br> 
+(J2000), with 1.5 arcmin radius uncertainty set by the NICER field of view. There are no previously known X-ray sources in this region, confirming that MAXI J1727-203 is indeed a new transient. The source is clearly detected at a count rate of ~1500 ct/s (0.35-10 keV) at this improved position, well above the typical background level of < 2 ct/s in this band. The light-curve shows significant variability on timescales of seconds, the detailed analysis of which is ongoing.  
+ 
+<p> 
+For the two offset-pointed observations (where MAXI J1727-203 was detected), only a portion of the data was available in real-time telemetry; the remainder is scheduled for later download. Initial spectra were extracted from these real-time datasets. The first observation, with a real-time exposure of 475 s, was collected at a ~2.5 arcmin offset relative to the source position reported above. The continuum spectrum (0.5-10 keV), after applying the Crab correction of Ludlam et al. (2018, ApJL, 858, L5), could be approximated with an absorbed power-law plus disk-blackbody model (chisq = 1098.2 for 944 d.o.f.). The absorption column density was measured at n_H = 4.6(1)E21 cm^-2, the power-law photon index at Gamma = 2.47(4), and the disk temperature kT = 0.20(1) keV.  The second observation, approximately 90 minutes later, used the improved position and provided a real-time exposure of 340 s. The Crab-corrected spectrum for this observation can be described using the same continuum model (chisq = 1346.5 for 944 d.o.f.), with similar results: n_H = 4.6(1)E21 cm^-2, Gamma = 2.51(4), and kT = 0.24(1) keV. The photon index suggests steepening but is consistent with the earlier observation within uncertainties; the change in the spectral shape between observations may be due in part to the difference between the on-axis and off-axis response of the instrument. The absorbed 0.5-10 keV flux was 2.60(1)E-9 erg cm^-2 s^-1. We did not detect a prominent Fe line feature in either spectrum.  
+ 
+<p> 
+Further NICER observations of this source are underway. Additional multi-wavelength observations are strongly encouraged. 
+ 
+<p> 
+NICER is a 0.2-12 keV X-ray telescope operating on the International Space Station. The NICER mission and portions of the NICER science team activities are funded by NASA. 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11881 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11881> MAXI J1727-203 Transition to the Hard State </a></TD>
+<TR  valign=top><TD class="rnum" > 11718 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11718> Swift localization of MAXI J1727-203 </a></TD>
+<TR  valign=top><TD class="rnum" > 11701 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11701> Optical Timing of X-Ray Transient MAXI J1727-203 with ULTRACAM/NTT  </a></TD>
+<TR  valign=top><TD class="rnum" > 11697 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11697> MAXI J1727-203: Swift observation </a></TD>
+<TR  valign=top><TD class="rnum" > 11696 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11696> MAXI/GSC detection of a hard-to-soft state transition of MAXI J1727-203,  suggesting a black-hole binary </a></TD>
+<TR  valign=top><TD class="rnum" > 11692 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11692> MASTER follow up observation of MAXIJ1727-203 </a></TD>
+<TR  valign=top><TD class="rnum" > 11691 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11691> Optical Spectrum of MAXI J1727-203 Candidate </a></TD>
+<TR  valign=top><TD class="rnum" > 11690 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11690> MAXIJ1727-203: GROND discovery of a candidate optical/NIR counterpart </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11689 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11689> NICER detection of the new X-ray transient MAXI J1727-203 </a></TD>
+<TR  valign=top><TD class="rnum" > 11683 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11683> MAXI/GSC discovery of a new X-ray transient MAXI J1727-203 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

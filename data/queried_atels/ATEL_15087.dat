@@ -1,0 +1,178 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15087: Dwarf Nova AT2021afpi: X-ray Observations </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:52 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15086">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15088">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15087%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Dwarf Nova AT2021afpi: X-ray Observations</h1></CENTER>
+<P ALIGN=CENTER>ATel #15087; <EM> <STRONG><A HREF="mailto:dfox@psu.edu">Derek B. Fox (PSU)</A></STRONG><BR> on <STRONG>5 Dec 2021; 22:15 UT</STRONG><BR><EM>Credential Certification: Derek B. Fox (dfox@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, TeV, Neutrinos, Nova</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15115">15115</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The high-amplitude dwarf nova <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021afpi>AT2021afpi</a> / Master OT 
+J030227.28+191754.5 (ATel #<A href=https://www.astronomerstelegram.org/?read=15067>15067</A>, #<A href=https://www.astronomerstelegram.org/?read=15074>15074</A>; see also ATels #<A href=https://www.astronomerstelegram.org/?read=15069>15069</A>, 
+#<A href=https://www.astronomerstelegram.org/?read=15072>15072</A>, #<A href=https://www.astronomerstelegram.org/?read=15073>15073</A>), discovered by the MASTER telescope network during 
+optical follow-up of the IceCube high-energy neutrino event 
+IceCube-211125A (GCN #<A href=http://gcn.nasa.gov/circulars/31126>31126</A>), and with possible coincident TeV 
+gamma-ray emission detected by HAWC (ATel #<A href=https://www.astronomerstelegram.org/?read=15079>15079</A>), has been observed 
+at three epochs by NASA's Neil Gehrels Swift Observatory (Swift) and 
+at one epoch by NASA's Nuclear Spectroscopic Telescope Array 
+(NuSTAR). The source is detected in all four datasets; analysis with 
+HEASOFT v6.29 and UK Swift Science Data Centre tools (Evans 
+et al. 2009, MNRAS, 397, 1177) yields the following results (uncertainties in 
+trailing significant figures quoted at 90%-confidence level, 
+throughout). <p> 
+ 
+The first epoch of Swift observations (ObsID 14935001) began at  
+19:35 UT on 28 Nov 2021, with 1.96 ks exposure yielding 926 counts in the 
+source aperture with an estimated 10 counts background; the observed 
+flux is 2.8e-11 erg cm-2 s-1 or 31 photons cm-2 ks-1 (see also ATel 
+#<A href=https://www.astronomerstelegram.org/?read=15073>15073</A>). Single-component models do not provide a satisfactory fit. A 
+sum of thermal bremsstrahlung and power-law components provides a 
+satisfactory fit, with no evidence for soft X-ray absorption. The 
+thermal bremsstrahlung component has kT=0.116(6) keV and contributes 
+29(6) photons cm-2 ks-1 (0.3-10 keV), while the power-law component 
+has photon index Gamma=1.13(13) and contributes 2.6(4) photons cm-2 
+ks-1 (0.3-10 keV). <p> 
+ 
+The second epoch of Swift observations (ObsID 14935002) began at 
+22:52 UT on 29 Nov 2021, with 0.99 ks exposure yielding 182 counts in 
+the source aperture with an estimated 1 count background; the observed 
+flux is 1.1e-11 erg cm-2 s-1 or 9.4 photons cm-2 
+ks-1. Single-component models do not provide a satisfactory fit. A sum 
+of thermal bremsstrahlung and power-law components provides a 
+satisfactory fit, again with no evidence for soft X-ray 
+absorption. The thermal bremsstrahlung component has kT=0.10(4) keV 
+and contributes 7(4) photons cm-2 ks-1 (0.3-10 keV), while the 
+power-law component has photon index Gamma=1.4(3) and contributes 
+2.2(6) photons cm-2 ks-1 (0.3-10 keV). The temperature of the thermal 
+bremsstrahlung component is only weakly constrained from below. <p> 
+ 
+The third epoch of Swift observations (ObsID 14935004) and the single 
+NuSTAR observation (ObsID 90701341002) were coordinated: Swift 
+observations began at UT 19:47 on 1 Dec 2021, with 0.95 ks exposure 
+yielding 80 counts in the source aperture with an estimated 1 count 
+background. NuSTAR observations began at 23:31 UT on 1 Dec 2021, with 
+roughly 34 ks exposure yielding 1848 (1761) counts in the source 
+apertures for modules A (B), respectively, with estimated backgrounds 
+of 835 (789) counts. <p> 
+ 
+A joint spectral fit with normalizations free across the instruments 
+yields a satisfactory fit for an unabsorbed power-law spectrum with 
+photon index Gamma=2.24(5) across the full 0.3-100 keV bandpass (with 
+caveats as noted below). The observed flux is 3.0(3)e-12 erg cm-2 s-1 
+over the 0.3-10 keV XRT bandpass, and 3.1(3)e-12 erg cm-2 s-1 over the 
+3-100 keV NuSTAR bandpass. The Swift model normalization is roughly 
+53% of the NuSTAR model normalization, which is well in excess of the 
+indicated statistical uncertainties and may reflect either a flux 
+decline between the two observations or some unaccounted-for 
+complexity in the spectrum at this epoch, for example, a break in the 
+power-law component or the presence of soft X-ray absorption along 
+the line of sight. <p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15116 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15116> A correction to ATel #15115 </a></TD>
+<TR  valign=top><TD class="rnum" > 15115 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15115> Swift follow-up observations of AT2021afpi / MASTER OT J030227.28+191754.5 </a></TD>
+<TR  valign=top><TD class="rnum" > 15088 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15088> Update on HAWC observations of AT2021afpi / MASTER OT J030227.28+191754.5 (discovered during follow-up observations of IceCube-211125A) </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15087 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15087> Dwarf Nova AT2021afpi: X-ray Observations </a></TD>
+<TR  valign=top><TD class="rnum" > 15085 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15085> Optical spectroscopy of 4FGLJ0258.1+2030: possible counterpart of the two neutrino events IceCube-191231A and IceCube-211125A </a></TD>
+<TR  valign=top><TD class="rnum" > 15081 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15081> Prediscovery detection of AT2021afpi/MASTER OT J030227.28+191754.5, 8  hours before the IceCube-211125A neutrino event </a></TD>
+<TR  valign=top><TD class="rnum" > 15080 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15080> Observations of radio sources J0258+2030 and J0245+2405, possible counterparts to IceCube-211125A, with the Zwicky Transient Facility </a></TD>
+<TR  valign=top><TD class="rnum" > 15079 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15079> HAWC observations of AT2021afpi / MASTER OT J030227.28+191754.5 (discovered during follow-up observations of IceCube-211125A) </a></TD>
+<TR  valign=top><TD class="rnum" > 15078 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15078> VERITAS observations of AT2021afpi / MASTER OT J030227.28+191754.5 (discovered during follow-up observations of IceCube-211125A) </a></TD>
+<TR  valign=top><TD class="rnum" > 15076 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15076> TELAMON Detection of a High-State Compact Radio Source and Gamma-Bright AGN Positionally Coincident with Two IceCube Bronze Neutrino Events (IceCube-191231A  and IceCube-211125A) </a></TD>
+<TR  valign=top><TD class="rnum" > 15074 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15074> Spectroscopic and Photometric confirmation of MASTER OT J030227.28+191754.5 as a very large-amplitude WZ Sge-type dwarf nova </a></TD>
+<TR  valign=top><TD class="rnum" > 15073 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15073> Classical nova AT2021afpi, a possible EM counterpart to IC211125A, is in X-ray outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 15072 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15072> Spectroscopic and Photometric follow-up of MASTER OT J030227.28+191754.5: a Possible &quot;Narrow-lined He Nova&quot; or Large-amplitude Dwarf Nova </a></TD>
+<TR  valign=top><TD class="rnum" > 15069 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15069> Classification of AT2021afpi, a possible counterpart to IC211125A, as a classical nova </a></TD>
+<TR  valign=top><TD class="rnum" > 15067 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15067> MASTER OT J030227.28+191754.5 - 10 mag outburst detection during an inspect of IceCube-211125A </a></TD>
+<TR  valign=top><TD class="rnum" > 15065 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15065> Search for counterpart to IceCube-211125A with ANTARES </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

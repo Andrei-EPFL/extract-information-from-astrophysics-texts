@@ -1,0 +1,172 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3950: Swift/XRT follow-up observation of IGR J18179-1621 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:05 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3949">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3951">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3950%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT follow-up observation of IGR J18179-1621</h1></CENTER>
+<P ALIGN=CENTER>ATel #3950; <EM> <STRONG><A HREF="mailto:jianli@ihep.ac.cn">J. Li, S. Zhang, Y. P. Chen (IHEP, China), M. Tuerler (ISDC, Univ. of Geneva, Switzerland),  J. Chenevez (DTU Space, Denmark); E. Bozzo, C. Ferrigno, A. Tramacere (ISDC, U. of Geneva, Switzerland); I. Caballero, J. Rodriguez (CEA Saclay, France); M. Cadolle-Bel, C. Sanchez-Fernandez (ESA/ESAC, Spain); M. del Santo, A. Tarana,  M. Fiocchi(INAF/IASF-Roma, Italy), P. R. den Hartog (Stanford, USA),  I. Kreykenbohm, M. Kuehnel (Dr. Karl Remeis Obs. and ECAP, Germany), A. Paizis (INAF/IASF-Milano, Italy), G. Puehlhofer (IAA-Tuebingen, Germany), K. Watanabe (FGCU, USA), G. Weidenspointner (MPE and MPI HLL, Germany)</A></STRONG><BR> on <STRONG>2 Mar 2012; 13:29 UT</STRONG><BR><EM>Credential Certification: Jian Li (jianli@ihep.ac.cn)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Binary, Black Hole, Neutron Star, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3988">3988</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13737">13737</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the discovery of IGR J18179-1621 (Tuerler et al. ATel #<A href=https://www.astronomerstelegram.org/?read=3947>3947</A>) on 2012-02-29, 
+we requested two Swift ToO, which were executed on 2012-02-29 from 20:10:02 to 22:00:01 UT and 
+on 2012-03-01 15:25:55 from to 2012-03-01 15:59:48 UT for a total exposure of ~3.9 ks. These  
+two observations were carried out in Photon Counting mode and the sky image is piled up. We have  
+corrected the pile up effect in our analysis. Using the online Swift tool we find an enhanced position of <br>  
+<br>  
+RA = 274.4675 (18h 17m 52.20s), <br>  
+Dec = -16.3589 (-16d 21' 31.9'') (J2000), <br> <br>  
+with  
+a 90% confidence level error of 2.2 arcsec, consistent with the position measured by INTEGRAL/JEM-X 
+(ATel #<A href=https://www.astronomerstelegram.org/?read=3947>3947</A>)(We have used the XRT-UVOT alignment and matching UVOT field sources to the USNO-B1 
+ catalogue, see<A href="http://www.swift.ac.uk/user_objects"> http://www.swift.ac.uk/user_objects </A>  and Evans et al. 2009, MNRAS, 397, 1177).<br>  
+<br>  
+<br>  
+The two XRT spectra can be well fitted (reduced chi^2=0.72 for 47 dof and reduced chi^2=0.98 for 49 dof ) with an absorbed power-law model. The spectral parameters we derived in the 1-10 keV energy band are 
+(model and flux uncertainties are 90% c. l.): In 2012-02-29, N_H = 11.0+/-2.7 e22 atoms/cm2 and  
+photon index = 0.4+/-0.4. The 1-10 keV unabsorbed flux is 4.5+/-0.5 e-10 erg/cm2/s.  In 2012-03-01,  
+N_H = 15.1+/-3.6 e22 atoms/cm2 and photon index = 0.7+/-0.4. The 1-10 keV unabsorbed flux is  
+4.2+/-0.8 e-10 erg/cm2/s.<br>  
+<br>  
+<br>  
+We derive from Swift/XRT a flux, between 3-10 keV, of 21.5+/-1.8 mCrab on 2012-02-29 and  
+22.0+/-2.2 mCrab on 2012-03-01, consistent with what was derived from JEM-X observation  
+(ATel #<A href=https://www.astronomerstelegram.org/?read=3947>3947</A>).This may mean that IGR J18179-1621 now is still in a relatively bright phase.<br>  
+<br>  
+<br>  
+No significant variation of the source spectral parameters are revealed in the XRT data.<br>  
+<br>  
+<br>  
+We notice that the absorption is much larger than the Galactic column density (1.2e22 atoms/cm2 as 
+ estimated at the source position by using the tool available at the HEASARC website, Kalberla et al. 
+ 2005), and hence indicates an additional absorption intrinsic to the source. <br>  
+<br>  
+<br>  
+In ATel #<A href=https://www.astronomerstelegram.org/?read=3947>3947</A> absorption line was claimed in joint ISGRI/JEMX energy spectrum, suggestive of having a  
+high mass X-ray binary pulsar. We confirm the detection of a possible period at ~11.8 seconds by using a Lomb-Scargle method on all available Swift/XRT data corrected for pile-up. This is consistent 
+with the period reported by J. P. Halpern (ATEL #<A href=https://www.astronomerstelegram.org/?read=3949>3949</A>). The estimated pulsed fraction is ~22%.<br>  
+<br>  
+<br>  
+An infrared counterpart is found within the XRT error box (at 0.33"): 2MASS J18175218-1621316  
+with coordinates RA =274.467438 dec=-16.358791 and an uncertainty of about 0.1". This source 
+has a well measured magnitude only in the Ks band: Ks=11.14.<br>  
+<br>  
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14005 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14005> VLBA detection of Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 14001 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14001> IRAM 30m telescope detection of the magnetar Swift J1818.0-1607 between 86 and 154 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 13997 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13997> Polarimetric detection of the magnetar Swift J1818.0-1607 from 4 to 22 GHz with the Effelsberg 100-m Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 13966 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13966> Detection of Radio Pulsations from Swift J1818.0-1607 Simultaneously at 8.3 and 31.9 GHz with the Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 13898 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13898> Significant Flattening of Swift J1818.0-1607&#39;s Spectral Index via Dual Radio Frequency Observations with the Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 13737 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13737> No radio counterpart for IGR J18179-1621 detected during a serendipitous VLBA observation </a></TD>
+<TR  valign=top><TD class="rnum" > 13649 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13649> Dual Radio Frequency Observations of Swift J1818.0-1607 with the Deep Space Network </a></TD>
+<TR  valign=top><TD class="rnum" > 13625 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13625> The obscured pulsar IGR J18179-1621 entered a bright state </a></TD>
+<TR  valign=top><TD class="rnum" > 13603 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13603> ULTRASPEC observations of Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13588 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13588> NICER follow-up observation and a candidate timing anomaly from Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13580 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13580> Detection of pulsed radio emission from bursting Magnetar Swift J1818.0-1607 below 750 MHz with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13577 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13577> Detection of single pulses at 1.5 GHz from the new magnetar Swift J1818.0-1607 from Sardinia Radio Telescope L/P-band observations </a></TD>
+<TR  valign=top><TD class="rnum" > 13575 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13575> 4 - 11 GHz detection of Swift J1818.0-1607 with the Breakthrough Listen Instrument at the Robert C. Byrd Green Bank Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 13574 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13574> Lulin optical observations of the new magnetar Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13569 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13569> Swift J1818.0-1607: NuSTAR and INTEGRAL observations of the new magnetar </a></TD>
+<TR  valign=top><TD class="rnum" > 13560 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13560> Detection of the new magnetar Swift J1818.0-1607 in S-band using GBT </a></TD>
+<TR  valign=top><TD class="rnum" > 13559 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13559> Spin-evolution of the new magnetar J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13554 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13554> Confirmation of pulsed radio emission from Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13553 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13553> Detection of pulsed radio emission from new magnetar Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 13551 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13551> NICER detection of 1.36 sec periodicity from a new magnetar, Swift J1818.0-1607 </a></TD>
+<TR  valign=top><TD class="rnum" > 3988 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3988> A Chandra observation of IGR J18179-1621 </a></TD>
+<TR  valign=top><TD class="rnum" > 3961 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3961> Fermi/GBM detection of pulsations from IGR J18179-1621 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3950 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3950> Swift/XRT follow-up observation of IGR J18179-1621 </a></TD>
+<TR  valign=top><TD class="rnum" > 3949 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3949> Swift Detection of 11.82 s Pulsations from  IGR J18179-1621 </a></TD>
+<TR  valign=top><TD class="rnum" > 3947 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3947> A new hard X-ray transient discovered by INTEGRAL: IGR J18179-1621 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

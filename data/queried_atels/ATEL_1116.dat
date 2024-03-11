@@ -1,0 +1,151 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1116: Swift/XRT and UVOT detection of the optical nova M31N 2006-11a </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:34 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1115">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1117">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1116%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT and UVOT detection of the optical nova M31N 2006-11a</h1></CENTER>
+<P ALIGN=CENTER>ATel #1116; <EM> <STRONG><A HREF="mailto:wnp@mpe.mpg.de">W. Pietsch (MPE), J. Greiner (MPE), F. Haberl (MPE), G. Sala (MPE)</A></STRONG><BR> on <STRONG>20 Jun 2007; 09:58 UT</STRONG><BR><EM>Credential Certification:  Wolfgang Pietsch (wnp@mpe.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, Nova</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1149">1149</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+We report the detection of the optical nova M31N 2006-11a with   
+the XRT and UVOT instruments in a 19.4 ks Swift observation   
+starting at June 1, 2007 at 16:40 UT, about 190 d after the  
+nova outburst. The optical nova M31N 2006-11a was detected by   
+K. Itagaki on November 24.67, 2006 and reached 17.3 mag at   
+maximum on unfiltered CCD images (see<A href="http://cfa-www.harvard.edu/iau/CBAT_M31.html#2006-11a"> http://cfa-www.harvard.edu/iau/CBAT_M31.html#2006-11a </A> ).   
+<br><br>  
+During the Swift observation five U and 14 UVW2 exposures were  
+collected with about 1 ks integration time each. During one of  
+the U and six of the UVW2 exposures the nova was outside the  
+Field of View (FOV) leaving a total exposure for the nova area   
+of 4.2 ks in U and 7.7 ks in UVW2. The nova was clearly   
+detected in both filters at magnitudes of 20.15+/-0.19 and   
+21.12+/-0.16, respectively, i.e. about 3 mag below outburst   
+brightness. The emission in UVW2 may originate in the ejected   
+shell, excited by the soft X-ray emission. The observed flux   
+in the UVW2 band (180+/-20 nm) may well result from the   
+CIII] 190.9 nm, NIII] 175.0 nm and/or OIII] 166.3 nm lines,   
+typical for the spectra of novae in the nebular phase.<br>  
+<br>  
+A soft X-ray source with about 26 cts is detected at the nova   
+position, just inside the boarder of the XRT, with all photons   
+below 530 eV. No X-ray source has been reported previously near   
+this position in XMM-Newton and Chandra observations covering  
+the area. The temperature of a blackbody fit to the source   
+spectrum can be constrained to 40 eV < kT < 90 eV (90%  
+confidence) using the Galactic foreground absorption   
+(6.6^20 cm^-2) as lower bound and constraining the luminosity   
+to below 3.5^38 erg/s (using the Eddington  luminosity of   
+a white dwarf at the Chandrasekhar mass limit, and assuming a   
+He-rich atmosphere for a conservative upper luminosity limit).   
+Column density - temperature confidence contours inferred from   
+the Swift/XRT spectrum of M31N 2006-11a can be seen from the  
+figure at<A href="http://www.mpe.mpg.de/~m31novae/xray/swift/index.php"> http://www.mpe.mpg.de/~m31novae/xray/swift/index.php </A>  .<br>   
+<br>  
+We would like to thank the Swift team for the scheduling of the   
+XRT and UVOT observations. 
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 1299 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1299> Photometric and Spectroscopic observations of M31N 2007-11d </a></TD>
+<TR  valign=top><TD class="rnum" > 1186 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1186> Spectroscopic confirmation of four novae in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1157 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1157> Swift UVOT UVW2 filter light curves of optical novae in M31 with outbursts in July 2007 </a></TD>
+<TR  valign=top><TD class="rnum" > 1156 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1156> New Nova Candidate in M31  </a></TD>
+<TR  valign=top><TD class="rnum" > 1153 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1153> Correction to ATel 1152: Optical Spectroscopy of Nova M31N 2007-07c </a></TD>
+<TR  valign=top><TD class="rnum" > 1152 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1152> Optical Spectroscopy of Nova M31N 2007-07c </a></TD>
+<TR  valign=top><TD class="rnum" > 1149 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1149> Detection of nova M31N 2007-07c with Swift UVOT in the UVW2 filter  </a></TD>
+<TR  valign=top><TD class="rnum" > 1146 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1146> A new optical Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1141 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1141> Optical novae in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1131 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1131> Possible Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1116 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1116> Swift/XRT and UVOT detection of the optical nova M31N 2006-11a </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

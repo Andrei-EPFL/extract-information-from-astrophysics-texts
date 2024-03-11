@@ -1,0 +1,108 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15832: ZTF22acaruqr/AT2022adzb: Neil Gehrels Swift Observatory X-ray detection </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:16 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15831">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15833">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15832%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ZTF22acaruqr/AT2022adzb: Neil Gehrels Swift Observatory X-ray detection</h1></CENTER>
+<P ALIGN=CENTER>ATel #15832; <EM> <STRONG><A HREF="mailto:igor.andreoni@gmail.com">I. Andreoni (JSI/UMD/NASA-GSFC), N. Klingler (NASA-GSFC), D. Pasham (MIT), M. Coughlin (UMN)</A></STRONG><BR> on <STRONG>29 Dec 2022; 00:52 UT</STRONG><BR><EM>Credential Certification: Igor Andreoni (igor.andreoni@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Follow-up observations of the optical fast transient ZTF22acaruqr/<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022adzb>AT2022adzb</a> (Coughlin et al., AstroNote 2022-270) were carried out with the Neil Gehrels Swift Observatory starting on 2022-12-25 02:19:02 UT until  2022-12-25 14:58:25 UT. The total exposure time on source was 3.27ks. <br> 
+ <br> 
+A faint source is detected  in Swift X-ray Telescope data in the 0.3-10 keV energy range. The source is spatially consistent with ZTF22acaruqr/<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022adzb>AT2022adzb</a> and has a background-subtracted count rate of (4.3 +- 1.3) * 10^(-3)  ct/s. We fit the 0.3-10.0 keV X-ray spectrum containing 15 counts with a powerlaw model (tbabs * powlaw in XSPEC) which resulted in a c-stat/degrees of freedom of 8.5/11. The best-fit powerlaw index was constrained to be <1.8 while the observed 0.3-10 keV flux was 5(+2.5,-2.2)e-13 erg/s/cm^2 (68% confidence). <br> 
+ <br> 
+No source is detected at the location of ZTF22acaruqr/<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022adzb>AT2022adzb</a> with the UVOT instrument using the uvm2 filter with a limiting magnitude of  > 23.1 mag (AB). <br> 
+ <br> 
+The source with the smallest separation from ZTF22acaruqr/<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022adzb>AT2022adzb</a> is located at RA, Dec = 124.51569 deg, 55.32129 deg and is likely a galaxy (Duncan et al., 2022) at a photometric redshift of zph = 0.6881 +- 0.1994 (Legacy Survey). If this source is the host, the projected separation from ZTF22acaruqr/<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022adzb>AT2022adzb</a> would be 29.4 kpc at the median redshift of z=0.6881. This galaxy is not cataloged as a possible AGN. <br> 
+ <br> 
+The nature of the transient remains unclear. Follow-up observations are encouraged especially to measure the redshift and assess if the detected X-ray source is variable. We have planned NICER exposures in the coming days. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

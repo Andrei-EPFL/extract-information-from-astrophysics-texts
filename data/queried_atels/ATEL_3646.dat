@@ -1,0 +1,192 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3646: INTEGRAL Galactic Bulge monitoring: transient activity from KS 1741-293, MXB 1730-335, and IGR J17498-2921 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:55 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3645">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3647">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3646%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">INTEGRAL Galactic Bulge monitoring: transient activity from KS 1741-293, MXB 1730-335, and IGR J17498-2921</h1></CENTER>
+<P ALIGN=CENTER>ATel #3646; <EM> <STRONG><A HREF="mailto:jerome@space.dtu.dk">J. Chenevez, S. Brandt (DTU Space, Denmark), E. Kuulkers (ESA/ESAC, Spain), J. Alfonso-GarzÃÂ³n (CAB/INTA-CSIC, Spain), V. Beckmann (APC, France), T. Bird (Southampton, UK),  Th. Courvoisier (ISDC, Switzerland), M. Del Santo (INAF/IASF-Roma, Italy), A. Domingo (CAB/INTA-CSIC, Spain), K. Ebisawa (ISAS, Japan), P. Jonker (SRON, The Netherlands), P. Kretschmar (ESA/ESAC, Spain), C. Markwardt (GSFC, USA), T. Oosterbroek (ESA/ESTEC, The Netherlands), A. Paizis (INAF-IASF, Italy), K. Pottschmidt (UMBC/NASA GSFC, USA), C. SÃÂ¡nchez-FernÃÂ¡ndez (ESA/ESAC, Spain), R. Wijnands (UvA, The Netherlands)</A></STRONG><BR> on <STRONG>14 Sep 2011; 18:23 UT</STRONG><BR><EM>Credential Certification: Jerome CHENEVEZ (jerome@dsri.dk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=4840">4840</a>,   <A HREF="https://www.astronomerstelegram.org/?read=4848">4848</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>As part of its regular monitoring of the Galactic Bulge (see ATel #<A href=https://www.astronomerstelegram.org/?read=438>438</A>) INTEGRAL observed this region of the sky on September 13, 2011, between UTC 9:14:50 and 12:56:26. Both the JEM-X and the IBIS/ISGRI instruments detect the transient neutron star low-mass X-ray binary KS 1741-293 at the following flux levels:<br> 
+JEM-X: 6 +/-3 mCrab (3-10 keV) and 14 +/-6 mCrab (10-25 keV)<br> 
+ISGRI: 11 +/-2 mCrab (18-40 keV) and 13 +/-2 mCrab (40-100 keV)<br> 
+We note that the activity of this source already started two weeks ago as has been reported by Linares et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=3632>3632</A>) and Barthelmy et al. (GCN #<A href=http://gcn.nasa.gov/circulars/12319>12319</A>) using Swift data. No X-ray burst is detected during the INTEGRAL observation. 
+<br> 
+<br> 
+We also report on renewed activity (see, e.g., ATel #<A href=https://www.astronomerstelegram.org/?read=1398>1398</A>) from the Rapid Burster (MXB 1730-335) with the following fluxes:<br> 
+JEM-X: 139 +/-18 mCrab (3-10 keV) and 63 +/-20 mCrab (10-25 keV)<br> 
+ISGRI: 10 +/-2mCrab (18-40 keV) and 5 sigma upper limit of 10 mCrab (40-100 keV)<br> 
+A series of 15 type II bursts is detected when the source was inside the JEM-X field of view, with an average burst recurrence time of about four minutes. 
+<br> 
+<br> 
+The new transient source IGR J17498-2921 (see, e.g., ATels #<A href=https://www.astronomerstelegram.org/?read=3551>3551</A>, #<A href=https://www.astronomerstelegram.org/?read=3556>3556</A>, #<A href=https://www.astronomerstelegram.org/?read=3558>3558</A>, #<A href=https://www.astronomerstelegram.org/?read=3568>3568</A>, #<A href=https://www.astronomerstelegram.org/?read=3606>3606</A>) is only marginally detected by JEM-X in the 3-10 keV range at a flux level of 5 +/-3 mCrab and a 6 sigma upper limit of 2 mCrab between 10-25 keV. IBIS/ISGRI does not detect the source with 5 sigma upper limits of about 3 and 10 mCrab in the above quoted energy bands. This indicates the source is fading back to quiescence. 
+<br> 
+<br> 
+The next observation of the Galactic Bulge by INTEGRAL is planned for September 16, 2011.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15998 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15998> NICER confirms a new outburst from IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 15996 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15996> X-ray activity of the transient burster IGR J17498-2921 detected with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 14047 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14047> MAXI/GSC detection of a new outburst from RX J1709.5-2639 (XTE J1709-267) </a></TD>
+<TR  valign=top><TD class="rnum" > 12843 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12843> Swift Bulge Survey: X-ray activity of bursters KS 1741-293, IGR J17445-2747, SAX J1750.8-2900, and symbiotic X-ray binary XMMU J174445.5-295044 </a></TD>
+<TR  valign=top><TD class="rnum" > 12576 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12576> MAXI/GSC detection of an ongoing X-ray outburst from SAX J1747.0-2853 or a new X-ray transient MAXI J1746-290 </a></TD>
+<TR  valign=top><TD class="rnum" > 10671 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10671> MAXI/GSC detection of a weak X-ray outburst from RX J1709.5-2639 (XTE J1709-267) </a></TD>
+<TR  valign=top><TD class="rnum" > 8189 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8189> Swift/XRT imaging finds no new transient near MAXI reported burst position </a></TD>
+<TR  valign=top><TD class="rnum" > 7096 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7096>  INTEGRAL detection of the on-going outbursts from 1RXS J180408.9-342058 and GRO J1750-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 5332 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5332> Report on (non-)activity in the Galactic bulge region as seen by INTEGRAL  </a></TD>
+<TR  valign=top><TD class="rnum" > 5319 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5319> MAXI/GSC detection of a new X-ray outburst from RX J1709.5-2639(=XTE J1709-267) </a></TD>
+<TR  valign=top><TD class="rnum" > 5301 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5301> A new outburst from LMXB 1A 1744-361 </a></TD>
+<TR  valign=top><TD class="rnum" > 5246 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5246> Swift/XRT detects activity of the Galactic center transient GRS 1741-2853 </a></TD>
+<TR  valign=top><TD class="rnum" > 5241 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5241> MAXI/GSC detection of a renewed outburst from the black hole candidate H 1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 5226 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5226> New Swift/XRT observations confirm that the active Galactic center transient is AX J1745.6-2901 </a></TD>
+<TR  valign=top><TD class="rnum" > 5222 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5222> Swift/XRT monitoring observations detect an active X-ray transient near the Galactic center </a></TD>
+<TR  valign=top><TD class="rnum" > 5041 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5041> MAXI/GSC detection of an X-ray outburst probably from SAX J1747.0-2853 and Swift followup observation of the Galactic center region </a></TD>
+<TR  valign=top><TD class="rnum" > 5009 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5009> Swift/BAT detection of an SGR-like flare from near Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5008 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5008> Ongoing X-ray activity from Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5006 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5006> Large Flare from Sgr A* Detected by Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 4848 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4848> INTEGRAL/JEM-X detects a new outburst of the Rapid Burster (MXB 1730-335) </a></TD>
+<TR  valign=top><TD class="rnum" > 4840 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4840> Transient X-ray burster KS 1741-293 active again </a></TD>
+<TR  valign=top><TD class="rnum" > 4471 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4471> 1E 1740.7-2942 (the Great Annihilator) enters a low-intensity state </a></TD>
+<TR  valign=top><TD class="rnum" > 3930 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3930> INTEGRAL Bulge monitoring program detects several active transients with JEM-X </a></TD>
+<TR  valign=top><TD class="rnum" > 3661 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3661> Swift observations of the accreting millisecond pulsar IGR J17498-2921: from outburst to quiescence </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3646 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3646> INTEGRAL Galactic Bulge monitoring: transient activity from KS 1741-293, MXB 1730-335, and IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3643 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3643> Thermonuclear burst oscillations from the 401 Hz pulsar IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3638 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3638> Outburst near-infrared and Chandra observations of the ms-pulsar IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3634 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3634> Pre-outburst optical/NIR observations of the field around the accreting millisecond X-ray pulsar IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3632 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3632> Swift detects an X-ray burst and renewed activity from KS 1741-293 </a></TD>
+<TR  valign=top><TD class="rnum" > 3622 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3622> The optical counterpart of the accreting millisecond X-ray pulsar IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3606 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3606> Chandra Localization of the Accretion-Powered Millisecond Pulsar IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3601 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3601> Refined Orbital Timing Solution for IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3568 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3568> RXTE detection of a thermonuclear burst from IGR J17498-2921: distance estimate and burst oscillations </a></TD>
+<TR  valign=top><TD class="rnum" > 3563 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3563> A preliminary orbital solution for the newly discovered AMSP, IGRJ17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3562 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3562> Search for the NIR counterpart to IGR J17498-2921 in quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 3561 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3561> Preliminary Candidate Binary Orbit Solutions for IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3560 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3560> INTERGAL detects a Type I X-ray burst from IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3559 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3559> Chandra detection of IGR J17498-2921 in quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 3558 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3558> IGR J17498-2921: improved Swift/XRT position </a></TD>
+<TR  valign=top><TD class="rnum" > 3556 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3556> RXTE detects a coherent signal at ~ 401 Hz from IGR J17498-2921. </a></TD>
+<TR  valign=top><TD class="rnum" > 3555 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3555> Swift localization of the new hard X-ray transient IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3551 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3551> A new hard X-ray transient discovered by INTEGRAL: IGRJ17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3163 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3163> Swift/XRT detects SAX J1747.0-2853 (=MAXI J1745-288) in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 3123 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3123> MAXI/GSC detects an X-ray outburst from the Galactic center region, GRO J1744-28/MAXI J1745-288 </a></TD>
+<TR  valign=top><TD class="rnum" > 2465 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2465> INTEGRAL reports renewed activity from KS 1741-293 </a></TD>
+<TR  valign=top><TD class="rnum" > 1739 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1739> INTEGRAL spots renewed activity from H1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 1577 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1577> Identification of the transient XTE J1719-291 = SWIFT J171916.9-290410 </a></TD>
+<TR  valign=top><TD class="rnum" > 1541 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1541> Swift/XRT observations of the X-ray transients KS1741-293 and XTE J1719-291 </a></TD>
+<TR  valign=top><TD class="rnum" > 1531 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1531> Chandra detects activity from the Galactic X-ray transients KS 1741-293, Swift J174535.5-290135.6 and CXOGC J174535.5-290124 </a></TD>
+<TR  valign=top><TD class="rnum" > 1513 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1513> Chandra detects Swift J174535.5-290135.6 in a relatively bright state </a></TD>
+<TR  valign=top><TD class="rnum" > 1471 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1471> Earlier activity from XTE J1739-302/IGR J17391-3021 detected by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 1468 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1468> Continuous brightening of IGR J17473-2721 </a></TD>
+<TR  valign=top><TD class="rnum" > 1467 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1467> Re-brightening of XTE J1719-291 </a></TD>
+<TR  valign=top><TD class="rnum" > 1461 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1461> Hard X-ray activity of IGR J17473-2721 </a></TD>
+<TR  valign=top><TD class="rnum" > 1451 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1451> Swift/XRT follow-up observation of the field of XTE J1719-291 </a></TD>
+<TR  valign=top><TD class="rnum" > 1442 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1442> XTE J1719-291: A Brief X-ray Transient </a></TD>
+<TR  valign=top><TD class="rnum" > 1401 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1401> Swift observations of the continuing outburst of GRO J1750-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 1400 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1400> Further observations of GRO J1750-27 (AX J1749.1-2639) with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 1398 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1398> Recent activity of the Rapid Burster (MXB 1730-335) </a></TD>
+<TR  valign=top><TD class="rnum" > 1387 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1387> Swift/XRT observation of H1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 1385 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1385> INTEGRAL Galactic bulge monitoring observations of GRO J1750-27 (AX J1749.1-2639), H1743-322 and SLX 1746-331 </a></TD>
+<TR  valign=top><TD class="rnum" > 1384 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1384> On-going radio observations of H1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 1378 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1378> Galactic black hole transient H1743-322 in transition to the hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 1376 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1376> Swift/BAT Detects Increased Activity from the Accreting Pulsar GRO J1750-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 1352 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1352> Further radio observations of H1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 1349 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1349> Radio detection of the black hole transient H 1743-322 in outburst. </a></TD>
+<TR  valign=top><TD class="rnum" > 1348 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1348> Galactic black hole transients H1743-322 and 4U 1630-47 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1235 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1235> SLX 1746-331 In Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1005 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1005> Two active X-ray transients in the Galactic Center region as seen by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 904 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=904> Announcement of the Swift/BAT Hard X-ray Transient Monitor </a></TD>
+<TR  valign=top><TD class="rnum" > 892 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=892> Renewed activity of the very faint X-ray transient CXOGC J174535.5-290124 and continued activity of the neutron-star X-ray transient SAX J1747.0-2853 </a></TD>
+<TR  valign=top><TD class="rnum" > 874 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=874> New INTEGRAL source, IGR J17354-3255, and continuation of the INTEGRAL Galactic Bulge monitoring program </a></TD>
+<TR  valign=top><TD class="rnum" > 753 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=753> Swift/XRT detection of a transient source in the Galactic Center </a></TD>
+<TR  valign=top><TD class="rnum" > 638 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=638> Further Chandra observations of SAX J1747.0-2853 and the region around Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

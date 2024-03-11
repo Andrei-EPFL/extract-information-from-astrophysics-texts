@@ -1,0 +1,117 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13426: I-band Observations of the 2019 Outburst of SXP 1062 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:00 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13425">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13427">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13426%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">I-band Observations of the 2019 Outburst of SXP 1062</h1></CENTER>
+<P ALIGN=CENTER>ATel #13426; <EM> <STRONG><A HREF="mailto:Paul.Schmidtke@asu.edu">P. C. Schmidtke, A. P. Cowley (Arizona State University)</A></STRONG><BR> on <STRONG>28 Jan 2020; 22:41 UT</STRONG><BR><EM>Credential Certification: Paul Schmidtke (Paul.Schmidtke@asu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Binary, Neutron Star, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13624">13624</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The slowly rotating X-ray pulsar SXP 1062 was discovered by Henault-Brunet et al. (2012, MNRAS, 420, L13) and identified with the known Be star 2dFS 3831 (Evans et al. 2004, MNRAS, 353, 601). The OGLE-IV light curve shows recurrent outbursts with an orbital period near 656 d (Schmidtke et al. 2012, ATel #<A href=https://www.astronomerstelegram.org/?read=4596>4596</A>), which are nearly coincident with X-ray outbursts (Gonzalez-Galan et al. 2018, MNRAS 475, 2809). Based on an ephemeris linking portions of 4 optical outbursts, Schmidtke et al. (2019, ATel #<A href=https://www.astronomerstelegram.org/?read=12890>12890</A>) predicted another outburst should occur near 2019 October 26. 
+ 
+<p> 
+We obtained CCD observations of SXP 1062 on 34 nights between 2019 September 10 and December 28 with telescope T17 of the www.itelescope.net network. Each image was a 60-s exposure through an Ic filter. Differential photometry was calculated using stars [M2002] SMC 82540 and 82744 (Massey 2002. ApJS, 141, 81) as comparison and check stars, respectively, and transformed to the OGLE scale using updated OGLE-III photometry maps (Szymanski et al, 2011, Acta Astron., 61, 83) for stars in common at the western edge of our CCD images. Since these maps are tied to the OGLE-IV filter set, the I-band magnitudes presented here are directly comparable with OGLE-IV data. The estimated brightness of the comparison star is I=13.42. 
+ 
+<p> 
+Because peak brightness of the recent outburst occurred ~2 days earlier than predicted, we derive a new orbital ephemeris by aligning peaks from the 2010 and 2019 outbursts: P=655.9 +/- 0.2 d with maximum light at JD 2458779.1 +/- 0.5. A plot of the phased light curve for SXP 1062 is shown in<A href="http://www.public.asu.edu/~atpcs/SXP/SXP1062_2019_outburst.pdf"> http://www.public.asu.edu/~atpcs/SXP/SXP1062_2019_outburst.pdf </A>  . The observed peak brightness is slightly less in 2019 compared to 2010 (~0.4 vs. ~0.6 mag) but neither outburst is fully resolved. The recent outburst has a very fast rise and gradual decline, with a noticeable rebrightening near phase 0.03. In the 2010 data this second outburst does not appear to be present (see<A href="http://www.public.asu.edu/~atpcs/SXP/SXP1062_OGLEIV_outburst.pdf"> http://www.public.asu.edu/~atpcs/SXP/SXP1062_OGLEIV_outburst.pdf </A>  ). The amplitude of this second peak is too large to be caused by non-radial pulsations (see Schmidtke et al. 2012, ATel #<A href=https://www.astronomerstelegram.org/?read=4399>4399</A>). Hence, this rebrightening appears to be a feature unique to the 2019 outburst. 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13624 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13624> Multicolor Photometry of SXP 1062 in Outburst </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13426 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13426> I-band Observations of the 2019 Outburst of SXP 1062 </a></TD>
+<TR  valign=top><TD class="rnum" > 12890 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12890> SXP 1062: A Refined Orbital Period and Changes in Non-radial Pulsations </a></TD>
+<TR  valign=top><TD class="rnum" > 6200 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6200> SXP1062 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 4596 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4596> The Probable Orbital Period of SXP1062 (CXO J012745.97-733256.5) </a></TD>
+<TR  valign=top><TD class="rnum" > 4399 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4399> The Photometric Period of SXP1062 (CXO J012745.97-733256.5) </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

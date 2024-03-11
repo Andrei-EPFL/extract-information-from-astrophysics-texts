@@ -1,0 +1,131 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12251: UV-optical classification of XTE J0052-723 (SXP 4.78; Swift J005139.2-721704) and evidence of substantial IR excess </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:23 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12250">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12252">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12251%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">UV-optical classification of XTE J0052-723 (SXP 4.78; Swift J005139.2-721704) and evidence of substantial IR excess</h1></CENTER>
+<P ALIGN=CENTER>ATel #12251; <EM> <STRONG><A HREF="mailto:mccollum@american.edu">B. McCollum (American Univ.), S. Laine (Caltech/IPAC)</A></STRONG><BR> on <STRONG>30 Nov 2018; 00:59 UT</STRONG><BR><EM>Credential Certification: Bruce McCollum (mccollub@cua.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Infra-Red, Optical, Ultra-Violet, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12253">12253</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report SED fitting of catalog data to the progenitor of the recent X-ray transient Swift J005139.2-721704 (ATel # <A href=https://www.astronomerstelegram.org/?read=12209>12209</A>, 12219).  Survey catalogs report magnitudes in GALEX NUV, U, B, V, Gaia Gbp and Grp, I, J, H, Ks, and the four WISE bands at 3.4, 4.6, and 12 um along with an upper limit at 22 um.  The J, H, and Ks magnitudes differ by ~0.1 mag or less (two-sigma) between the measurements of 2MASS in 1997 and those of Kato et al. (2007, PASJ, 59, 615), and this object is flagged as not variable in the WISE catalog, so its IR SED appears to be stable across that period. 
+<br> 
+<br> 
+We fitted the SED to the TLUSTY O and B star grids (Hubeny & Lanz 1995, ApJ, 439, 875; Lanz & Hubeny 2003, ApJS, 146, 417; Lanz & Hubeny 2007, ApJS, 169, 83).  The Teff was varied as a free parameter from 17,000 K to 31,000 K in 1000 K intervals, corresponding to sp. type O9 to B3 following the B1-2e classification of Coe et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=12237>12237</A>). The metallicity was allowed to vary from 0.1 to 0.2 to reflect the SMC metallicity, and log g varied from 1.75 to 4.75. Av was varied from 0.1 to 4 to take into account possibly strong circumstellar reddening.   A standard Galactic extinction law (R = 3.1) was used.  The SMC extinction law can be significantly different, especially in the UV, and mainly in or near the bar, with no bump at 2175 A and rising more steeply into the UV.  The GALEX NUV filter bandpass is 1771 - 2831 A.  The GALEX FUV extinction for the SMC extinction law would be roughly 20% less than in the case of the Galactic law (Prevot et al. 1984, A&A, 132, 389). J005139.2-721704 appears to be outside the bar, but we compared fits using a Galactic law and fits with the GALEX FUV flux increased by 20% as a crude proxy for the SMC law. 
+<br> 
+<br> 
+Only a very poor fit can be obtained if the entire SED is used, because the IR segment does not match the UV-B segment. The best fit (chi-square = 0.47) is obtained from Teff = 27,000 +/- 1860 K, corresponding to a spectral type of ~B0.5 to B1.5, Av = 0.82 +/- 0.23 using the Galactic extinction law, and log g = 4.0 to 4.75 (two sigma range), while treating the emission in the I band and longward as upper limits, i.e. as an IR excess.  Including the I magnitude in the photospheric fit gives a spectral type of O which is inconsistent with the spectrum of Coe et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=12237>12237</A>), and doubles the chi-squared value from the value if I is omitted, so we conclude that the I band includes a significant contribution from an IR excess.  A typical value for foreground extinction toward the SMC is Av ~0.12.  The IR excess relative to the model SED is ~4x in the 5.8 um bandpass, and ~20x in the 12 um bandpass.  The SED and model comparison plot is posted at<A href="http://spider.ipac.caltech.edu/staff/seppo/plots/J005139.2-721704-SED.png"> http://spider.ipac.caltech.edu/staff/seppo/plots/J005139.2-721704-SED.png </A>  .   
+<br> 
+<br> 
+We note that the J-H and H-K colors are consistent with those of the well-studied Be star Delta Sco (B0-1IVe).  The Delta Sco WISE W1-W3 = 1.5 +/- 0.45, and for J005139.2-721704 W1âW3 = 2.23 +/- 0.49 indicating a much larger IR excess than in Delta Sco. (Although Delta Sco is a binary, Halonen et al. 2008, PASP, 120, 498 showed that the secondary contributes much less than 10% of the IR flux in WISE bandpasses.) 
+<br> 
+<br> 
+In summary, we confirm the spectral class as B0.5 to B1.5 consistent with Coe et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=12237>12237</A>), conclude that the star may be ascending into the subgiant stage up to log g = 4, and find a substantial IR excess from the I-band to ~22 um consistent with that of a Be star. 
+<br> 
+<br> 
+This publication uses data products from the Wide-field Infrared Survey Explorer (WISE), and the Two Micron All Sky Survey (2MASS).  This publication makes use of VOSA, developed under the Spanish Virtual Observatory project supported from the Spanish MINECO through grant AyA2017-84089. This work uses data from the European Space Agency (ESA) space mission Gaia. This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France. 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12920 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12920> Variable Short Optical Periods in SXP 4.78 (XTE J0052-723) </a></TD>
+<TR  valign=top><TD class="rnum" > 12253 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12253> Citation Correction to ATel #12251 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12251 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12251> UV-optical classification of XTE J0052-723 (SXP 4.78; Swift J005139.2-721704) and evidence of substantial IR excess </a></TD>
+<TR  valign=top><TD class="rnum" > 12237 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12237> A B1-2e optical classification for the optical counterpart of XTE J0052-723 (SXP 4.78; Swift J005139.2-721704) </a></TD>
+<TR  valign=top><TD class="rnum" > 12234 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12234> NuSTAR observations of the transient Swift J005139.2-721704 (SXP4.78 = XTE J0052-723) in the Small Magellanic Cloud </a></TD>
+<TR  valign=top><TD class="rnum" > 12229 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12229> The X-ray transient system in the Small Magellanic Cloud, Swift J005139.2-721704 - binary period and optical  spectral class </a></TD>
+<TR  valign=top><TD class="rnum" > 12224 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12224> XTE J0052-723 (SXP 4.78; Swift J005139.2-721704), a newly identified Be/X-ray binary pulsar </a></TD>
+<TR  valign=top><TD class="rnum" > 12222 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12222> Identification of Swift J005139.2-721704 with the transient SMC pulsar XTE J0052-723 (SXP 4.78) </a></TD>
+<TR  valign=top><TD class="rnum" > 12219 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12219> NICER observations of the new transient SWIFT J005139.2-721704 in the Small Magellanic Cloud </a></TD>
+<TR  valign=top><TD class="rnum" > 12209 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12209> A new X-ray transient system in the Small Magellanic Cloud, Swift J005139.2-721704 </a></TD>
+<TR  valign=top><TD class="rnum" > 8305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8305> Identification of IGR J01217-7257 with the transient pulsar XTE J0119-731 (SXP2.16) using XMM-Newton </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

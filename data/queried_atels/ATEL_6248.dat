@@ -1,0 +1,185 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6248: Short-term X-ray/gamma-ray variability from PSR B1259-63  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:16 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6247">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6249">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6248%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Short-term X-ray/gamma-ray variability from PSR B1259-63 </h1></CENTER>
+<P ALIGN=CENTER>ATel #6248; <EM> <STRONG><A HREF="mailto:pol.bordas@mpi-hd.mpg.de">P. Bordas (Max-Planck-Institut fur Kernphysik), V. Zabalza (Department of Physics and Astronomy, University of Leicester), C. Romoli (Dublin Institute for Advanced Studies), D. Khangulyan (Institute of Space and Astronautical Science/JAXA) and G. Puehlhofer (Institut fur Astronomie und Astrophysik, Universitat Tuebingen)</A></STRONG><BR> on <STRONG>19 Jun 2014; 14:06 UT</STRONG><BR><EM>Credential Certification: Pol  Bordas (pol.bordas@mpi-hd.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Binary, Neutron Star, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><PRE> 
+We have monitored PSR B1259-63 with Swift-XRT during its recent 
+periastron passage, including the first and second neutron star 
+crossings of the companion's circumstellar disk, the periastron passage 
+itself (t_p) on May 4th 2014, and the expected onset of the gamma-ray 
+flare (see ATels #<A href=https://www.astronomerstelegram.org/?read=6204>6204</A>, #<A href=https://www.astronomerstelegram.org/?read=6216>6216</A>, #<A href=https://www.astronomerstelegram.org/?read=6225>6225</A> and #<A href=https://www.astronomerstelegram.org/?read=6231>6231</A>). A preliminary analysis 
+of the Swift-XRT data shows the double-peak structure around t_p as 
+observed in previous periastron passages, with the highest flux observed 
+during the second disk-crossing on May 22nd (t_p +18d, ATel #<A href=https://www.astronomerstelegram.org/?read=6198>6198</A>). 
+After this, the source X-ray flux (0.3-10 keV) has decayed steadily, 
+dropping down to 2.13e-11 erg/cm2/s at t_p+30d. 
+<PRE> 
+From June 2nd to June 12th (t_p +29d and +39d, respectively) the 
+descending trend halted, and a slight increase in the X-ray flux is 
+observed, from 2.43(18)e-11 erg/cm2/s to 2.51(9)e-11 erg/cm2/s. Enhanced 
+gamma-ray emission has also been reported (see ATels above). On 
+subsequent days, from June 13th to June 14th, a sharp X-ray "dip" has 
+been observed, in which the X-ray flux dropped down to about 1.48e-11 
+erg/cm2/s. Later on, from June 15th to June 18th, the X-ray flux seems 
+to have recovered, displaying again values at the level of 2.14e-11 
+erg/cm2/s. 
+<PRE> 
+We also analysed Fermi-LAT data on the source from previous nights. A 
+sharp decrease of the gamma-ray flux is observed, from a value of 2.1e-6 
+ph/cm2/s on June 12th (t_p + 38d) to 0.77e-6 ph/cm2/s on June 14th-15th 
+(2-day binning, t_p + 40d-41d), whereas the flux during June 14th-15th 
+is below the detection limit (TS < 25) on a daily interval. A binned 
+likelihood analysis over a square region of 30x30 degrees with the IRFs 
+"P7REP_SOURCE_V15" has been employed, with the source list extracted 
+from the 2FGL catalog. The lightcurve was computed by fixing first the 
+background sources performing a likelihood analysis over a time period 
+going from June 3rd to June 16th. We then left free to vary the 
+parameters for PSR B1259-63 during daily bins. The behaviour seen in the 
+daily lightcurve seems to be in agreement with the flare detected in 
+2011. 
+<PRE> 
+We encourage multi-wavelength observations of PSR B1259-63 to follow up 
+and better characterize the variability of the source on short-term 
+time-scales. 
+<PRE> 
+---- Swift-XRT results: ---- 
+<PRE> 
+obs-ID  MJD  t-t_p(d)  flux(1e-11 erg/cm2/s)  flux-e  Gamma Gamma-e         
+<PRE> 
+ 18    56767.17  -14.3   2.58   0.20   1.41   0.09  
+ 19    56774.96   -6.5   1.88   0.09   1.60   0.06  
+ 20    56781.96    0.5   1.41   0.07   1.73   0.06  
+ 21    56783.89    2.4   1.38   0.14   1.94   0.12  
+ 22    56784.09    2.6   1.38   0.11   1.77   0.10  
+ 23    56786.15    4.7   1.19   0.12   1.89   0.13  
+ 24    56794.60   13.1   2.56   0.59   1.86   0.29  
+ 25    56796.84   15.4   3.76   0.19   1.57   0.06  
+ 26    56799.43   17.9   4.58   0.16   1.75   0.04  
+ 27    56802.50   21.0   3.45   0.14   1.75   0.05  
+ 28    56805.69   24.2   3.14   0.14   1.55   0.05  
+ 29    56810.93   29.4   2.15   0.17   1.53   0.09  
+ 30    56811.06   29.6   2.27   0.20   1.74   0.11  
+ 32    56815.10   33.6   2.35   0.13   1.55   0.06  
+ 33    56819.29   37.8   2.49   0.11   1.50   0.05  
+ 35    56820.46   39.0   2.40   0.22   1.49   0.11  
+ 36    56821.85   40.4   2.03   0.17   1.54   0.10  
+ 37    56822.85   41.4   1.48   0.15   1.73   0.12  
+ 38    56823.29   41.8   2.54   0.31   1.25   0.14  
+ 39    56824.58   43.1   2.07   0.14   1.60   0.08  
+ 40    56825.61   44.1   1.75   0.32   1.86   0.22  
+ 41    56826.13   44.7   2.18   0.32   1.39   0.17 
+<PRE> 
+Note: column densities N_H = 0.50 have been assumed throughout. 
+ 
+We thank the Swift Team for implementing the ToO observations of PSR B1259-63 
+at a short notice. We also thank the LAT team for scheduling pointed observations  
+the source and acknowledge the use of public data available at the Fermi 
+Science Support Center.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 6248 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6248> Short-term X-ray/gamma-ray variability from PSR B1259-63  </a></TD>
+<TR  valign=top><TD class="rnum" > 6231 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6231> AGILE detection of a gamma-ray flare from the PSR B1259-63 region </a></TD>
+<TR  valign=top><TD class="rnum" > 6225 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6225> Onset and Rapid Increase of Gamma-Ray activity from the Binary System PSR B1259-63 detected by Fermi LAT </a></TD>
+<TR  valign=top><TD class="rnum" > 6216 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6216> Fermi LAT detection of a flaring activity from PSR B1259-63/LS 2883 </a></TD>
+<TR  valign=top><TD class="rnum" > 6204 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6204> Flaring activity from PSR B1259-63 </a></TD>
+<TR  valign=top><TD class="rnum" > 6198 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6198> Fermi/LAT and Swift/XRT observations of PSR B1259-63/LS 2883 over the recent periastron passage </a></TD>
+<TR  valign=top><TD class="rnum" > 3115 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3115> Fermi-LAT Detection of Continued Increasing Gamma-Ray Flux from the Binary System PSRB1259-63 </a></TD>
+<TR  valign=top><TD class="rnum" > 3111 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3111> Fermi LAT observations of gamma-ray activity from the binary system PSR B1259-63 </a></TD>
+<TR  valign=top><TD class="rnum" > 3085 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3085> Fermi LAT Detection of GeV Gamma-Ray Emission from the Binary System PSRB1259-63 </a></TD>
+<TR  valign=top><TD class="rnum" > 3046 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3046> Fermi/LAT and Swift/XRT detection of increased activity from the binary system PSR B1259-63/SS 2883 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

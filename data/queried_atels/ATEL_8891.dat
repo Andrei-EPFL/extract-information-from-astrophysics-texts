@@ -1,0 +1,135 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #8891: Optical and mid-infrared photometry of the luminous red nova 2015 in M101 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:39 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=8890">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=8892">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.8891%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Optical and mid-infrared photometry of the luminous red nova 2015 in M101</h1></CENTER>
+<P ALIGN=CENTER>ATel #8891; <EM> <STRONG><A HREF="mailto:szaszi@titan.physx.u-szeged.hu">T. Szalai (U Szeged, Hungary), J. Vinko (Konkoly Obs. / U Szeged), K. Sarneczky (Konkoly Obs.)</A></STRONG><BR> on <STRONG>1 Apr 2016; 08:05 UT</STRONG><BR><EM>Credential Certification: Jozsef Vinko (vinko@astro.as.utexas.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Infra-Red, Optical, Nova, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Inspired by ATel #<A href=https://www.astronomerstelegram.org/?read=7082>7082</A>, #<A href=https://www.astronomerstelegram.org/?read=8599>8599</A> and #<A href=https://www.astronomerstelegram.org/?read=8848>8848</A>, we checked the Spitzer Heritage Archive (SHA) in order to find the remnant of the luminous red nova PSN J14021678+5426205 in M101 (ATel #<A href=https://www.astronomerstelegram.org/?read=7069>7069</A>, #<A href=https://www.astronomerstelegram.org/?read=7070>7070</A>, #<A href=https://www.astronomerstelegram.org/?read=7072>7072</A>, #<A href=https://www.astronomerstelegram.org/?read=7079>7079</A>, #<A href=https://www.astronomerstelegram.org/?read=7082>7082</A>, #<A href=https://www.astronomerstelegram.org/?read=7206>7206</A>) on archive mid-infrared images. Although the galaxy M101 has been observed several times since the appearance of the nova, the transient itself was captured only at two epochs, 2015 June 18.82 and July 17.79 UT, in Channel 1 (3.6 micron) of Spitzer/IRAC (PID 11063, PI M. Kasliwal).  
+ 
+The remnant of the nova is bright on both images, it appears slightly brighter on the later frame. We determined the following mid-IR fluxes and Vega magnitudes of the source by applying simple aperture photometry on the Spitzer images: 
+ 
+<pre><big> 
+Date         MJD       F_nu (uJy)    Mag 
+2015-06-18   57191.8   443.1(32.6)   14.50(0.08) 
+2015-07-17   57220.8   502.1(37.0)   14.37(0.08) 
+</big></pre> 
+ 
+The 3.6 micron image obtained in June can be seen here:<A href="http://titan.physx.u-szeged.hu/~szaszi/m101_rednova_150618_ch1.jpg"> http://titan.physx.u-szeged.hu/~szaszi/m101_rednova_150618_ch1.jpg </A>  
+ 
+We compared our mid-IR photometry with nearly contemporaneous BVRI measurements obtained with the 0.6/0.9m Schmidt-telescope at the Piszkesteto Mountain Station of Konkoly Observatory, Hungary. We applied PSF photometry using IRAF/daophot and obtained the following magnitudes for the transient: 
+ 
+<pre><big> 
+Date         MJD       B            V           R            I 
+2015-06-12   57185.9   21.81(0.35)  20.44(0.15) 19.51(0.07)  18.22(0.05) 
+2015-07-20   57223.7   --           --          20.08(0.44)  18.83(0.48) 
+</big></pre> 
+ 
+We also calculated the combined SED of the nova from the observed optical and mid-IR fluxes. After fitting a simple blackbody (with T_eff = 3000 K) to the BVRI data, the transient shows significant excess flux at 3.6 micron on both epochs. This might suggest either local dust formation or the heating of some pre-existing dust in the environment of the nova. A plot of the SED calculated from the observations obtained in 2015 June can be accessed here:<A href="http://titan.physx.u-szeged.hu/~szaszi/M101_rednova2015_1506_sed.jpg"> http://titan.physx.u-szeged.hu/~szaszi/M101_rednova2015_1506_sed.jpg </A>  
+ 
+As noted in ATel #<A href=https://www.astronomerstelegram.org/?read=8848>8848</A>, the object may still be visible in the mid-IR, thus, further observations in this wavelength range are encouraged.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 8891 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=8891> Optical and mid-infrared photometry of the luminous red nova 2015 in M101 </a></TD>
+<TR  valign=top><TD class="rnum" > 8848 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8848> The rapid decay of the infrared remnant of the luminous red nova 2015 in M101 </a></TD>
+<TR  valign=top><TD class="rnum" > 8599 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8599> The remnant of the luminous red nova PSN J14021678+5426205/M 101 in infrared and optical ranges </a></TD>
+<TR  valign=top><TD class="rnum" > 7206 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7206> Spectroscopy and photometry of the luminous red nova PSN J14021678+5426205 in M 101 </a></TD>
+<TR  valign=top><TD class="rnum" > 7082 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7082> Sloan Digital Sky Survey and Spitzer Archival Observations of the Precursor of PSN J14021678+5426205 in M101 </a></TD>
+<TR  valign=top><TD class="rnum" > 7079 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7079> Optical photometry of PSN J14021678+5426205 in M101 </a></TD>
+<TR  valign=top><TD class="rnum" > 7072 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7072> Swift observations of PSNJ14021678+5426205 </a></TD>
+<TR  valign=top><TD class="rnum" > 7070 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7070> iPTF observation of PSN J14021678+5426205 </a></TD>
+<TR  valign=top><TD class="rnum" > 7069 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7069> Recent Evolution of PSN J14021678+5426205 in M101 Using LBT </a></TD>
+<TR  valign=top><TD class="rnum" > 7063 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7063> ASAS-SN Recent Limits on Brightness of PSN J14021678+5426205 in M101 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

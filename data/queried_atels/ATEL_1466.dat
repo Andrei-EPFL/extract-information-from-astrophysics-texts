@@ -1,0 +1,206 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1466: Swift observes a new outburst from the Supergiant Fast X-ray Transient XTEJ1739-302/IGRJ17391-3021 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:45 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1465">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1467">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1466%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift observes a new outburst from the Supergiant Fast X-ray Transient XTEJ1739-302/IGRJ17391-3021</h1></CENTER>
+<P ALIGN=CENTER>ATel #1466; <EM> <STRONG><A HREF="mailto:romano@ifc.inaf.it">P. Romano (INAF-IASF Palermo), L. Sidoli (INAF-IASF Milano), V. Mangano (INAF-IASF Palermo), H. A. Krimm (CRESST/GSFC/USRA), S. Barthelmy (GSFC), D. N. Burrows (PSU), G. Cusumano (INAF-IASF Palermo), N. Gehrels (GSFC), J. A. Kennea(PSU), A. Paizis (INAF-IASF Milano), J. Tueller (GSFC), S. Vercellone (INAF-IASF Milano)</A></STRONG><BR> on <STRONG>9 Apr 2008; 15:16 UT</STRONG><BR>Distributed as an Instant Email Notice Request For Observations<BR><EM>Credential Certification:  Pat Romano (romano@ifc.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Request for Observations, Binary, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1471">1471</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1659">1659</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1961">1961</a>,   <A HREF="https://www.astronomerstelegram.org/?read=3182">3182</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+A new outburst from the source XTEJ1739-302/IGRJ17391-3021   
+(Smith et al. 1998, ApJ 501, L101),   
+the prototype of the class of the Supergiant Fast X-ray Transients   
+(SFXT; Smith et al. 2005 ApJ, 638, 974; Negueruela et al. 2006 ApJ, 638, 982),   
+was observed by the Swift Burst Alert Telescope (BAT) on 2008-04-08 at 21:28:15   
+(trigger=308797).   
+Swift immediately slewed to the target, so that the narrow-field instruments  
+began observing the field 387 s after the BAT trigger.   
+  
+<p>  
+Using the BAT data set from T-119 to T+950 s from the recent telemetry downlink,  
+we obtained a nearly constant mask-weighted light curve at the level of  
+0.25 counts/cm2/s in the 15-150 keV band. The partial coding was 100%.  
+We extracted two time-averaged spectra in the time intervals form  
+T+0 s to T+341 s (before the slew to the target) and from T+373 s to T+850 s  
+(after the slew, simultaneous with XRT observation).  
+Both spectra can be fit with simple power law models with photon  
+indices of 2.7 +/- 0.5 and 3.0 +/- 0.6,  consistent with a constant slope.   
+The 15-150 keV fluxes in the given time intervals are 1.8E-9 and   
+1.2E-9 ergs/cm2/s, respectively.  
+  
+  
+<p>  
+The Swift/XRT light curve shows two distinct flares  
+of decreasing intensity;   
+during the first one, which was caught in its descending part,   
+the source reached ~10 counts/s;   
+the second flare is roughly half as bright as the first one  
+(< 4 counts/s).   
+  
+The Swift/XRT data consist of the initial WT data,   
+and subsequent PC data, when the source was fainter.   
+The XRT spectrum from WT data (393-468s since the trigger)   
+can be fit with an absorbed powerlaw with   
+a photon index of 1.29(-0.58,+0.67)  
+and an absorbing column density of NH=(11-3+4)E+22 cm-2   
+(chi2_red=1.253 for 21 dof).  
+The peak of the flare reached 1.7E-9 erg/cm2/s (unabsorbed, 2-10 keV),  
+which translates into a luminosity of 1.4E+36 erg/s (assuming the optical    
+counterpart distance of 2.7 kpc, Rahoui et al. 2008, arXiV 0802.1770).  
+  
+The fainter X-ray emission (PC data, 565-6649s since the BAT trigger)   
+resulted in a photon index of 1.27(-0.73,+0.92), NH=(10-4+6)E+22 cm-2   
+(chi2_red=1.252 for 14 dof)  
+and an unabsorbed flux of  4.3E-10 erg/cm2/s (2-10 keV).   
+  
+<p>  
+  
+In the past, several bright flares have been observed from this SFXT,   
+mainly with RXTE (Smith et al. 2005 ApJ, 638, 974)   
+and INTEGRAL (Sguera et al. 2005 A&A, 444, 221;  
+Sguera et al. 2006 ApJ, 646, 452; Walter et al., 2007, A&A, 476, 335).  
+The last outburst was observed with the IBIS/ISGRI instrument on-board   
+INTEGRAL, about 403 days ago, on March 2, 2007 (Turler, et al., 2007 ATel#<A href=https://www.astronomerstelegram.org/?read=1019>1019</A>).  
+  
+<p>  
+In the BAT hard X-ray transient monitor (15-50 keV), this source has   
+shown six past episodes of emission above 150 mcrab and 3.0 sigma   
+significance including an onboard trigger on June 18, 2007.  
+The IGR J17391-3021  light curve from the BAT monitor can be found at<A href="http://swift.gsfc.nasa.gov/docs/swift/results/transients/weak/IGRJ17391-3021/"> http://swift.gsfc.nasa.gov/docs/swift/results/transients/weak/IGRJ17391-3021/ </A>   
+  
+  
+<p>  
+We would like to thank the Swift Team for making these observations possible,   
+in particular  the duty scientists as well as the science planners. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://swift.gsfc.nasa.gov/docs/swift/results/transients/weak/IGRJ17391-3021/">BAT Transient Monitor page: IGRJ17391-3021/</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13871 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13871> MAXI/GSC detection of a very bright X-ray flare possibly from the SFXT XTE J1739-302 </a></TD>
+<TR  valign=top><TD class="rnum" > 7096 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7096>  INTEGRAL detection of the on-going outbursts from 1RXS J180408.9-342058 and GRO J1750-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 6900 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6900> MAXI/GSC detection of a possible X-ray flaring activity from XTE J1739-302/IGR 17391-3021 or a new X-ray transient MAXI J1739-301 </a></TD>
+<TR  valign=top><TD class="rnum" > 3182 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3182> Swift observations of an outburst in XTE J1739-302/IGR J17391-3021 </a></TD>
+<TR  valign=top><TD class="rnum" > 1961 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1961> Swift and INTEGRAL observations of activity in XTEJ1739-302/IGRJ17391-3021 </a></TD>
+<TR  valign=top><TD class="rnum" > 1739 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1739> INTEGRAL spots renewed activity from H1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 1659 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1659> Swift observes another outburst from the Supergiant Fast X-ray Transient XTEJ1739-302/IGRJ17391-3021 </a></TD>
+<TR  valign=top><TD class="rnum" > 1651 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1651> Kilohertz QPOs, spectral state transitions and the distance to the neutron star X-ray transient IGR J17473-2721. </a></TD>
+<TR  valign=top><TD class="rnum" > 1471 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1471> Earlier activity from XTE J1739-302/IGR J17391-3021 detected by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 1468 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1468> Continuous brightening of IGR J17473-2721 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1466 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1466> Swift observes a new outburst from the Supergiant Fast X-ray Transient XTEJ1739-302/IGRJ17391-3021 </a></TD>
+<TR  valign=top><TD class="rnum" > 1461 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1461> Hard X-ray activity of IGR J17473-2721 </a></TD>
+<TR  valign=top><TD class="rnum" > 1460 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1460> RXTE Confirms Persistent Activity of Burster IGR J17473-2721  </a></TD>
+<TR  valign=top><TD class="rnum" > 1459 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1459> Swift/XRT follow-up observations of  IGR J17473-2721 </a></TD>
+<TR  valign=top><TD class="rnum" > 1445 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1445> SuperAGILE detects an X-ray burst from a position consistent with IGR J17473-2721 </a></TD>
+<TR  valign=top><TD class="rnum" > 1401 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1401> Swift observations of the continuing outburst of GRO J1750-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 1400 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1400> Further observations of GRO J1750-27 (AX J1749.1-2639) with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 1398 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1398> Recent activity of the Rapid Burster (MXB 1730-335) </a></TD>
+<TR  valign=top><TD class="rnum" > 1387 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1387> Swift/XRT observation of H1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 1385 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1385> INTEGRAL Galactic bulge monitoring observations of GRO J1750-27 (AX J1749.1-2639), H1743-322 and SLX 1746-331 </a></TD>
+<TR  valign=top><TD class="rnum" > 1384 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1384> On-going radio observations of H1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 1378 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1378> Galactic black hole transient H1743-322 in transition to the hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 1376 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1376> Swift/BAT Detects Increased Activity from the Accreting Pulsar GRO J1750-27 </a></TD>
+<TR  valign=top><TD class="rnum" > 1352 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1352> Further radio observations of H1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 1349 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1349> Radio detection of the black hole transient H 1743-322 in outburst. </a></TD>
+<TR  valign=top><TD class="rnum" > 1348 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1348> Galactic black hole transients H1743-322 and 4U 1630-47 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1235 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1235> SLX 1746-331 In Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1019 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1019> INTEGRAL observation of a bright X-ray outburst of XTE J1739-302 / IGR J17391-3021 </a></TD>
+<TR  valign=top><TD class="rnum" > 1005 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1005> Two active X-ray transients in the Galactic Center region as seen by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 874 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=874> New INTEGRAL source, IGR J17354-3255, and continuation of the INTEGRAL Galactic Bulge monitoring program </a></TD>
+<TR  valign=top><TD class="rnum" > 498 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=498> Discovery of XTE J1747-274 </a></TD>
+<TR  valign=top><TD class="rnum" > 467 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=467> New X-ray transient IGR J17473-2721 discovered with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 338 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=338> Circumstantial evidence for a blue supergiant companion of IGR J16465-4507  </a></TD>
+<TR  valign=top><TD class="rnum" > 186 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=186> Prompt Shutoff of XTE J1739-302 </a></TD>
+<TR  valign=top><TD class="rnum" > 184 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=184> Radio observations of XTE J1739-302/IGR J17391-3021 </a></TD>
+<TR  valign=top><TD class="rnum" > 182 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=182> XTE J1739-302 </a></TD>
+<TR  valign=top><TD class="rnum" > 181 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=181> Possible new source IGR J17391-3021 or an outburst from XTE J1739-302 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

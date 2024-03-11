@@ -1,0 +1,129 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12669: VLA radio detection of the very-faint X-ray transient IGR J17285-2922 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:36 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12668">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12670">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12669%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">VLA radio detection of the very-faint X-ray transient IGR J17285-2922</h1></CENTER>
+<P ALIGN=CENTER>ATel #12669; <EM> <STRONG><A HREF="mailto:a.j.vandeneijnden@uva.nl">J. van den Eijnden, N. Degenaar, T. Russell, R. Wijnands (University of Amsterdam), J. V. Hernandez Santisteban (University of St. Andrews), D. M. Russell (NYU Abu Dhabi), D. Maitra (Wheaton College), C. O. Heinke, G. R. Sivakoff, A. W. Shaw (University of Alberta), T. J. Maccarone (Texas Tech University), J. C. A. Miller-Jones, A. Bahramian (ICRAR-Curtin), M. Armas Padilla (Instituto de Astrofisica de Canarias)</A></STRONG><BR> on <STRONG>18 Apr 2019; 15:54 UT</STRONG><BR><EM>Credential Certification: Jakob Van den Eijnden (a.j.vandeneijnden@uva.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Black Hole, Neutron Star, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> IGR J17285-2922 is a very-faint X-ray transient that was reported to be in outburst by INTEGRAL/IBIS-ISGRI (ATel #<A href=https://www.astronomerstelegram.org/?read=12646>12646</A>). We triggered a joint X-ray and radio monitoring campaign of this X-ray binary with the Neil Gehrels Swift Observatory (Swift) and the Karl G. Jansky Very Large Array (VLA). 
+ 
+<p> We observed IGR J17285-2922 on 13 April 2019 from 09:44 to 11:43 UTC (MJD 58586.45 +/- 0.04) while the VLA was in B configuration. These observations were taken simultaneously at central frequencies of 4.5 and 7.5 GHz, each with a bandwidth of 1 GHz. 3C286 and J1743-3058 were used for primary and secondary calibration, respectively. We used the Common Astronomy Software Applications package (CASA v4.7.2; McMullin et al. 2007, ASPC, 376, 127) to calibrate and image the data, following standard procedures. Imaging was carried out using Briggs weighting with a robustness of zero to balance sensitivity and resolution. 
+ 
+<p> To measure the flux density, we fitted a point source in the image plane by forcing an elliptical Gaussian with a FWHM equal to the synthesized beam (2.99" x 0.97" with a -4.5 degree position angle east of north at 4.5 GHz; 1.67" x 0.59" with a -4.75 degree position angle at 7.5 GHz). We measure flux densities of 109 +/- 7 &mu;Jy at 4.5 GHz and 126 +/- 7 &mu;Jy at 7.5 GHz. These values yield a spectral index measurement of &alpha; = 0.3 +/- 0.2 (where the flux density S<sub>&nu;</sub> &prop; &nu;<sup>&alpha;</sup>), consistent with a self-absorbed compact jet.  
+ 
+<p> The best fit source position, determined at 7.5 GHz, is:</br> 
+RA (J2000) = 17h 28m 38.853s +/- 0.01s</br> 
+Dec (J2000) = -29d 21' 43.181" +/- 0.06",</br> 
+where the errors are calculated using the standard VLA astrometric accuracy of 10% of the synthesized beam. This position is separated by 0.5" from the Chandra position reported in ATel #<A href=https://www.astronomerstelegram.org/?read=2869>2869</A> during a 2010 outburst of this transient, which has a 0.6" 90%-confidence radius.  
+ 
+<p> While no simultaneous X-ray observations were performed, the closest Swift/XRT observation taken on 10 April 2019 was reported in ATel #<A href=https://www.astronomerstelegram.org/?read=12651>12651</A>. A preliminary analysis of later Swift observations shows that the source remains at relatively constant X-ray flux. Therefore, we assume that the X-ray luminosity did not change significantly between the closest X-ray observation and our radio epoch, to place the source on the X-ray/radio luminosity plane. Adopting the assumed 8 kpc source distance from ATel #<A href=https://www.astronomerstelegram.org/?read=12651>12651</A>, we estimate a 4.2E+28 erg s<sup>-1</sup> radio luminosity at 5 GHz. Combined with the 1.7E+36 (D/8 kpc)<sup>2</sup> erg s<sup>-1</sup> X-ray luminosity (ATel #<A href=https://www.astronomerstelegram.org/?read=12651>12651</A>), this makes IGR J17285-2922 consistent with both the sample of neutron star X-ray binaries and the radio-faint black hole X-ray binaries (see e.g., Bahramian et al. 2018). For significantly smaller distances, the source appears most similar to the accreting neutron stars instead.  
+ 
+<p>Continued Swift and VLA monitoring of IGR J17285-2922 is planned. Further multiwavelength observations are encouraged. We thank the Swift and VLA teams for rapidly performing the observations. </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 12669 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12669> VLA radio detection of the very-faint X-ray transient IGR J17285-2922 </a></TD>
+<TR  valign=top><TD class="rnum" > 12651 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12651> Swift/XRT detection of the very faint X-ray binary transient IGR J17285-2922 </a></TD>
+<TR  valign=top><TD class="rnum" > 12646 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12646> INTEGRAL detection of hard X-ray emission from the Very Faint X-ray Transient IGR J17285-2922 </a></TD>
+<TR  valign=top><TD class="rnum" > 3011 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3011> Pan-STARRS1 observations of the very faint X-ray transient XTE J1728-295 during quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 2997 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2997> Monitoring of the likely optical counterpart of XTE J1728-295 </a></TD>
+<TR  valign=top><TD class="rnum" > 2991 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2991> Swift/XRT follow-up of the X-ray transient XTE J1728-295 during its decaying phase </a></TD>
+<TR  valign=top><TD class="rnum" > 2870 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2870> Optical observations of the candidate optical counterpart to XTE J1728-295 (=IGR J17285-2922) </a></TD>
+<TR  valign=top><TD class="rnum" > 2869 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2869> Chandra Localization of the X-ray Transient XTE J1728-295 </a></TD>
+<TR  valign=top><TD class="rnum" > 2827 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2827> Candidate optical counterparts of XTE J1728-295 = IGR J17285-2922 </a></TD>
+<TR  valign=top><TD class="rnum" > 2825 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2825> INTEGRAL confirms that XTE J1728-295 = IGR J17285-2922 </a></TD>
+<TR  valign=top><TD class="rnum" > 2824 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2824> Swift/XRT follow-up and a refined position of the X-ray transient XTE J1728-295 </a></TD>
+<TR  valign=top><TD class="rnum" > 2823 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2823> RXTE PCA Detection of a New Outburst of XTE J1728-295 (probably IGR  J17285-2922) </a></TD>
+<TR  valign=top><TD class="rnum" > 904 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=904> Announcement of the Swift/BAT Hard X-ray Transient Monitor </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,156 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1040: Swift XRT and UVOT observations of AX J1749.1-2733 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:32 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1039">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1041">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1040%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift XRT and UVOT observations of AX J1749.1-2733</h1></CENTER>
+<P ALIGN=CENTER>ATel #1040; <EM> <STRONG><A HREF="mailto:patrizia.romano@brera.inaf.it">P. Romano (INAF-OABrera), V. Mangano (INAF-IASF Palermo),  A. Cucchiara (PSU), L. Sidoli (INAF-IASF Milano)</A></STRONG><BR> on <STRONG>1 Apr 2007; 13:34 UT</STRONG><BR><EM>Credential Certification:  Pat Romano (patrizia.romano@brera.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Request for Observations, Binary, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+Following the discovery of a likely-periodicity of 185 days in the transient   
+AX J1749.1-2733 by Zurita Heras (ATEL #<A href=https://www.astronomerstelegram.org/?read=1035>1035</A>) we obtained a 5ks ToO observation   
+with Swift on March 30 16:05:23 to 19:13:50 UT.   
+<p>  
+The Swift/XRT data show strong contamination from single-reflection from stray   
+light from outside the XRT field of view, with a reflection ring going through   
+the only source within the putative <1 arcmin ASCA error circle (Sakano et al. 2002).  
+Detailed spectroscopy of the source is impaired by this contamination.  
+Fitting the source spectrum with an absorbed power-law, we obtain   
+NH=(23-10+14)E+22 cm-2 and photon index 2.5-1.7+2.0 (chi2_red=1.53/9dof) in the   
+0.3-10 keV energy range, and a 2-10 keV observed flux of about 1E-11 ergs/cm2/s.  
+The spectral parameters are consistent with the ones reported by   
+Sakano et al. 2002 (NH=25E+22 cm-2 and photon index 2.1).   
+<p>  
+Using only the 3rd orbit of the XRT observations (~300s), which is less affected   
+by the presence of the rings, we obtain a position at   
+RA,Dec(J2000)=267.2784, -27.5418, <br>  
+RA (J2000) = 17h 49m 06.8s<br>  
+Dec(J2000) = -27d 32m 30.6s<br>  
+with an estimated error radius of 6.3 arcseconds (90% confidence).  
+This position is 31 arcseconds from the ASCA position (Sakano et al. 2002),   
+RA,Dec(J2000)=17h 49m 06.00s,-27d 33m 00.0s.  
+<p>  
+Swift/UVOT also observed the field with the V filter. At the source location   
+we can provide a 3-sigma upper limit of V=20.67 mag.   
+<p>  
+Within the XRT error circle we find no USNO-B1 counterparts.  
+We do find 3 2MASS counterparts:  
+1) 17 49 06.99 	-27 32 26.8 (J=12.572+/-0.021, H=10.270+/-0.022, K= 9.255+/-0.021)	  
+2) 17 49 06.75 	-27 32 36.9 (J=15.466+/-0.102, H=13.345+/-0.083, K=12.475+/-0.059)		  
+3) 17 49 06.31 	-27 32 28.6 (J=15.483+/-0.06,  H=13.497+/-0.047, K=12.599+/-0.058).   
+From the flux reported by Sguera et al (2006) during a brief outburst in   
+2003, and a typical luminosity for HMXRBs of 1E36 erg/s,   
+we derive a likely source distance of 5-6 kpc.   
+The high J-K colors of the three 2MASS proposed counterparts suggest   
+an optical extinction around 20 mag (which is consistent with the UVOT   
+upper limit).   
+With these assumptions, among the three proposed 2MASS counterparts,   
+star n.1 is more compatible with a supergiant star (Vela X-1 like   
+counterpart), while stars n.2 and n.3 are more consistent with a main sequence B star,   
+typical companions in Be-systems (e.g. B0V spectral type with Mv=-4; Johnson 1966).   
+Thus, from the IR properties of the optical counterpart, nothing can be   
+concluded about the nature of the X-ray source (Be vs. Supergiant system).  
+<p>  
+  
+We would like to thank the Swift Team for making these observations possible,   
+in particular N. Gehrels and D. Burrows, the duty scientists as well as the   
+science planners.  
+ 
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 1245 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1245> Discovery of X-ray pulsations from the HMXB AX J1749.1-2733 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1040 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1040> Swift XRT and UVOT observations of AX J1749.1-2733 </a></TD>
+<TR  valign=top><TD class="rnum" > 1039 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1039> Swift XRT Observation of AX J1749.1-2733 </a></TD>
+<TR  valign=top><TD class="rnum" > 1035 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1035> Discovery of a likely-period of 185 days in AX J1749.1-2733 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

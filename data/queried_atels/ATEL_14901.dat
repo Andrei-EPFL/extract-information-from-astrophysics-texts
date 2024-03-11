@@ -1,0 +1,148 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14901: Spectral and flux variability in NICER observations and optical spectra of RS Oph </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:47 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14900">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14902">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14901%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Spectral and flux variability in NICER observations and optical spectra of RS Oph</h1></CENTER>
+<P ALIGN=CENTER>ATel #14901; <EM> <STRONG><A HREF="mailto:orio@astro.wisc.edu"> S. Pei (Padova University), M. Orio (INAF-Padova and University of Wisconsin),  K. Gendreau (NASA-GSFC), J. Mikolajewska (Nicolaus Copernicus Astronomical  Center, N. Ospina (INFN and Padova University), E. Aydi (Michigan State  University), Z. Azourmanian (NASA/GSFC), D. Buckley (South African Observatory),  R. Carrera  (INAF-Padova), J. Carbajo-Hijarrubia (University of Barcelona), T. Enoto (RIKEN), A. Fabian (IoA, Cambridge),  E. Ferrara (NASA/GSFC, CRESST and University of Maryland College Park)  M. Giese (University of Wisconsin), R. Ignace(East Tennessee State University),  N. Islam Syeda (NASA/GSFC and University of Baltimore),  K. Mukai, (NASA/GSFC, CRESST and University of Baltimore, Baltimore County), H. Maehara (National  Astronomical Observatory of Japan),  J. Miller (Univ. of Michigan),  J. Nichols (CfA), M. Parker (IoA, Cambridge), P. Pragati (MIT Kavli Institute for Astrophysics and Space Research).</A></STRONG><BR> on <STRONG>6 Sep 2021; 21:12 UT</STRONG><BR><EM>Credential Certification: Marina Orio (orio@astro.wisc.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Nova</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14910">14910</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14926">14926</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14954">14954</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P> NICER monitoring of RS Oph in the 0.2-12 keV energy range is continuing with daily observations, 
+ with non-continuous exposure times ranging between  about 1000 s and 9000 s each day. After 2021 August 17  (ATel #<A href=https://www.astronomerstelegram.org/?read=14864>14864</A>) we measured a steady, slow decrease of count rate in the 0.2-12 keV range as the X-ray source became softer (increasing in hardness ratio, namely count rate in the 0.2-1 keV band divided by count rate in the  1-12 keV band), but there were  soft X-ray flares on 2021 August 26 and 27. On 2021 September 1st,  the average count rate was 126.9 &plusmn; 0.5 cts/s in the 0.2-12 keV range. The spectrum was   structured, with multiple components. A preliminary fit for the total exposure of ~3000 s on this date can be obtained with a column density N(H)=1.45 x 10x<sup>22</sup> cm<sup>-2</sup>, a blackbody component at a temperature of 59 eV, and two components of collisionally ionized plasma in thermal equilibrium  (APEC) at 0.2 and 1 keV, respectively. Although an alternative fit three APEC components, lower column density and lower luminosity cannot be ruled out,  the blackbody luminosity in these exposures would be 7.4 x 10<sup>38</sup>  erg/s assuming a distance of 1.6 kpc. Even if a blackbody fits tends to overestimate  the luminosity, this acceptable fit indicates  that the central supersoft X-ray source,  namely the hydrogen burning white  dwarf, may have already emerged and be the origin of the supersoft flux reported also in ATel #<A href=https://www.astronomerstelegram.org/?read=14894>14894</A>. Optical spectra taken with both the  SALT High Resolution Spectrograph and the Nordic Optical Telescope and  the FIES spectrograph on 2021 September 1st show a strong He II emission line, that increased in flux by a factor of about 10 since a SALT spectrum was previously taken on 2021 August 28, reaching 5-6 x 10<sup>-11</sup> erg/cm<sup>2</sup>/s on 2021 September 1st. This line was hardy measurable, and sometimes not even detectable,  in several spectra taken every night with The Mercator 1.2m telescope and the HERMES spectrograph (see also ATel #<A href=https://www.astronomerstelegram.org/?read=14894>14894</A>) for eight previous nights in a row. This sudden increase in He II line flux is  consistent with the ionizing flux observed in the supersoft X-rays with NICER. NICER observations continued and on 2021 September 4th, the soft X-ray flux had the largest flare. The average count rate on that day was 127.4 &plusmn; 0.2 cts/s in the 0.2-12 keV range,  but in the  0.2-0.6 keV range, it increased from an average about 35 cts/s,  to 130 cts/s during a period of time of only  5 minutes.  On 2021 September 5th, the soft range count rate decreased again and was more stable.   In the 0.2-0.6 keV soft band, we measured a pulsation with a period of 36.7 s on 2021 September 4, and a more definite modulation was measured in this energy range on September 5, with a period of 34.88 &plusmn; 0.02 s.   Soft X-ray flares coincident with the onset of short period modulations were also found in the X-ray data obtained for the nova in 2006, see Nelson et al. 2008 (ApJ 673, 1067).  NICER observations are ongoing, and so is the optical spectroscopic monitoring. 
+ 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15169 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15169> RS Oph emerges from solar conjunction showing great changes </a></TD>
+<TR  valign=top><TD class="rnum" > 15150 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15150> Bright radio emission from Nova Cassiopeiae 2021 = V1405 Cas </a></TD>
+<TR  valign=top><TD class="rnum" > 14974 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14974> RS Oph - disappearance of the optical flickering </a></TD>
+<TR  valign=top><TD class="rnum" > 14972 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14972> 0.4m LCOGT observations of the 2021 outburst of RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 14954 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14954> The X-ray lightcurve and spectrum observed with NICER  </a></TD>
+<TR  valign=top><TD class="rnum" > 14926 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14926> The supersoft X-ray phase of RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 14910 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14910> Further Infrared Spectroscopy of RS Oph on day +34 reveals Coronal Line Emission </a></TD>
+<TR  valign=top><TD class="rnum" > 14909 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14909> Intermediate resolution spectroscopic follow-up observation around H-alpha of the 2021 outburst of the recurrent nova RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 14908 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14908> VLITE Detection of the 2021 Outburst of the Recurrent Nova in RS Ophiuchi </a></TD>
+<TR  valign=top><TD class="rnum" > 14906 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14906> Shocked plasma in X-ray grating spectra of RS Oph </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14901 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14901> Spectral and flux variability in NICER observations and optical spectra of RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 14895 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14895> [NeV] and coronal [FeX] emission appear in the spectra of RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 14894 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14894> RS Oph has entered the Supersoft phase </a></TD>
+<TR  valign=top><TD class="rnum" > 14886 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14886> VLA observations of the 2021 eruption of RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 14885 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14885> Possible start of the supersoft source phase in RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 14883 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14883> ARAS Group monitoring of RS Oph 2021: Rapid profile variations of He II detected  </a></TD>
+<TR  valign=top><TD class="rnum" > 14882 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14882> AstroSat X-ray Observations of Recurrent Nova RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 14881 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14881> Continuing ARAS Group spectroscopic monitoring of RS Oph: appearance of high ionization lines </a></TD>
+<TR  valign=top><TD class="rnum" > 14873 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14873> Erratum for Atel #14872 </a></TD>
+<TR  valign=top><TD class="rnum" > 14872 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14872> NuSTAR, NICER and optical observation of RS Oph. </a></TD>
+<TR  valign=top><TD class="rnum" > 14868 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14868> ARAS Group spectroscopic monitoring of the latest outburst of RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 14866 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14866> Infrared Spectroscopy of RS Oph on day +12 after the 2021 August Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 14864 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14864> X-ray brightening and softening of RS Ophiuchi monitored with NICER </a></TD>
+<TR  valign=top><TD class="rnum" > 14863 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14863> Intrinsic linear polarization after the 2021 eruption of the recurrent nova RS Oph. </a></TD>
+<TR  valign=top><TD class="rnum" > 14860 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14860> The narrowing lines of RS Oph, its recombining flashed-wind, and the persistent outer neutral regions from Echelle spectral monitoring </a></TD>
+<TR  valign=top><TD class="rnum" > 14858 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14858> Further Spectroscopic Follow-up Observations of RS Ophiuchi with Seimei Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 14857 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14857> H.E.S.S. observations of soft spectrum VHE gamma-ray emission from the recurrent nova RS Ophiuchi </a></TD>
+<TR  valign=top><TD class="rnum" > 14855 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14855> INTEGRAL detection of RS Oph in outburst at hard X-rays  </a></TD>
+<TR  valign=top><TD class="rnum" > 14852 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14852> SALT high resolution spectroscopy of RS Oph: evidence for acceleration of the nova ejecta </a></TD>
+<TR  valign=top><TD class="rnum" > 14851 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14851> Nova RS Oph: upper limits from a search for coincident neutrinos with IceCube </a></TD>
+<TR  valign=top><TD class="rnum" > 14850 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14850> NICER X-ray observations of the recurrent nova RS Ophiuchi </a></TD>
+<TR  valign=top><TD class="rnum" > 14849 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14849> AMI-LA, e-MERLIN and MeerKAT radio detections of RS Oph in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 14848 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14848> Early Swift-XRT observations of the 2021 eruption of RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 14846 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14846> MAXI/GSC detection of a new outburst of the recurrent nova RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 14845 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14845> Further Fermi-LAT Observations of the Recurrent Nova RS Oph -- Gamma-ray brightening and observed onset  </a></TD>
+<TR  valign=top><TD class="rnum" > 14844 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14844> Detection of VHE gamma-ray emission from the recurrent nova RS Ophiuchi with H.E.S.S. </a></TD>
+<TR  valign=top><TD class="rnum" > 14840 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14840> Echelle spectroscopy of RS Oph at day +0.87 from optical discovery </a></TD>
+<TR  valign=top><TD class="rnum" > 14838 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14838> Spectroscopic Follow-up Observation of the 2021 outburst of the recurrent nova RS Ophiuchi </a></TD>
+<TR  valign=top><TD class="rnum" > 14834 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14834> Fermi-LAT Gamma-ray Detection of the Recurrent Nova RS Oph </a></TD>
+<TR  valign=top><TD class="rnum" > 13810 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13810> The recurrent nova RS Oph brightens in X-rays </a></TD>
+<TR  valign=top><TD class="rnum" > 737 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=737> Strong Hard X-Ray Emission from RS Oph in Outburst </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

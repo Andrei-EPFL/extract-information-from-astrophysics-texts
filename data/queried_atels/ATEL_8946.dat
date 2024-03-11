@@ -1,0 +1,123 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #8946: Final results of VLA monitoring of the FRB 150418 host galaxy candidate spanning 35 days </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:40 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=8945">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=8947">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.8946%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Final results of VLA monitoring of the FRB 150418 host galaxy candidate spanning 35 days</h1></CENTER>
+<P ALIGN=CENTER>ATel #8946; <EM> <STRONG><A HREF="mailto:pwilliams@cfa.harvard.edu">P. K. G. Williams (CfA), E. Berger (CfA)</A></STRONG><BR> on <STRONG>13 Apr 2016; 17:45 UT</STRONG><BR><EM>Credential Certification: Peter Williams (peter@newton.cx)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, AGN, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=8959">8959</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>The z ~ 0.5 galaxy WISE J071634.59-190039.2 has been proposed as the host of a radio transient associated with FRB 150418 (Keane et al., <a href="http://dx.doi.org/10.1038/nature17140">2016 Nature 530 453</a>). We previously reported a detection of a rebrightening in VLA follow-up observations (program VLA/16A-431; ATel #<A href=https://www.astronomerstelegram.org/?read=8752>8752</A>) and a more extended light curve showing persistent variability (Williams & Berger, 2016 ApJL in press; <a href="http://arxiv.org/abs/1602.08434">arxiv:1602.08434</a>). Here we report four additional epochs of data that complete our follow-up program, spanning a total of 35 days:</p> 
+ 
+<pre> 
+MJD | 5.5 GHz flux density (mJy) | 7.5 GHz flux density (mJy) 
+ 
+57470.97 | 185 +- 18 | 83 +- 20 
+57475.96 | 259 +- 21 | 152 +- 18 
+57478.98 | 205 +- 15 | 156 +- 18 
+57479.93 | 260 +- 34 | 259 +- 42 
+</pre> 
+ 
+<p>An updated version of Figure 1 from Williams & Berger (2016), showing the complete VLA light curve, is available at the URL linked below. Combining the large and persistent flux density variations, which are similar in amplitude and timescale to the original variation seen in the ATCA data, with observations of a flat broadband spectrum (Vedantham et al. 2016, <a href="http://arxiv.org/abs/1603.04421">arXiv:1603.04421</a>) and a VLBI unresolved compact radio core (ATel #<A href=https://www.astronomerstelegram.org/?read=8938>8938</A>) leads to the conclusion that the source of variable radio emission is AGN variability (e.g. Akiyama & Johnson, <a href="http://arxiv.org/abs/1603.04880">arxiv:1603.04880</a>) and not an afterglow associated with FRB 150418 (see Williams & Berger, 2016, for more detailed and expanded arguments).</p> 
+ 
+<p>We note that an EVN non-detection (<170 uJy/bm, 6 sigma; ATel #<A href=https://www.astronomerstelegram.org/?read=8865>8865</A>) reported just before our March 16th observation (Williams & Berger, 2016) possibly indicates a rapid rise in the compact source's flux density around MJD 57463.9.</p> 
+ 
+<p>To facilitate comparison of data sets, proprietary restrictions on the VLA data will be released shortly.</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://newton.cx/~peter/wp/wp-content/uploads/2016/03/lcs_constant_linear-1.png">Full VLA light curve, updating Williams &amp; Berger (2016 ApJL in press)</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 8959 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8959> EVN measurement of the FRB 150418 host galaxy candidate and its stability on VLBI scales </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 8946 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=8946> Final results of VLA monitoring of the FRB 150418 host galaxy candidate spanning 35 days </a></TD>
+<TR  valign=top><TD class="rnum" > 8938 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8938> e-MERLIN, VLBA and Subaru astrometry of the proposed host galaxy of FRB 150418 </a></TD>
+<TR  valign=top><TD class="rnum" > 8865 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8865> EVN limits to compact milliarcsecond-scale radio emission from the proposed galaxy counterpart to FRB 150418 </a></TD>
+<TR  valign=top><TD class="rnum" > 8752 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8752> Radio brightening of FRB 150418 host galaxy candidate </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

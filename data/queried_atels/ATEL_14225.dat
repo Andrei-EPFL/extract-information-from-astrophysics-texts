@@ -1,0 +1,126 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14225: Swift observations of blazars and blazar candidates in and around the error regions of the gold neutrinos IC201114A and IC201115A </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:25 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14224">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14226">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14225%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift observations of blazars and blazar candidates in and around the error regions of the gold neutrinos IC201114A and IC201115A</h1></CENTER>
+<P ALIGN=CENTER>ATel #14225; <EM> <STRONG><A HREF="mailto:giommipaolo@gmail.com">P. Giommi (IAS-TUM), P. Padovani (ESO), T. Glauch (TUM)</A></STRONG><BR> on <STRONG>26 Nov 2020; 14:44 UT</STRONG><BR><EM>Credential Certification: Paolo Giommi (giommipaolo@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutrinos, AGN, Blazar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>As part of a program to observe known blazars and sources with blazar-like SEDs inside or close to IceCube astrophysical neutrinos shortly after the neutrino arrival, we have triggered short Swift ToO observations for six sources in the vicinity of IC201114A and  IC201115A. 
+The following is a  summary of the results of our spectral and photometric analysis.<br>                     
+ 
+<br><b>IC201114A</b><br> 
+<b>4FGLJ0658.6+0636= 3HSPJ065845.0+063711</b>. This is a HBL blazar with synchrotron peak frequency of 5E17 Hz.  Our (photometric) flux estimation gives an unabsorbed flux of (1.7+/-0.2)E-12 erg/cm2/s (0.3-10keV), photon index of 2.29+/- 0.25 (see also Atel. #<A href=https://www.astronomerstelegram.org/?read=14178>14178</A>, #<A href=https://www.astronomerstelegram.org/?read=14201>14201</A> and #<A href=https://www.astronomerstelegram.org/?read=14202>14202</A>). 
+The flux during our ToO is about a factor of 2  lower than that observed by SRG/eROSITA  about one month before the neutrino arrival (Atel #<A href=https://www.astronomerstelegram.org/?read=14199>14199</A>), and is twice as large as in archival 2012 XRT observations No significant spectral changes have been detected compared to previous observations.<br> 
+ 
+<b>VOUJ104.13900+5.65641=WISEAJ065633.43+053922.7</b> is blazar candidate (based on the VOU_Blazar tool, Chang et al. 2020, Astr. and Computing, 30,100350). The observed unabsorbed (0.3-10 keV) flux is (1.2+/-0.2)E-12 erg/cm2/s, somewhat lower than that derived from archival Rosat observations.<br> 
+ 
+<b>VOUJ104.82000+5.88131 = SDSSJ065916.73+055252.4</b> is a blazar candidate based on the VOU_Blazar tool. This source was not detected. The 3 sigma upper limit of 6.E-13 erg/cm2/s (0.3-10keV) is consistent with the flux observed in 2013.<br> 
+ 
+<br><b>IC201115A<br> 
+4FGL J1250.6+0217=5BZB J1250+0216</b>:  The Swift-XRT ToO observation detected this source with low signal to noise ratio with a (0.3-10keV) flux of (2.1+/-0.9)E-13 erg/cm2/s. No previous X-ray observations are available. The X-ray flux is consistent with a SED typical of LBL blazars<br> 
+ 
+<b>4FGL J1311.0+0034=3HSPJ131106.5+003510</b> is a HBL blazar that we detected with a (0.3-10keV) flux of (1.1+/-0.3)E-12 erg/cm2/s, an intermediate state between previous Rosat and Swift observations, and with a spectral index of 2.1+/0.2<br> 
+ 
+<b>4FGL J1253.8+0327=3HSPJ125347.0+032630</b> is an HBL blazar detected with a (0.3-10keV) flux of (2.6+/- 0.3)E-12 erg/cm2/s and a photon index of 2.5+/-0.2, somewhat fainter and steeper than previous XRT observations 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 14225 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14225> Swift observations of blazars and blazar candidates in and around the error regions of the gold neutrinos IC201114A and IC201115A </a></TD>
+<TR  valign=top><TD class="rnum" > 14202 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14202> NICER observations of 4FGL J0658.6+0636, candidate counterpart to the IceCube neutrino event  IceCube-201114A </a></TD>
+<TR  valign=top><TD class="rnum" > 14201 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14201> Correction to ATel #14199 (Swift XRT observations of the Fermi-LAT source 4FGL J0658.6+0636, positionally consistent with the IceCube high-energy neutrino alert IceCube-201114A) </a></TD>
+<TR  valign=top><TD class="rnum" > 14199 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14199> SRG/eROSITA detection of 4FGL J0658.6+0636 prior to high-energy neutrino alert IceCube-201114A </a></TD>
+<TR  valign=top><TD class="rnum" > 14178 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14178> Swift XRT observations of the Fermi-LAT source 4FGL J0658.6+0636, positionally consistent with the IceCube high-energy neutrino alert IceCube-201114A </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

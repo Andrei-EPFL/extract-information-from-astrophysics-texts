@@ -1,0 +1,127 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13007: A Further X-ray Flare from Sgr A* Detected by Swift </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:47 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13006">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13008">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13007%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">A Further X-ray Flare from Sgr A* Detected by Swift</h1></CENTER>
+<P ALIGN=CENTER>ATel #13007; <EM> <STRONG><A HREF="mailto:markrey@umich.edu">Mark Reynolds (University of Michigan), Nathalie Degenaar (University of Amsterdam), Rudy Wijnands (University of Amsterdam), Jon Miller (University of Michigan), Jamie Kennea (Penn State University), on behalf of a larger collaboration.</A></STRONG><BR> on <STRONG>9 Aug 2019; 00:11 UT</STRONG><BR><EM>Credential Certification: Mark Reynolds (markrey@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Millimeter, Sub-Millimeter, Far-Infra-Red, Infra-Red, X-ray, Black Hole</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13023">13023</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13039">13039</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report the detection of a large X-ray flare, in a 1.1ks XRT observation on 2019-08-07 (11:56UT; obsid: 00095329112), originating from the direction of Sgr A* during regular monitoring observations with the Neil Gehrels Swift Observatory (Degenaar+ 2015, JHEA 7, 137).<br /><br /> 
+ 
+The flaring source is observed to be variable (0.02 ct/s -- 0.13 ct/s) with a net average count rate of 5.21e-02 +/- 0.01 ct/s, facilitating basic spectral fitting. Assuming a fixed column density of 9.1e22 cm^-2 (Degenaar+ 2015) and fitting with a power-law in the 2 - 10 keV bandpass, we measure (68% confidence)<br /><br /> 
+ 
+Gamma: 1.15 +/- 0.46<br /> 
+norm:  (2.2 -1.1 +2.1)e-3<br /><br /> 
+ 
+resulting in an absorbed flux of ~ 1.6e-11 erg/s/cm^2 (2-10 keV), or a luminosity of ~ 1.2e35 erg/s for an assumed distance of 8 kpc. The position of the source of this flare is nominally consistent with the position of Sgr A*, and the properties of previous flares observed by Swift from Sgr A* (atel #<A href=https://www.astronomerstelegram.org/?read=12768>12768</A>, #<A href=https://www.astronomerstelegram.org/?read=11313>11313</A>, Degenaar et al. 2013, ApJ 769, 155). <br /><br /> 
+ 
+We note that this flare is the 4th X-ray flare observed by Swift in the past 100 days from a region consistent with the known position of Sgr A*. These include 2 flares that are above the average long term flux at more than the 3 sigma level of confidence (see atel #<A href=https://www.astronomerstelegram.org/?read=12768>12768</A>) and 2 further  lower flux flares that are above the long-term average at significances between 2-3 sigma.<br /><br /> 
+ 
+Do et al. (2019, ApJL, in press; arXiv:1908.01777) have reported on Keck observations of a dramatic change of the variability properties of Sgr A* in the nIR during 2019, including an observation of the largest nIR flare to date. The Swift monitoring program observations would suggest that the observed evolution of the nIR flaring properties of Sgr A* is matched by a change in the 2 - 10 keV X-ray band flaring properties. This would be consistent with the known correlated nIR-X-ray variability properties of the Sgr A* accretion flow (e.g., Eckart et al., 2012, A&A, 537, 52).<br /><br /> 
+ 
+A paper presenting the results of a detailed analysis of the long term evolution of the flaring properties of Sgr A*, as observed during the Swift Galactic center monitoring program, is under preparation.<br /><br /> 
+ 
+Our daily Swift X-ray monitoring campaign of the Galactic center will continue throughout 2019.  Updates on new observations are immediately posted at the Swift Sgr A* Monitoring Campaign Website (http://swift-sgra.com/).<br /><br /></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13683 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13683> Swift/XRT detects a new outburst of the Galactic Center transient GRS 1741.9-2853 </a></TD>
+<TR  valign=top><TD class="rnum" > 13039 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13039> ART-XC/SRG continues to see activity from Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 13023 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13023> ART-XC/SRG observes activity from Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13007 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13007> A Further X-ray Flare from Sgr A* Detected by Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 12768 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12768> Swift/XRT detects a bright X-ray flare from Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 11313 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11313> X-ray Flare from Galactic Center Detected by Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 11263 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11263> Swift resumes X-ray monitoring observations of the Galactic center in 2018 </a></TD>
+<TR  valign=top><TD class="rnum" > 10900 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10900> Swift/XRT detects activity of a very-faint X-ray transient, likely the neutron star X-ray binary AX J1745.6-2901, near Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 10859 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10859> Swift/XRT detects a new accretion outburst of the Galactic center neutron star transient GRS 1741-2853 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

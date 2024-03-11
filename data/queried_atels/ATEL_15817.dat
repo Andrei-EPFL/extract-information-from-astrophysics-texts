@@ -1,0 +1,156 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15817: Bright burst detections from FRB 20220912A at 332 MHz using the Westerbork-RT1 25-m telescope </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:15 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15816">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15818">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15817%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Bright burst detections from FRB 20220912A at 332 MHz using the Westerbork-RT1 25-m telescope</h1></CENTER>
+<P ALIGN=CENTER>ATel #15817; <EM> <STRONG><A HREF="mailto:j.w.t.hessels@uva.nl">O. S. Ould-Boukattine (ASTRON, UvA), W. Herrmann (Astropeiler Stockert e. V.), M. Gawronski (NCU, Torun), A. Gopinath (UvA), J. W.T. Hessels (UvA, ASTRON), E. F. Keane (TCD), R. Blaauw (ASTRON), J. J. Sluman (ASTRON), H. Mulder (ASTRON), D. J. McKenna (DIAS, TCD), M. P. Snelders (ASTRON, UvA), F. Kirsten (Chalmers), K. Nimmo (MIT)</A></STRONG><BR> on <STRONG>20 Dec 2022; 15:11 UT</STRONG><BR><EM>Credential Certification: Jason W.T. Hessels (j.w.t.hessels@uva.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Fast Radio Burst</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=16130">16130</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We report the detections of bright fast radio bursts from FRB 20220912A using the Westerbork-RT1 25-m telescope at 332 MHz. <br> 
+ 
+After the discovery of the highly active repeater FRB 20220912A by CHIME/FRB (ATel #<A href=https://www.astronomerstelegram.org/?read=15679>15679</A>), we started a high-cadence monitoring campaign using 25-m and 32-m class European radio telescopes. We have been observing the source almost daily at C-, L-, and P-band using the Stockert (Germany), Westerbork (Netherlands) and Torun (Poland) radio telescopes. Depending on availability of the telescopes we observe simultaneously at complementary wavelengths. Additionally we have had overlapping coverage with the LOFAR Core stations in the Netherlands and the international IE613 LOFAR station in Ireland. <br><br> 
+ 
+Here we report the discovery of four bright bursts detected during 156 h of observing at P-band. Observations were conducted at a central frequency of 332 MHz with a bandwidth of 64 MHz using the Westerbork RT-1 radio telescope. We have a significant drop in sensitivity in the top 8 MHz and therefore mask these channels. The receiver has a system equivalent flux density (SEFD) of 2100 Jy. <br><br> 
+ 
+ 
+The properties of the detected bursts are:<br><br> 
+ 
+ 
+Burst 1: <br> 
+Fluence: 426 +/- 86 Jy ms <br> 
+Arrival time (MJD, TDB): 59905.8871460520 <br><br> 
+ 
+Burst 2: <br> 
+Fluence: 176 +/- 35 Jy ms <br> 
+Arrival time (MJD, TDB): 59911.8835634820 <br><br> 
+ 
+Burst 3: <br> 
+Fluence: 438 +/- 88 Jy ms <br> 
+Arrival time (MJD, TDB): 59912.9809171292 <br><br> 
+ 
+Burst 4: <br> 
+Fluence: 892 +/- 179 Jy ms <br> 
+Arrival time (MJD, TDB):  59922.8202534060 <br><br> 
+ 
+The arrival time is referenced to infinite frequency at the solar system barycentre (in TDB) using a dispersion measure (DM) of 219.46 pc cm^-3, as determined by CHIME/FRB in the discovery ATel (#<A href=https://www.astronomerstelegram.org/?read=15679>15679</A>), and DM constant of 1/2.41e-4 MHz^2 pc^-1 cm^3 s. <br> 
+Each of the four detected bursts had overlap with a subset of the following observations, where we found no counterparts: 151 MHz (VHF-band, IE613 LOFAR station), 1.37 GHz (L-band, Stockert), 1.41 GHz (L-band, Torun) and 4.6 GHz (C-band, Torun). We can place an upper limit on the fluence assuming an 8-sigma 1-ms detection threshold of 30 Jy ms, 7 Jy ms, 14 Jy ms and 11 Jy ms, respectively. <br><br> 
+ 
+ 
+During our campaign we have also detected many tens of bursts at 1.4 GHz (L-band) ranging between 10-1000 Jy ms while no bursts were found at 4.6 GHz (C-band) in hundreds of observing hours, see also ATel #<A href=https://www.astronomerstelegram.org/?read=15727>15727</A>. The analysis of all detected bursts, in both L- and P-band, are currently in preparation as part of a forthcoming paper. <br><br></P>
+<P ALIGN=CENTER><EM><A HREF="https://www.astron.nl/~hessels/AstroFlash/atel-221220-wb-pband_frb220912a.html">Dynamic spectrum of the brightest burst (Burst 4)</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16221 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16221> The Swift X-ray Observations Campaign of the Repeating FRB20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 16196 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16196> Multifrequency constraints on the burst rate of FRB20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 16130 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16130> Four new bursts from FRB 20220912A at 408 MHz </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15817 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15817> Bright burst detections from FRB 20220912A at 332 MHz using the Westerbork-RT1 25-m telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15806 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15806> uGMRT detection of more than a hundred bursts from FRB 20220912A in 300 - 750 MHz frequency range </a></TD>
+<TR  valign=top><TD class="rnum" > 15791 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15791> Detection of bursts from FRB 20220912A at 1.4 and 2.2 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 15758 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15758> Detection of FRB 20220912A at 750 MHz with the Tianlai Dish Pathfinder Array </a></TD>
+<TR  valign=top><TD class="rnum" > 15757 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15757> A descriptive title </a></TD>
+<TR  valign=top><TD class="rnum" > 15735 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15735> Bright radio bursts from the active FRB 20220912A detected with the Allen Telescope Array </a></TD>
+<TR  valign=top><TD class="rnum" > 15734 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15734> Detection of a bright burst from FRB 20220912A at 2.3 GHz with the Arecibo 12-m telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15733 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15733> FAST detection of high activity FRB 20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 15727 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15727> PRECISE detects high activity from FRB 20220912A at 1.4 GHz but no bursts at 5 GHz using the Effelsberg telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15723 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15723> Extreme activity at 1400 MHz from FRB 20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 15720 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15720> Redshift of the candidate host galaxy of FRB 20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 15716 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15716> Erratum to ATel #15693 </a></TD>
+<TR  valign=top><TD class="rnum" > 15713 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15713> Detection of FRB 20220912A at 111 MHz with BSA radio telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15699 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15699> Simultaneous Optical Non-detections of FRB 20220912A with KeplerCam </a></TD>
+<TR  valign=top><TD class="rnum" > 15696 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15696> Detection of a burst from the newly discovered active repeater                 FRB20220912A with the Northern Cross radio telescope (CORRIGENDUM) </a></TD>
+<TR  valign=top><TD class="rnum" > 15695 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15695> Detection of a burst from the newly discovered active repeater FRB20220912A with the Northern Cross radio telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15693 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15693> Detection and localization of FRB 20220912A with DSA-110 </a></TD>
+<TR  valign=top><TD class="rnum" > 15691 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15691> Bright Pulses at 1400 MHz from FRB20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 15679 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15679> Nine Bursts in Three Days from a Newly Discovered Repeating Source of Fast Radio Bursts </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

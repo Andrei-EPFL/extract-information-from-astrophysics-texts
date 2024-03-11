@@ -1,0 +1,115 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #8832: The 26th anniversary outburst of jet-driving symbiotic binary MWC 560: results from Chandra, Swift, and optical spectroscopy </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:37 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=8831">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=8833">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.8832%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">The 26th anniversary outburst of jet-driving symbiotic binary MWC 560: results from Chandra, Swift, and optical spectroscopy</h1></CENTER>
+<P ALIGN=CENTER>ATel #8832; <EM> <STRONG><A HREF="mailto:jeno@astro.columbia.edu">Adrian B. Lucy, J. L. Sokoloski (Columbia), U. Munari (INAF Padova), N. P. M. Kuin (UCL MSSL, Swift), M. J. Darnley (LJMU), G. J. M. Luna (IAFE), C. Knigge (Southampton), P. Valisa, A. Milani (ANS)</A></STRONG><BR> on <STRONG>17 Mar 2016; 00:54 UT</STRONG><BR><EM>Credential Certification: Jennifer L. Sokoloski (jeno@astro.columbia.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, Binary, Cataclysmic Variable, Star, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=8957">8957</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> The symbiotic star MWC 560 = V694 Mon, which is believed to usually drive a jet along the line of sight (e.g., Schmid et al. 2001), is undergoing a sustained outburst (ATel #<A href=https://www.astronomerstelegram.org/?read=8653>8653</A>) rivaling its previous brightest outburst of  1990 (Tomov et al. 1990, Leibowitz and Formiggini 2015). We present initial results from a multi-wavelength observational campaign, including evidence for        dramatic enhancement in the soft (<2 keV) X-rays. </p> <p> Chandra observed the system for 24.76 ks on Mar. 8.285 and 24.76 ks on UT Mar. 9.079, detecting 5.1E-3 +/- 0.3E-3 counts/second. Preliminary models require at least two distinct spectral components, which we fit with absorbed, optically thin thermal plasmas (wabs*apec XSPEC models): a strong soft component with kT= 0.15-0.3 keV (1-sigma + systematic uncertainty confidence intervals) absorbed by a hydrogen column nH=0.35-0.8 E22cm^-2 (unabsorbed 0.1-15 keV flux = 2.3-8.9 E-13erg/cm^2/s, unabsorbed 0.1-15 keV luminosity = 1.7-6.7 E32erg/s [d/2.5 kpc]^2), and a hard component (see below for details; unabsorbed flux = 0.6-3.4 E-13erg/cm^2/s, unabsorbed luminosity = 0.45-2.5 E32erg/s [d/2.5 kpc]^2). </p>  <p> A 2007 Sept. 27 XMM spectrum obtained by Stute & Sahai (2009) showed a strong hard X-ray component, likely from the accretion disk boundary layer, and a weak soft X-ray component that they contend was from a jet shock. Our soft  component shows a temperature and absorbing column consistent with 2007, but its unabsorbed flux has been enhanced by a factor between 6 and 25. </p> <p> Meanwhile, the hard X-ray component (fixed at the kT=11.26 keV obtained by Stute & Sahai) has declined to 0.1-0.5 of its 2007 unabsorbed flux. 2.5-3.5 keV photon counts require either a decline in the column absorbing the hard component from nH=22.-35. to 1.4-5.2 E22cm^-2 between 2007 and 2016, or the addition of a kT>2.2 keV intermediate component. Both options are feasible; absorption of boundary layer X-rays is known to vary by large factors in at           least two other symbiotic stars (e.g., Nunez et al. 2015), and a shock with velocity > 1300 km/s could yield the intermediate component. </p>  <p> We obtained optical spectra at Asiago (Padova, INAF) with the 1.22m + B&C and 1.82m + Echelle, and at the Liverpool Telescope. On 2016 Mar. 8 and 10, Balmer troughs only reached up to -2100 km/s and were contiguous with their extended emission lines. Velocities exceeding -3000 km/s have not been seen in 2016. In contrast, during the 1990 outburst, detached Balmer absorption lines achieved record velocities up to -6000 km/s (Tomov et al. 1990). An optical spectrum taken at Asiago on 2007 Oct. 30, a month after the Stute & Sahai XMM spectrum, shows Balmer troughs detached from their emission lines and extending from about -850 to -2300 km/s. </p> <p> Swift UVM2 magnitudes on 2016 Mar. 2-5 varied between 10.65-11.4 on timescales of minutes to days, comparable to V and B band flickering. Swift UV grism data on Mar. 2, 5, and 9 show a 1900-2900A spectrum similar to one obtained by IUE on 1991 Jun. 10, more than a year after the 1990 outburst peak. Preliminary reductions suggest that the Mg II 2800A emission line might be unusually broad and blue relative to both outburst and non-outburst IUE spectra in the 1990s, and >20% variability between our three spectra is seen in both the Mg II line and Fe II (>2600A) emission complexes.</p> <p> UBVRI photometric and spectroscopic monitoring is continuing at Asiago and by the ANS Collaboration, with Swift taking UV spectra and UVM2 photometry   every few days through at least the end of March. We expect the evolution of MWC 560 to remain interesting for at least the next few months. </p> <p> We thank Belinda Wilkes, Neil Gehrels, and the Chandra/Swift teams for executing these DDT/ToO observations. We acknowledge with thanks the use of optical data         
+from the AAVSO. </p> </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15066 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15066> Stringent limits to the absence of flickering in V694 Mon = MWC 560 that is passing through record brightness </a></TD>
+<TR  valign=top><TD class="rnum" > 15061 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15061> Rapid spectral change in the symbiotic binary V694 Mon (MWC 560) </a></TD>
+<TR  valign=top><TD class="rnum" > 14988 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14988> The optical flickering from MWC 560 is still missing </a></TD>
+<TR  valign=top><TD class="rnum" > 14239 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14239> The symbiotic star MWC 560 - optical flickering still missing </a></TD>
+<TR  valign=top><TD class="rnum" > 12670 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12670> Swift Observatory UV Observations of the Continuing Outburst of V694 Mon </a></TD>
+<TR  valign=top><TD class="rnum" > 12231 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12231> Spectroscopic Observations of  V694 Mon (= MWC 560) during its recent outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 12227 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12227> Unpredicted outburst of the symbiotic binary V694 Mon (MWC560) </a></TD>
+<TR  valign=top><TD class="rnum" > 10281 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10281> Erratum for ATel #8957 </a></TD>
+<TR  valign=top><TD class="rnum" > 8957 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8957> Dramatic radio enhancement from the 26th anniversary outburst of jet-driving symbiotic binary MWC 560 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 8832 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=8832> The 26th anniversary outburst of jet-driving symbiotic binary MWC 560: results from Chandra, Swift, and optical spectroscopy </a></TD>
+<TR  valign=top><TD class="rnum" > 8653 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8653> An ongoing, record-breaking outburst of the unique symbiotic binary MWC 560 = V694 Mon </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,118 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15721: Photometric and spectroscopic evidence for the EX Lup nature of the ongoing outburst from V1741 Sgr (= Gaia22dtk/ZTF18abfogsw/SPICY 71482) </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:12 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15720">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15722">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15721%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Photometric and spectroscopic evidence for the EX Lup nature of the ongoing outburst from V1741 Sgr (= Gaia22dtk/ZTF18abfogsw/SPICY 71482)</h1></CENTER>
+<P ALIGN=CENTER>ATel #15721; <EM> <STRONG><A HREF="mailto:mkuhn@astro.caltech.edu">Michael A. Kuhn (Caltech), Lynne A. Hillenbrand (Caltech), Michael S. Connelley (U. of Hawaii), Viraj R. Karambelkar (Caltech), Christoffer Fremling (Caltech), Ellen Lee (U. of Hawaii), Tomas Ahumada (Caltech), Rafael S. de Souza (SHAO), Emille E. O. Ishida (U. Clermont Auvergne)</A></STRONG><BR> on <STRONG>26 Oct 2022; 02:01 UT</STRONG><BR><EM>Credential Certification: Michael Kuhn (mkuhn1@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Infra-Red, Optical, Star, Transient, Variables, Young Stellar Object, Pre-Main-Sequence Star</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+Brightening of candidate YSO <a href="http://simbad.cds.unistra.fr/simbad/sim-basic?Ident=V1741+Sgr">V1741 Sgr</a> (= <a href="https://vizier.cds.unistra.fr/viz-bin/VizieR-3?-source=J/ApJS/254/33/table1">SPICY 71482</a>) was reported as a Gaia Alert (<a href="http://gsaweb.ast.cam.ac.uk/alerts/alert/Gaia22dtk/">Gaia22dtk</a>; <a href="https://ui.adsabs.harvard.edu/abs/2021A%26A...652A..76H">Hodgkin et al. 2021</a>) based on a single-epoch (5 Sep 2022) Gaia photometric measurement. This has been confirmed by Zwicky Transient Facility (ZTF) light curves (ZTF18abfogsw) showing the source brightening and becoming bluer from g~18.5 mag to 15 mag (&Delta;g = 3.5 mag) and r~17 mag to 14 mag (&Delta;r = 3 mag). Pre-outburst, the light curves exhibited lower-level variability with standard deviations of ~0.5 mag. The current outburst started in late April 2022 (or shortly before), peaked by mid-July 2022, and has subsequently plateaued, with a 0.5 mag dip in August 2022. Although V1741 Sgr was historically observed exhibiting burst-like variability (<a href="https://ui.adsabs.harvard.edu/abs/1957ApJ...125..636W">Walker 1957</a>; <a href="https://ui.adsabs.harvard.edu/abs/1958C%26T....74..195P">Petit 1958</a>), little attention has been paid to this source in the intervening years.  
+</p> 
+ 
+<p> 
+In follow-up, we obtained spectra from IRTF/SpeX (15 Oct 2022) and Keck/LRIS (19 Oct 2022), showing that the source resembles a rapidly accreting T Tauri-type star. LiI 6707&Aring; absorption W(Li)=0.25&Aring; demonstrates stellar youth. Strong emission features in the optical spectrum include H Balmer and Paschen lines, HeI, and the CaII infrared triplet, with weak FeI and MgI also present. Forbidden lines from [OI], [NII], [CaII], and [FeII] are seen, though there is no [SII]. Lines including NaD, KI, OI, FeII, and MgI, present deeper absorption than expected from normal stellar photospheres and suggest the presence of a wind. In the infrared, which shows a blue continuum, the CO bands are in emission, as are lines from the Paschen and Brackett series, along with HeI 10830A and NaI.  
+</p> 
+ 
+<p> 
+The lightcurve amplitude and rise time, the spectroscopic emission lines, and the presence of wind absorption are all consistent with an EX Lup-type outburst for V1741 Sgr. 
+</p> 
+ 
+<p> 
+V1741 Sgr is ~0.5 degrees from the center of the young star cluster NGC 6530 (= the Lagoon Nebula), and the star's Gaia DR3 parallax = 0.795&plusmn;0.072 mas (corrected for zero-point offset; <a href="https://ui.adsabs.harvard.edu/abs/2021A%26A...649A...4L">Lindegren et al. 2021</a>) and proper motions are statistically consistent with membership in NGC 6530 (<a href="https://ui.adsabs.harvard.edu/abs/2021A%26A...651L..10K">Kuhn et al. 2021a</a>). The star was identified as a Class II YSO in the Spitzer/IRAC Candidate YSO (SPICY) catalog (<a href="https://ui.adsabs.harvard.edu/abs/2021ApJS..254...33K">Kuhn et al. 2021b</a>). 
+</p> 
+ 
+<p> 
+ZTF is led by the California Institute of Technology, US, supported by the National Science Foundation under Grant No. AST-2034437, and includes IPAC, US; Los Alamos National Laboratory, US; University of Maryland, US; the University of Wisconsin at Milwaukee, US; University of Washington, US; Oskar-Klein Center of the University of Stockholm, Sweden; DESY and Humboldt University of Berlin, Germany; Weizmann Institute of Science, Israel; and the University System of Taiwan, Taiwan. The infrared Telescope Facility is operated by the University of Hawaii under contract 80HQTR19D0030 with the National Aeronautics and Space Administration. W. M. Keck Observatory is operated as a scientific partnership among the California Institute of Technology, the University of California, and the National Aeronautics and Space Administration. The Observatory was made possible by the generous financial support of the W. M. Keck Foundation. 
+</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="https://sites.astro.caltech.edu/~lah/v1741sgr/">V1741 Sgr Figures</A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

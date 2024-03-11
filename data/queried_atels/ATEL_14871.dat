@@ -1,0 +1,138 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14871: MAXI/GSC detection of a long X-ray burst from 4U 1820-30 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:46 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14870">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14872">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14871%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC detection of a long X-ray burst from 4U 1820-30</h1></CENTER>
+<P ALIGN=CENTER>ATel #14871; <EM> <STRONG><A HREF="mailto:motoko@crab.riken.jp">M. Serino (AGU), W. Iwakiri (Chuo U.), H. Negoro, M. Nakajima, K. Kobayashi, K. Asakura, K. Seino (Nihon U.), T. Mihara, T. Tamagawa, M. Matsuoka (RIKEN), T. Sakamoto, S. Sugita, K. Komachi, A. Yoshida (AGU), Y. Tsuboi, H. Kawai, Y. Okamoto, S. Kitakoga (Chuo U.), M. Shidatsu (Ehime U.), N. Kawai, M. Niwano, R. Hosokawa (Tokyo Tech), S. Nakahira, Y. Sugawara, S. Ueno, H. Tomida, M. Ishikawa, M. Tominaga, T. Nagatsuka (JAXA), Y. Ueda, S. Yamada, S. Ogawa, K. Setoguchi, T. Yoshitake, Y. Goto, R. Uematsu (Kyoto U.), H. Tsunemi (Osaka U.), M. Yamauchi, Y. Nonaka, T. Sato, R. Hatsuda, R. Fukuoka (Miyazaki U.), T. Kawamuro (UDP/NAOJ), K. Yamaoka (Nagoya U.), Y. Kawakubo (LSU), M. Sugizaki (NAOC) </A></STRONG><BR> on <STRONG>24 Aug 2021; 12:44 UT</STRONG><BR><EM>Credential Certification: Motoko Suzuki (motoko@crab.riken.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15071">15071</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>MAXI/GSC detected a bright X-ray burst from the position consistent with that of the  
+low-mass X-ray binary 4U 1820-30 at 11:27 UT on 2021 August 23. The 4-10 keV X-ray flux 
+ averaged over the scan transit assuming a constant flux was 1868 (+104, -94) mCrab (1  
+sigma error). In the next scan transit at 13:01, the source flux was 486 +- 50 mCrab in  
+the same energy band, which was slightly higher than the persistent level (~200 mCrab).  
+There was no significant excess flux in the previous transit at 09:55 UT.  
+Because a burst like profile was not seen during the scan transit at 11:27, it suggests that the  
+burst had already started before the scan transit at 11:27.  
+Assuming that the persistent emission did not change during the burst, we extracted the 
+spectrum from 4 consecutive scans just before the burst as the persistent emission and 
+included it in the fitting of the burst spectrum extracted from each scan. The absorbed blackbody 
+ model fit to the spectra of the first and the second scan transits in the  
+2-20 keV band gives the blackbody temperature of 2.4 (+0.3, -0.2) keV and 1.6 (+0.5,  
+-0.4) keV, respectively. Here, the hydrogen column density was fixed at 2.7 &times; 
+ 10<sup>21</sup> cm<sup>-2</sup> (Krim et al. 2009, ATel #<A href=https://www.astronomerstelegram.org/?read=2071>2071</A>).  
+Assuming source distance of 7.6 kpc (Kuulkers et al. 2003),  
+the bolometric source luminosity at the first scan was 2.8 (+0.4, -0.3) &times;  
+10<sup>38</sup> erg/s, which was 74% of empirical Eddington limit for a He type-I X-ray 
+ burst (3.8 &times; 10<sup>38</sup> erg/s; Kuulkers et al. 2003). The e-folding decay  
+time calculated from the fluxes of the two scans was about 45 min.  Previously, long  
+X-ray bursts with the similar duration from this source were reported in 1999 (Strohmayer &  
+Brown, ApJ, 566, 1045, 2002) and 2010 (in 't Zand et al. 2011, ATel #<A href=https://www.astronomerstelegram.org/?read=3625>3625</A>). 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15071 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15071> MAXI/GSC detection of a new long X-ray burst from 4U 1820-30 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14871 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14871> MAXI/GSC detection of a long X-ray burst from 4U 1820-30 </a></TD>
+<TR  valign=top><TD class="rnum" > 10115 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10115> MAXI/GSC detection of peculiar soft X-ray enhancement probably from SLX 1735-269 </a></TD>
+<TR  valign=top><TD class="rnum" > 4622 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4622> MAXI/GSC detection of a possible superburst from SLX 1735-269 </a></TD>
+<TR  valign=top><TD class="rnum" > 3760 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3760> MAXI/GSC detection of a superburst from the neutron star SAX J1828.5-1037 </a></TD>
+<TR  valign=top><TD class="rnum" > 3625 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3625> MAXI and RXTE-ASM detect superburst candidate for 4U 1820-30 </a></TD>
+<TR  valign=top><TD class="rnum" > 3183 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3183> First superburst observed by INTEGRAL, from SAX J1747.0-2853 </a></TD>
+<TR  valign=top><TD class="rnum" > 2533 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2533> 4U 1820-303 is entering a low/hard X-ray state </a></TD>
+<TR  valign=top><TD class="rnum" > 2167 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2167> Detection of 27 Hz QPO and type-I X-ray burst during state transition from recent RXTE-PCA observation of 4U 1820-303 </a></TD>
+<TR  valign=top><TD class="rnum" > 2071 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2071> Swift and RXTE observe an extended low state of 4U 1820-30 </a></TD>
+<TR  valign=top><TD class="rnum" > 1340 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1340> A long burst from SLX 1735-269 detected by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 539 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=539> HETE-2 detction of Superburst from SLX 1735-269 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

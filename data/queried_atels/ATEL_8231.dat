@@ -1,0 +1,142 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #8231: NuSTAR and Swift detection of a ~600 s QPO in 4U 0115+63 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:18 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=8230">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=8232">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.8231%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NuSTAR and Swift detection of a ~600 s QPO in 4U 0115+63</h1></CENTER>
+<P ALIGN=CENTER>ATel #8231; <EM> <STRONG><A HREF="mailto:ingo.kreykenbohm@sternwarte.uni-erlangen.de">R. Ballhausen, I. Kreykenbohm, M. Kuehnel, D. Hertel, J. Wilms (Remeis-Observatory &amp; ECAP/Univ. Erlangen-Nuremberg, Germany), K. Pottschmidt, D. M. Marcu-Cheatham (CRESST/UMBC/NASA-GSFC, USA), F. Fuerst(SRL/Caltech, USA), P. Kretschmar (ESA/ESAC, Madrid, Spain), J. A. Tomsick (SSL/Univ. of California, Berkeley, USA), C. Ferrigno (ISDC, Univ. Geneva, Switzerland), A. Camero-Arranz (IEEC-CSIC, Spain), R. E. Rothschild, P. B. Hemphill (UC San Diego, USA), M. T. Wolff (NRL, USA), D. Klochkov (IAAT, Germany)</A></STRONG><BR> on <STRONG>30 Oct 2015; 22:18 UT</STRONG><BR><EM>Credential Certification: Ingo Kreykenbohm (Ingo.Kreykenbohm@sternwarte.uni-erlangen.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15967">15967</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The recurrent Be X-ray binary pulsar 4U 0115+63 is 
+currently in outburst (ATel #<A href=https://www.astronomerstelegram.org/?read=8179>8179</A>). After having reached a peak flux 
+of ~500 mCrab in the 15-50 keV Swift/BAT band during the peak, the 
+source is now declining with some flaring activity. NuSTAR observed 
+the source on 2015 October 22 during the peak of the outburst for ~15 
+ks. The mean dead-time corrected 3-79 keV NuSTAR count rate was ~350 
+cts/s per module.  In addition to the NuSTAR observation, four 2 ks 
+Swift snapshots have been performed since 2015 October 21. 
+</p> 
+<p>The NuSTAR and all Swift lightcurves show a quasi periodic variation 
+of the count rate by a factor of about 3 on a timescale of ~600 s. We 
+interpret this variation as the 2 mHz Quasi Periodic Oscillation (QPO) 
+already observed in this source by Heindl et al. (1999, ApJ, 521, L49) 
+with RXTE during the 1999 outburst. 
+</p> 
+<p> 
+4U 0115+63 is known to exhibit five cyclotron lines (Santangelo et 
+al. 1999, ApJ, 523, L85; Heindl et al. 2000, AIP Conf. Proc., 510, 
+173). The preliminary NuSTAR spectrum also clearly shows the 
+signatures of multiple cyclotron lines. 
+</p> 
+<p> 
+A second NuSTAR observation is scheduled during the declining phase 
+together with two further Swift snapshot observations. 
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15989 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15989> NuSTAR observation at the peak of the 2023 outburst of 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" > 15978 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15978> Early NICER Observations of the Historic Type II Outburst in 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" > 15975 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15975> MAXI/GSC observation of brightest outburst of the Be/X-ray binary pulsar 4U 0115+63 in 27 years </a></TD>
+<TR  valign=top><TD class="rnum" > 15967 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15967> MAXI/GSC detection of renewed activity of the Be/X-ray binary pulsar 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" > 10608 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10608> MAXI/GSC detection of onset of X-ray outburst from Be/X-ray binary pulsar 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" > 9172 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9172> Optical Photometry and Spectroscopy of V635 Cas / 4U0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" > 9159 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9159> INTEGRAL observations of the Be/X-ray binary 4U 0115+63 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 9149 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9149> MAXI/GSC detection of renewed activity of Be/X-ray binary pulsar 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 8231 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=8231> NuSTAR and Swift detection of a ~600 s QPO in 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" > 8179 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8179> MAXI/GSC detection of an onset of X-ray outburst from Be/X-ray binary pulsar 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" > 3745 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3745> Fermi GBM Detection of Renewed Activity from 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" > 3677 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3677> MAXI/GSC detection of a renewed activity from Be/X-ray binary pulsar 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" > 3434 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3434> INTEGRAL Galactic Plane Scanning shows 4U 0115+63 appearing to enter a new type-II outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 3430 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3430> MAXI/GSC detection of a brightening of X-ray binary pulsar 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" > 3408 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3408> FERMI GBM DETECTION OF A WEAK OUTBURST OF 4U 0115+63 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

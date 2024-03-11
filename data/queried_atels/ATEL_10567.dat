@@ -1,0 +1,140 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10567: Identification of XMMU J181227.8-181234 = XTE J1812-182 as a neutron star low-mass X-ray binary </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:31 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10566">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10568">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10567%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Identification of XMMU J181227.8-181234 = XTE J1812-182 as a neutron star low-mass X-ray binary</h1></CENTER>
+<P ALIGN=CENTER>ATel #10567; <EM> <STRONG><A HREF="mailto:jeanz@sron.nl">J. J.M. in &#39;t Zand (SRON), D. K. Galloway (Monash Univ.), E. Kuulkers (ESA), A. Goodwin (Monash Univ.)</A></STRONG><BR> on <STRONG>11 Jul 2017; 07:54 UT</STRONG><BR><EM>Credential Certification: Jean in' t Zand (jeanz@sron.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13581">13581</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report on an analysis of archival Rossi X-ray Timing Explorer observations of the transient XMMU 181227.8-181234 = XTE J1812-182 = 1H 1812-182, taken during an outburst in 2008 (Cackett et al. 2006, MNRAS 369, 1965; Markwardt et al. 2008, Atel #<A href=https://www.astronomerstelegram.org/?read=1685>1685</A>; Torres et al. 2008, ATel #<A href=https://www.astronomerstelegram.org/?read=1696>1696</A>). We found seven burst-like events between MJD 54717 and 54736, in the data from the Proportional Counter Array (PCA) taken during 26 observations between MJD 54699 and 54758 (2008 August 21 and October 19) with a total exposure time of 45 ks. The events have rise times shorter than 2 s, durations above the noise of about 20 seconds, e-folding decay times of about 5 s and peak intensities of up to 180+/-10 c s<sup>-1</sup>PCU<sup>-1</sup>. The outburst-averaged recurrence time between events is 1.8 hr, while the shortest separation between any pair is 18 min. 
+<p> 
+Time-resolved spectral analysis of the two highest-quality bursts reveals a net spectrum consistent with black body radiation, with a peak temperature of kT=2.6+/-0.2 keV and a peak bolometric unabsorbed flux of (3.3+/-0.2)x10<sup>-9</sup> erg s<sup>-1</sup>cm<sup>-2</sup>. We found significant evidence for cooling of the spectrum throughout the bursts. All these features are commonly found in thermonuclear (type-I) X-ray burst from accreting neutron stars. 
+<p> 
+The nearest known burst source is the transient XTE J1810-189, 0.996 degrees away (Markwardt et al. 2008, ATel #<A href=https://www.astronomerstelegram.org/?read=1443>1443</A>). This source is just within the PCA field of view and, thus, could be the origin of the bursts. The instrumental response towards XTE J1810-189 would imply a peak intensity that is roughly consistent with our measurements of the bursts detected in 2008 September. However, XTE J1810-189 was not active over that period, having concluded an outburst 3 months earlier. The last significant detection of XTE J1810-189 with the PCA during the Galactic bulge scans (Swank & Markwardt 2001, ASP Conf. Proc. 251, 94) was on MJD 54627 (2008 June 10; see link below). Thus, we attribute the bursts to XMMU J181227.8-181234, identifying it as a bursting neutron-star in a presumed low-mass X-ray binary. 
+<p> 
+The peak bolometric burst flux translates, for a typical type-I X-ray burst peak luminosity of about 10<sup>38</sup> erg s<sup>-1</sup>, to a distance of about 16 kpc. No photospheric expansion was detected, implying an upper limit for the distance of about 31 kpc for an Eddington limit of 3.8x10<sup>38</sup> erg s<sup>-1</sup> (Kuulkers et al. 2003, A&A 399, 663).  
+<p> 
+The peak persistent flux of the 2008 outburst of XMMU J181227.8-181234, according to the PCA Galactic bulge scans, is 97+/-3 c s<sup>-1</sup>PCU<sup>-1</sup> which translates to approximately 45 mCrab (or 1.3x10<sup>-9</sup> erg s<sup>-1</sup>cm<sup>-2</sup> for a Crab-like spectrum). IBIS/ISGRI observations from the INTEGRAL Galactic bulge monitoring program (ATel #<A href=https://www.astronomerstelegram.org/?read=438>438</A>) do not yield any detection, with a typical 3-sigma upper limit of 6-10 mCrab in 18-40 keV for every 3.5 hr observation. A spectral analysis of a 1.9 ksec PCA observation close to the transient outburst peak yields a soft persistent spectrum with a plasma temperature, according to the Comptonized model of Titarchuk (1994, ApJ 434, 570), of 2.6+/-0.1 keV and an optical thickness of 5.6+/-0.2. The 3-25 keV flux is (1.13+/-0.02)x10<sup>-9</sup> erg s<sup>-1</sup>cm<sup>-2</sup> and the estimated bolometric unabsorbed flux 3x10<sup>-9</sup> erg s<sup>-1</sup>cm<sup>-2</sup>. For >16 kpc, this translates to ~>25% of the Eddington limit. The 18-40 keV flux extrapolated from this spectrum is equivalent to 6 mCrab, consistent with the ISGRI upper limit. We found no evidence for burst or persistent pulsations in the data. 
+<p> 
+Given the comparatively short burst recurrence time,  the low burst peak flux and the soft persistent spectrum, we tentatively qualify this source as a transient high-luminosity distant low-mass X-ray binary.</P>
+<P ALIGN=CENTER><EM><A HREF="https://asd.gsfc.nasa.gov/Craig.Markwardt/galscan/">All light curves from the 1999-2011 PCA Galactic Bulge Scans (courtesy Craig B. Markwardt &amp; Jean Swank)</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16000 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16000> MAXI/GSC detection of an X-ray burst probably from XTE J1810-189 </a></TD>
+<TR  valign=top><TD class="rnum" > 15950 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15950>  SLX 1746-331 - corrected location for near-infrared counterpart </a></TD>
+<TR  valign=top><TD class="rnum" > 15949 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15949> Optical counterpart candidate to x-ray binary SLX 1746-331 during ongoing outburst. </a></TD>
+<TR  valign=top><TD class="rnum" > 15943 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15943> SLX 1746-331: Swift/XRT confirmation of outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 14009 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14009> Swift/XRT follow-up observation of XTE J1810-189 </a></TD>
+<TR  valign=top><TD class="rnum" > 13581 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13581> A new outburst of XTE J1812-182 detected by INTEGRAL/JEM-X </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10567 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10567> Identification of XMMU J181227.8-181234 = XTE J1812-182 as a neutron star low-mass X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 4752 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4752> MAXI/GSC detection of brightening of a transient LMXB XTE J1810-189 </a></TD>
+<TR  valign=top><TD class="rnum" > 1696 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1696> Swift/XRT imaging of XTE J1812-182 (=XMMU J181227.8-181234?) </a></TD>
+<TR  valign=top><TD class="rnum" > 1685 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1685> RXTE Detects a Transient, XTE J1812-182 ( = XMMU J181227.8-181234 ? ) </a></TD>
+<TR  valign=top><TD class="rnum" > 1662 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1662> SAX J1750.8-2900 is returning to quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 1633 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1633> Confirmation of the NIR counterparts to SLX 1746-331 and XTE J1810-189  </a></TD>
+<TR  valign=top><TD class="rnum" > 1508 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1508>  On the infrared counterpart to XTE J1810-189 </a></TD>
+<TR  valign=top><TD class="rnum" > 1490 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1490> Chandra Positions for the Neutron Star X-ray Transients XTE J1810-189 and SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" > 1472 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1472> A candidate near-infrared counterpart to SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" > 1446 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1446>  NIR counterparts in the Swift error circles of the active transients SAX J1750.8-2900 and XTE J1810-189 </a></TD>
+<TR  valign=top><TD class="rnum" > 1443 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1443> XTE J1810-189 is a Neutron Star  </a></TD>
+<TR  valign=top><TD class="rnum" > 1441 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1441> Further Swift observations of XTE J1810-189 </a></TD>
+<TR  valign=top><TD class="rnum" > 1432 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1432> Swift/XRT reports an improved position for XTE J1810-189  </a></TD>
+<TR  valign=top><TD class="rnum" > 1431 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1431> Swift localisation of SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" > 1430 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1430> XTE J1810-189 measurements by INTEGRAL and Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 1425 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1425> RXTE PCA detects a new outburst of SAX J1750.8-2900  </a></TD>
+<TR  valign=top><TD class="rnum" > 1424 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1424> RXTE PCA detects a new transient, XTE J1810-189  </a></TD>
+<TR  valign=top><TD class="rnum" > 1252 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1252> Near-infrared counterpart candidate to SLX 1746-331 </a></TD>
+<TR  valign=top><TD class="rnum" > 1237 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1237> Swift/XRT localization of SLX 1746-331 </a></TD>
+<TR  valign=top><TD class="rnum" > 1235 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1235> SLX 1746-331 In Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 143 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=143> SLX 1746-331 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

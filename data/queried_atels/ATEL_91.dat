@@ -1,0 +1,162 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #91: The XMM-Newton/RGS Spectra of the Millisecond X-ray Pulsar XTE J1751-305 in Outburst </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 16:57 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=90">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=92">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel...91%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">The XMM-Newton/RGS Spectra of the Millisecond X-ray Pulsar XTE J1751-305 in Outburst</h1></CENTER>
+<P ALIGN=CENTER>ATel #91; <EM> <STRONG><A HREF="mailto:jmm@space.mit.edu">Jon M. Miller (MIT), Mariano Mendez (SRON), Michiel van der Klis (Univ. Amsterdam), Rudy Wijnands (MIT), Rosario Gonzalez Riestra (SOC/ESA), Michael Nowak (MIT), Bryan Gaensler (Harvard-Smithsonian CfA), Deepto Chakrabarty (MIT), and Walter H . G. Lewin (MIT)</A></STRONG><BR> on <STRONG>30 Apr 2002; 19:55 UT</STRONG><BR><EM>Credential Certification:  Jon M. Miller (jmm@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+<p>We have performed a preliminary analysis of the XMM-Newton Reflection 
+Grating Spectrometer (RGS) spectra of the accreting millisecond X-ray 
+pulsar XTE J1751-305 (Markwardt and Swank, 2002, and in't Zand et 
+al. 2002, IAUC <a href="http://cfa-www.harvard.edu/iauc/07800/07867.html"> 7867 </a>; Ehle et al. 2002, IAUC <a href="http://cfa-www.harvard.edu/iauc/07800/07872.html"> 7872 </a>; Markwardt and Swank, 
+2002, IAUC <a href="http://cfa-www.harvard.edu/iauc/07800/07876.html"> 7876 </a>, Miller et al., 2002, ATEL 90).  The observation 
+started on 2002 April 07.52 and lasted for 36.0 ksec; these X-ray 
+spectra represent the first to be obtained from such a source in 
+outburst with a dispersive spectrometer.  Herein we report on the 
+time-averaged first-order spectra. 
+ 
+<p>The RGS-1 and RGS-2 spectra are strongly truncated below approximately 
+0.8 keV (wavelengths longer than 15 Angstroms) due to absorption in 
+the ISM.  To examine the spectra in fine detail, we considered the 
+first-order RGS-1 and RGS-2 spectra jointly in 3-Angstrom slices: 6-9 
+Angstroms, 9-12 Angstroms, and 12-15 Angstroms using local 
+single-component models with ISM absorption edges fixed at solar 
+values to characterize the continuum.  Plots from this analysis may be 
+obtained at: 
+ 
+<a href="http://space.mit.edu/~jmm/xtej1751_12-15.ps">http://space.mit.edu/~jmm/xtej1751_12-15.ps</a>,   
+ 
+  <a href="http://space.mit.edu/~jmm/xtej1751_9-12.ps">http://space.mit.edu/~jmm/xtej1751_9-12.ps</a>, 
+ 
+  <a href="http://space.mit.edu/~jmm/xtej1751_6-9.ps">http://space.mit.edu/~jmm/xtej1751_6-9.ps</a>. 
+ 
+<p>With the requirement that any real emission or absorption lines be 
+observed in both the RGS-1 and RGS-2 spectra, we find no evidence for 
+strong spectral lines in the time-averaged dispersed spectra (dips 
+or line-like features or breaks in the model are instrumental). 
+Considering these results with those from the EPIC-pn (Miller et al., 
+2002, ATEL 90), we can compare XTE J1751-305 to similar systems: 
+ 
+<p>Asai et al. (2000, ApJS, 131, 571) report the detection of an Fe K 
+line in the ASCA/GIS spectrum of the ultra-compact binary 4U 1820-30 
+(E = 6.6 +/- 0.1 keV, FWHM = 0.7 +0.2 -0.5 keV, EW = 31 +12 -11 eV). 
+At this centroid energy, the 95% confidence upper-limit on a line with 
+similar FWHM in the time-averaged EPIC-pn spectrum of XTE J1751-305 is 
+only 6 eV. 
+ 
+<p>At 42 minutes, the orbital period of the X-ray binary pulsar 4U 
+1626-67 is the same as for XTE J1751-305.  Schulz et al. (2001, ApJ, 
+5363, 941) find strong, broadened emission lines from Ne IX and Ne X 
+in a Chandra HETGS spectrum of 4U 1626-67 (for Ne X at 12.13 
+Angstroms: FHWM = 2860 +/- 330 km/s, Flux = 8.15 +/- 0.93 E-5 ph cm^-2 
+s^-1).  Assuming a line with similar width within 0.1 Angstroms of 
+12.13 A, the 95% confidence upper-limit on the flux from a Ne X 
+emission line in the time-average RGS spectra of XTE J1751-305 is 8.8 
+E-5 ph cm^-2 s^-1, but such a feature is only suggested at the 2.6 
+sigma level of confidence in XTE J1751-305. 
+ 
+<p>Previous studies have found that Ne may be over-abundant in 4U 
+0614+091 (Juett et al., 2001, ApJ, 560, L59) and 4U 1626-67 (Schulz et 
+al., 2001).  The 95% confidence upper-limit on the abundance of Ne in 
+the time-averaged RGS spectra indicates that Ne is 23% under-abundant 
+in this system [we have assumed a solar abundance relative to hydrogen 
+as per Morrison and McCammon (1983, ApJ, 270, 119) and cross-sections 
+as per Verner et al. (1993, ADNDT, 55, 233)]. 
+ 
+<p>Miller notes that ATEL 90 should have included Michiel van der Klis 
+(Univ. Amsterdam) in the author list. 
+ 
+ 
+
+</P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

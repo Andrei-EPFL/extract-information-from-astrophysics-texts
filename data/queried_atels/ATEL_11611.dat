@@ -1,0 +1,137 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11611: X-ray spectral hardening and radio non-detection of MAXI J1535-571 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:03 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11610">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11612">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11611%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">X-ray spectral hardening and radio non-detection of MAXI J1535-571</h1></CENTER>
+<P ALIGN=CENTER>ATel #11611; <EM> <STRONG><A HREF="mailto:t.d.russell@uva.nl">T. D. Russell, S. Rapisarda (UvA). D. Altamirano (U. Southampton), J. C. A. Miller-Jones, R. Plotkin (ICRAR-Curtin), A. J. Tetarenko, G. R. Sivakoff (U. Alberta) and the JACPOT XRB collaboration</A></STRONG><BR> on <STRONG>5 May 2018; 12:35 UT</STRONG><BR><EM>Credential Certification: Thomas Russell (t.d.russell@uva.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11652">11652</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11682">11682</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>MAXI J1535-571 (ATels #<A href=https://www.astronomerstelegram.org/?read=10699>10699</A>, #<A href=https://www.astronomerstelegram.org/?read=10700>10700</A>, #<A href=https://www.astronomerstelegram.org/?read=10702>10702</A>, #<A href=https://www.astronomerstelegram.org/?read=10704>10704</A>, #<A href=https://www.astronomerstelegram.org/?read=10708>10708</A>, #<A href=https://www.astronomerstelegram.org/?read=10711>10711</A>, #<A href=https://www.astronomerstelegram.org/?read=10716>10716</A>) has been in a soft X-ray spectral state since late November (ATel #<A href=https://www.astronomerstelegram.org/?read=11020>11020</A>). The source has remained in this soft state down to X-ray luminosities much lower than typically seen (ATel #<A href=https://www.astronomerstelegram.org/?read=11568>11568</A>), and is currently below MAXI and BAT sensitivity limits. However, recent Swift-XRT observations (taken on 2018 April 26, April 30 and May 02, MJDs 58232, 58234 and 58240, respectively) show that the X-ray spectrum has now evolved significantly. The observations show a significant decrease in the soft X-ray emission and an increase in the hard X-ray emission. 
+ 
+<p>We measure a (3-7 keV)/(1-3 keV) colour ratio of 0.21+/-0.07, 0.9+/-0.3  and 3.8+/-1.4 on April 26, April 30 and May 02, respectively. We fit these three epochs with a simple absorbed power law with the N<sub>H</sub> fixed to 4.4E22 cm<sup>-2</sup> (determined by joint fitting these epochs with other higher signal-to-noise observations taken in the week preceding these marked spectral changes), to highlight changes in the spectrum. We find that the soft X-ray flux reduced steadily from ~2.7E-12 ergs/cm<sup>2</sup>/s to ~5.9E-13 ergs/cm<sup>2</sup>/s (absorbed 1-3 keV) over the observations, while the hard X-ray flux increased from ~5.7E-13 ergs/cm<sup>2</sup>/s to ~2.2E-12 ergs/cm<sup>2</sup>/s (absorbed 3-7 keV). Over these dates, the X-ray photon index evolved from 5+/-1 to 3.7+/-0.8, and then 1.6+/-0.6. We note that while there is an obvious trend in the data, the values of the absorbed fluxes and photon indices are poorly constrained (due to low count rates and a high degeneracy with the line-of-sight absorption, which has errors of 1.1E22 cm<sup>-2</sup> in our joint fitting). The addition of a disk blackbody component (which is preferred for the April 26 data) does not change the observed trend. 
+ 
+<p>Following this X-ray hardening, we performed ATCA radio observations of the source on 2018 May 03 21:46:09.9 UT to 22:39:09.9 UT (MJD 58241.92 +/- 0.02). These observations were taken simultaneously at 5.5 and 9.0 GHz, with a bandwidth of 2 GHz at each frequency. 1934-638 and 1520-58 were used for primary flux and phase calibration, respectively. The data were reduced and imaged following standard procedures in CASA (v4.7.2; McMullin et al. 2007). Imaging was carried out using natural weighting to maximise sensitivity.  
+ 
+<p>The radio counterpart was not detected at either frequency, with 3-sigma upper-limits of 165 uJy/beam at 5.5 GHz and 141 uJy/beam at 9 GHz. Stacking the two frequencies provides a 3-sigma upper-limit of 117 uJy/beam. A radio non-detection does not rule out an accretion state transition, as the compact jet typically switches on a few days later than the X-ray spectral changes, which themselves lag the change in X-ray timing properties by a few days (Kalemci et al. 2013). 
+ 
+<p>We will continue to monitor MAXI J1535-571 at radio frequencies. Further multiwavelength monitoring is strongly encouraged. 
+ 
+<p>We thank Swift and ATCA for scheduling these observations. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12780 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12780> X-ray non-detection of black hole transient MAXI J1535-571 </a></TD>
+<TR  valign=top><TD class="rnum" > 11884 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11884> INTEGRAL detects re-brightening of the black hole candidate MAXI J1535-571 </a></TD>
+<TR  valign=top><TD class="rnum" > 11682 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11682> MAXI/GSC detection of an undergoing soft-to-hard state transition of MAXI J1535-571 </a></TD>
+<TR  valign=top><TD class="rnum" > 11652 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11652> Re-brightening of the black hole candidate MAXI J1535-571 as it transitioned back to the soft state </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11611 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11611> X-ray spectral hardening and radio non-detection of MAXI J1535-571 </a></TD>
+<TR  valign=top><TD class="rnum" > 11568 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11568> Rapidly fading the black hole X-ray nova MAXI J1535-571 from MAXI/GSC observations </a></TD>
+<TR  valign=top><TD class="rnum" > 11020 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11020> MAXI J1535-571 currently shows softest spectrum </a></TD>
+<TR  valign=top><TD class="rnum" > 10899 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10899> Radio re-brightening of MAXI J1535-571 as it transitions back towards the hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 10816 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10816> Brackett-Gamma emission in MAXI J1535-571 </a></TD>
+<TR  valign=top><TD class="rnum" > 10768 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10768> Initial NICER observations of a broadened iron line and QPOs in MAXI J1535â571 </a></TD>
+<TR  valign=top><TD class="rnum" > 10761 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10761> MAXI/GSC observations indicate further softening of MAXI J1535-571 toward the high/soft state </a></TD>
+<TR  valign=top><TD class="rnum" > 10745 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10745> Extremely Bright Radio and (Sub-)Millimetre Detections of MAXI J1535-571 </a></TD>
+<TR  valign=top><TD class="rnum" > 10734 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10734> Detection of the low-frequency QPOs in MAXI J1535-571 </a></TD>
+<TR  valign=top><TD class="rnum" > 10731 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10731> Swift/XRT sees MAXI J1535-571 brightening and softening </a></TD>
+<TR  valign=top><TD class="rnum" > 10729 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10729> MAXI/GSC detects an X-ray spectral softening of the X-ray transient MAXI J1535-571 </a></TD>
+<TR  valign=top><TD class="rnum" > 10716 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10716> The near-infrared counterpart of X-ray transient MAXI J1535-571 </a></TD>
+<TR  valign=top><TD class="rnum" > 10714 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10714> MAXI J1535-571 (Candidate Black Hole X-ray Binary): Coordination </a></TD>
+<TR  valign=top><TD class="rnum" > 10711 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10711> ATCA radio detection of MAXI J1535-571 indicates it is a strong black hole X-ray binary candidate </a></TD>
+<TR  valign=top><TD class="rnum" > 10708 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10708> Further brightening of the X-ray transient MAXI J1535-571, suggesting the presence of a black hole </a></TD>
+<TR  valign=top><TD class="rnum" > 10704 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10704> Erratum to ATel #10702: MAXI J1535-571 optical counterpart coordinates </a></TD>
+<TR  valign=top><TD class="rnum" > 10702 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10702> Discovery of the optical counterpart of MAXI J1535-571 </a></TD>
+<TR  valign=top><TD class="rnum" > 10700 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10700> MAXI J1535-571: Swift detection and localization </a></TD>
+<TR  valign=top><TD class="rnum" > 10699 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10699> MAXI/GSC discovery of a new hard X-ray transient MAXI J1535-571 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

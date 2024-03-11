@@ -1,0 +1,118 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12672: NICER detects X-rays from the direction of the Type Ia supernova AT2019daj </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:36 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12671">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12673">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12672%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NICER detects X-rays from the direction of the Type Ia supernova AT2019daj</h1></CENTER>
+<P ALIGN=CENTER>ATel #12672; <EM> <STRONG><A HREF="mailto:drreddy@mit.edu">Dheeraj Pasham (MIT), Michael Loewenstein (NASA/GSFC/UMBC), Keith Gendreau (NASA/GSFC), Zaven Arzoumanian (NASA/GSFC), Jon M. Miller (U. of Michigan), Michael Corcoran (NASA/GSFC), Paul S. Ray (NRL), Ron Remillard (MIT), Teruaki Enoto (Kyoto Univ.), Kenji Hamaguchi (NASA/GSFC), Tod E. Strohmayer (NASA/GSFC), Andrew Fabian (U. of Cambridge), Deepto Chakrabarty (MIT)</A></STRONG><BR> on <STRONG>19 Apr 2019; 17:28 UT</STRONG><BR><EM>Credential Certification: Dheeraj Pasham (drreddy@mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Supernovae</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12686">12686</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The transient <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019daj>AT2019daj</a> (MASTER OT J140518.22-395309.9 or ATLAS2019eti) was first detected by the ATLAS sky survey on 2019-03-27 UT, and was later independently detected by the MASTER Global Robotic Net survey on 2019-04-09.07809 UT (GCN #<A href=http://gcn.nasa.gov/circulars/24076>24076</A>; ATel #<A href=https://www.astronomerstelegram.org/?read=12644>12644</A>). As this transient was within the LIGO/VIRGO error box for event S190408an (GCN #<A href=http://gcn.nasa.gov/circulars/24069>24069</A>) NICER made several observations between 2019-04-09 and 2019-04-17 with a total exposure of approximately 23 ks. However, in the last week it has been shown that the optical transient is not related to the LIGO/VIRGO event (GCN #<A href=http://gcn.nasa.gov/circulars/24078>24078</A>), and that its optical spectrum is very similar to Type Ia supernovae two to three weeks after maximum (https://wis-tns.weizmann.ac.il/object/2019daj).  
+ 
+<p> 
+Our NICER observations centered on the target clearly reveal the presence of a soft X-ray source, with background-subtracted countrate ~ 0.5 cts/sec. We modeled the average X-ray spectrum with a continuum-only emission spectrum from collisionally ionized diffuse gas (nlapec in XSPEC with best fit kT=0.2 keV) plus five Gaussians, absorbed by the intervening Galactic column density of NH, and this yielded a good fit with a reduced chi-square of 62 for 89 degrees of freedom. The best-fit (local-frame) energies of the Gaussians are 0.350, 0.766, 0.894, 0.673, and 0.574 keV, corresponding to the energies of C VI L-alpha, O VIII L-beta, Ne IX He-alpha,  O VIII L-alpha+O VII He-beta, and O VII He-alpha, respectively. Assuming a redshift of 0.038 derived from the optical spectrum implies an unabsorbed X-ray (0.3-2.0 keV) luminosity of ~2x10e42 erg/sec. This is a factor >100 higher than the X-ray luminosity of the only Type 1a SN detected in X-rays thus far (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2012ca>AT2012ca</a>; Bochenek et al. 2018). Good fits may also be obtained with equilibrium or non-equilibrium thermal plasma models; these require large blueshifts with respect to the optical spectrum (z<0.015 for the variable abundance non-equilibrium model).   
+ 
+<p> 
+It is currently unclear whether the X-rays are from the Type 1a SN or from another, foreground transient unrelated to it. We have requested a 1 ks ToO observation with Swift/XRT to obtain a better X-ray localization. NICER is planning several observations in the coming week (see schedule here: https://heasarc.gsfc.nasa.gov/docs/nicer/schedule/), and we encourage follow-up observations at other wavelengths, especially optical spectra to track the evolution of this unusual transient.  
+ 
+<p> 
+NICER can carry out prompt follow-up observations of transients and is planning to systematically follow up alerts from LIGO and other X-ray bright extra-galactic transients in the future. 
+<p> 
+NICER is a 0.2-12 keV X-ray telescope operating on the International Space Station. The NICER mission and portions of the NICER science team activities are funded by NASA.  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12686 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12686> Soft X-rays from the direction of the Type Ia SN AT2019daj are not associated with the supernova but from foreground diffuse emission within our own Galaxy </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12672 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12672> NICER detects X-rays from the direction of the Type Ia supernova AT2019daj </a></TD>
+<TR  valign=top><TD class="rnum" > 12644 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12644> MASTER: OT Detection during   Gravitational Wave  LVC S190408an Soth Part Error Field  Inspection </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

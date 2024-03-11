@@ -1,0 +1,132 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7067: Swift follow-up observation of XTE J1859+083 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:41 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7066">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7068">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7067%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift follow-up observation of XTE J1859+083</h1></CENTER>
+<P ALIGN=CENTER>ATel #7067; <EM> <STRONG><A HREF="mailto:lilirayhk@gmail.com">K. L. Li and A. K.H. Kong (National Tsing Hua University, Taiwan)</A></STRONG><BR> on <STRONG>14 Feb 2015; 12:26 UT</STRONG><BR><EM>Credential Certification: Albert Kong (akong@phys.nthu.edu.tw)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The recent outburst of XTE J1859+083 detected by MAXI (ATel #<A href=https://www.astronomerstelegram.org/?read=7034>7034</A>) was followed-up by a 500s Swift XRT observation on 13 February 2015. A bright X-ray source is clearly detected within the XTE J1859+083 error circle derived by BeppoSAX WFC (Corbet et al. 2009). The mean corrected count rate is 5.0 +/- 0.3 cts/s, at which pile-up affects the observational results. 
+<p> 
+Using the Swift/XRT product online tool (http://www.swift.ac.uk/user_objects/), the best-fit XRT coordinates are 
+<p> 
+UVOT Enhanced Position:<br> 
+RA(J2000) = 18h 59m 01.57s (284.75654 deg)<br> 
+Dec(J2000) = +08d 14' 44.2" (8.24561 deg)<br> 
+Error radius = 1.9" (90% confidence). 
+<p> 
+The XRT spectrum can be well described by an absorbed power-law with a nH of 2.7(+1.2,-1.0)E22 cm^-2 and a photon index of 0.7 +/- 0.4. The best-fit model leads an unabsorbed flux of 7.1(+0.9,-0.8)E-10 erg cm^-2 s^-1, which is consistent with the MAXI (ATel #<A href=https://www.astronomerstelegram.org/?read=7034>7034</A>) and BAT (ATel #<A href=https://www.astronomerstelegram.org/?read=7037>7037</A>) measurements. Although a 9.80 s X-ray pulsation has been independently detected by RXTE/PCA (Marshall et al. 1999) and Fermi/GBM (ATel #<A href=https://www.astronomerstelegram.org/?read=7045>7045</A>), no pulsation signal has been found in this XRT observation. We caution that all the XRT results presented here could be biased by pile-up. 
+<p> 
+Although XTE J1859+083 was suggested to be a Be/NS binary (Corbet et al. 2009), no UVOT counterpart has been detected in the B-band, U-band, and white light images (upper limits: B > 20.21 mag; U > 19.89 mag; WL > 20.31). However, we found possible near-IR/optical counterparts in the 2MASS and USNO-B1.0 catalogs, which are 
+<p> 
+USNO-B1.0 0982-0467424 (offset: 1.1"):<br> 
+R2 = 17.37 mag<br> 
+I = 16.68 mag 
+<p> 
+2MASS 18590163+0814444 (offset: 1.0"):<br> 
+I = 14.188 +/- 0.052 mag<br> 
+J = 13.097 +/- 0.050 mag<br> 
+K = 12.471 +/- 0.038 mag 
+<p> 
+We strongly encourage optical/IR follow-up observations to confirm the counterpart.<p>  
+We thank the Swift PI, Neil Gehrels, and the Swift team for approving and scheduling this ToO observation.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 7425 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7425> INTEGRAL measures the hard X-ray spectrum of the Be/X-ray binary XTE J1859+083 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7067 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7067> Swift follow-up observation of XTE J1859+083 </a></TD>
+<TR  valign=top><TD class="rnum" > 7045 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7045> Fermi/GBM Detection of 9.80s Pulsation from XTE J1859+083 </a></TD>
+<TR  valign=top><TD class="rnum" > 7037 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7037> Swift/BAT detection of the current outburst of XTE J1859+083  </a></TD>
+<TR  valign=top><TD class="rnum" > 7034 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7034> MAXI/GSC detection of a new X-ray outburst from XTE J1859+083/MAXI J1859+082 </a></TD>
+<TR  valign=top><TD class="rnum" > 1287 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1287> Swift/XRT observation of the field of the HMXB XTEJ1859+083 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

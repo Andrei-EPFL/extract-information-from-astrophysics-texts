@@ -1,0 +1,128 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11938: ZTF Bright Transient Survey classifications </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:13 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11937">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11939">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11938%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ZTF Bright Transient Survey classifications</h1></CENTER>
+<P ALIGN=CENTER>ATel #11938; <EM> <STRONG><A HREF="mailto:fremling@caltech.edu">A. Dugas, C. Fremling, Y. Sharma, H. Ko, S. Sze, S. R. Kulkarni, R. Walters, N. Blagorodnova, J. D. Neill (Caltech), A. A. Miller (Northwestern), K. Taggart, D. A. Perley (LJMU), A. Goobar (OKC), M. L. Graham (UW) on behalf of the Zwicky Transient Facility collaboration</A></STRONG><BR> on <STRONG>11 Aug 2018; 16:46 UT</STRONG><BR><EM>Credential Certification: Christoffer Fremling (fremling@caltech.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Cataclysmic Variable, Supernovae, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+The Zwicky Transient Facility (ZTF; ATel #<A href=https://www.astronomerstelegram.org/?read=11266>11266</A>) Bright Transient Survey (BTS; ATel #<A href=https://www.astronomerstelegram.org/?read=11688>11688</A>) reports classifications of the following targets. Spectra have been obtained with the Spectral Energy Distribution Machine (SEDM) (range 350-950nm, spectral resolution R~100) mounted on the Palomar 60-inch (P60) telescope (Blagorodnova et. al. 2018, PASP, 130, 5003). Classifications were done with SNID (Blondin & Tonry, 2007, ApJ, 666, 1024). Redshifts are derived from the broad SN features (two decimal points), and from narrow SN features or host galaxy lines (three decimal points). Limits prior to detection and current magnitudes are available on the Transient Name Server (https://wis-tns.weizmann.ac.il).  
+</p> 
+<pre> 
+ Survey Name |   Disc. Name |  IAU Name |  RA (J2000) |  Dec (J2000) | Disc. date | Disc. mag | Redshift |     Class | Class. date | Notes 
+------------ | ------------ | --------- | ----------- | ------------ | ---------- | --------- | -------- |---------- | ----------- | ----- 
+ZTF18aasprui | ZTF18aasprui | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018euz>SN2018euz</a> | 16:14:33.76 | +36:56:36.23 | 2018-08-04 | 20.35 (r) |    0.038 |     SN Ia |  2018-08-04 | 
+ZTF18ablmflp |   ATLAS18thq | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018etj>SN2018etj</a> | 14:04:23.17 | +60:01:27.97 | 2018-08-04 | 18.98 (r) |    0.042 |     SN Ia |  2018-08-05 | 
+ZTF18abdffeo | ZTF18abdffeo | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018dbg>SN2018dbg</a> | 14:17:58.86 | +26:24:44.59 | 2018-06-28 | 18.43 (r) |    0.015 |   SN Ib/c |  2018-08-04 | 
+ZTF18abjsjyx | ZTF18abjsjyx | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018epm>AT2018epm</a> | 18:42:33.70 | +12:09:27.12 | 2018-07-27 | 18.04 (g) |     None |        CV |  2018-08-04 | 
+ZTF18ablfqxm | ZTF18ablfqxm | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018enh>AT2018enh</a> | 23:47:47.78 | +53:13:50.00 | 2018-08-01 | 20.01 (g) |     None |        CV |  2018-08-03 | 
+ZTF18abjsrdz | ZTF18abjsrdz | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018ene>AT2018ene</a> | 20:07:48.29 | +13:17:11.25 | 2018-07-27 | 17.53 (r) |     None |        CV |  2018-08-03 | 
+ZTF18abllrvn |   ATLAS18qgs | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018cgv>AT2018cgv</a> | 18:09:29.06 | +26:50:44.68 | 2018-07-15 | 20.84 (r) |     None |        CV |  2018-08-04 | 
+ZTF18abjsdwi | ZTF18abjsdwi | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018emk>AT2018emk</a> | 17:45:12.15 | +14:54:55.17 | 2018-07-27 | 18.04 (g) |     None |        CV |  2018-08-05 | 
+ZTF18abfzixe |   ATLAS18sir | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018eam>SN2018eam</a> | 16:01:57.95 | +29:24:53.67 | 2018-07-12 | 18.90 (r) |    0.034 |    SN IIP |  2018-08-06 | (1) 
+ZTF18ablvazp | ZTF18ablvazp | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018euc>AT2018euc</a> |  0:02:06.15 | +49:26:06.48 | 2018-08-07 | 17.76 (r) |     None |        CV |  2018-08-08 | 
+ZTF18aaoxryq | ZTF18aaoxryq | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018ert>SN2018ert</a> | 16:35:22.54 | +22:28:06.22 | 2018-07-07 | 19.60 (g) |    0.094 |     SN Ia |  2018-08-07 | 
+ZTF18abjtger | ZTF18abjtger | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018err>SN2018err</a> | 15:36:53.09 | +66:03:29.10 | 2018-07-25 | 19.61 (g) |    0.106 |     SN Ia |  2018-08-07 | 
+ZTF18abkjnqy | ZTF18abkjnqy | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018erw>SN2018erw</a> | 15:35:48.14 | +21:44:19.80 | 2018-07-31 | 18.68 (r) |    0.024 |     SN Ic |  2018-08-06 | 
+ZTF18abktphg | ZTF18abktphg | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018esa>SN2018esa</a> | 22:41:02.81 | +20:43:32.02 | 2018-08-01 | 19.12 (g) |     0.07 |     SN Ia |  2018-08-07 | 
+ZTF18abjdjge | ZTF18abjdjge | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018ety>SN2018ety</a> | 14:58:46.48 | +44:40:14.45 | 2018-07-22 | 19.99 (g) |     0.13 | SN Ia-91T |  2018-08-08 | 
+ZTF18abjtgdo | ZTF18abjtgdo | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018epj>SN2018epj</a> | 15:04:23.60 | +61:37:17.21 | 2018-07-27 | 19.34 (g) |    0.074 |     SN Ia |  2018-08-10 | 
+ZTF18ablovbj | ZTF18ablovbj | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018eub>AT2018eub</a> | 23:47:08.09 | +30:50:36.62 | 2018-08-04 | 19.76 (g) |     None |        CV |  2018-08-08 | 
+</pre> 
+<p> 
+Notes: (1) Our LC shows a plateau lasting > 30 d. 
+</p> 
+<p> 
+ZTF is a project led by PI S. R. Kulkarni at Caltech (see ATEL #<A href=https://www.astronomerstelegram.org/?read=11266>11266</A>), and includes IPAC; WIS, Israel; OKC, Sweden; JSI/UMd, USA; UW,USA; DESY, Germany; NRC, Taiwan; UW Milwaukee, USA and LANL USA. ZTF acknowledges the generous support of the NSF under AST MSIP Grant No 1440341. Alert distribution service provided by DIRAC@UW. Alert filtering is being undertaken by the GROWTH marshal system, supported by NSF PIRE grant 1545949.  
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

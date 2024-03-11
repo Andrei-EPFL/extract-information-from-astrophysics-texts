@@ -1,0 +1,112 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13305: MAXI/GSC detection of large X-ray burst from 1A 1246-588 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:56 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13304">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13306">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13305%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC detection of large X-ray burst from 1A 1246-588</h1></CENTER>
+<P ALIGN=CENTER>ATel #13305; <EM> <STRONG><A HREF="mailto:iwakiri@phys.chuo-u.ac.jp">W. Iwakiri (Chuo U.),  K. Gendreau, Z. Arzoumanian (NASA/GSFC), John Pope (KBRwyle), H. Negoro, M. Nakajima, W. Maruyama, M. Aoki, K. Kobayashi, R. Takagi (Nihon U.),  T. Mihara, C. Guo, Y. Zhou, T. Tamagawa, M. Matsuoka (RIKEN),  T. Sakamoto, M. Serino, S. Sugita, H. Nishida, A. Yoshida (AGU),  Y. Tsuboi, R. Sasaki, H. Kawai, T. Sato (Chuo U.),  M. Shidatsu (Ehime U.), N. Kawai, M. Oeda, K. Shiraishi (Tokyo Tech),  S. Nakahira, Y. Sugawara, S. Ueno, H. Tomida, M. Ishikawa, R. Shimomukai, M. Tominaga (JAXA),  Y. Ueda, A. Tanimoto, S. Yamada, S. Ogawa, K. Setoguchi, T. Yoshitake, T. Enoto (Kyoto U.),  H. Tsunemi, T. Yoneyama, K. Asakura, S. Ide (Osaka U.),  M. Yamauchi, S. Iwahori, Y. Kurihara, K. Kurogi, K. Miike (Miyazaki U.),  T. Kawamuro (NAOJ), K. Yamaoka (Nagoya U.), Y. Kawakubo (LSU), M. Sugizaki (NAOC) </A></STRONG><BR> on <STRONG>22 Nov 2019; 02:50 UT</STRONG><BR><EM>Credential Certification: Wataru Iwakiri (wataru.iwakiri@riken.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The MAXI/GSC nova alert system detected a strong X-ray burst from LMXB 1A 1246-588 on Nov 21 00:13:31 UT. No significant decay is observed during this scan transit (about 40 sec). The spectrum is well represented by an absorbed blackbody model with a temperature 2.7(+0.2, -0.1) keV. The hydrogen column density was fixed at 4.3 x 10<sup>21</sup> cm<sup>-2</sup> (ATel #<A href=https://www.astronomerstelegram.org/?read=875>875</A>, Kong). The unabsorbed bolometric flux is 7.7(+0.6, -0.6) x 10<sup>-8</sup> erg/cm<sup>2</sup>/s. Assuming the flux reaches Eddington limit for a He type-I X-ray burst (3.8 x 10<sup>38</sup> erg/s, empirically derived by Kuulkers et al.2003), the distance to the source is 6.4 (+0.3, -0.2) kpc. There is no significant X-ray source at the next scan transit data of MAXI (92 minutes after).   
+NICER observation started at 03:21:29 with 1 ksec exposure. The NICER lightcurve shows that there is no decay episode. The obtained spectrum by NICER is well fitted by an absorbed powerlaw model with a photon index of 2.8. The best-fit hydrogen column density is about 6  x 10<sup>21</sup> cm<sup>-2</sup>. The unabsorbed X-ray flux in the 2 - 10 keV is about 7 x 10<sup>-11</sup> erg/cm<sup>2</sup>/s. The flux is almost consistent with the persistent flux of this source (Jonker et al. 2007). Therefore, the burst had ended by the time the NICER observation began (3 hours later from the MAXI detection).  
+</br> 
+1A 1246-588 is a candidate of ultracompact X-ray binary (Bassa et al. 2006). Several intermediate duration bursts (in 't Zand et al. 2005; Cumming et al.2006) from this source have been reported (ATel #<A href=https://www.astronomerstelegram.org/?read=830>830</A>, Levine et al.; ATel #<A href=https://www.astronomerstelegram.org/?read=837>837</A>, Kuulkers & Levine; GCN #<A href=http://gcn.nasa.gov/circulars/5436>5436</A> Romano et al.; ATel #<A href=https://www.astronomerstelegram.org/?read=875>875</A>, Kong; ATel #<A href=https://www.astronomerstelegram.org/?read=3482>3482</A>, Serino at al. ). Although we provide only upper limits of the duration of the burst (it is longer than 40 sec), this event is a possibly new intermediate duration burst  from 1A 1246-588. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 13305 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13305> MAXI/GSC detection of large X-ray burst from 1A 1246-588 </a></TD>
+<TR  valign=top><TD class="rnum" > 3482 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3482> MAXI/GSC detection of an X-ray burst from 1A 1246-588 </a></TD>
+<TR  valign=top><TD class="rnum" > 875 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=875> Swift XRT observation of an X-ray burst of 1A 1246-588 </a></TD>
+<TR  valign=top><TD class="rnum" > 837 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=837> Flare in 1A 1246-588 is an Eddington-limited type I X-ray burst </a></TD>
+<TR  valign=top><TD class="rnum" > 830 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=830> Unusual Strong Hard Flare or Burst in 1A 1246-588 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

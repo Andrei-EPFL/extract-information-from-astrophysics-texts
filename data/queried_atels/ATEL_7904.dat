@@ -1,0 +1,135 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7904: Swift/XRT suggests a faint soft state in the 2015 outburst of V4641 Sgr </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:08 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7903">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7905">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7904%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT suggests a faint soft state in the 2015 outburst of V4641 Sgr</h1></CENTER>
+<P ALIGN=CENTER>ATel #7904; <EM> <STRONG><A HREF="mailto:bahramia@ualberta.ca">A. Bahramian (Alberta), D. Altamirano (Southampton), C. Heinke (Alberta), M. Middleton (Cambridge), G. Sivakoff, B. Tetarenko (Alberta) on behalf of a larger XRB collaboration</A></STRONG><BR> on <STRONG>12 Aug 2015; 15:03 UT</STRONG><BR><EM>Credential Certification: Arash Bahramian (bahramia@ualberta.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=7908">7908</a>,   <A HREF="https://www.astronomerstelegram.org/?read=7966">7966</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11931">11931</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>V4641 Sgr is a black hole X-ray binary with frequent outbursts over the last decade (e.g., ATel #<A href=https://www.astronomerstelegram.org/?read=1796>1796</A>, #<A href=https://www.astronomerstelegram.org/?read=2785>2785</A>, #<A href=https://www.astronomerstelegram.org/?read=5803>5803</A>). MAXI detected a new outburst of this source (ATel #<A href=https://www.astronomerstelegram.org/?read=7858>7858</A>), later confirmed with a Swift/XRT Photon Counting (PC) mode observation (ATel #<A href=https://www.astronomerstelegram.org/?read=7874>7874</A>). We have monitored V4641 with Swift/XRT in Windowed Timing (WT) mode daily for the last 9 days. The source is clearly detected in all observations, with X-ray luminosities (0.5-10 keV) between 5e35 and 5e36 erg/s (assuming the models below, and a distance of 6.2 kpc; Macdonald et al. 2014, ApJ, 784, 2). For a black hole mass of 6.4 M_solar, this corresponds to Eddington luminosity fractions of about 0.06 to 0.6%. 
+ 
+<p>We extracted spectra from all the Swift/XRT observations performed during this outburst (2015 August 2-11), using the 0.3-10 keV band for PC mode and 0.6-10.0 keV band for WT mode. As the observation is piled-up in the PC mode observation, we excluded the piled-up region following the XRT pile-up thread (http://www.swift.ac.uk/analysis/xrt/pileup.php). Due to the high source count rates of ~ 2-20 cnt/s, we only extracted grade 0 events for spectral analysis in all WT mode observations. We notice rapid variations between observations; between two observations separated by 4 hours (MJD ~ 57245), we see an increase in count rate by a factor of 5. 
+ 
+<p>We first fit all spectra simultaneously with an absorbed powerlaw (tbabs*pegpwrlw), assuming Wilms et al. (2000, ApJ 542, 914) abundances and Verner et al. (1996, ApJ, 465, 487) cross sections. We tied N_H to a single value across observations and let the photon index vary. This fit yields N_H = 5e21 cm^-2 and photon indices of 1.6 to 1.8. However, this fit shows a very high chi-squared (1268 for 391 d.o.f) and strong correlated trends in residuals in all observations. Untying N_H does not resolve this issue. Thus, this model seems inappropriate for these data. 
+ 
+<p>We then fit all spectra with an absorbed disk-blackbody model (tbabs*diskbb), tying N_H between observations while letting the inner disk temperature and model normalization vary. This gives a significantly better fit (chi-squared = 482 for 391 d.o.f). This fit yields N_H = (2.3+/-0.1)*1e21 cm, varying inner disk temperatures between 1.4 and 1.7 keV, and varying "apparent" inner disk radii between ~ 1 and 3 km (assuming a distance of 6.2 kpc and inclination angle of 70 degrees; Macdonald et al. 2014). If confirmed, a soft state is rather unusual for a LMXB below 1% Eddington luminosity. However, the black hole X-ray binary 4U 1630-47 has also been observed with a soft spectrum at an Eddington fraction of 0.008% (Tomsick et al. 2014, ApJ, 791, 70). 
+ 
+<p> Inner disk radii values of <~3 km are too small for the innermost stable circular orbit of a maximally rotating 6 M_solar black hole. Perhaps we are only seeing a portion of the inner disk. This system has a high inclination (Macdonald et al. 2014), and has shown a wide range of absorbing column densities in the literature (e.g., Tomsick et al. 2014; Morningstar et al. 2014, ApJL, 786, 20). Our absorbing column density is significantly lower than these values, except for Beppo-SAX observations that suggest nearly no absorption (in't Zand et al. 2000, A&A, 357, 520). We note that the E(B-V) of this source (Macdonald et al. 2014) indicates a foreground N_H of (3.2+/-1.6)*1e21 cm^-2, consistent with our derived column density (following Bahramian et al. 2015, MNRAS, 452, 3475). 
+ 
+<p>Analysing all publicly available MAXI data, we have detected 8 outbursts or flares in V4641 Sgr (Tetarenko, B. in prep), only 3 of which are also detected by Swift/BAT. Many of these flares are outbursts with typical peak (bolometric) luminosities of a few times 10^36 ergs/s, and durations lasting between ~6-328 days. If V4641 Sgr often undergoes soft spectrum outbursts, this may explain the relative lack of Swift/BAT detections of this source. 
+ 
+<p>We thank the Swift team for rapid scheduling of our observations.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15014 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15014> MASTER multi-wavelength and polarization observations of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 14968 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14968> MAXI/GSC detection of X-ray brightening from V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13547 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13547> INTEGRAL/JEM-X detection of X-ray activity from V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13471 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13471> MeerKAT radio non-detection of the black hole transient V4641 Sgr during its outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 13443 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13443> NICER observations of the new outburst of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13437 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13437> Kanata optical/near-infrared observations of a black hole X-ray binary V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13431 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13431> A new outburst of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 11949 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11949> Optical follow-up observations of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 11931 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11931> MAXI/GSC detection of a weak outburst from V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 7966 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7966> V4641 Sgr appears to have transitioned to a highly radio-quiet non-thermal accretion state </a></TD>
+<TR  valign=top><TD class="rnum" > 7908 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7908> Radio non-detection of V4641 Sgr implies jet quenching in a low-luminosity soft state </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7904 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7904> Swift/XRT suggests a faint soft state in the 2015 outburst of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 7874 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7874> Swift follow-up observations of the new outburst of the black hole candidate V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 7858 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7858> MAXI/GSC detection of renewed activity of the black hole candidate V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 5836 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5836> Optical and near-infrared follow-up observations of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 5803 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5803> MAXI/GSC detection of a renewed X-ray activity of the black hole candidate V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 2892 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2892> Swift/XRT and RXTE/PCA detects an increasing X-ray flux of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 2832 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2832> Swift and RATAN-600 monitoring of V4641 Sgr in a weak outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2785 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2785> RXTE/PCA and Swift/XRT detect an outburst of the black hole binary V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 1796 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1796> Swift XRT observations of the black hole binary V4641 Sgr  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,111 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11871: Possible SGR-like bursts and X-ray brightening from the magnetar 1RXS J170849.0-400910 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:11 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11870">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11872">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11871%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Possible SGR-like bursts and X-ray brightening from the magnetar 1RXS J170849.0-400910</h1></CENTER>
+<P ALIGN=CENTER>ATel #11871; <EM> <STRONG><A HREF="mailto:gyounes@gwu.edu">George Younes (The George Washington University)</A></STRONG><BR> on <STRONG>19 Jul 2018; 14:58 UT</STRONG><BR><EM>Credential Certification: George Younes (gyounes@email.gwu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Neutron Star, Magnetar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11873">11873</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Fermi GBM triggered on 2 bright SGR-like bursts on 2018 July 5th (GCN #<A href=http://gcn.nasa.gov/circulars/22905>22905</A>). The two bursts were separated by 19 minutes, and locate to the same area in the sky, indicating a common origin. The 3 sigma contour of the first and brightest burst location encompass 2 known magnetars, CXOU J171405.7-381031 (Takuro et al. 2010) and 1RXS J170849.0-400910 (Israel et al. 1999). The latter is monitored by XRT with 1 observation every 20 days on average. We analyzed the first (and currently only) XRT observation of 1RXS J170849.0-400910 that is taken after the GBM triggers (obsID 00035318161, observation date 2018 July 17). We find an absorption corrected 0.5-10 keV flux of about (3.6\pm0.4)e-10 erg/s/cm2. This flux level is a factor 2 to 3 brighter than its historic flux (Campana et al. 2007, Scholz et al. 2014). We also analyzed three Swift XRT observations from the source taken prior to the 2 GBM bursts (obs IDs 00035318157, 00035318159, 00035318160), the last of which was taken on 2018 June 27. We fit all spectra simultaneously and find that the 3 observations prior to the GBM triggers are consistent with the same flux level of about (2.0\pm0.2)e-10 erg/s/cm2, 80% dimmer than the current value from the source. We conclude that the brightening in the magnetar 1RXS J170849.0-400910 is likely real and took place subsequent to June 27. Further, the brightening is accompanied by a marginal hardening of the spectrum.</p> 
+ 
+<p>Given the location of the 2 bursts in the sky and the contemporaneous detection of X-ray brightening from 1RXS J170849.0-400910, we conclude that these 2 events are likely associated. We note that such bright bursts, if indeed related to 1RXS J170849.0-400910, are detected from this magnetar for the first time (see also ATEL#<A href=https://www.astronomerstelegram.org/?read=10107>10107</A>).</p> 
+ 
+<p>We strongly encourage X-ray and multi-wavelength follow-up observations of the source to cover its first reported outburst.</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13782 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13782> Correction to the ATel 13780: Previous burst activities of 1RXS J1708-4009 </a></TD>
+<TR  valign=top><TD class="rnum" > 11873 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11873> Retraction of ATEL #11871 (brightening of 1RXS J170849.0-400910) </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11871 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11871> Possible SGR-like bursts and X-ray brightening from the magnetar 1RXS J170849.0-400910 </a></TD>
+<TR  valign=top><TD class="rnum" > 10107 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10107> A magnetar-like burst from 1RXS J170849.0-400910 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

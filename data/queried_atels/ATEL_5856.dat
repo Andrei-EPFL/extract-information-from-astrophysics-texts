@@ -1,0 +1,130 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5856: Orbital parameters and spin evolution of RX J0520.5-6932 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:04 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5855">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5857">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5856%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Orbital parameters and spin evolution of RX J0520.5-6932</h1></CENTER>
+<P ALIGN=CENTER>ATel #5856; <EM> <STRONG><A HREF="mailto:matthias.kuehnel@sternwarte.uni-erlangen.de">M. Kuehnel (Remeis-Observatory &amp; ECAP, Univ. Erlangen), M. H. Finger (USRA), F. Fuerst (Caltech-SRL), K. Pottschmidt (CRESST-UMBC/NASA-GSFC), F. Haberl (MPE, Garching), and J. Wilms (Remeis-Observatory &amp; ECAP, Univ. Erlangen)</A></STRONG><BR> on <STRONG>6 Feb 2014; 17:59 UT</STRONG><BR><EM>Credential Certification: Joern Wilms (j.wilms@sternwarte.uni-erlangen.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The LMC X-ray binary RX J0520.5-6932 is currently undergoing a luminous type II X-ray outburst since December 2013 (see ATel #<A href=https://www.astronomerstelegram.org/?read=5760>5760</A>). On 9 January 2014 the source reached the Eddington luminosity (ATel #<A href=https://www.astronomerstelegram.org/?read=5760>5760</A>) and hard X-rays were detected in Swift/BAT (ATel #<A href=https://www.astronomerstelegram.org/?read=5675>5675</A>) and Fermi/GBM (ATel #<A href=https://www.astronomerstelegram.org/?read=5719>5719</A>). 
+<br><br> 
+The source shows X-ray pulsations around 8.034(5) s (Vasilopoulos et al.; ATel #<A href=https://www.astronomerstelegram.org/?read=5673>5673</A>). In the period evolution of the last months measured by the GBM Pulsar Project a modulation with a period of around 25 days is visible. This period is in agreement with findings by Coe et al. (2001), who suggested an orbital period around 24.45 days based on the OGLE data of the optical companion star. 
+<br><br> 
+We have analyzed the pulse period evolution provided by the GBM pulsar project to confirm this orbital period and to derive the orbital parameters of the binary. To account for the strong spin-up of the neutron star due to accretion torques, we modelled the change of the spin-period \dot{P(t)} based on the luminosity L(t) of the source as suggested by Ghosh & Lamb (1979): 
+<br><br> 
+\dot{P(t)} = - b * (P(t)/P(t0))^2 (L(t)/L(t0))^\alpha 
+<br><br> 
+Here P(t) is the spin-period of the neutron star at the time t and b the torque strength. The normalization constants P(t0) and L(t0) at the reference time t0 are used to express b in units of s/s. After having found P(t) the spin periods are modified by applying the Doppler shift of the orbital motion. 
+<br><br> 
+We assume the source luminosity, L(t), to be proportional to the 15-50 keV count rate as measured by Swift/BAT and alpha to be 6/7 due to accretion from a disk rather than from a dense stellar wind (alpha = 1; Ghosh & Lamb, 1979). A fit of this model to the GBM-data results in a good description of the data (chi-square = 14/15dof) with the following preliminary orbital parameters (uncertainties are at the 90% confidence level): 
+<br><br> 
+Porb = 23.93(7) d<br> 
+T90 = MJD 56666.41(3) d where T90 is the time of a mean longitude of 90 degrees<br> 
+asini = 107.6(8) lt-sec<br> 
+g = e*sin(omega) = -0.023(7)<br> 
+h = e*cos(omega) = -0.017(7)<br> 
+The parameters of the pulse ephemeris are:<br> 
+P(t0) = 8.034353(13) s at t0 = MJD 56669<br> 
+b = 2.998(19) x 10^-9 s/s with L(t0) = 0.0066 cts/s/cm^2 
+<br><br> 
+A precise orbital solution will only be obtainable after the large outburst in order to understand the intrinsic spin-up and to break the parameter degeneracy introduced by the small number of data points. Nevertheless, this orbital ephemeris should allow for pulse phase resolved spectroscopy and we encourage further observation with hard X-ray telescopes.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 5856 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5856> Orbital parameters and spin evolution of RX J0520.5-6932 </a></TD>
+<TR  valign=top><TD class="rnum" > 5760 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5760> The X-ray outburst of RX J0520.5-6932 is reaching the Eddington luminosity </a></TD>
+<TR  valign=top><TD class="rnum" > 5719 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5719> Fermi/GBM hard X-ray observations of pulsation from RX J0520.5-6932 </a></TD>
+<TR  valign=top><TD class="rnum" > 5675 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5675> Swift/BAT detects hard X-ray emission from RX J0520.5-6932  </a></TD>
+<TR  valign=top><TD class="rnum" > 5673 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5673> Discovery of the spin period and a new bright outburst of RXJ0520.5-6932 </a></TD>
+<TR  valign=top><TD class="rnum" > 4748 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4748> X-ray outburst of RX J0520.5-6932, confirmed as a Be/X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

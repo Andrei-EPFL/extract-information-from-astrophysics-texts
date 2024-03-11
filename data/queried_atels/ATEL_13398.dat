@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13398: An Initial Analysis of the VLA Observation of the Nearby Supernova SN2020oi in M100 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:59 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13397">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13399">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13398%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">An Initial Analysis of the VLA Observation of the Nearby Supernova SN2020oi in M100</h1></CENTER>
+<P ALIGN=CENTER>ATel #13398; <EM> <STRONG><A HREF="mailto:assafh@mail.huji.ac.il">A. Horesh, I. Sfaradi (HUJI)</A></STRONG><BR> on <STRONG>11 Jan 2020; 00:55 UT</STRONG><BR><EM>Credential Certification: Assaf Horesh (assafh@mail.huji.ac.il)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Supernovae, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13400">13400</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13401">13401</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13448">13448</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report our initial analysis of the Jansky Very Large Array (VLA) observation of the nearby (~17 Mpc) supernova <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020oi>SN2020oi</a> in M100. <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020oi>SN2020oi</a> was discovered by the Zwicky Transient Facility (ZTF; ATel #<A href=https://www.astronomerstelegram.org/?read=11266>11266</A>), reported by the ALeRCE broker (TNS report 58241, Forster et al.), and classified as a Type Ic SN by Siebert et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=13393>13393</A>; see also ATel #<A href=https://www.astronomerstelegram.org/?read=13391>13391</A> for early photometry by Ho et al.). The VLA has initiated a public observation of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020oi>SN2020oi</a> on 2020 January 10. The observation was conducted at 10 GHz (X-band) in the D configuration. We performed an initial analysis of the data using the 3C286 as a flux calibrator and J1224+2122 as a gain calibrator.  
+<br> 
+<br> 
+The VLA image of the position of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020oi>SN2020oi</a> reveals a somewhat resolved source. Comparison to the FIRST catalog indicates two previously detected radio sources within 10â of the SN position at a peak flux level of ~3 mJy. Due to limited resolution in D configuration, the detection of radio emission from the SN cannot be determined with high confidence at this time. However, comparison of the FIRST image with the VLA image of the SN position (and the structure of the resolved emission) hints towards an additional new component north (and west) of the two radio sources previously discovered in FIRST. This may be an indication of radio emission from <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020oi>SN2020oi</a>. A more detailed analysis may help to confirm this.  
+<br> 
+<br> 
+We encourage further radio observations with the VLA and other facilities. 
+<br> 
+<br> 
+We thank the VLA and NRAO staff for scheduling and performing this public observation.  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13448 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13448> e-MERLIN radio detection of SN 2020oi at 5 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 13404 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13404> Optical spectrum of SN 2020oi (ZTF20aaelulu) </a></TD>
+<TR  valign=top><TD class="rnum" > 13401 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13401> AMI-LA 15.5 GHz Observations of the Nearby Supernova SN2020oi </a></TD>
+<TR  valign=top><TD class="rnum" > 13400 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13400> A VLA Radio Detection of Supernova SN2020oi </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13398 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13398> An Initial Analysis of the VLA Observation of the Nearby Supernova SN2020oi in M100 </a></TD>
+<TR  valign=top><TD class="rnum" > 13396 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13396> Photometric follow-up observations of ZTF20aaelulu (AT2020oi) with PROMPT3 </a></TD>
+<TR  valign=top><TD class="rnum" > 13393 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13393> Spectroscopic Classification of 2020oi with SOAR/Goodman </a></TD>
+<TR  valign=top><TD class="rnum" > 13391 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13391> Early ZTF and UVOT Observations of ZTF20aaelulu, a Supernova Candidate in M100 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

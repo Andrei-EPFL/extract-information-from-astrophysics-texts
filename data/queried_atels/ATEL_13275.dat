@@ -1,0 +1,131 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13275: ATCA radio detection of the new X-ray transient MAXI J0637-430 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:55 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13274">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13276">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13275%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ATCA radio detection of the new X-ray transient MAXI J0637-430</h1></CENTER>
+<P ALIGN=CENTER>ATel #13275; <EM> <STRONG><A HREF="mailto:t.d.russell@uva.nl"> T. D. Russell (UvA), J. C. A. Miller-Jones (ICRAR/Curtin), G. R. Sivakoff (UAlberta), A. J. Tetarenko (EAO)</A></STRONG><BR> on <STRONG>7 Nov 2019; 03:11 UT</STRONG><BR><EM>Credential Certification: Thomas Russell (t.d.russell@uva.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Black Hole, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13296">13296</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Following the discovery of the new X-ray transient MAXI J0637-430 (ATels #<A href=https://www.astronomerstelegram.org/?read=13256>13256</A>, #<A href=https://www.astronomerstelegram.org/?read=13257>13257</A>, #<A href=https://www.astronomerstelegram.org/?read=13260>13260</A>) we observed the field with the Australia Telescope Compact Array (ATCA) on 2019-11-06 between 17:23 UT and 19:55 UT (MJD 58793.78 +/- 0.05). Observations were recorded simultaneously at central frequencies of 5.5 and 9 GHz, with 2 GHz of bandwidth at each frequency. Primary bandpass and flux calibration was done using PKS 0823-500, while PKS 0629-418 was used for secondary phase calibration. The telescope was in its 750m configuration, although its isolated 6km antenna was used for this analysis. Data were edited for RFI, calibrated, and imaged following standard procedures within CASA (v5.1; McMullin et al. 2007). Imaging was carried out with a Briggs robust parameter of 0 to balance sensitivity and resolution, which provided synthesised beams of 9"x1" and 6"x0.6" at 5.5 and 9 GHz, respectively, with a position angle of 10 degrees E of N for both frequencies. 
+ 
+<p>We detected a radio source coincident with the Swift/XRT position (ATel #<A href=https://www.astronomerstelegram.org/?read=13257>13257</A>). Fitting for a point source in the image plane, we measure flux densities of 66 +/- 15 &mu;Jy at 5.5 GHz and 60 +/- 10 &mu;Jy at 9 GHz. The radio emission implies a spectral index of  &alpha; = -0.2 +/- 0.8 (where S<sub>&nu;</sub> &prop; &nu;<sup>&alpha;</sup>). Therefore, our radio detection does not discriminate between emission from a compact jet (where &alpha; &ge;0), or from a discrete ejection event in a transient jet (where &alpha; &sim; -0.7). 
+ 
+<p>We measure a 9 GHz radio position of:</br> 
+R.A. (J2000): 06:36:23.7 +/- 0.2" </br> 
+Dec. (J2000): -42:52:04.1 +/- 0.7",</br> 
+where the R.A. and Dec. errors are statistical and systematic errors added in quadrature. While our radio source position is within the errors of the reported Swift/XRT position (1.2" away), due to the uncertain nature of the radio emission, our measured position may not indicate the true source position as transient ejecta can be detected several arcseconds away from their origin. 
+ 
+<p>Our radio flux densities translate to a 5 GHz radio luminosity of &sim;7E27 (D/4kpc)<sup>2</sup> erg s<sup>-1</sup> (L<sub>r</sub> = 4 &pi; d<sup>2</sup> &nu; S<sub>&nu;</sub>). The closest in-time reported X-ray observation of MAXI J0637-430 was taken by NuSTAR on 2019-11-05 between about 14:30 and 17:30 UT, providing a 2-10 keV X-ray luminosity of &sim;3.6E36 (D/4kpc)<sup>2</sup> erg s<sup>-1</sup> (ATel #<A href=https://www.astronomerstelegram.org/?read=13270>13270</A>). The X-ray spectrum at this time (about 1 day prior to our radio observation) is soft and the rough X-ray timing characteristics are consistent with soft-state accretion around a black hole (ATel #<A href=https://www.astronomerstelegram.org/?read=13270>13270</A>). While we are unable to determine the nature of the radio jet and, therefore, cannot use the radio/X-ray plane to classify the source, from the brightness of the radio and X-ray emission MAXI J0637-430 may either be a black hole X-ray binary in a soft state (where the radio emission arises from a discrete ejection event), or a relatively radio-faint (X-ray bright) neutron star system. However, the soft X-ray state indicated by the earlier X-ray observations (ATel #<A href=https://www.astronomerstelegram.org/?read=13256>13256</A>, #<A href=https://www.astronomerstelegram.org/?read=13257>13257</A>) favour the former. 
+ 
+<p>We thank Jamie Stevens and ATCA staff for rapidly scheduling these observations. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13800 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13800> MAXI J0637-430 Not Detected by Swift in X-rays </a></TD>
+<TR  valign=top><TD class="rnum" > 13779 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13779> Fading of MAXI J0637-430 towards quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 13594 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13594> Detection of MAXI J0637-430 by the Regolith X-Ray Imaging Spectrometer (REXIS) Onboard OSIRIS-REx </a></TD>
+<TR  valign=top><TD class="rnum" > 13454 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13454> XB-NEWS detects a new optical rise during the current outburst of MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13427 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13427> Transition of MAXI J0637-430 to the Hard State Seen with NICER </a></TD>
+<TR  valign=top><TD class="rnum" > 13296 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13296> AstroSat observation of the newly discovered transient X-ray binary source: MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13295 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13295> Swift X-ray, UV and optical observations of  MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13292 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13292> Near-infrared observation of MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13291 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13291> Optical polarimetry of the soft-state low-mass X-ray binary MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13278 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13278> Optical Observations of MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13276 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13276> Optical observations of the black hole X-ray transient candidate MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13275 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13275> ATCA radio detection of the new X-ray transient MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" > 13270 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13270> A NuSTAR Observation of MAXI J0637-430: A New X-ray Transient and Likely Black Hole X-ray Binary </a></TD>
+<TR  valign=top><TD class="rnum" > 13260 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13260> Optical spectroscopy of MAXI J0637-430 confirms a new low-mass X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 13257 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13257> MAXI J0637-430: Swift localization, optical counterpart </a></TD>
+<TR  valign=top><TD class="rnum" > 13256 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13256> MAXI/GSC detection of a soft X-ray transient MAXI J0637-430 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

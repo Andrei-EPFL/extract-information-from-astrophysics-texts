@@ -1,0 +1,125 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11385: Real-time detection of an extremely high signal-to-noise ratio fast radio burst during observations of PSR J2124-3358 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:56 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11384">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11386">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11385%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Real-time detection of an extremely high signal-to-noise ratio fast radio burst during observations of PSR J2124-3358</h1></CENTER>
+<P ALIGN=CENTER>ATel #11385; <EM> <STRONG><A HREF="mailto:stefanoslowski@swin.edu.au">Oslowski, S. (SUT); Shannon, R. M. (SUT); Jameson, Andrew (SUT); Sarkissian, J. M. (CSIRO); Bailes, M. (SUT); Andreoni, I. (SUT); Bhat, N. D. R. (Curtin); Coles, W. A.(UC SD); Dai, S. (CSIRO); Dempsey, J. (CSIRO); Hobbs, G. (CSIRO); Keith, M. J. (UM); Kerr, M. (NRL); Manchester, R. N.(CSIRO); Lasky, P. D. (Monash); Levin, Y. (FI); Parthasarathy, A. (SUT); Ravi, V. (CIT); Reardon, D. J. (Monash); Rosado, P. A. (SUT); Russell, C. J. (CSIRO); Spiewak, R. (SUT); van Straten, W. (AUT); Toomey, L. (CSIRO); Wang, J. B. (XAO); Wen, L. (UWA); You, X.-P. (SU); Zhang, L. (NAOC); Zhang, S. (PMO); Zhu, X.-J. (Monash)</A></STRONG><BR> on <STRONG>9 Mar 2018; 07:40 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Stefan Oslowski (stefanoslowski@swin.edu.au)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Transient, Fast Radio Burst</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11387">11387</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>The Parkes Pulsar Timing Array (<a href="https://ui.adsabs.harvard.edu/#abs/2013PASA...30...17M">Manchester et al. 2013</a>) project monitors pulse times of arrival for 24 millisecond pulsars in the Galaxy on a fortnightly cadence using the multibeam receiver on the CSIRO 64-m Parkes Telescope. During these observations we commensally search for fast radio bursts (FRBs) using the BPSR backend and Heimdall algorithm (<a href="https://ui.adsabs.harvard.edu/#abs/2012ASPC..461...37B/">Barsdell et al.  2011</a>). We have now detected our second FRB during the commensal search since commencing in June 2017. <a href=âhttp://www.astronomerstelegram.org/?read=11046â>Astronomerâs Telegram 11046</a> describes the discovery of our first burst and the same setup was used to discover the burst described below. </p> 
+ 
+<p>On 2018-03-09 at 02:49:32.99 UTC (2018-03-09.1177429398), we detected a burst with a signal to noise ratio (S/N) of 411, at the dispersion measure (DM) of 263.47 pc cm^-3, in the field of the millisecond pulsar PSR J2124-3358 (DM = 4.60). The burst was detected in the centre beam of the receiver, which at the time was pointed at a position of (RA, DEC 21:24:43.8, -33:58:44.5). The burst width (full width at half maximum) was 0.576 ms and the early estimate of fluence is 12 Jy ms. We note that the location of the burst within the telescope beam is highly uncertain (> 0.25 deg) at the moment; consequently, the fluence measurement is biased low (<a href="https://ui.adsabs.harvard.edu/#abs/2017arXiv171011493M/">Macquart & Ekers 2017</a>). In this case the estimate of fluence is less reliable due to the dynamic range of recorded data not being sufficient and some samples overflowing (see plots). We will provide a better localisation in a separate telegram as soon as it becomes available.</p> 
+ 
+<p>This position is approximately -45.44 degrees off of the galactic plane. The galactic contribution is estimated to be 44.69 pc cm^-3 from the NE2001 model (<a href="https://ui.adsabs.harvard.edu/#abs/2002astro.ph..7156C/">Cordes & Lazio, 2001</a>) and 29.97 from the YWM16 model  (<a href="https://ui.adsabs.harvard.edu/#abs/2017ApJ...835...29Y/">Yao et al. 2017</a>). Assuming the latter model and the host contribution to the DM of 100 pc cm<sup>-3</sup>, we estimate the redshift to be 0.187.</p> 
+ 
+<p>No repetitions were seen during 64 minutes of a subsequent observation of the same field down to S/N limit of 10, nor during 31 minutes preceding the FRB 180309. Details of total amount of time on that field during the PPTA programme will be published elsewhere.</p> 
+ 
+<p>We encourage prompt follow-up with available facilities. We note that the event occurred too close to the Sun for an immediate follow-up with the SWIFT satellite.</p> 
+ 
+<p>We used the interface available at<A href="http://www.atnf.csiro.au/research/pulsar/ymw16/"> http://www.atnf.csiro.au/research/pulsar/ymw16/ </A>  to estimate the redshift.</p> 
+ 
+<p>References: 
+<a href="https://ui.adsabs.harvard.edu/#abs/2012ASPC..461...37B/">Barsdell et al. 2012</a><br>  
+<a href="https://ui.adsabs.harvard.edu/#abs/2002astro.ph..7156C/">Cordes & Lazio, 2001</a><br>  
+<a href="https://ui.adsabs.harvard.edu/#abs/2013PASA...30...17M">Manchester et al. 2013</a><br>  
+<a href="https://ui.adsabs.harvard.edu/#abs/2017arXiv171011493M/"> Macquart & Ekers 2017</a><br>  
+<a href="https://ui.adsabs.harvard.edu/#abs/2017ApJ...835...29Y/">Yao et al. 2017</a></p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://astronomy.swin.edu.au/~soslowski/FRB180309/">FRB 180309 visualisation</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11606 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11606> Upper limits on radio afterglow emission and previous outbursts for the very bright FRB180309 from observations with the Lovell Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 11387 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11387> INTEGRAL gamma-ray upper limits on FRB180309 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11385 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11385> Real-time detection of an extremely high signal-to-noise ratio fast radio burst during observations of PSR J2124-3358 </a></TD>
+<TR  valign=top><TD class="rnum" > 11046 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11046> Real-time detection of a low-latitude Fast Radio Burst during observations of PSR J1545-4550 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

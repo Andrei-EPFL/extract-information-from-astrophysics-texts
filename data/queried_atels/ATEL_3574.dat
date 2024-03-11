@@ -1,0 +1,107 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3574: Probable progenitor detection of PSN J12304185+4137498 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:53 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3573">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3575">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3574%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Probable progenitor detection of PSN J12304185+4137498</h1></CENTER>
+<P ALIGN=CENTER>ATel #3574; <EM> <STRONG><A HREF="mailto:s.smartt@qub.ac.uk">M. Fraser, R. Kotak, L. Magill, S. J. Smartt (Queens University Belfast), A. Pastorello (University of Padova)</A></STRONG><BR> on <STRONG>22 Aug 2011; 12:41 UT</STRONG><BR><EM>Credential Certification: Stephen Smartt (s.smartt@qub.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae, Transient, Variables</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We obtained 6x180s R-filter exposures of PSN J12304185+4137498 (CBET <a href="http://www.cbat.eps.harvard.edu/iau/cbet/002700/CBET002789.txt">2789</a>) with the Nordic Optical Telescope + ALFOSC on 20 August 2011. After stacking the individual frames, we aligned the image to the archival mosaic pre-explosion HST+WFPC2 F606W filter image of the region (pipeline-drizzled). Using 21 sources common to both images, we derived a geometric transformation between the two images with an rms error of 0.08". The position of PSN J12304185+4137498 was mapped onto the pre-explosion WFPC2 image using this transformation, where it was found to be within 0.14" (~1 WF pixel) of a faint source. While this is slightly outside the uncertainty of our transformation, we consider it likely that the transformation uncertainty has been underestimated (as the resolution of the ALFOSC image is much poorer than that of WFPC2). We hence suggest that the source may be the progenitor of PSN J12304185+4137498. </p> 
+ 
+<p>Photometry of the progenitor candidate with the HSTPhot package (Dolphin 2000) gives a magnitude of F606W=23.66ÃÂ±0.09 in the WFPC2 flight system. Given the distance (D=9.2 Mpc) and foreground line-of-sight extinction (A_V=0.07) towards NGC 4490, this corresponds to an absolute magnitude in F606W of -6.2.</p> 
+ 
+<p>The absolute magnitude of the progenitor candidate is fainter than the typical unextinguished magnitude of a SN impostor outside of eruption (for comparison, <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2009ip>SN 2009ip</a> had a V band absolute magnitude of -10.3, while UGC 2773 OT2009-1 had V=-7.5, Foley et al. 2011). It is however, brighter in the optical than the progenitor of the dust-enshrouded <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2008S>SN 2008S</a> (Botticella et al. 2009), which was only detected prior to explosion at mid-infrared wavelengths. Diffuse emission is seen in archival Spitzer images (PID 3360 from 3.6-8.0 microns) at the location of the transient, but there is no obvious point source at this position. The absolute magnitude of the progenitor candidate is also deemed to be too bright for that of a typical nova progenitor system. 
+</p> 
+ 
+<p>A finder chart for the progenitor candidate is available at<A href="http://star.pst.qub.ac.uk/~sne/NGC4490_progenitor.jpg"> http://star.pst.qub.ac.uk/~sne/NGC4490_progenitor.jpg </A>  The circle in the left panel is at the transformed coordinates of PSN J12304185+4137498, the radius of the circle corresponds to 3 times the uncertainty in the alignment. The cross marks show the position of the progenitor candidate as measured in the WFPC2 image. </p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,152 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3604: The neutron star transient XTE J1701-407 has returned to quiescence after a 3-year long outburst </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3603">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3605">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3604%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">The neutron star transient XTE J1701-407 has returned to quiescence after a 3-year long outburst</h1></CENTER>
+<P ALIGN=CENTER>ATel #3604; <EM> <STRONG><A HREF="mailto:degenaar@uva.nl">N. Degenaar, R. Wijnands, D. Altamirano (University of Amsterdam), E. Cackett (Cambridge), M. Linares, J. Homan and J. Fridriksson (MIT)</A></STRONG><BR> on <STRONG>29 Aug 2011; 17:24 UT</STRONG><BR><EM>Credential Certification: Nathalie Degenaar (degenaar@uva.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3654">3654</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13564">13564</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+<P> 
+The neutron star low-mass X-ray binary and long thermonuclear burst source XTE J1701-407 (ATel #<A href=https://www.astronomerstelegram.org/?read=1618>1618</A>) has been active ever since its discovery in 2008 June (ATel #<A href=https://www.astronomerstelegram.org/?read=1569>1569</A>), displaying a typical 2-10 keV luminosity of ~5E36 erg/s (assuming a distance D=5.0 kpc; ATel #<A href=https://www.astronomerstelegram.org/?read=2814>2814</A>). However, routine monitoring of the Galactic bulge with the PCA aboard RXTE (Swank & Markwardt 2001, ASP conference series 251, 94) indicates that the outburst has now ceased: the source intensity has remained below the detection limit of the PCA since 2011 August 9 (see the link provided below). 
+</P> 
+
+<P> 
+We have performed follow-up observations with the Swift/XRT to investigate the current state of XTE J1701-407. The source is clearly detected during a 2.0-ks pointing carried out on 2011 August 23, with an average (PC mode) count rate of ~3.9E-2 c/s. The XRT spectrum can be fit with a simple absorbed powerlaw with a hydrogen column density of ~(3+/-2)E22 cm-2 and a photon index of ~2.4+/-1.5. The resulting 0.5-10 keV luminosity is ~4E34 erg/s (for D=5 kpc).  
+</P> 
+
+<P> 
+XTE J1701-407 is not detected during our second Swift/XRT observation that was performed on 2011 August 27 for 1.9 ks. Applying the small number prescription of Gehrels 1986 (ApJ 303, 336), we infer a 95% confidence upper limit on the source count rate of ~5.5E-3 c/s (PC mode). Using pimms with the spectral shape found for the first Swift observation (an absorbed powerlaw with nH=3E22 cm-2 and an index of 2.4), we estimate an upper limit on the 0.5-10 keV luminosity of ~4E33 erg/s (D=5 kpc). This is a factor ~10 lower than the 0.5-10 keV luminosity measured with Swift 4 days earlier. If we instead assume a blackbody spectral shape with kT=0.2-0.3 keV, the Swift non-detection implies an upper limit on the 0.5-10 keV thermal luminosity of ~(0.6-2)E34 erg/s (D=5 kpc). 
+</P> 
+
+<P> 
+Our Swift observations confirm the decrease in intensity seen in the RXTE/PCA bulge scans and strongly suggest that XTE J1701-407 has returned to quiescence after a long outburst that persisted for ~3 years. Further X-ray observations are planned to monitor the source.  
+</P></P>
+<P ALIGN=CENTER><EM><A HREF="http://lheawww.gsfc.nasa.gov/users/craigm/galscan/html/XTE_J1701-406.html">RXTE/PCA bulge scan lightcurve of XTE_J1701-407</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13623 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13623> The X-ray transient 4U 1630-47 transitioned from the hard to soft spectral state </a></TD>
+<TR  valign=top><TD class="rnum" > 13592 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13592> Radio detection of 4U1630-47 during March 2020 outburst with MeerKAT </a></TD>
+<TR  valign=top><TD class="rnum" > 13572 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13572> Swift-BAT detection of bursts from XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 13564 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13564> INTEGRAL/GPS detections of a new outburst from 4U 1630-47 and XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 12617 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12617> MAXI/GSC detection of a bright X-ray burst from XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 11771 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11771> NICER Observation of Strong Wind Absorption in the Soft Outburst of 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 11722 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11722> A new outburst of 4U 1630-472 and its very soft X-ray spectra  </a></TD>
+<TR  valign=top><TD class="rnum" > 9515 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9515> AstroSat/LAXPC observed  4U 1630-472 on very first day of a new outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 9462 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9462> Initial Swift observations of the Aug 2016 outburst of the Black Hole Candidate 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 9427 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9427> MAXI/GSC detection of a new X-ray outburst of 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 6991 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6991> MAXI/GSC detection of a new outburst from 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 3830 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3830> MAXI/GSC detection of an outburst from a black hole candidate 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 3654 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3654> X-ray re-brightening detected from the neutron star transient XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3604 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3604> The neutron star transient XTE J1701-407 has returned to quiescence after a 3-year long outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2814 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2814> A photospheric radius-expansion burst observed from XTE J1701-407 by INTEGRAL: an update on distance </a></TD>
+<TR  valign=top><TD class="rnum" > 2370 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2370> ATCA non detection of 4U 1630-47 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2363 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2363> MAXI/GSC detection of an increase in X-ray intensity from 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 1813 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1813> Transition of H 1743-322 to the HIMS/SIMS confirmed and preliminary spectral fit results </a></TD>
+<TR  valign=top><TD class="rnum" > 1795 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1795> A Chandra Position for the Neutron Star X-ray Transient XTE J1701-407  </a></TD>
+<TR  valign=top><TD class="rnum" > 1791 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1791> XTE J1701-407 INTEGRAL and Swift observations </a></TD>
+<TR  valign=top><TD class="rnum" > 1777 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1777> Swift detects increased activity of the neutron star transient SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" > 1775 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1775> SuperAGILE detects an X-ray burst from SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" > 1726 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1726> Renewed optical and X-ray activity in IGR J00291+5934 </a></TD>
+<TR  valign=top><TD class="rnum" > 1662 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1662> SAX J1750.8-2900 is returning to quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 1635 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1635> Discovery of kilohertz QPOs in XTE J1701-407  </a></TD>
+<TR  valign=top><TD class="rnum" > 1630 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1630> Search for the infrared counterpart to XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1621 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1621> Improved X-ray position for XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1618 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1618> The cooling tail of a long X-ray burst from XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1616 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1616> Swift Detects Likely X-ray Burst from XTE J1701-407  </a></TD>
+<TR  valign=top><TD class="rnum" > 1572 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1572> Swift/XRT follow-up observation of the new X-ray source XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1569 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1569> New Source Discovered by RXTE PCA Scans: XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1110 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1110> Optical measurements of HETE J1900.1-2455 with the Large Binocular Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 1106 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1106> Increased flux of HETE J1900.1-2455 detected with both Swift/XRT and RXTE/PCA </a></TD>
+<TR  valign=top><TD class="rnum" > 1098 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1098> Swift/XRT non-detection of HETE J1900.1-2455 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

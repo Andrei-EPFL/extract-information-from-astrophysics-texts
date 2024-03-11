@@ -1,0 +1,118 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15412: Swift J073006.8-193709 / ASASSN-20kt: Radio upper limit from MeerKAT </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:02 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15411">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15413">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15412%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift J073006.8-193709 / ASASSN-20kt: Radio upper limit from MeerKAT</h1></CENTER>
+<P ALIGN=CENTER>ATel #15412; <EM> <STRONG><A HREF="mailto:hughes1@ualberta.ca">Andrew K. Hughes, Gregory R. Sivakoff (UAlberta), Rob Fender (University of Oxford), Patrick Woudt (University of Cape Town), James Miller-Jones (Curtin University) on behalf of the ThunderKAT collaboration</A></STRONG><BR> on <STRONG>1 Jun 2022; 19:58 UT</STRONG><BR><EM>Credential Certification: Gregory R Sivakoff (sivakoff@ualberta.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Binary, Cataclysmic Variable, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Swift J073006.8-193709 was detected by Swift-XRT as a new X-ray transient on 2022 May 30 from 08:13:32 to 08:39:29 UT (ATel #<A href=https://www.astronomerstelegram.org/?read=15404>15404</A>). The source is coincident with an optical source found in both the PanSTARRS-1 (PS1) and Gaia Catalogs. The PS1 catalog revealed that the coincident source underwent an optical outburst beginning on 2013 June 24-25, and ending sometime before 2014 Jan 19. Follow-up observations with Swift-XRT and Swift-UVOT on 2022 May 30 and May 31, found that the X-ray source is stable but its UV/Optical counterpart is fading (ATel #<A href=https://www.astronomerstelegram.org/?read=15409>15409</A>). Swift J073006.8-193709 has been recently associated with ASASSN-20kt, a cataclysmic variable (CV; ATel #<A href=https://www.astronomerstelegram.org/?read=15411>15411</A>). 
+ 
+<p>As part of the ThunderKAT Large Survey Programme (Fender et al. 2017, arXiv:1711.04132), we observed Swift J073006.8-193709 for 15 minutes under the X-ray binary monitoring programme with MeerKAT on 2022 May 31 12:11:32 UT, 1.15 days after the initial X-ray detection. The observation was made at a central frequency of 1.28 GHz with a bandwidth of 856 MHz. We do not detect any radio emission at the position of Swift J073006.8-193709 and report a 3-sigma upper limit of 60uJy. Assuming a flat spectral index (flux density S_&nu; &prop; &nu;^0), the upper limit of the radio luminosity is L_R,5 GHz = 3.6e26 (d/1 kpc)^2 erg/s, where d is the distance to the source. This source was targeted on the potential (now ruled out by its association with a CV) that the transient source was an X-ray binary. 
+ 
+<p>The recent Swift confirmation of this outburst reports an absorbed 0.3 - 10 keV X-ray flux of ~9e-13 erg/s/cm^2 from observations on 2022 May 30 and May 31 (ATel #<A href=https://www.astronomerstelegram.org/?read=15409>15409</A>). This corresponds to an unabsorbed 1-10 keV X-ray flux of ~9e-13 erg/s/cm^2, with an estimated 20% error (1 sigma) on this flux due to the existing constraints of the source spectrum. At nearly the same time as the radio observations, the source had a 1-10 keV X-ray luminosity of ~1e32 (d/1 kpc)^2 erg/s. 
+ 
+<p>The X-ray luminosity during an outburst is consistent with CVs previously placed on the radio-X-ray luminosity plane (e.g., SS Cyg; Russell et al. 2016, 460, 3270) if the source is at a distance of ~ 1 kpc. At this distance, a radio luminosity below the upper limit presented here is expected given the luminosities of most previously CVs detected in the radio (Coppejans and Knigge, New Astronomy Reviews, 89, 101540). 
+ 
+<p>ThunderKAT will run for 5 years and targets X-ray binaries, Cataclysmic Variables, Supernovae and Gamma-Ray Bursts. As part of this programme, we perform weekly monitoring observations of all bright, active, southern hemisphere X-ray binaries in the radio band. For further information on this programme please contact Rob Fender and/or Patrick Woudt. 
+ 
+<p>We thank the South African Radio Astronomy Observatory (SARAO) for their rapid scheduling of these observations. The MeerKAT telescope is operated by SARAO, which is a facility of the National Research Foundation, an agency of the Department of Science and Technology. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15412 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15412> Swift J073006.8-193709 / ASASSN-20kt: Radio upper limit from MeerKAT </a></TD>
+<TR  valign=top><TD class="rnum" > 15411 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15411> Potential CV association for Swift J073006.8-193709 </a></TD>
+<TR  valign=top><TD class="rnum" > 15409 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15409> Further Swift XRT and UVOT observations of Swift J073006.8-193709. </a></TD>
+<TR  valign=top><TD class="rnum" > 15404 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15404> Swift J073006.8-193709: An X-ray transient likely associated with an historical optical outburst. </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

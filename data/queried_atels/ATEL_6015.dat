@@ -1,0 +1,118 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6015: Detection of absorbed X-ray emission from TCP J17154683-3128303 by Swift </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:09 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6014">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6016">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6015%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Detection of absorbed X-ray emission from TCP J17154683-3128303 by Swift</h1></CENTER>
+<P ALIGN=CENTER>ATel #6015; <EM> <STRONG><A HREF="mailto:Erik.Kuulkers@esa.int">E. Kuulkers (ESA/ESAC), K. L. Page (U. Leicester), R. D. Saxton, J.-U. Ness (ESA/ESAC), N. P. Kuin (UCL-MSSL) &amp; J. P. Osborne (U. Leicester)</A></STRONG><BR> on <STRONG>27 Mar 2014; 14:48 UT</STRONG><BR><EM>Credential Certification: Erik Kuulkers (Erik.Kuulkers@sciops.esa.int)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Nova, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=6025">6025</a>,   <A HREF="https://www.astronomerstelegram.org/?read=6032">6032</a>,   <A HREF="https://www.astronomerstelegram.org/?read=6034">6034</a>,   <A HREF="https://www.astronomerstelegram.org/?read=6035">6035</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Swift observed a new source in Scorpius, TCP J17154683-3128303, discovered in the optical at unfiltered CCD magnitude 10.1 on UT 2014 March 26 20:22 by Nishiyama & Kabashima (no source was seen in prior optical exposures of the field on UT March 22 19:39 and March 23 20:04, with limiting unfiltered CCD magnitudes of 12.5 and 12.9, respectively;<A href="http://www.cbat.eps.harvard.edu/unconf/followups/J17154683-3128303.html"> http://www.cbat.eps.harvard.edu/unconf/followups/J17154683-3128303.html </A> ). 
+<p> 
+Two Swift snapshots, taken 7.3 and 8.4 hours after the discovery (i.e., on UT March 27 03:39-03:51 and 04:42-04:51), reveal a new, bright, X-ray source with XRT-PC (0.3-10 keV) count rates of 0.35 +/- 0.02 c/s and 0.43 +/- 0.03 c/s, respectively. The source is also seen in UVOT, with uvw1 magnitudes of 12.58 +/- 0.02 and 12.61 +/- 0.02, for the 2 snapshots, respectively. 
+<p> 
+The enhanced XRT position (Goad et al., 2007, A&A, 476, 1401; Evans et al., 2009, MNRAS, 2009, 397, 1177) is at RA, Dec (J2000.0) = 17h 15m 47s, -31d 28' 29" (90% confidence error radius of 2.1'). From the summed UVOT/uvw1 data we derive RA, Dec (J2000.0) = 17h 15m 46.8s, -31d 28' 30.2" (90% confidence error radius of 0.3"). Both are consistent with the optically reported position. 
+<p> 
+The mean X-ray spectrum can be best fit with an absorbed optically thin emission model. Using an APEC model, we derive kT = 6.4 +3.8/-2.1 keV and N_H = (5.8 +1.2/-1.0)e22 cm^-2 (C-stat: 164/216 dof; equivalent to chi^2 of 249/219 dof). A black-body or cut-off power law fit give somewhat worse fits. The Galactic N_H is about 4e21 cm^-2; this indicates most of the absorption is intrinsic to the source, and would be consistent with an (expanding) shell in a nova. 
+<p> 
+The source was covered during an XMM-Newton slew on UT 2011 March 4. No source was seen with a 0.2-12 keV 2-sigma upper limit of 0.54 c/s. This upper limit corresponds to about 0.05 c/s for the Swift XRT-PC (0.3-10 keV) assuming our best fit spectral model.  
+<p> 
+Follow-up Swift ToO observations for the next days have been approved. We thank the Swift PI, Neil Gehrels, and the Swift mission operations team for the prompt Swift observations. </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 6035 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6035> Continued Swift observations of Nova Sco 2014 (TCP J17154683-3128303) </a></TD>
+<TR  valign=top><TD class="rnum" > 6034 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6034> Optical photometry of the rapidly declining Nova Scorpii 2014  </a></TD>
+<TR  valign=top><TD class="rnum" > 6032 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6032> Near-infrared observations of  Nova Sco 2014; a likely symbiotic nova. </a></TD>
+<TR  valign=top><TD class="rnum" > 6025 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6025> TCP J17154683-3128303 = Nova Scorpius 2014 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 6015 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6015> Detection of absorbed X-ray emission from TCP J17154683-3128303 by Swift </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

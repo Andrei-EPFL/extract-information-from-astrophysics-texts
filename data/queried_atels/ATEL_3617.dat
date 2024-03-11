@@ -1,0 +1,152 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3617: ATCA radio non-detection of IGR J17361-4441 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3616">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3618">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3617%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ATCA radio non-detection of IGR J17361-4441</h1></CENTER>
+<P ALIGN=CENTER>ATel #3617; <EM> <STRONG><A HREF="mailto:Carlo.Ferrigno@unige.ch">C. Ferrigno (ISDC, Switzerland), J. Stevens (CSIRO Astronomy and Space Science, Australia), E. Bozzo (ISDC, Switzerland), T. M. Belloni (INAF - Brera Observatory, Italy), P. R. den Hartog (Stanford University HEPL, USA), F. Fontani (INAF - Arcetri Observatory, Italy), I. Kreykenbohm (Dr. Karl Remeis-Sternwarte &amp; ECAP, Germany), A. Papitto (University of Cagliari, Italy), J. Rodriguez (CEA, France)</A></STRONG><BR> on <STRONG>31 Aug 2011; 16:24 UT</STRONG><BR><EM>Credential Certification: Carlo Ferrigno (Carlo.Ferrigno@unige.ch)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Black Hole, Globular Cluster, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3627">3627</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the INTEGRAL discovery of the new hard X-ray transient IGR J17361-4441 in the Globular Cluster NGC 6388 (ATEL #<A href=https://www.astronomerstelegram.org/?read=3565>3565</A>, #<A href=https://www.astronomerstelegram.org/?read=3566>3566</A>), a target of opportunity observation with the Australian Telescope Compact Array (ATCA) was triggered.  
+ATCA observed the field centered on the 
+reported Swift/XRT position for a total exposure time of 8h in the configuration 6D (maximum baseline of 6 km). 
+The observations were conducted with centre frequencies of 5.5 GHz, 9 GHz, 17 GHz, and 19 GHz, 
+with 2 GHz bandwidth around each using the CABB correlator (Wilson et al 2011, MNRAS, in press). 
+The total integration time was about 5.3 h for the 
+2 lower frequencies (observed simultaneously) and 2.7 h for the higher 
+frequencies (observed simultaneously). 
+
+<P> 
+Natural-weighted images were made from the ATCA data, with fields-of-view (FWHM) of  
+8.5, 5.2, 2.8, and 2.5 arcmin, and synthesized beam sizes (FWHM) of 4.5&times;1.8, 2.7&times;1.1, 1.7&times;0.6, and 1.5&times;0.5 arcsec 
+at 5.5, 9, 17, and 19 GHz respectively. 
+No hint of radio emission was found within 4 arcmin from the Swift 
+position of IGR J17361-441 (ATEL #<A href=https://www.astronomerstelegram.org/?read=3566>3566</A>). The RMS noise levels achieved in the images 
+were 14.1 &mu;Jy, 19.0 &mu;Jy, 20.0 &mu;Jy, and 21.2 &mu;Jy for the 5.5, 9, 17, and 19 GHz frequencies, respectively. 
+
+<P> 
+The lack of a radio counterpart in NGC 6388 
+makes it less likely that the new transient is related to 
+the suspected intermediate massive black hole at the center of the 
+globular cluster 
+(see Nucita et al. 2008, A&A, 478, 736; Cseh et al. 2010, MNRAS, 406, 
+1049). 
+The current X-ray flux of the source (ATEL #<A href=https://www.astronomerstelegram.org/?read=3566>3566</A>) and the ATCA upper limits indeed do not favor a black hole nature for this transient, 
+as its location on the BH fundamental plane (Merloni, 2003, MNRAS, 
+345, 1057; Kording et al. 2006, A&A, 456, 439) would 
+imply a black hole mass lower than solar. 
+
+<P> 
+Assuming that the central 
+BH remained inactive and the X-ray outburst is due to another object, 
+the results of the ATCA observation would give a 3 sigma upper limit 
+on the mass of the of the BH in NGC 6388 of 600 Solar masses, roughly a factor three lower than the value reported by Cseh et al. (2010). This improvement is due to our more stringent upper limits on the radio emission. 
+
+<P> 
+A refined analysis of the ATCA data is on-going. We thank the ATCA 
+team, in particular Dr. Philip Edwards, for the very rapid scheduling 
+of our ToO observation and technical assistance. 
+
+<P> 
+Further observations at different wavelengths are strongly encouraged. 
+NGC 6388 is presently being monitored daily with Swift. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 3958 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3958> IGR J17361-4441: ~200 days of monitoring with Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 3627 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3627> Chandra localisation of IGR J17361-4441 in the globular cluster NGC 6388  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3617 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3617> ATCA radio non-detection of IGR J17361-4441 </a></TD>
+<TR  valign=top><TD class="rnum" > 3595 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3595> The transient IGR J17361-4441 in the globular cluster NGC 6388: an unusual very-faint transient X-ray binary or an outburst from an intermediate-mass black hole </a></TD>
+<TR  valign=top><TD class="rnum" > 3566 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3566> Swift/XRT localization of IGR J17361-4441 in the globular cluster NGC 6388 </a></TD>
+<TR  valign=top><TD class="rnum" > 3565 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3565> A new hard X-ray transient discovered by INTEGRAL: IGR J17361-4441 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,153 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13363: FRB191223 found at UTMOST </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:58 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13362">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13364">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13363%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">FRB191223 found at UTMOST</h1></CENTER>
+<P ALIGN=CENTER>ATel #13363; <EM> <STRONG><A HREF="mailto:vivekgupta@swin.edu.au">V. Gupta (Swinburne University of Technology &quot;SUT&quot;), M. Bailes (SUT), A. Jameson (SUT), C. Flynn (SUT), W. Farah (SUT), T. Bateman (The University of Sydney &quot;USyd&quot;), D. Campbell-Wilson (USyd), C. Day (SUT), A. Deller (SUT), A. J. Green (USyd), R. W. Hunstead (USyd), A. Mandlik (SUT),  M. E. Lower (SUT), S. Oslowski (SUT), A. Parthasarathy (SUT), D. C. Price (SUT), A. Sutherland (USyd), D. Temby (USyd), G. Torr (USyd), G. Urquhart (USyd), V. Venkatraman Krishnan (Max-Planck-Institut fuer Radioastronomie)</A></STRONG><BR> on <STRONG>23 Dec 2019; 08:24 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Vivek Gupta (vivekgupta@swin.edu.au)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Transient, Fast Radio Burst</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>At UTC 2019-12-23-04:55:31.2 (2019-12-23.205222222), we found a fast radio burst as part of the ongoing search program at the Molonglo telescope (UTMOST).</p> 
+ 
+ 
+<p>Molonglo is a 1.6 km long East-West array (Bailes et al 2017, PASA, 34, 45) and was operating in drift-scan mode, pointing at the meridian at the time of detection. Source localisation is excellent in Right Ascension (5 arcsec at 1-sigma) but poor in 
+Declination (~1.2 deg at 1-sigma) (see Caleb et al 2017 MNRAS 468, 3746).</p> 
+ 
+<p><b>FRB191223</b> was found during a blind FRB search programme in real-time using an automated GPU-accelerated/machine learning-based pipeline and the raw voltages were recorded for offline processing.</p> 
+ 
+<p>The optimal dispersion measure (DM) that maximizes the signal-to-noise ratio is: <b>665</b> pc cm^-3. The DM estimate of NE2001 model is ~59.7 pc cm^-3, and YMW16 model is ~44.9 pc cm^-3 at this position, resulting in an intergalactic excess of ~<b>605</b> pc cm^-3. The upper limit on the DM-inferred redshift is thus z ~ 0.55.</p> 
+ 
+<p>An early estimate (lower limit) of the event's apparent fluence is ~<b>108.1 Jy ms</b> (corrected for attenuation of the primary beam in the RA direction, but not in the Dec direction), with a detection signal-to-noise ratio = <b>29.4</b>.</p> 
+ 
+<p>The most likely position is <b>RA = 20:34:14.14, DEC = -75:08:54.19</b>, J2000, Galactic: Gl = 318.854777 deg, Gb = -32.6614779 deg. The 95% confidence localisation arc is as follows: (RA, DEC) in (hours, deg)</p> 
+ 
+ 
+ 
+<p>20.498042       -77.518750<br> 
+20.505189       -77.319778<br> 
+20.512114       -77.120750<br> 
+20.518828       -76.921667<br> 
+20.525339       -76.722556<br> 
+20.531658       -76.523417<br> 
+20.537792       -76.324222<br> 
+20.543747       -76.125028<br> 
+20.549533       -75.925778<br> 
+20.555156       -75.726472<br> 
+20.560625       -75.527167<br> 
+20.565942       -75.327833<br> 
+20.571117       -75.128444<br> 
+20.576153       -74.929056<br> 
+20.581058       -74.729639<br> 
+20.585833       -74.530194<br> 
+20.590489       -74.330722<br> 
+20.595025       -74.131222<br> 
+20.599447       -73.931694<br> 
+20.603761       -73.732167<br> 
+20.607969       -73.532611<br> 
+20.612075       -73.333028<br> 
+20.616083       -73.133444<br> 
+20.619994       -72.933806<br> 
+20.623817       -72.734194 </p> 
+ 
+<p>A formula describing the localisation arc is:</p> 
+ 
+ 
+<p>RA = 20.571174 + 2.61223e-2*(DEC + 75.127624) -1.79263e-3*(DEC + 75.127624)**2</p> 
+ 
+<p>where RA is in hours, Dec is in deg, and is valid in the range Dec= [-73, -77]</p> 
+ 
+<p>For the dynamic spectra, and the localisation plots, follow  
+<a href=http://astronomy.swin.edu.au/research/utmost/?p=1847>this link</a>.</p> 
+ 
+ 
+<p>Follow-up observations of the FRB are encouraged.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

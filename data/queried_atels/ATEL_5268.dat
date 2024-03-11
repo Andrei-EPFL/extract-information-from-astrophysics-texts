@@ -1,0 +1,123 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5268: Swift observations of GRB 130807A/SWIFT J1759.2-2736 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:46 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5267">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5269">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5268%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift observations of GRB 130807A/SWIFT J1759.2-2736</h1></CENTER>
+<P ALIGN=CENTER>ATel #5268; <EM> <STRONG><A HREF="mailto:andy.melandri@gmail.com">A. Melandri (INAF/OAB), D. N. Burrows (PSU), K. Page (U Leicester), J. A. Kennea (PSU), H. A. Krimm (CRESST/GSFC/NASA), P. Romano (INAF/IASFPA), S. D. Barthelmy (NASA/GSFC), D. Malesani (DARK/NBI), V. D&#39;Elia (ASI-ASDC), G. Tagliaferri (INAF-OAB), N. Gehrels (NASA/GSFC)</A></STRONG><BR> on <STRONG>13 Aug 2013; 00:29 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Jamie A. Kennea (kennea@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma-Ray Burst, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=5372">5372</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+At 10:25:43 UT on 2013 August 7th Swift/BAT triggered on and located a transient source, initially named GRB 130807A (trigger=565651; Melandri et al., GCN #<A href=http://gcn.nasa.gov/circulars/15082>15082</A>). The best available position for this source is </p> 
+ 
+<p>RA (J2000): 17h 59m 12.16s<br /> 
+Dec (J2000): -27d 36' 57.5&quot;</p> 
+ 
+<p>with an uncertainty of 3.6 arcsec (radius, 90% confidence). This location does not correspond with any known cataloged object and is close to the Galactic center (3.3 degrees from the center).</p> 
+ 
+<p>The mask-weighted BAT light curve shows an initial FRED-like peak starting at T-10 sec, peaking at T=0 sec and decaying to background by T+50 sec. This was followed by at least two more weaker peaks, one from roughly T+90 sec to T+130 sec and the second beginning at T+160 sec and continuing until the data cut off at T+243 seconds (Markwardt et al., GCN #<A href=http://gcn.nasa.gov/circulars/15083>15083</A>). The two later peaks are coincident with flares seen in the Swift/XRT data. From the BAT point of view, the detection is consistent either with a long, moderately soft burst, or with a Galactic source.</p> 
+ 
+<p>The XRT light curve showed initially some flare activity between ~10 and ~100 cts/s during the first 300 s. At late times (t>3000s) the source became much fainter, rising from a count rate of ~0.015 c/s after ~3 ks to a maximum of ~0.06 c/s at ~10 ks (with slope alpha of -1.23 (+ 0.44, -0.27), F &prop; t<sup>-&alpha;</sup>). After that it decayed with a slope of 1.21 (+ 0.30, -0.24) reaching the count rate of ~0.012 c/s at ~80 ks. Then between ~1 and ~5 days the X-ray count rate became roughly constant, decaying with an index of 0.3 (+0.3, -0.6) and consistent with the value of ~0.003 cts/s. This is rather unusual behavior for a GRB lightcurve, raising again the issue of the nature of this source.</p> 
+ 
+<p>The BAT and XRT spectral indices are similar to those observed for GRB 060124 (BAT spectrum gamma = 1.89 +/- 0.19, XRT-WT spectrum gamma = 1.40+/-0.01, XRT-PC spectrum gamma = 2.1+/-0.1; Romano et al., 2006, A&amp;A, 456, 917) and for the transient Tidal Disruption Event Swift J1644+57 (Burrows et al., 2011, Nature, 476, 421), but inconsistent with what generally observed for a Supergiant Fast X-ray Transient. The dynamical range of GRB 130807A (~3300) is similar to that observed for GRB 060124 or for a typical SFXT, but very different from what was observed for Swift J1644+57.</p> 
+ 
+<p>The source was not detected in the BAT hard X-ray transient monitor (15-50 keV) in one-day averages over the period from 2013 August 1-11. This tells us that there is no significant emission in this energy range either before or after the trigger interval. Events like Swift J1644+57 or SFXTs are usually detected in X-rays for several days before the trigger, and events like Swift J1644+57 are detected for multiple days after the trigger. We note that due to its proximity to the Galactic center the extinction towards this object is quite high (E(B-V) = 2.03, Schlegel et al., 1998), there is no detection of an optical counterpart by UVOT with an 3 sigma upper limit of v>19 (De Pasquale &amp; Melandri, GCN #<A href=http://gcn.nasa.gov/circulars/15086>15086</A>).</p> 
+ 
+<p>The nature of this event is still ambiguous: trigger 565651 might be a somewhat unusual GRB, a Galactic transient or even an extragalactic transient, in spite of its proximity to the Galactic center. </p> 
+ 
+<p>Further observations at all wavelengths are strongly encouraged.</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 5372 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5372> Search for the NIR counterpart to GRB130807A/SWIFTJ1759.2-2736 in quiescence </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5268 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5268> Swift observations of GRB 130807A/SWIFT J1759.2-2736 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

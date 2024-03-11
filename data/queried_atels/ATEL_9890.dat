@@ -1,0 +1,178 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #9890: GRS 1758-258: Into the thermal dominant state with Swift XRT </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:10 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=9889">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=9891">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.9890%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">GRS 1758-258: Into the thermal dominant state with Swift XRT</h1></CENTER>
+<P ALIGN=CENTER>ATel #9890; <EM> <STRONG><A HREF="mailto:katja@milkyway.gsfc.nasa.gov">M. Hirsch (ECAP-FAU), K. Pottschmidt (NASA-GSFC/UMBC), F. Krauss (UvA), W. Eikmann, I. Kreykenbohm, J. Wilms, M. Kuehnel (all ECAP-FAU), B. H. G. Rodrigues (Itajuba), R. Soria (ICRAR-Curtin/Sydney), V. Grinberg (ESA-ESTEC), D. M. Smith (UCSC), M. Cadolle Bel (MPCDF), J. A. Tomsick (UCB), A. Bodaghee (GSCU), E. Kuulkers (ESA-ESTEC) on behalf of the INTEGRAL Galactic bulge monitoring team, E. Kalemci (Sabanci), J. M. Miller (Michigan)</A></STRONG><BR> on <STRONG>21 Dec 2016; 17:02 UT</STRONG><BR><EM>Credential Certification: Katja Pottschmidt (katja@milkyway.gsfc.nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Black Hole</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+A decline of the hard flux of the Galactic black hole candidate GRS 
+1758-258 was observed with Swift BAT and INTEGRAL ISGRI starting in 
+2016 mid-August, with the source having become undetectable above 20 
+keV around 2016 September 30 (ATEL #<A href=https://www.astronomerstelegram.org/?read=9625>9625</A>). 
+</p> 
+  
+<p> 
+The source remained undetectable in Swift BAT until around 2016 
+mid-November. Since then the hard flux seems to be in the process of 
+recovering. Since the source is currently in the solar exclusion zone, 
+however, the Swift BAT flux uncertainties are large and no pointed 
+observations are possible. 
+</p> 
+  
+<p> 
+We report on Swift XRT observations in the soft energy band that 
+were obtained during the decline (2.7 ks on 2016-09-24) and 
+non-detection (2.4 ks on 2016-10-23, 2.7 ks on 2016-10-28, and 2.5 ks 
+on 2016-11-01) of the hard flux, and compare them to a typical 
+hard state observation (3.3 ks on 2009-09-10). 
+</p> 
+  
+<p> 
+All spectra can be described with a disk black body plus power law 
+model modified by interstellar absorption as well as intrinsic, 
+partial covering absorption, a typical model for the source. Comparing 
+to Soria et al. (2011, MNRAS 415, 410) we identify the observation 
+from 2016 September as an intermediate state and the three 2016 
+October/November observations as soft states. Absorbed black body or 
+power law models do not yield good descriptions, with the exception of 
+the latter in the hard state case. Comptonization models are not very 
+successful, either. Due to parameter degeneracies of the bestfit model 
+we illustrate the main differences between the observations using 
+model independent, absorbed fluxes, for now: 
+</p>  
+ 
+<p> 
+In the intermediate state, the unabsorbed 0.3-12 keV flux, 7.4 x 
+10^-10 erg/s/cm^2, is moderately higher than in the hard state, 6.1 x 
+10^-10 erg/s/cm^2, mainly due to an increase below 2.5 keV: 
+The 0.3-2.5 keV unabsorbed flux changed from 6.5 x 10^-11 erg/s/cm^2 
+(hard state) to 1.7 x 10^-10 erg/s/cm^2 (intermediate), while the 
+2.5-12 keV unabsorbed flux remained comparatively similar with 5.5 x 
+10^-10 erg/s/cm^2 (hard state) and 5.7 x 10^-10 erg/s/cm^2 
+(intermediate state). 
+</p> 
+  
+<p> 
+In the soft state, the unabsorbed 0.3-12 keV flux is considerably 
+lower, 2.5-3.0 10^-10 erg/s/cm^2, in this case a decline above 2.5 
+keV is primarily responsible: 
+The 2.5-12 keV unabsorbed flux changed from 5.7 x 10^-10 erg/s/cm^2 
+(intermediate state) to (1.3-1.6) x 10^-10 erg/s/cm^2 (soft state), 
+while the 0.3-2.5 keV unabsorbed flux remained comparatively similar 
+with 1.7 x 10^-10 erg/s/cm^2 (intermediate state) and (1.2-1.4) x 
+10^-10 erg/s/cm^2 (soft state). 
+</p> 
+  
+<p> 
+Together with the 2001 soft state (Smith et al. 2001, ApJ 554, L41; 
+Soria et al. 2011, MNRAS 415, 410) this is only the second time that 
+GRS 1758-258 was observed to make a full transition to the thermal 
+dominant state, in the sense that the >20 keV emission became 
+undetectable for weeks. (Less severe softening has been observed at 
+other occasions, though, see, e.g., Pottschmidt et al., 2006, A&A, 
+452, 285.) 
+</p> 
+  
+<p> 
+We encourage observations to determine the degree of recovery toward 
+the hard state as soon as the source becomes visible again to X-ray 
+missions in 2017.  
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 9890 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=9890> GRS 1758-258: Into the thermal dominant state with Swift XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 9625 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9625> GRS 1758-258 not detected at hard X-rays </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

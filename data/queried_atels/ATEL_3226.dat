@@ -1,0 +1,126 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3226: Swift/XRT follow-up observation on IGR J17177-3656 at soft X-rays </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:42 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3225">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3227">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3226%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT follow-up observation on IGR J17177-3656 at soft X-rays</h1></CENTER>
+<P ALIGN=CENTER>ATel #3226; <EM> <STRONG><A HREF="mailto:szhang@mail.ihep.ac.cn">S. Zhang, Y. P. Chen, J. Li, J. M. Wang, S. N. Zhang (IHEP, China), D. F. Torres, D. Hadasch, N. Rea (IEEC-CSIC, Spain), C. Sanchez-Fernandez, E. Kuulkers, M. Cadolle Bel, P. Kretschmar (ESA/ESAC, Spain), C. Ferrigno, E. Bozzo (ISDC, Switzerland), I. Caballero, J. Rodriguez(CEA-AIM, France), V. Beckmann (APC, France), P. Jonker, L. Kuiper (SRON, The Netherlands), K. Pottschmidt (Cresst/UMBC/GSFC, USA), S. Migliari (Univ. of Barcelona, Spain), F. Capitanio, L. Natalucci, M. Del Santo (INAF/IASF-Roma, Italy), K. Watanabe (Florida Gulf Coast Univ., USA), R. Wijnands (Univ. of Amsterdam, The Netherlands), S. P. Drave (Univ. of Southampton, UK), P. R. Hartog (Stanford Univ. HEPL-KIPAC, USA), I. Kreykenbohm (ECAP, Germany), G. Puehlhofer (IAAT, Germany), V. Sguera (INAF/IASF-Bo, Italy), A. Frankowski (CAMK Warsaw, Poland &amp; ISDC, Switzerland)</A></STRONG><BR> on <STRONG>18 Mar 2011; 14:08 UT</STRONG><BR><EM>Credential Certification: Shu Zhang (szhang@mail.ihep.ac.cn)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3236">3236</a>,   <A HREF="https://www.astronomerstelegram.org/?read=3241">3241</a>,   <A HREF="https://www.astronomerstelegram.org/?read=3275">3275</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the discovery of IGR J17177-3656 (Frankowski et al. 2011, ATel #<A href=https://www.astronomerstelegram.org/?read=3223>3223</A>) on 2011-03-15, we requested a Swift ToO, which was executed on 2011-03-16 from 18:39:24 to 20:41:01 UT with a total exposure of ~3.9 ks. 
+</P>  
+ 
+2266 photons have been extracted from the source region between 0.2 and 10 keV, corresponding to a net count rate of ~0.59 cts/s. Using the online Swift tool we find an enhanced position of RA = 259.428 (17h17m43s), Dec = -36.934 deg (-36:56:03s) (J2000), with a 90% confidence level error of 2.1 arcsec, consistent with the position measurements made by IBIS/ISGRI and JEM-X (ATel #<A href=https://www.astronomerstelegram.org/?read=3223>3223</A>). The angular separation of the proposed optical counterpart by Malizia et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=3224>3224</A>) from the XRT position is 2 arcmin, and the association is therefore ruled out. 
+</P>  
+ 
+The XRT spectrum can be reasonably well fitted (reduced chi2=1.37 for 68 dof) with an absorbed power-law model. The spectral parameters we derive in the 0.2-9 keV energy band are: N_H = 3.7+/-0.5 e22 atoms/cm2 and photon index = 1.45+/-0.20. The 1-10 keV unabsorbed flux is 1.0e-10 erg/cm2/s. Splitting this observation into two parts shows consistent spectral parameters within 1 sigma errors, indicative of a lack of significant variability on time scales of two hours. 
+</P>  
+A combined Swift/XRT and INTEGRAL/IBIS/ISGRI (latter obtained the previous day, see ATel #<A href=https://www.astronomerstelegram.org/?read=3223>3223</A>) spectral fit with an absorbed power-law model yielded: N_H = (3.9 +0.5 -0.4) e22 atoms/cm2 and photon index = 1.5+/-0.2, with a reduced chi2 of 1.30 for 76 dof. The 1-200 keV unabsorbed flux is 7.8e-10 erg/cm2/s. We notice that the absorption is larger than the Galactic column density (1.3e22 atoms/cm2 as estimated at the source position by using the tool available at the HEASARC website, Kalberla et al. 2005), and hence indicates additional absorption intrinsic to the source. 
+</P>  
+We performed a search through the VizieR database and there is only one match within the 2.1 arcsec 90% confidence level: 2MASS J17174269-3656039. This star has J, H and K magnitudes of 15.2, 13.9 and 12.9, respectively, and is located at about 1.3 arcsec from the Swift position. The 2MASS source is also present in the NOMAD and GLIMPSE catalogs, with very similar magnitudes. Although this is the only source in the Swift error circle it is by no means certain that this is the counterpart; uncertainties in the N_H make the determined intrinsic near-infra-red colours inaccurate. 
+ 
+</P>  
+There is also a radio source from the 1.4 GHz NRAO VLA Sky Survey (catalog version: 2004) with a position consistent with our Swift determined one: NVSS J171743-365606. Its nominal position is about 7 arcsec away from our Swift position, with an error radius of 12 arcsec, and it is extended with a width of about 100 arcsec (beam width of the survey is 45 arcsec). Its measured flux density is 24 +/- 5 mJy. 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 3275 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3275> VVV near-infrared observations of the IGR J17177-3656 field </a></TD>
+<TR  valign=top><TD class="rnum" > 3247 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3247> Correction to ATel #3246: A radio counterpart to IGR J17177-3656 discovered by the ATCA  </a></TD>
+<TR  valign=top><TD class="rnum" > 3246 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3246> Radio emission from IGR J17091-3624 observed with the ATCA </a></TD>
+<TR  valign=top><TD class="rnum" > 3241 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3241> On the infrared counterpart to IGR J17177-3656 </a></TD>
+<TR  valign=top><TD class="rnum" > 3236 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3236> A Chandra observation of IGR J17177-3656 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3226 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3226> Swift/XRT follow-up observation on IGR J17177-3656 at soft X-rays </a></TD>
+<TR  valign=top><TD class="rnum" > 3224 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3224> POSSIBLE COUNTERPART OF THE NEW INTEGRAL TRANSIENT SOURCE  IGR J17177-3656 </a></TD>
+<TR  valign=top><TD class="rnum" > 3223 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3223> INTEGRAL discovery of a new hard X-ray transient: IGR J17177-3656 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

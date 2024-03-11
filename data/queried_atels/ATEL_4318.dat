@@ -1,0 +1,174 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #4318: Swift Galactic Plane Survey: Sourcelist v2.0 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:16 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=4317">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=4319">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.4318%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift Galactic Plane Survey: Sourcelist v2.0</h1></CENTER>
+<P ALIGN=CENTER>ATel #4318; <EM> <STRONG><A HREF="mailto:markrey@umich.edu">M. T. Reynolds, J. M. Miller, D. Maitra, K. Gultekin (University of Michigan); N. Gehrels (NASA/GSFC); J. Kennea, M. Siegel, J. Gelbord (PSU); P. Kuin (MSSL/UCL)</A></STRONG><BR> on <STRONG>20 Aug 2012; 14:19 UT</STRONG><BR><EM>Credential Certification: Mark Reynolds (markrey@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, X-ray</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=5200">5200</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The Swift Galactic Plane Survey team report the detection of 271 point-like X-ray sources (0.3 - 10 
+keV) in observations covering the next 35% of our survey area (now 60% complete; the first increment 
+of sources, 140 detections in the first 25% of the survey area, may be found in Atel #<A href=https://www.astronomerstelegram.org/?read=3951>3951</A>).  The 
+listed sources are those we consider to be robust detections at the current time. Further source 
+releases will occur as observations are accumulated. 
+ 
+Sources are divided into those detected at a significance of greater than 3 sigma (180 in total - 
+top) and 2-3 sigma (91 in total - bottom). 
+ 
+<center> 
+<b>Please see the link at the bottom of the telegram for the full source list.</b> 
+</center> 
+ 
+<pre> 
+NAME                     |       RA      |      DEC       | Error |   Sig   |  Rate	  |       UV          |        Simbad            | Dist  
+                         |    [ deg ]    |    [ deg ]     | [ " ] |         | [ ct/s ]    |    [ mag ] 	      |                          | [ " ] 
+===================================================================================================================================================== 
+SWIFT J140222.6-615122	 | 210.59430	 | -61.85600	  | 2.8	  |   39.7  |  2.50e-01	  |       18.25       |SSTGLMC G311.1916-00.1350 | 27.6	 
+SWIFT J140222.8-615122	 | 210.59502	 | -61.85615	  | 3.9	  |    7.8  |  3.17e-02	  |       18.25       |SSTGLMC G311.1916-00.1350 | 26.9	 
+SWIFT J140317.3-613953	 | 210.82200	 | -61.66479	  | 3.5	  |    7.4  |  3.35e-02	  |       --          |	 1RXS J140321.4-613953   | 29.3	 
+SWIFT J140317.8-614001	 | 210.82398	 | -61.66692	  | 3.3	  |    6.3  |  2.23e-02	  |       20.91       |  1RXS J140321.4-613953   | 27.1	 
+SWIFT J140617.5-613122	 | 211.57293	 | -61.52281	  | 2.7	  |   10.7  |  4.11e-02	  |       --          |            --            | --	 
+SWIFT J140845.5-610747	 | 212.18951	 | -61.12969	  | 5.4	  |    6.7  |  2.51e-02	  |       --          |            --            | --	 
+SWIFT J141108.7-615545	 | 212.78645	 | -61.92929	  | 3.4	  |   10.0  |  4.48e-02	  |   18.90,19.04 a   |  2MASS J14110874-6155469 | 1.7	 
+SWIFT J142507.0-611855	 | 216.27910	 | -61.31533	  | 4.6	  |    5.1  |  2.53e-02	  |       --          |            --            | --		 
+....... 
+....... 
+....... 
+SWIFT J193607.6+201806	 | 294.03154	 | 20.30171	  | 3.1	  |    2.3  |  7.93e-03	  |       --          |            --            | --	 
+SWIFT J193810.2+220913	 | 294.54247	 | 22.15374	  | 6.0	  |    2.1  |  2.42e-02	  |       --          |            --            | --	 
+ 
+ 
+ 
+Position error 
+================== 
+All position error are prelimiary 1 sigma uncertainties. 
+ 
+Significance 
+================== 
+In the low count limit, source significance is calculated using the Gehrels error 
+(Gehrels N., 1986, ApJ, 303, 336). 
+ 
+ 
+X-ray Count rate 
+================== 
+* Source displays evidence of pile-up, which is not corrected for at this time. 
+ 
+ 
+UV magnitudes 
+================== 
+X: Counterpart is saturated, photometry unreliable 
+a: 2 measurements of the counterpart, i.e., counterpart detected in 2 seperate images 
+b: 2 counterparts at approx similar separation from the X-ray source 
+ 
+Simbad 
+================== 
+Candidate counterparts to the X-ray sources, as listed in the Simbad database, are indicated (w/ 
+distance) if they lie within 30" of the XRT position.  
+ 
+ 
+Queries: Please contact Mark Reynolds (markrey@umich.edu) 
+ 
+---------------------------------------------------------------------------------------------------  
+The Swift Galactic Plane Survey is tiling 240 square degrees of the Galactic plane, from -60 < l < 
+60 and -1 < b < -1. Each exposure is approximately 500 seconds in duration, and includes 
+simultaneous XRT (0.3-10 keV) and UVOT/UVM2 images (2000-2500 Angstroms).  All values 
+reported herein should be considered as preliminary, a comprehensive analysis will be presented in 
+Reynolds et al. (2012) in prep. </P>
+<P ALIGN=CENTER><EM><A HREF="http://dept.astro.lsa.umich.edu/~markrey/sgps/atel_sgps_srclist_v2.0.html">Swift Galactic Plane Survey: Sourcelist v2.0 (in full)</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16195 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16195> LEIA detected a new fast X-ray transient LXT 230815A </a></TD>
+<TR  valign=top><TD class="rnum" > 5200 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5200> Swift Galactic Plane Survey: Sourcelist v3.0  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 4318 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=4318> Swift Galactic Plane Survey: Sourcelist v2.0 </a></TD>
+<TR  valign=top><TD class="rnum" > 3951 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3951> Swift Galactic Plane Survey: Sourcelist v1.0 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

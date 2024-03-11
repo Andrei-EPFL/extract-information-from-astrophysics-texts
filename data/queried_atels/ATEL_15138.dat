@@ -1,0 +1,120 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15138: Classification of Gaia Alerted QSO candidates </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15137">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15139">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15138%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Classification of Gaia Alerted QSO candidates</h1></CENTER>
+<P ALIGN=CENTER>ATel #15138; <EM> <STRONG><A HREF="mailto:dennefel@iap.fr">T. Pursimo (NOT-LaPalma), M. Dennefeld (IAP-Paris)</A></STRONG><BR> on <STRONG>24 Dec 2021; 14:51 UT</STRONG><BR><EM>Credential Certification: Michel Dennefeld (dennefel@iap.fr)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Quasar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15272">15272</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P> 
+Variability is a good mean to discover new Quasars, particularly radio-quiet ones. 
+The Gaia Alerts (Hodgkin et al. 2021, A&A 652, 76) are emitted upon photometric variations and point, under others, also to QSO candidates when the magnitude change is larger than 0.3 mag.  
+We are following a classification program at the Nordic Optical Telescope in LaPalma with the ALFOSC spectrograph. The grating 4 is used, covering the range 350-960 nm, with a resolution of 300 and  
+a 1.3 arcsec slit. Some first results are given below: 
+ 
+GaiaName,    TNSname,   Type,  Redshift,   Lines seen, 
+ 
+Gaia18dww    <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2018kjg>AT2018kjg</a>  NLS1  0.2880     Halpha (1300 km/s FWHM), Hbeta, Hgamma, [OIII], FeII        
+Gaia19abv    <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019kn>AT2019kn</a>   QSO   0.4275     Ha (2100 km/s), Hb, [OII]        
+Gaia20dxw    <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020fhp>AT2020fhp</a>  QSO   0.232      Ha (10650 km/s), Hb, [OIII]        
+Gaia20efz    <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020taf>AT2020taf</a>  QSO   0.4682     Hb (2450 km/s), [OIII], Hg, MgII        
+Gaia21aen    <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020aeve>AT2020aeve</a> QSO   0.3848     Ha (2000 km/s), Hb, [OIII], [NeIII], [OII], MgII        
+Gaia16bpi    <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2016anj>AT2016anj</a>  Star  0.0        Ha, Hb (galactic emission line star)      </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15272 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15272> More classifications of Gaia Alerted QSO candidates </a></TD>
+<TR  valign=top><TD class="rnum" > 15233 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15233> Classification of Gaia Alerted QSO candidates </a></TD>
+<TR  valign=top><TD class="rnum" > 15155 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15155> Classification of Gaia Alerted QSO candidates </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15138 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15138> Classification of Gaia Alerted QSO candidates </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

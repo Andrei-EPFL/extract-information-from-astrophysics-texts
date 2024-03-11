@@ -1,0 +1,106 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14936: MAXI/GSC detection of X-ray brightening from the X-ray pulsar XTE J1946+274 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:48 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14935">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14937">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14936%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC detection of X-ray brightening from the X-ray pulsar XTE J1946+274</h1></CENTER>
+<P ALIGN=CENTER>ATel #14936; <EM> <STRONG><A HREF="mailto:nakajima.motoki@nihon-u.ac.jp">M. Nakajima, H. Negoro (Nihon U.), T. Mihara (RIKEN), M. Sugizaki (NAOC), R. Uematsu (Kyoto U.), K. Kobayashi, K. Asakura, K. Seino (Nihon U.), T. Tamagawa, M. Matsuoka (RIKEN), T. Sakamoto, M. Serino, S. Sugita, K. Komachi, A. Yoshida (AGU), Y. Tsuboi, W. Iwakiri, H. Kawai, Y. Okamoto, S. Kitakoga (Chuo U.), M. Shidatsu (Ehime U.), N. Kawai, M. Niwano, R. Hosokawa (Tokyo Tech), S. Nakahira, S. Ueno, H. Tomida, M. Ishikawa, M. Tominaga, T. Nagatsuka, T. Omama, M. Kurihara (JAXA), Y. Ueda, S. Yamada, S. Ogawa, K. Setoguchi, T. Yoshitake, Y. Goto (Kyoto U.), H. Tsunemi (Osaka U.), M. Yamauchi, Y. Nonaka, T. Sato, R. Hatsuda, R. Fukuoka (Miyazaki U.), T. Kawamuro (UDP/NAOJ), K. Yamaoka (Nagoya U.), Y. Kawakubo (LSU),</A></STRONG><BR> on <STRONG>24 Sep 2021; 15:18 UT</STRONG><BR><EM>Credential Certification: Motoki Nakajima (nakajima.motoki@nihon-u.ac.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>On 2021-09-23 (MJD 59480), the MAXI/GSC nova alert system triggered on X-ray brightening from the source positionally consistent with the transient Be/X-ray binary pulsar XTE J1946+274.  A preliminary analysis reveals that this outburst started from 2021-09-20 (MJD 59477), and the 4-10 keV flux binned at 0.25 days centered on 2021-09-23.583 (MJD 59480.584) reached 0.083 &plusmn; 0.023 photons/s/cm<sup>2</sup> (66 &plusmn; 18 mCrab).  The onset phase of the current brightening is &sim; 0.95 (P<sub>orb</sub>=172.7 d and T<sub>peri</sub>=55514.8(MJD); Marcu-Cheatham et al. 2015).  This is the fourth detection of a series of X-ray activities from this source since its discovery in 1998 (Wilson et al. 1998, Smith \& Takeshima 1998).<br> 
+<br> 
+The source light curves can be checked at the following pages;<br>  
+MAXI(http://maxi.riken.jp/pubdata/v7l/J1945+273/index.html), <br> 
+Swift/BAT(https://swift.gsfc.nasa.gov/results/transients/weak/XTEJ1946p274/), <br> 
+Fermi/GBM(https://gammaray.nsstc.nasa.gov/gbm/science/pulsars/lightcurves/xtej1946.html), and<br>  
+the BeXRB monitor page(http://integral.esac.esa.int/bexrbmonitor/webpage_oneplot.php)</a>.<br> 
+<br></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,119 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13970: Spectroscopic classification of AT 2020oio and SN 2020qef with MMT and Binospec </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:17 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13969">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13971">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13970%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Spectroscopic classification of AT 2020oio and SN 2020qef with MMT and Binospec</h1></CENTER>
+<P ALIGN=CENTER>ATel #13970; <EM> <STRONG><A HREF="mailto:giacomo.terreran@northwestern.edu">G. Terreran, P. Blanchard, L. DeMarchi, D. Brethauer, R. Margutti, A. A. Miller (Northwestern University), M. Berton (FINCA/MRO), D. Matthews, A. Baldeschi, A. Hajela, M. C. Stroh, K. D. Alexander (Northwestern University)</A></STRONG><BR> on <STRONG>26 Aug 2020; 18:20 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Giacomo Terreran (giacomo.terreran@northwestern.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, AGN, Supernovae</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We report the spectroscopic classification of 2 active transients, discovered by the Zwicky Transient Facility (Kulkarni 2018; ATel #<A href=https://www.astronomerstelegram.org/?read=11266>11266</A>) and by ATLAS (Tonry et al. 2016; ATel #<A href=https://www.astronomerstelegram.org/?read=8680>8680</A>). 
+</p> 
+<p> 
+The observations were performed with Binospec, mounted on the 6.5m MMT telescope (range 385-920 nm; resolution 0.4 nm). 
+</p> 
+ 
+<pre> 
+ 
+Survey Name   |  IAU Name   |   Discovery MJD  | Discovery mag |    z    |   Type  |  Phase  | Notes 
+ZTF20abgxlut  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020oio>AT 2020oio</a>  |    59038.25      |     19.4      |  0.257  |  NLS1?  |    -    | (1)   
+ATLAS20ulh    | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020qef>SN 2020qef</a>  |    59053.51      |     19.8      |  0.183  | SLSN-Ib | at peak | (2)   
+ 
+</pre>  
+ 
+<p> 
+(1) <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020oio>AT 2020oio</a> was first detected by the ZTF public stream on 2020-06-22 (MJD 59022) with a small offset of 0.04â from the galaxy WISEA J171103.66+064410.7. The spectrum shows narrow Balmer emission lines (FWHM ~1200 km/s), He I, He II and [O III]. The reported redshift was measured from these features. Applying the distance inferred from this redshift, we obtain a current absolute magnitude of M_g ~ -21.5 mag. The spectrum resembles a SLSN-II in some ways, but the presence of [O III] and He II, together with the small offset from the nucleus, instead suggest an AGN classification. In addition, the host galaxy has a history of optical variability in the PS1 DR2 catalog (though the amplitude of variability is lower than the current transient/outburst) and has been previously classified as a likely QSO (p > 95%) by Bailer-Jones et al. (2019; MNRAS, 490, 5615). For these reasons, we tend to favour an association of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020oio>AT 2020oio</a> with nuclear activity. This is further supported by the colors reported in the WISE catalog (W1-W2= 0.859 mag; W2-W3 = 2.755 mag). The [O III] to Hb ratio (< 3), and the width of the emission lines (< 2000 km/s) are consistent with a narrow-line Seyfert 1 (NLS1) classification. However, a broad component (~5000 km/s) seems to be present in the hydrogen lines, in contrast with this latter interpretation. Further follow-up in the upcoming weeks is highly encouraged.  
+</p><p> 
+(2) The discovery of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020qef>SN 2020qef</a> was first reported by ATLAS on 2020-07-23 (MJD 59053), however the object has been detected by the ZTF public stream (internal name ZTF20ablkuio) since at least 2020-07-13 (MJD 59043). The object has been rising for over a month, and is now peaking at an absolute magnitude of -20.16 mag (given the inferred redshift), in the luminosity range of superluminous supernovae (SLSNe). The redshift is measured from the narrow features from the host. The spectrum shows similarities with the SLSN-I 2010md, which Yan et al. (2020; arXiv:2006.13758) classified as a SLSN-Ib, due the presence of broad He I absorption. Similar features are also present in <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020qef>SN 2020qef</a>. From the minimum of the absorption feature of He I 5876 we infer a velocity of ~9500 km/s of the bulk material.  
+</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

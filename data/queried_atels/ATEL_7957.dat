@@ -1,0 +1,130 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7957: Swift/XRT confirmation of activity from H 1658-298, no detection of MAXI J1327-627 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:10 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7956">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7958">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7957%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT confirmation of activity from H 1658-298, no detection of MAXI J1327-627</h1></CENTER>
+<P ALIGN=CENTER>ATel #7957; <EM> <STRONG><A HREF="mailto:bahramia@ualberta.ca">A. Bahramian, C. O. Heinke (Alberta), R. Wijnands (Amsterdam)</A></STRONG><BR> on <STRONG>26 Aug 2015; 21:22 UT</STRONG><BR><EM>Credential Certification: Arash Bahramian (bahramia@ualberta.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=10169">10169</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report our follow up Swift observations of reported enhanced activity by MAXI from tentative sources MAXI J1327-627 and MAXI J1702-301 (ATel #<A href=https://www.astronomerstelegram.org/?read=7946>7946</A>). 
+ 
+</p> 
+ 
+MAXI reported enhanced activity from the direction of H 1658-298 (or MXB 1659-298) on 2015, August 21st (ATel #<A href=https://www.astronomerstelegram.org/?read=7943>7943</A>). This was later confirmed using INTEGRAL observations (ATel #<A href=https://www.astronomerstelegram.org/?read=7946>7946</A>). We observed this region with Swift/XRT in PC mode on August 25th. H 1658-298 is clearly detected in our observation. Performing XRTCentroid gives the coordinates of this source as RA = 17:02:06.50 and Dec = -29:56:40.86 (with radial uncertainty of 4 arcsec). This is consistent with the published coordinates of H 1658-298 (Wijnands et al. 2003, ApJ, 594, 952). 
+ 
+</p> 
+ 
+H 1658-298 is an eclipsing X-ray transient which has exhibited type-I X-ray bursts in the past (Lewin et al. 1976, IAU Circ. 2994, Cominsky & Wood 1984, ApJ, 283, 765). Due to heavy pile-up in our observation, we extracted a spectrum following the Swift/XRT pile up thread (http://www.swift.ac.uk/analysis/xrt/pileup.php). We fit the spectrum with an absorbed power-law, assuming Wilms et al. (2000, ApJ, 542, 914) abundances. This resulted in an acceptable fit with reduced chi^2 of 0.7167 for 78 d.o.f. We find N_H = 4.1(+/-0.7)e21 cm^-2, photon index of 1.7 (+/-0.1) and an unabsorbed flux of 5.8(+/-0.3)e-10 erg/s/cm2 in 0.5-10 keV band, implying a luminosity (for a 10 kpc distance, e.g. Oosterbroek et al. 2001, A&A, 376, 532) of 7e36 erg/s.  
+ 
+</p> 
+ 
+To compare hydrogen column density with previous studies, we also performed a similar fit assuming Anders et al. 1989 (GeCoA, 53, 197) abundances and we found N_H = 3.3(+/-0.5)e21 cm^-2. This is higher than measured in quiescence by Cackett et al. (2008, ApJ, 687, L87), but consistent with suggested variations of N_H observed in later observations (Cackett et al. 2013 ApJ, 774, 131). We also looked for flares, type-I X-ray bursts and dips in the XRT/PC lightcurve, but did not find any. 
+ 
+</p> 
+ 
+We also observed the vicinity of MAXI J1327-627 with Swift/XRT. Due to large uncertainties in position of the initial detection (~20 arcmin around RA = 13:27:29, Dec=-62:47:39), we performed a 4-tile set of 500 second observations to cover the error circle (Obs.IDs: 34006-9). We found no sources in this region down to an X-ray flux (unabsorbed, assuming photon index of 1.7, N_H=1e22) of 2e-12 erg/s/cm2 in 0.5-10 keV band.  It is unclear whether the MAXI J1327-627 detection was a very short outburst, a spurious detection, or produced by another, more distant source. 
+ 
+</p> 
+ 
+We thank the Swift team for rapidly scheduling our observations.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 10169 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10169> The neutron-star low-mass X-ray binary H 1658-298 back in quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 8699 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8699> Continuing outburst from H 1658-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 8046 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8046> Swift follow-up observations of outburst from H 1658-298 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7957 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7957> Swift/XRT confirmation of activity from H 1658-298, no detection of MAXI J1327-627 </a></TD>
+<TR  valign=top><TD class="rnum" > 7947 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7947> Swift/XRT follow up on X-ray burst from SAX J1324.5-63.13 </a></TD>
+<TR  valign=top><TD class="rnum" > 7946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7946> INTEGRAL confirms the detection of renewed activity from the NS  transient H 1658-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 7943 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7943> MAXI/GSC detection of renewed X-ray activities of SAX J1324.5-6313/MAXI J1327-627 and H 1658-298/MAXI J1702-301 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

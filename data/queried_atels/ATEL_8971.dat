@@ -1,0 +1,151 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #8971: Chandra identification of the X-ray transient MAXI J0911-635/Swift J0911.9-6452 in NGC 2808 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:41 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=8970">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=8972">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.8971%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Chandra identification of the X-ray transient MAXI J0911-635/Swift J0911.9-6452 in NGC 2808</h1></CENTER>
+<P ALIGN=CENTER>ATel #8971; <EM> <STRONG><A HREF="mailto:jeroen@space.mit.edu">Jeroen Homan (MIT, SRON), Gregory Sivakoff (University of Alberta), David Pooley (Trinity University, Eureka Scientific), Craig Heinke (University of Alberta), Jay Strader (Michigan State University), Vlad Tudor, James Miller-Jones (ICRAR-Curtin)</A></STRONG><BR> on <STRONG>19 Apr 2016; 19:59 UT</STRONG><BR><EM>Credential Certification: Jeroen Homan (jeroen@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Globular Cluster, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=8986">8986</a>,   <A HREF="https://www.astronomerstelegram.org/?read=9738">9738</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10425">10425</a>,   <A HREF="https://www.astronomerstelegram.org/?read=16358">16358</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We triggered a Chandra ToO observation of the X-ray transient MAXI J0911-635/Swift J0911.9-6452 in the globular cluster NGC 2808 (ATel #<A href=https://www.astronomerstelegram.org/?read=8872>8872</A>, #<A href=https://www.astronomerstelegram.org/?read=8884>8884</A>, #<A href=https://www.astronomerstelegram.org/?read=8914>8914</A>). The ~15 ks observation was taken with the HRC-S instrument and started on 2016-04-09 at 06:34:20 UTC. 
+ 
+
+<P> 
+ 
+The HRC-S image reveals a bright X-ray source at the following coordinates (J2000): RA = 09:12:02.43, Dec = -64:52:06.4. The position of this source is consistent with that of source 15 from Servillat et al. (2008, A&A, 490, 641), who analyzed a deeper ACIS-I observation (from June 2007) of the cluster. In the 2007 observation the source had a 0.5-8 keV flux of (4.4+/-2.6)e-14 erg/cm^2/s, with a relatively soft hardness ratio. Using WebPIMMS and assuming a 1.5 keV blackbody spectrum with an Nh of 3.8e21 cm^-2, the HRC-S source count rate in the 2016 observation (4.67 cts/s) converts to a 0.5-8 keV flux of ~5.6e-10 erg/cm^2/s. 
+ 
+
+<P> 
+ 
+We detect two additional weaker X-ray sources in the cluster core, which can be identified as sources 1 and 10 from Servillat et al. (2008).  
+ 
+
+<P> 
+ 
+To set the absolute astrometry, we compare the deeper Chandra ACIS-S data to high resolution ATCA data taken when the source was in quiescence. We recalculated X-ray astrometric precision formulas using equation 14 from Kim et al. (2007, ApJS, 169, 401). Using 10 X-ray sources with relative astrometry better than 0.5" that are matched to radio sources, we find evidence that the existing Chandra positions should be shifted in Declination by -0.14", and that the resulting absolute astrometry is good to 0.12". Source 15 from Servillat et al. (2008) would tentatively be located at RA = 09:12:02.46, Dec = -64:52:06.37 +/- 0.15". 
+ 
+
+<P> 
+ 
+ 
+We searched for optical counterparts in quiescence using the HST catalogs from Anderson et al. 2008 (AJ, 135, 2055), which have absolute astrometric positions. We estimate the completeness limit of the HST archival data is at V~22, corresponding to M_V~6.4. Two counterparts were within the (combined absolute and relative) 1 sigma position of the quiescent X-ray source; a main sequence star (V=20.00, V-I=0.66) was 0.11" away and a fainter main sequence star (V=22.14, V-I=0.89) was 0.18" away. Eight other sources were within 0.38" (2 sigma position); four sources (at V between 20.04 and 22.80) were bluer than the globular cluster main sequence; one source at V=19.29, V-I=0.64 is close to the main sequence turnoff; three sources (at V between 21.08 and 21.98) are redder than the main sequence. It is unclear which of these sources, if any, are the optical counterpart. 
+ 
+
+<P> 
+ 
+ 
+The optical magnitudes of globular cluster LMXB counterparts during quiescence span a wide range of magnitudes, from M_V~3 for both EXO 1745-248 and IGR J17480-2446 in Terzan 5 (Testa et al. 2012, A&A, 547, A28; Ferraro et al. 2015, ApJL, 807, L1) to M_V~14 in NGC 6397 (Heinke et al. 2014, MNRAS, 444, 443); others include X5 in 47 Tuc, at M_V~8.2 (Edmonds et al. 2002, ApJ, 564, L17), Omega Cen, at M_V~11.8 (Haggard et al. 2004, ApJ, 613, 512), and IGR J1824-24525 in M28 at M_V~8 (Pallanca et al. 2013, ApJ, 773, 122).  Most of these counterparts are below the completeness limit of the HST archival data, suggesting that the true optical counterpart has likely not been detected yet, though in quiescence LMXB counterparts do not necessarily have unusual V-I colors (see refs above). 
+ 
+
+<P> 
+ 
+We thank Belinda Wilkes and the Chandra staff for their help in executing this observation.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16358 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16358> The accreting millisecond pulsar LMXB MAXI J0911-655/Swift J0911.9-6452 appears to be returning to quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 14767 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14767> NICER Follow-up of the UCXB MAXI J0911-655 </a></TD>
+<TR  valign=top><TD class="rnum" > 14761 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14761> Renewed activity from the accreting millisecond X-ray pulsar MAXI J0911-655/Swift J0911.9-6452 </a></TD>
+<TR  valign=top><TD class="rnum" > 13760 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13760> NICER observes the tail of a long-duration X-ray burst in the direction of MAXI J0911-655 </a></TD>
+<TR  valign=top><TD class="rnum" > 13754 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13754> MAXI detection of a long X-ray burst possibly from MAXI J0911-655/Swift J0911.9-6452 </a></TD>
+<TR  valign=top><TD class="rnum" > 12869 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12869> NICER follow-up observations of the accreting millisecond X-ray pulsar MAXI J0911-655 </a></TD>
+<TR  valign=top><TD class="rnum" > 12846 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12846> The transiently accreting millisecond X-ray pulsar Swift J0911.9-6452 returns to a high X-ray activity level </a></TD>
+<TR  valign=top><TD class="rnum" > 12831 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12831> The accreting millisecond X-ray pulsar Swift J0911.9-6452 decays in X-rays after ~3.2 years of activity </a></TD>
+<TR  valign=top><TD class="rnum" > 10425 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10425> INTEGRAL detection of continued hard X-ray emission from MAXI J0911-655 </a></TD>
+<TR  valign=top><TD class="rnum" > 9740 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9740> Parkes upper limit on pulsed radio emission from MAXI J0911-655 at 20-cm </a></TD>
+<TR  valign=top><TD class="rnum" > 9738 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9738> INTEGRAL detection of MAXI J0911-655: still active </a></TD>
+<TR  valign=top><TD class="rnum" > 8986 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8986> INTEGRAL observation of MAXI J0911-655 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 8971 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=8971> Chandra identification of the X-ray transient MAXI J0911-635/Swift J0911.9-6452 in NGC 2808 </a></TD>
+<TR  valign=top><TD class="rnum" > 8914 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8914> Radio non-detection during nearly-simultaneous Swift/XRT observations of MAXI J0911-635/Swift J0911.9-6452 in NGC 2808 </a></TD>
+<TR  valign=top><TD class="rnum" > 8884 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8884> MAXI J0911-655/Swift J0911.9-6452: Swift XRT localization of the new transient in NGC 2808 </a></TD>
+<TR  valign=top><TD class="rnum" > 8872 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8872> MAXI/GSC and Swift/BAT detections of a new X-ray outburst from MAXI J0911-655/Swift J0911.9-6452 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

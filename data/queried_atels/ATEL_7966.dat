@@ -1,0 +1,132 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7966: V4641 Sgr appears to have transitioned to a highly radio-quiet non-thermal accretion state </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:10 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7965">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7967">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7966%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">V4641 Sgr appears to have transitioned to a highly radio-quiet non-thermal accretion state</h1></CENTER>
+<P ALIGN=CENTER>ATel #7966; <EM> <STRONG><A HREF="mailto:sivakoff@ualberta.ca">G. R. Sivakoff, A. Bahramian (Alberta), J. Miller-Jones (ICRAR - Curtin), D. Altamirano (Southampton), C. Heinke, A. Tetarenko (Alberta), M. Middleton (Cambridge) on behalf of a larger XRB collaboration</A></STRONG><BR> on <STRONG>29 Aug 2015; 02:54 UT</STRONG><BR><EM>Credential Certification: Gregory R Sivakoff (sivakoff@ualberta.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11931">11931</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Since 2015 July 29, the black hole X-ray binary V4641 Sgr has been in outburst (ATel #<A href=https://www.astronomerstelegram.org/?read=7858>7858</A>, #<A href=https://www.astronomerstelegram.org/?read=7874>7874</A>). Surprisingly, the source was found to be in a thermal accretion state at a low X-ray luminosity corresponding to an Eddington luminosity fraction below 0.6% (ATel #<A href=https://www.astronomerstelegram.org/?read=7904>7904</A>). In such a state, no compact radio jet is expected, which was consistent with a measured radio upper limit (ATel #<A href=https://www.astronomerstelegram.org/?read=7908>7908</A>). Here we report that Swift X-ray Telescope (XRT) observations indicate that between August 14 and August 18 the source transitioned to a non-thermal accretion state and its X-ray luminosity has since dropped, reaching ~1e35 erg/s by August 22 (0.5 - 10 keV); assuming a distance of 6.2 kpc (MacDonald et al. 2014, ApJ, 784, 2). 
+ 
+<p>Swift XRT observations in either Windowed Timing (WT) or Photon Counting (PC) mode have been occurring approximately daily between 2015 August 2 and August 13, and approximately every two days since the latter. Spectra from these observations have been fit with both an absorbed power-law spectral model (non-thermal accretion state) and an absorbed disk blackbody (thermal accretion state), allowing the absorption column density, the power-law photon index or disk blackbody temperature, and the model normalization to vary. On and prior to August 14, the thermal model was always a better statistical fit, with a reduced chi^2 value of 1.14 (compared to a reduced chi^2 value of 2.4 for the non-thermal model, both with 815 degrees of freedom over a total of 17 datasets), absorption column densities of 1.3 - 3.0 x 1e21 cm^-2, and disk temperatures of ~1.4 - 2.2 keV. By August 18, we see a transition to the non-thermal state has likely occurred, as indicated by a reversal of how well the models fit the spectra (a reduced chi^2 value of 1.1 for the non-thermal model and a reduced chi^2 value of 1.7 for the thermal model, both with 81 degrees of freedom over 4 data sets). In addition, the absorption column density fit by the thermal model begins to drop below the expected Galactic absorption, while the absorption column density for the non-thermal model is consistent with 2.8 - 5.0 x 1e21 cm^-2; the power-law photon index here is ~1.9 - 2.2. While the X-ray luminosity (assuming a distance of 6.2 kpc) on August 14 was ~ 1.5e36 erg/s (0.5 - 10 keV), it was 5e35 erg/s on August 18 and monotonically decreased to 1.0e35erg/s on August 22; its luminosity on August 27 was 1.1e35 erg/s. 
+ 
+<p>Since the non-thermal accretion state is associated with a compact radio jet, we obtained quasi-simultaneous X-ray and radio observations on August 22 with Swift XRT (09:43 - 10:03 UT; MJD = 57256.40 - 57256.42) and the Karl G. Jansky Very Large Array (VLA; 05:54 - 05:58 UT; MJD = 57256.246 - 57256.249). During the VLA observation, the array was in its most extended A-configuration and we observed in the 4-8 GHz band, using the full 4 GHz of bandwidth and achieving 4.5 minutes of on-source time. We used 3C48 to set the amplitude scale, and J1820-2528 to determine the complex gains of the instrument. Surprisingly, V4641 Sgr was not detected, to a 3-sigma upper limit of 42 microJy/beam. For a distance of 6.2 kpc, this corresponds to a 3-sigma upper limit to the radio luminosity ( nu L_nu at 5 GHz) of 9.7e27 erg/s. The Swift X-ray luminosity at 1-10 keV is 7.6e34 erg/s. Based on Figure 10 from Deller et al. 2015 (ApJ, 809, 13), V4641 Sgr is a factor of at least 3 times lower in radio luminosity than any other known black hole X-ray binary observed at this X-ray luminosity in the non-thermal accretion state. 
+ 
+<p>We note that given the relatively steep power-law we fit, the non-thermal accretion state is actually softer than the thermal accretion state in the ~0.5 - 10 keV Band. 
+ 
+<p>We thank the NRAO and Swift teams for their rapid response and support of these observations. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15014 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15014> MASTER multi-wavelength and polarization observations of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 14968 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14968> MAXI/GSC detection of X-ray brightening from V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13547 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13547> INTEGRAL/JEM-X detection of X-ray activity from V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13471 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13471> MeerKAT radio non-detection of the black hole transient V4641 Sgr during its outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 13443 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13443> NICER observations of the new outburst of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13437 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13437> Kanata optical/near-infrared observations of a black hole X-ray binary V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 13431 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13431> A new outburst of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 11949 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11949> Optical follow-up observations of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 11931 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11931> MAXI/GSC detection of a weak outburst from V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7966 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7966> V4641 Sgr appears to have transitioned to a highly radio-quiet non-thermal accretion state </a></TD>
+<TR  valign=top><TD class="rnum" > 7908 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7908> Radio non-detection of V4641 Sgr implies jet quenching in a low-luminosity soft state </a></TD>
+<TR  valign=top><TD class="rnum" > 7904 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7904> Swift/XRT suggests a faint soft state in the 2015 outburst of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 7874 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7874> Swift follow-up observations of the new outburst of the black hole candidate V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 7858 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7858> MAXI/GSC detection of renewed activity of the black hole candidate V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 5836 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5836> Optical and near-infrared follow-up observations of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 5803 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5803> MAXI/GSC detection of a renewed X-ray activity of the black hole candidate V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 2892 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2892> Swift/XRT and RXTE/PCA detects an increasing X-ray flux of V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 2832 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2832> Swift and RATAN-600 monitoring of V4641 Sgr in a weak outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2785 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2785> RXTE/PCA and Swift/XRT detect an outburst of the black hole binary V4641 Sgr </a></TD>
+<TR  valign=top><TD class="rnum" > 1796 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1796> Swift XRT observations of the black hole binary V4641 Sgr  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

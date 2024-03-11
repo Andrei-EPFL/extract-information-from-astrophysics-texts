@@ -1,0 +1,137 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13312: Discovery of X-ray pulsations from the Be/X-ray binary XMMU J010429.4-723136 in the SMC with SRG/eROSITA </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:56 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13311">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13313">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13312%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Discovery of X-ray pulsations from the Be/X-ray binary XMMU J010429.4-723136 in the SMC with SRG/eROSITA</h1></CENTER>
+<P ALIGN=CENTER>ATel #13312; <EM> <STRONG><A HREF="mailto:fwh@mpe.mpg.de">F. Haberl (MPE), S. Carpano (MPE), C. Maitra (MPE), M. Freyberg (MPE), K. Dennerl (MPE), A. Schwope (AIP), A. Merloni (MPE), P. Predehl (MPE), H. Brunner (MPE), D. A.H. Buckley (SAAO), I. M. Monageng (SAAO/UCT)</A></STRONG><BR> on <STRONG>25 Nov 2019; 20:29 UT</STRONG><BR><EM>Credential Certification: Frank Haberl (fwh@mpe.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>During the calibration and verification phase of eROSITA (Merloni et al. 2012, arXiv:1209.3114) on board the Russian/German SRG spacecraft, XMMU J010429.4-723136 was in the field of view during two observations of 1E0102.2-7219. This supernova remnant in the Small Magellanic Cloud (SMC) is used as calibration standard by many X-ray missions (Plucinsky et al. 2017, A&#38;A 597, A35). Here, we report the discovery of pulsations with a period of ~164 s in the X-ray flux of XMMU J010429.4-723136, which we therefore also designate SXP 164, following standard conventions for SMC X-ray pulsars. 
+<br><br> 
+XMMU J010429.4-723136 is a known high-mass X-ray binary (HMXB) which shows high long-term flux variations by more than a factor of 400 (Maggi et al. 2013, ATel#<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=5674>5674</A>). McBride et al. 2017 (MNRAS 467, 1526) classified the optical counterpart as B1V, suggesting a Be/X-ray binary sub type of the 
+source. This is supported by their temporal analysis of the OGLE data which suggests an orbital period of ~30 days (see also Rajoelimanana et al. 2011, ATel#<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=3154>3154</A>). The discovery of pulsations with 
+eROSITA provides the final confirmation for an HMXB pulsar (number 66 in the SMC, Haberl &#38; Sturm 2016, A&#38;A 586, A81). 
+<br><br> 
+The eROSITA observations were performed from UTC 2019-11-07 17:13 to 2019-11-08 09:53 and 2019-11-09 02:41 to 2019-11-09 19:21 (~60 ks each). During the first observation, the source was far off-axis and covered by only four cameras. During the second observation the source was located in the field of view of all seven cameras. From preliminary analyses based on ground calibration data and without barycentric correction of the photon arrival times, we derived the following parameters from our timing and spectral analysis (using a simple absorbed power-law model). Because systematic uncertainties dominate we do not provide errors. 
+<br> 
+<pre> 
+Obs. Period   Column density  Photon     Flux           L<SUB>x</SUB>   
+#      (s)       (H cm<SUP>-2</SUP>)     Index   (erg cm<SUP>-2</SUP> s<SUP>-1</SUP>)  (erg s<SUP>-1</SUP>) 
+1     163.9       3x10<SUP>21</SUP>       0.7      1.2x10<SUP>-12</SUP>     5.3x10<SUP>35</SUP> 
+2     163.8       4x10<SUP>21</SUP>       0.7      1.1x10<SUP>-12</SUP>     4.9x10<SUP>35</SUP> 
+</pre> 
+ 
+The (observed) flux and the luminosity (absorption corrected, assuming 60 kpc 
+distance) are provided for the 0.2-10 keV band and are at a similar level as observed during  
+the Swift observations in Dec. 2013 (ATel#<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=5674>5674</A>). 
+<br><br> 
+Optical spectroscopy of XMMU J010429.4-723136 was undertaken on 2019-11-24 using  
+the Robert Stobie Spectrograph on the Southern African Large Telescope (SALT) under  
+the SALT transient followup program. The PG2300 VPH grating was used, which covered  
+the spectral region 6100-6900<span>&#8491;</span> at a resolution of 1.2<span>&#8491;</span>. A single 1200 s exposure was  
+obtained, starting at 19:40:08 UTC. The spectrum was dominated by the single-peaked,  
+slightly asymmetric H-alpha emission line, with a steeper gradient on the red-ward  
+side. The measured line properties are: E.W.  = -5.12 Â± 0.14 <span>&#8491;</span> and FWHM = 7.224 Â± 0.023 <span>&#8491;</span>. 
+<br><br> 
+Other known Be/X-ray pulsars in the eROSITA field are detected and pulse periods were determined: 
+<br> 
+SXP 1323: 1005 s; SXP 726:  798 s; SXP 522: 517 s; SXP 445:  448 s; SXP 304:  302.5 s; 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14982 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14982> S-CUBED confirmation of 22.3 day orbital period of XMMU J010429.4-723136 / SXP 164	 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13312 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13312> Discovery of X-ray pulsations from the Be/X-ray binary XMMU J010429.4-723136 in the SMC with SRG/eROSITA </a></TD>
+<TR  valign=top><TD class="rnum" > 5674 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5674> Confirmation of XMMU J010429.4-723136 as a high-mass X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 3154 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3154> New SMC X-ray Pulsar in 37 d binary and showing large amplitude super-orbital variations. </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

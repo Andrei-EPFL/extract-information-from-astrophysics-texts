@@ -1,0 +1,193 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11620: MASTER Net:  optical transients detection </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:03 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11619">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11621">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11620%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MASTER Net:  optical transients detection</h1></CENTER>
+<P ALIGN=CENTER>ATel #11620; <EM> <STRONG><A HREF="mailto:tiurina@sai.msu.ru">T. Pogrosheva, O. Gress, V. Vladimirov, V. Lipunov(Lomonosov MSU), R. Rebolo, M. Serra-Ricart (IAC), R. Podesta, F. Podesta, C. Francile (OAFA), H. Levato, C. Saffe (ICATE),  E. Gorbovskoy, N. Tiurina, V. Kornilov, P. Balanutsa, A. Kuznetsov, I. Gorbunov, D. Zimnukhov, V. Chazov, D. Vlasenko, V. Shumkov, V. Senik, D. Kuvshinov (Lomonosov Moscow State University, SAI), A. Gabovich, V. Yurkov (BSPU)</A></STRONG><BR> on <STRONG>8 May 2018; 13:17 UT</STRONG><BR><EM>Credential Certification: Nataly Tyurina (tiurina@sai.msu.ru)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Request for Observations, Cataclysmic Variable, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11626">11626</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><b>MASTER OT J170147.31+054540.1 detection - outburst with ampl>3.1m </b>
+<P> 
+ 
+MASTER-OAFA auto-detection system ( Lipunov et al., "MASTER Global Robotic Net",Advances in Astronomy, 2010, 30L ) <br> 
+discovered OT source at (RA, Dec) = 17h 01m 47.31s +05d 45m 40.1s on 2018-05-06.23063 UT.<br> 
+The OT unfiltered magnitude is 17.4m (mlim=18.0m).<br> 
+ 
+The OT is seen in 2 images. There is no minor planet at this place.<br> 
+ 
+We have reference image without OT on 2018-04-16 03:50:46UT with unfilt.mlim=19.1 (MASTER-IAC), on 2017-09-02.01481 UT with unfilt.magnitude limit 18.6m (MASTER-OAFA). 
+There is USNO-B1 star with B2=20.74,R2=20.44, it means more then 3.1 ampl of current outburst (MASTER W=0.2B+0.8R calibrated by USNO-B1)<br>  
+ 
+ 
+Spectral observations are required.  
+ 
+The discovery and reference images are available at: <br><A href="http://master.sai.msu.ru/static/OT/170147.31054540.1.png"> http://master.sai.msu.ru/static/OT/170147.31054540.1.png </A>  
+<P> 
+ 
+ 
+<b>MASTER OT J013413.80+645940.0 detection - variable star, amplitude of variability is~5m</b>. 
+
+<P> 
+ 
+MASTER-Amur auto-detection system  discovered OT source at (RA, Dec) = 01h 34m 13.80s +64d 59m 40.0s on 2018-04-29.72919 UT.<br> 
+The OT unfiltered magnitude is <b>15.0m</b> (mlim=17.3m).<br> 
+ 
+The OT is seen in (automatic preliminary photometry, unfiltered) <br> 
+MASTER-Amur database: <b>2010-04-10 17:47:04 (m_OT=15.0)</b>; 2018-04-08 19:44:46.65 (15.0), 2018-04-29 17:22:38.404 (15.0) <br> 
+MASTER-Tunka: <b>2012-01-30 20:07:41.974 (14.2)</b>, 2013-06-19 19:01:50.579 (14.2), 2014-10-04 15:46:08.669 (15.0), 2015-04-15 17:23:14.647 (15.0), 2017-08-29 16:17:27.638 (15.1) <br> 
+MASTER-Kislovodsk: 2015-05-23 21:58:10.032 (15.1), 2016-08-03 18:32:16.668(15.0)
+<P> 
+ 
+ 
+There is GSC2.3.2 star in 2.8" with red_fmag=19.09,blue_jmag=22.11 in 1991.697 (<a href="http://vizier.u-strasbg.fr/viz-bin/VizieR?-source=&-out.add=_r&-out.add=_RAJ%2C_DEJ&-sort=_r&-to=&-out.max=20&-meta.ucd=2&-meta.foot=1&-c=23.5575+64.994433333333&-c.rs=5">VIZIER</a>); <br> 
+and PanSTARRS star with <b>rmag=20.0619 in 2011-09-13</b> 
+<P> 
+ 
+Spectral observations are required. <br> 
+ 
+MASTER-Amur detection images are: <br><A href="http://master.sai.msu.ru/static/OT/013413.80645940.0.png"> http://master.sai.msu.ru/static/OT/013413.80645940.0.png </A>  
+<P> 
+ 
+ 
+<b>MASTER OT J072007.30+451611.6 - short optical burst/flare detection </b> 
+<P> 
+ 
+MASTER-IAC auto-detection system discovered OT source at (RA, Dec) = 07h 20m 07.30s +45d 16m 11.6s on 2018-04-26.93115 UT.<br> 
+The OT unfiltered magnitude is <b>17.0m</b> (limit 18.8m). 
+ 
+The OT is seen in 6 images in both MASTER tubes. There is no minor planet/satell/debris at this place. 
+Preliminary automatic photometry : 
+2018-04-26 23:07:32 no OT <br> 
+ 
+2018-04-26 22:24:30 17.0 <br> 
+ 
+2018-04-26 22:22:53 17.2 <br> 
+ 
+2018-04-26 22:20:51 17.2 <br> 
+ 
+2018-04-26 22:20:51 17.0 <br> 
+ 
+2018-04-26 22:19:12 17.0 <br> 
+ 
+2018-04-26 22:17:23 17.0 <br> 
+ 
+2018-04-26 22:15:26  17.1 <br> 
+ 
+2018-04-26 22:15:26 17.0<br> 
+ 
+2018-04-26 21:30:39 no OT<br> 
+ 
+ 
+We have reference image without OT on 2011-11-03.92271 UT with unfiltered magnitude limit 18.3m. <br> 
+ 
+There is USNO-B1 star in 1" with B2=19.65,R2=19.16, no J,H,K, very unusual for UVCet-type. 
+<br> 
+Spectral observations are required.<br> 
+The detection and reference images are:<br><A href="http://master.sai.msu.ru/static/OT/072007.30451611.6.png"> http://master.sai.msu.ru/static/OT/072007.30451611.6.png </A>  
+ 
+
+<P> 
+ 
+<center><a href="http://observ.pereplet.ru/MASTER_OT.html">List of Optical Transients discovered by MASTER</a></center> 
+ 
+ 
+ 
+ 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://observ.pereplet.ru">MASTER Global Robotic Net</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11626 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11626> MASTER OT J072007.30+451611.6: Cataclysmic Variable with an Extreme Hot Spot </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11620 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11620> MASTER Net:  optical transients detection </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

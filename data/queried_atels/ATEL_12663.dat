@@ -1,0 +1,111 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12663: 6478 Exhibits a Rotational Period of 3.360 h and might be double </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:36 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12662">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12664">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12663%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">6478 Exhibits a Rotational Period of 3.360 h and might be double</h1></CENTER>
+<P ALIGN=CENTER>ATel #12663; <EM> <STRONG><A HREF="mailto:ignacio.ferrin@udea.edu.co">Ignacio Ferrin, Institute of Physics, University of Antioquia, Medellin, Colombia; Agustin Acosta, Observatory Costa Tequise, Z39</A></STRONG><BR> on <STRONG>15 Apr 2019; 19:37 UT</STRONG><BR>Distributed as an Instant Email Notice Comets<BR><EM>Credential Certification: Ignacio Ferrin (ignacio.ferrin@udea.edu.co)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Asteroid, Comet, Planet (minor), Asteroid (Binary)</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We used the 24 cm telescope of Z39 to take 178 observations of asteroid-comet 6478 Gault and processed them with software Canopus and Maxim-DL to measure the rotational period of this object.  Previously this period had been estimated by Kleyna et al. (2019) who found a value ~2h.  However phasing and smoothing of their data did not reveal any obvious light curve, suggesting that the periodic signal was buried in aperiodic, non-Gaussian noise.   
+	We observed 6478 from January 12th to April 8th during 8 nights and used a 5 data point running mean to diminish the scattering of the data and to increase the signal to noise ratio by a factor of 2.2.  Since this average operates only in the vertical direction there is no way it can modify the period.  The NASA Exoplanet periodogram tool was used to calculate the period with the Lomb-Scargle option.  To our surprise the periodogram found a period around ~0.07 days corresponding to rotational light curve with one peak and Prot(1)=1.680+-0.002 and amplitude Amp(1) = 0.18+-0.02.  If we double the period we find two peaks and Prot(2)=3.360+-0.005 and amplitude Amp(2) = 0.16+-0.02.   
+	It is interesting to point out that we did not expect that the 24 cm telescope could find a period for this 17-magnitude target, but it did.   There is no way in which this result could have been falsified.  Each observation corresponds to a phase in the phase curve, and the observer does not have any way to know the phase for any observing night.   The only thing he can do is secure the observations and hope for the best.  So if the software finds a period, it must be real.    As a confirmation, the light curves produced look quite robust.  
+	The first period with one rotational peak violates the rotational limit for disruption of a rubble pile asteroid ( ~2.2 h), so we adopt the second one with two rotational peaks.   A 0.16 mag amplitude corresponds to a ratio of axis a/b=1.08. 
+	The minimum density needed to ensure the material at the tip of a prolate body in rotation about its minor axis that is gravitationally bound is approximately given by Jewitt et al. (2014).  If we use the observed period, 3.360 h and the observed ratio a/b=1.08 then the minimum density comes out to be  ~1.13 gm/cm3, a very reasonable value expected for a comet mainly made of water ice. 
+	Surprisingly the phased light curve diagram shows evidence of an eclipse in the form of a flat bottom V, with the following de-trended values T1(phase,mag) = (0.53,0.0) = 190 deg, T2 = (0.62,0.13) = 223 deg, T3 = (0.74,0.13) = 266 deg, T4 = (0.80,0.0) = 288 deg, T4-T1 = 0.27 =97 deg, T3-T2 = 0.12 = 43 deg, (T1+T2+T3+T4)/4 = 0.673, m3-m1 = 0.13 mag. A preliminary analysis depends on the absolute magnitude value of the object.  Ye et al. (2019) give Hg = 14.81+-0.04 based on observations at aphelion.  However the Secular Light Curve (being prepared for publication) shows that the comet is active at aphelion and a more reliable absolute magnitude is mv(1,1,0) = 16.07+-0.05. Using these results we find two components with preliminary diameters 3.86 and 1.4 km in synchronous rotation. 
+	We request observations to confirm or deny these results.    
+References: (1) Jewitt, D., et al. (2014).  Hubble space telescope investigation of Main Belt            comet 133P/Elst-Pizarro.  An. J., 147, 117-129. (2) Kelyna, J. T. et al.  (2019) The Sporadic Activity of (6478) Gault: A YORP driven event.  https://arxiv.org/pdf/1903.12142v1.pdf  (3) Ye, Q., et al. (2019).  Multiple Outbursts of Asteroid (6478) Gault. https://arxiv.org/pdf/1903.05320.pdf. 
+ 
+ 
+ 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://astronomia.udea.edu.co/baul/ignacio-ferrin/6478%20GAULT%20ROTATIONALL%20PERIOD%20WEB%20PAGE%20190415.pdf">6478 Gault Exhibits a Period of 3.360 h and it might be double</A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

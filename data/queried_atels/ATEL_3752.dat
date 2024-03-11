@@ -1,0 +1,133 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3752: MAXI/GSC detects X-ray brightening of Mrk 501. </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:58 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3751">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3753">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3752%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC detects X-ray brightening of Mrk 501.</h1></CENTER>
+<P ALIGN=CENTER>ATel #3752; <EM> <STRONG><A HREF="mailto:sugizaki@riken.jp">T. Sootome, M. Sugizaki, T. Mihara, M. Serino, S. Nakahira, T. Yamamoto, M. Matsuoka (RIKEN), N. Kawai, M. Morii, K. Sugimori, R. Usui, T. Toizumi (Tokyo Tech), H. Negoro, M. Nakajima, F. Suwa (Nihon U.), S. Ueno, H. Tomida, M. Kohama, M. Ishikawa (JAXA), A. Yoshida, K. Yamaoka (AGU), H. Tsunemi, M. Kimura, H. Kitayama (Osaka U.), Y. Ueda, K. Hiroi, M. Shidatsu (Kyoto U.), Y. Tsuboi, T. Matsumura, K. Yamazaki (Chuo U.)  report on behalf of the MAXI team:</A></STRONG><BR> on <STRONG>9 Nov 2011; 15:35 UT</STRONG><BR><EM>Credential Certification: Mutsumi Sugizaki (sugizaki@riken.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: AGN, Blazar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3801">3801</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>MAXI/GSC detected X-ray brightening of Mrk 501.  The daily-average 
+flux monitored by MAXI/GSC all-sky survey in 2-10 keV band has been 
+gradually increasing since 2011 November 1 (MJD=55866) with some 
+variations, as listed below.  The fluxes in the latest few days are 
+at around 10 mCrab. It is remarkably higher than the value in the 
+MAXI/GSC first catalogue, 2.6+-0.2 mCrab, obtained for the first 7 
+months from 2009 September to 2010 March (Hiroi et 
+al.<A href="http://arxiv.org/abs/1108.5516"> http://arxiv.org/abs/1108.5516 </A> ) and almost comparable with that in 
+the active period from 1997 to 1999 (Xue and Cui, 2005, ApJ, vol.622, 
+p160). 
+ 
+<br> 
+Multiwavelength observations of this source are encouraged. 
+ 
+<br> 
+The latest MAXI/GSC light curve and image of the source are available 
+at the following URL:<A href="http://maxi.riken.jp/top/index.php?cid=1&jname=J1653+397"> http://maxi.riken.jp/top/index.php?cid=1&jname=J1653+397 </A>  
+ 
+<pre> 
+UT    MJD    flux(mCrab)  1-sigma statistical error. 
+11/1  55866  10.1          2.4 
+11/2  55867   8.4          2.4 
+11/3  55868   5.2          2.2 
+11/4  55869   9.1          2.2 
+11/5  55870  11.6          2.2 
+11/6  55871  12.5          2.2 
+11/7  55872   8.7          2.1 
+11/8  55873  14.3          2.3  
+</pre></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 3801 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3801> ARGO-YBJ detects a VHE gamma-ray flare from Mrk501 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3752 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3752> MAXI/GSC detects X-ray brightening of Mrk 501. </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

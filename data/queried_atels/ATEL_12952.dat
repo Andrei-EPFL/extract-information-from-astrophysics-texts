@@ -1,0 +1,128 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12952: The Zwicky Transient Facility Begins Nightly Concurrent Observations of TESS Northern Fields </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:45 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12951">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12953">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12952%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">The Zwicky Transient Facility Begins Nightly Concurrent Observations of TESS Northern Fields</h1></CENTER>
+<P ALIGN=CENTER>ATel #12952; <EM> <STRONG><A HREF="mailto:lyan@caltech.edu">Lin Yan, T. Prince, S. R. Kulkarni, M. J. Graham, D. Duev, C. Fremling (Caltech), E. Bellm (UW), F. Masci (IPAC)</A></STRONG><BR> on <STRONG>23 Jul 2019; 16:37 UT</STRONG><BR><EM>Credential Certification: Lin Yan (lyan@caltech.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12959">12959</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The Zwicky Transient Facility (ZTF) has begun nightly concurrent observations of TESS sector 14 on July 18, 2019. Most of this sector is covered by ZTF except TESS Camera 4 due to the visibility limits from Palomar. Each ZTF pointing has one exposure each for g and r filter. Based on the first three night observations, we found the following four transient candidates. Followup spectral classifications are encouraged. 
+ 
+<pre> 
+Name         | IAUNAME    | R.A.        | Dec.        | t_1st [1]  | mag_1st[2] | band | Note 
+-------------------------------------------------------------------------------------------- 
+ZTF19abfwtkw | 2019lcn    | 17:03:21.38 | +55:43:35.4 | 2019-07-10 | 20.4       | g    | [3] 
+ZTF19abgnuri | 2019lkt    | 16:28:55.52 | +70:01:59.2 | 2019-07-14 | 20.14      | g    | [3] 
+ZTF19abgncfz | 2019liw    | 13:25:45.62 | +59:01:06.9 | 2019-07-16 | 19.16      | r    | [3] 
+ZTF19abgndlf | 2019lkr    | 16:05:08.03 | +37:35:03.8 | 2019-07-16 | 19.08      | r    | [3,4] 
+-------------------------------------------------------------------------------------------- 
+[1] t_1st: the date of the first detection 
+[2] mag_1st: the magnitude of the first detection 
+[3] All four transients were first reported to TNS by ZTF (AMPEL) 
+[4] 2019lkr was also reported by ATLAS </pre> 
+ 
+<p>ZTF plans to conduct a public, nightly concurrent survey of all 13 TESS northern sectors in 2019-2020. The ZTF transient alerts in the TESS fields will have the keyword "programpi" in the candidate block set to "TESS". In addition to the ZTF alert streams provided by various alert brokers, all ZTF-TESS alerts will be released nightly to the public via ZTF's bucket on Google Cloud in a compressed tarball with the alert packets converted into JSON format. Details on how to access these alerts are given in the following Jupyter notebook: https://colab.research.google.com/github/dmitryduev/kowalski/blob/master/nb/tess.ipynb. ZTF-TESS alerts will also be cross-matched against a number of external catalogs, including 2MASS PSC, AllWISE, IPHAS DR2 and Gaia DR2. While nightly observations are planned, in the event of bad weather or system problems, no tarball will be generated. </p> 
+ 
+<p> 
+We anticipate that ZTF light curves for all objects observed concurrently by TESS and ZTF will be made available publicly within one month of the end of a TESS sector 
+observation campaign. Details on how to access the ZTF light curve data will be given in the same Jupyter notebook as mentioned above. These light curves are constructed from sources extracted from the undifferenced epochal science images, using seed detections from the deeper reference images (co-adds).</p> 
+ 
+<p>Supernova candidates identified using a combination of automated filters and human vetting will be automatically posted to the Transient Name Server (TNS) at https://wis-tns.weizmann.ac.il with the "sender" keyword set to "ZTF_TESS".  These will include bright (<19 mag) candidates, which are also selected by the ongoing ZTF Bright Transient Survey (BTS; ATEL #<A href=https://www.astronomerstelegram.org/?read=11688>11688</A>). We encourage spectroscopic followup of these candidates as quickly as possible to maximize the potential science return from the ZTF-TESS combination.</p> 
+ 
+<p> ZTF is a project led by PI S. R. Kulkarni at Caltech (see ATEL #<A href=https://www.astronomerstelegram.org/?read=11266>11266</A>), and includes IPAC; WIS, Israel; OKC, Sweden; JSI/UMd, USA; UW,USA; DESY, Germany; NRC, Taiwan; UW Milwaukee, USA and LANL USA. ZTF acknowledges the generous support of the NSF under AST MSIP Grant No 1440341. Alert distribution service provided by DIRAC@UW. Alert filtering is being undertaken by the GROWTH marshal system, supported by NSF PIRE grant 1545949. We acknowledge the support from the Heising-Simons Foundation under Grant No. 12540303. </p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12959 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12959> White Dwarf Variables in the Zwicky Transient Facility&#39;s Concurrent Observations of TESS Sector 14 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12952 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12952> The Zwicky Transient Facility Begins Nightly Concurrent Observations of TESS Northern Fields </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,154 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12089: SPIRITS discovery of 4 Infrared Transients and Variables with Spitzer/IRAC </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:18 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12088">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12090">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12089%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">SPIRITS discovery of 4 Infrared Transients and Variables with Spitzer/IRAC</h1></CENTER>
+<P ALIGN=CENTER>ATel #12089; <EM> <STRONG><A HREF="mailto:jj@astro.caltech.edu">J. E. Jencson, M. M. Kasliwal, S. Adams, D. Cook, S. Tinyanont, S. Kwan, T. Prince (Caltech), R. M. Lau (Caltech/JPL), D. Perley (LJMU), F. Masci, G. Helou, L. Armus, J. Surace, S. D. Van Dyk (Caltech/IPAC), A. Cody (NASA Ames), H. E. Bond, A. Monson (PSU), J. Bally (UC Boulder), R. Khan, E. Levesque (U. Washington), M. L. Boyer, O. Fox, R. Williams (STScI), P. A. Whitelock (SAAO, UCT), S. Mohamed (SAAO), R. D. Gehrz, S. Amodeo, D. Shenoy, R. Carlon, A. Cass, D. Corgan, D. Dykhoff, J. Faella, T. Gburek (U. Minnesota), N. Smith (U. Arizona), M. Cantiello (UCSB), N. Langer (U. Bonn), E. Ofek (WIS), J. Johansson (OKC/WIS), M. Parthasarathy (IIA), E. Hsiao (FSU), M. Phillips, N. Morrell, C. Gonzalez, C. Contreras (LCO), on behalf of the SPIRITS collaboration</A></STRONG><BR> on <STRONG>8 Oct 2018; 22:20 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Jacob Jencson (jj@astro.caltech.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Infra-Red, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12675">12675</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We report the discoveries of infrared transients/strong variables found in the course of the Spitzer InfraRed Intensive Transients Survey (SPIRITS) using Spitzer Early Release Data (ATel #<A href=https://www.astronomerstelegram.org/?read=6644>6644</A>, #<A href=https://www.astronomerstelegram.org/?read=7929>7929</A>, #<A href=https://www.astronomerstelegram.org/?read=8688>8688</A>, #<A href=https://www.astronomerstelegram.org/?read=8940>8940</A>, #<A href=https://www.astronomerstelegram.org/?read=9434>9434</A>, #<A href=https://www.astronomerstelegram.org/?read=10171>10171</A>, #<A href=https://www.astronomerstelegram.org/?read=10172>10172</A>, #<A href=https://www.astronomerstelegram.org/?read=10488>10488</A>, #<A href=https://www.astronomerstelegram.org/?read=10903>10903</A>, #<A href=https://www.astronomerstelegram.org/?read=11575>11575</A>). Some of these events may belong to an emerging class of infrared (IR) transients known as eSPecially Red Intermediate Luminosity Transient Events (SPRITEs; Kasliwal et al. 2017, ApJ, 839, 88) defined by peak luminosities between those of novae and supernovae in the range -11 > [4.5] > -14 or 6.3 < log(L/Lsun) < 7.5, [3.6]-[4.5] colors between 0.3 and 1.6 mag, and no detected counterpart at optical wavelengths. In the table below, we list peak observed magnitudes at [3.6] and [4.5], and maximum observed [3.6]-[4.5] colors. 
+</p> 
+ 
+<pre> 
+Name         | RA (J2000)  | Dec (J2000) | Host Galaxy (DM; Ref.)    | UT-discovery | Peak [3.6] (abs)  | Peak [4.5] (abs) | Max. [3.6]-[4.5] | Notes 
+SPIRITS 18eo | 09:32:06.36 | 21:30:14.2  | NGC2903 (29.8, e)         | 2018-09-07   | 16.7 (-13.1)      | 16.1 (-13.7)     | 0.6              | a 
+SPIRITS 18ec | 13:30:03.07 | 47:10:12.7  | MESSIER051a (29.3, f)     | 2018-08-13   | 17.0 (-12.3)      | 16.3 (-13.0)     | 1.3              | a,c 
+SPIRITS 18dz | 09:32:04.41 | 21:32:50.5  | NGC2903 (29.8, e)         | 2018-08-01   | 16.8 (-13.1)      | 16.1 (-13.8)     | 0.7              | b,d 
+SPIRITS 18ae | 14:03:17.81 | 54:18:52.9  | MESSIER101 (29.2, f)      | 2018-04-24   | 17.4 (-11.8)      | 16.5 (-12.6)     | >1.2             | a,c 
+</pre> 
+ 
+<p> 
+a) Fainter counterpart in reference (2004 - 2008). 
+</p> 
+<p> 
+b) No counterpart in reference (2007). 
+</p> 
+<p> 
+c) Previous history of variability. 
+</p> 
+<p> 
+d) Transient has disappeared in follow-up observations taken with Spitzer/IRAC in both channels on 2018-09-07. 
+</p> 
+<p> 
+e) Sorce et al. 2014, MNRAS, 444, 527 
+</p> 
+<p> 
+f) Tully et al. 2013, ApJ, 146, 86 
+</p> 
+ 
+<p> 
+We encourage continued follow-up to discern the nature of these events. Please contact us if additional information (such as finding charts) is needed. We caution that in most cases we do not have spectroscopic confirmation that these transients belong to the reported host galaxies, and there is some chance that they may be unrelated foreground or background events. 
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12675 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12675> SPIRITS discoveries of 8 Infrared Transients and Eruptive Variables with Spitzer/IRAC </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12089 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12089> SPIRITS discovery of 4 Infrared Transients and Variables with Spitzer/IRAC </a></TD>
+<TR  valign=top><TD class="rnum" > 10903 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10903> New SPIRITS discoveries of Infrared Transients and Variables </a></TD>
+<TR  valign=top><TD class="rnum" > 10489 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10489> Pre-discovery limits on SPIRITS17lb, a probable supernova in IC 2163 </a></TD>
+<TR  valign=top><TD class="rnum" > 10488 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10488> Recent Discoveries of Infrared Transients and Variables by SPIRITS </a></TD>
+<TR  valign=top><TD class="rnum" > 10172 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10172> Additional SPIRITS Discoveries of Infrared Transients and Variables without Counterparts in Reference Imaging </a></TD>
+<TR  valign=top><TD class="rnum" > 10171 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10171> Additional SPIRITS Discoveries of Infrared Transients and Variables with Counterparts in Reference Imaging </a></TD>
+<TR  valign=top><TD class="rnum" > 9452 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9452> Correction to ATel #9451: Non-detection of SPIRITS16tn in Sloan-i band </a></TD>
+<TR  valign=top><TD class="rnum" > 9451 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9451> Non-detection of SPIRITS16tn in Sloan-i band </a></TD>
+<TR  valign=top><TD class="rnum" > 9446 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9446> ASAS-SN Prediscovery Limits for SPIRITS16tn </a></TD>
+<TR  valign=top><TD class="rnum" > 9441 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9441> Swift follow-up of SPIRITS16tn </a></TD>
+<TR  valign=top><TD class="rnum" > 9434 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9434> SPIRITS16tn: Spitzer Discovery of a Possible Supernova in Messier 108 at 8.8 Mpc </a></TD>
+<TR  valign=top><TD class="rnum" > 8940 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8940> SPIRITS Discoveries of New Infrared Transients and Variables </a></TD>
+<TR  valign=top><TD class="rnum" > 8688 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8688> SPIRITS Discoveries of Infrared Transients and Variables with Spitzer Early Release Data </a></TD>
+<TR  valign=top><TD class="rnum" > 7929 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7929> SPIRITS Discoveries of Recent Infrared Transients with Spitzer Early Release Data </a></TD>
+<TR  valign=top><TD class="rnum" > 6741 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6741> Las Campanas Follow-up of SPIRITS14beq </a></TD>
+<TR  valign=top><TD class="rnum" > 6740 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6740> SALT Follow-up of SPIRITS 14beq </a></TD>
+<TR  valign=top><TD class="rnum" > 6644 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6644> SPIRITS Discoveries of Infrared Transients with Spitzer </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

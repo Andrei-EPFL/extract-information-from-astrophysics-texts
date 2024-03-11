@@ -1,0 +1,214 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #783: Optical classification of 8 INTEGRAL sources </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:24 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=782">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=784">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel..783%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Optical classification of 8 INTEGRAL sources</h1></CENTER>
+<P ALIGN=CENTER>ATel #783; <EM> <STRONG><A HREF="mailto:masetti@iasfbo.inaf.it">N. Masetti (INAF/IASF, Bologna), L. Morelli (PUC, Santiago), E. Palazzi, J. Stephen (INAF/IASF, Bologna), A. Bazzano (INAF/IASF, Rome), A. J. Dean (Univ. Southampton), R. Walter (ISDC, Versoix) and D. Minniti (PUC, Santiago)</A></STRONG><BR> on <STRONG>30 Mar 2006; 21:06 UT</STRONG><BR><EM>Credential Certification:  Nicola Masetti (masetti@iasfbo.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Binary, Cataclysmic Variable</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=2601">2601</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+On 20-22 March 2006 we used the R-C spectrograph of   
+the CTIO 1.5m telescope in Cerro Tololo (Chile) to get optical   
+spectra of the putative counterparts of 8 X-ray sources   
+discovered by INTEGRAL (see Bird et al. 2006, ApJ, 636, 765;   
+Halpern 2005, ATel #<A href=https://www.astronomerstelegram.org/?read=572>572</A>; Kuiper et al. 2006, ATel #<A href=https://www.astronomerstelegram.org/?read=684>684</A>; Sazonov et al.   
+2005, A&A, 444, L37; Revnivtsev et al. 2006, Astron. Lett., 32, 145).  
+  
+ 
+
+<P>  
+To reduce the X-ray error box size to a few arcsec at most, we selected   
+sources with a single ROSAT Bright Source (Voges et al. 1999, A&A, 349,   
+389), and/or a single Swift/XRT archival   
+X-ray source (available at<A href="http://www.asdc.asi.it"> http://www.asdc.asi.it </A> ), or a single Chandra  
+source within the INTEGRAL error box (which, according to Stephen et al.   
+2006, A&A, 445, 869, means that this is very likely the soft X-ray counterpart   
+of the INTEGRAL source).<br>  
+In one case (AX J1700.2-4220) we chose a known emission-line star   
+in the INTEGRAL error box as the putative counterpart; for the caveats  
+regarding this choice, we refer the reader to Masetti et al. (2006, A&A, in   
+press [astro-ph/0512399]).<br>  
+Exposure times ranged from 40 to 60 minutes, depending on the object   
+brightness.   
+  
+ 
+
+<P>  
+Notes on individual sources (coordinates refer to epoch J2000):  
+  
+ 
+
+<P>  
+IGR J05007-7047: the presence of Halpha emission and the rest of the   
+Balmer lines in absorption, at a redshift consistent with that of the LMC,   
+suggests that this is likely a HMXB located in this galaxy.  
+  
+ 
+
+<P>  
+XSS J12270-4859: the only object in the error boxes of 1RXS   
+J122758.8-485343 and of the XRT observation,   
+USNO-A2.0 source U0375_15949017 (RA = 12 27 58.77, Dec = -48 53 42.8),   
+shows Balmer and HeI lines in emission at z = 0.   
+Given the similarity with the optical spectrum of IGR J00234+6141   
+(Bikmaev et al. 2006, Astron. Lett., in press [astro-ph/0603715])   
+we classify it as a CV.  
+  
+ 
+
+<P>  
+IGR J14536-5522: the brightest object in the XRT and ROSAT error   
+boxes (Mukai et al. 2006, ATel #<A href=https://www.astronomerstelegram.org/?read=686>686</A>), USNO-A2.0 source U0300_22436308   
+(RA = 14 53 41.16, Dec = -55 21 37.4), shows a spectrum which is similar   
+to that of XSS J12270-4859. Thus we classify it as a CV.  
+  
+ 
+
+<P>  
+IGR J15094-6649: as for the two previous cases, we classify the   
+USNO source U0225_21896607 (RA = 15 09 26.00, Dec = -66 49 23.4),   
+contained within the 1RXS J150925.7-664913 source error box,   
+as a CV due to the emissions in its optical spectrum.  
+  
+ 
+
+<P>  
+IGR J16167-4957: Balmer, HeI and HeII emissions at z = 0 observed in   
+the only optical source within the XRT error circle, USNO-A2.0 object   
+U0375_26829054 (RA = 16 16 37.78, Dec = -49 58 44.7), suggest that   
+the spectrum is typical of a CV.  
+  
+ 
+
+<P>  
+IGR J16207-5129: in the XRT error box, the USNO-A2.0 object   
+U0375_27093111 (RA = 16 20 46.28, Dec = -51 30 06.3) shows an   
+Halpha emission at redshift 0 superimposed on a reddened continuum. The   
+optical spectrum is similar to that of 2RXP J130159.6-635806 (see Masetti   
+et al. 2006, A&A, in press [astro-ph/0512399]); thus, the source is   
+likely a HMXB. We also correct the identification of IGR J16207-5129   
+reported in the above paper, where this object was associated   
+with star HD146803.  
+  
+ 
+
+<P>  
+AX J1700.2-4220: our spectrum of star HD153295 within the   
+INTEGRAL error box confirms its emission-line nature (e.g.   
+Merrill & Burwell 1943, ApJ, 98, 153). The optical spectrum of this star   
+points to a HMXB nature. However, as no arcsec-sized X-ray position   
+is available, we consider the association as tentative.  
+  
+ 
+
+<P>  
+IGR J17195-4100: the only object consistent with the error boxes of   
+source 1RXS J171935.6-410054 and of the XRT pointing,   
+USNO-A2.0 object U0450_27095307 (RA = 17 19 35.91, Dec = -41 00 53.7),   
+shows Balmer and He emissions at z = 0, similarly to the CVs described above.  
+  
+<p>  
+We thank C. Aguilera and A. Gomez for assistance at the telescope.
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 2601 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2601> MACHO Light Curve of IGR J05007-7047 </a></TD>
+<TR  valign=top><TD class="rnum" > 2597 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2597> Confirmation of the optical identification and binary period in IGR J05007-7047 </a></TD>
+<TR  valign=top><TD class="rnum" > 2594 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2594> Discovery of a 30.77-day orbital period in the HMXB IGR J05007-7047 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 783 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=783> Optical classification of 8 INTEGRAL sources </a></TD>
+<TR  valign=top><TD class="rnum" > 719 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=719> Optical identification of IGR J13091+1137 as a heavily obscured AGN </a></TD>
+<TR  valign=top><TD class="rnum" > 686 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=686> IGR J14536-5522 is identified by Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 684 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=684> Discovery of four new hard X-ray sources in the Circinus and Carina region by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 572 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=572> Chandra and Optical Identification of INTEGRAL Sources </a></TD>
+<TR  valign=top><TD class="rnum" > 537 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=537> Candidate AGN in the 2nd IBIS/ISGRI  survey catalogue </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

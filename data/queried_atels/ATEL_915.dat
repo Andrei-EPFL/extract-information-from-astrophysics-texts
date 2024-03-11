@@ -1,0 +1,171 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #915: Chandra observation of SAX J1818.6-1703: confirmation of optical counterpart &amp; suggestion of non-transient nature </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:28 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=914">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=916">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel..915%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Chandra observation of SAX J1818.6-1703: confirmation of optical counterpart &amp; suggestion of non-transient nature</h1></CENTER>
+<P ALIGN=CENTER>ATel #915; <EM> <STRONG><A HREF="mailto:jeanz@sron.nl">Jean in 't Zand (SRON &amp; Utrecht University), Peter Jonker (SRON, Utrecht University &amp; CfA), Mariano Mendez (SRON &amp; University of Amsterdam) &amp; Craig Markwardt (University of Maryland &amp; NASA-GSFC)</A></STRONG><BR> on <STRONG>13 Oct 2006; 08:29 UT</STRONG><BR><EM>Credential Certification:  Jean in' t Zand (jeanz@sron.nl)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1482">1482</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1493">1493</a>,   <A HREF="https://www.astronomerstelegram.org/?read=2044">2044</a>,   <A HREF="https://www.astronomerstelegram.org/?read=5980">5980</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+SAX J1818.6-1703, discovered in 1998 with the BeppoSAX Wide Field  
+Cameras (in 't Zand et al.  1998, IAUC #<a href="http://cfa-www.harvard.edu/iauc/06800/06840.html"> 6840 </a>), was found with INTEGRAL  
+and RXTE to exhibit few-hours long outbursts similar to the Supergiant  
+Fast X-ray Transients (Grebenev & Sunyaev 2005, AstL 31, 672; Sguera  
+et al.  2005, A&A 444, 221). Negueruela & Smith (2006; ATel #<A href=https://www.astronomerstelegram.org/?read=831>831</A>), on  
+the basis of this analogy, identified within the 1.5 arcmin radius  
+error region determined by Grebenev & Sunyaev a likely optical/NIR  
+counterpart whose I-band spectrum is typical for an OB supergiant.  
+  
+<p>  
+  
+On Sep. 19, 2006, we observed the error region of SAX J1818.6-1703 for  
+9.8 ksec with Chandra, using the ACIS-S CCD array in the focal plane.  
+We find one bright and mildly variable point source which we identify  
+as SAX J1818.6-1703. Its position is R.A. = 18h18m37s.89, Decl. =  
+-17d02'47".9 (equinox 2000.0) with a standard 90%-confidence error of  
+0.6 arcsec. This position is 0.21" from the 2MASS position and 0.47"  
+from the USNO-B1.0 position, thus confirming the counterpart proposed  
+by Negueruela & Smith (2006).  
+  
+<p>  
+  
+The source exhibited a monotonic 50% increase in flux and a strongly  
+absorbed power law spectrum with N_H = (6.0 +/- 0.7) x 10**+22 cm**-2,  
+a photon index of 1.9 +/- 0.3 and an average 0.5-10 keV flux of (7.5  
++/- 0.1) x 10**-12 erg s-1 cm-2 (errors are 1-sigma). The typical  
+outburst peak flux of SAX J1818.6-1703 is a few times 10**-9 erg s**-1  
+cm**-2 (Sguera et al. 2005) suggesting a dynamic range of 10**3. This  
+is somewhat different from another SFXT observed with Chandra, IGR  
+J17544-2619, that showed a dynamic range of 6 x 10**4 (in 't Zand  
+2005; A&A 441, L1), although it should be mentioned that both were  
+merely snapshot observation. Nevertheless, a difference between both  
+sources is also suggested by the semi-weekly fluxes measured through  
+the RXTE PCA bulge scan program (e.g., Markwardt 2006, AIP  
+Conf. Proc. 840, 45) that show a significantly higher duty cycle for  
+SAX J1818.6-1703 than for IGR J17544-2619. It may be that SAX  
+J1818.6-1703 is not a true transient but a persistent HMXB with  
+luminous flares such as the HMXB supergiant neutron star systems 4U  
+1907+097 (e.g., Marshall & Ricketts 1980, MNRAS 193, 7P) or Vela X-1  
+(e.g., Krivonos et al. 2003, ATel #<A href=https://www.astronomerstelegram.org/?read=211>211</A>). The persistent/transient  
+difference is probably related to the apastron distance and supergiant  
+wind mass flux.  Repeated sensitive-enough measurements are needed to  
+confirm these results.  
+
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 5980 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5980> Swift observations of a new outburst of the SFXT SAX J1818.6-1703 </a></TD>
+<TR  valign=top><TD class="rnum" > 2279 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2279> Swift/BAT observes a new outburst from the SFXT SAX J1818.6-1703 </a></TD>
+<TR  valign=top><TD class="rnum" > 2191 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2191> Swift observes a new outburst from the Supergiant Fast X-ray Transient  SAX J1818.6-1703   </a></TD>
+<TR  valign=top><TD class="rnum" > 2044 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2044> Swift observes an outburst from the Supergiant Fast X-ray Transient SAX J1818.6-1703  </a></TD>
+<TR  valign=top><TD class="rnum" > 1493 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1493> XMM-Newton &amp; SWIFT observations of the  Supergiant Fast X-ray transient SAXJ1818.6-1703  </a></TD>
+<TR  valign=top><TD class="rnum" > 1482 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1482> Increasing X-ray activity of SAX J1818.6-1703 detected by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 915 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=915> Chandra observation of SAX J1818.6-1703: confirmation of optical counterpart &amp; suggestion of non-transient nature </a></TD>
+<TR  valign=top><TD class="rnum" > 831 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=831> Optical counterpart to SAX J1818.6-1703 </a></TD>
+<TR  valign=top><TD class="rnum" > 429 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=429> Optical counterpart to IGR J16465-4507 </a></TD>
+<TR  valign=top><TD class="rnum" > 338 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=338> Circumstantial evidence for a blue supergiant companion of IGR J16465-4507  </a></TD>
+<TR  valign=top><TD class="rnum" > 336 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=336> IGR J16465-4507 counterpart </a></TD>
+<TR  valign=top><TD class="rnum" > 329 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=329> NTEGRAL discovered a new transient source IGRJ16465-4507 </a></TD>
+<TR  valign=top><TD class="rnum" > 252 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=252> New outburst of IGR J17544-2619 detected with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 218 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=218> Correction to ATEL #182 (XTE J1739-302) </a></TD>
+<TR  valign=top><TD class="rnum" > 213 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=213> Radio observations of Vela X-1 during its current intense X-ray outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 211 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=211> A very intense X-ray outburst of Vela X-1 detected with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 194 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=194> Possible infrared/optical counterparts of IGR J17544-2619 </a></TD>
+<TR  valign=top><TD class="rnum" > 192 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=192> New outburst of IGR J17544-2619 </a></TD>
+<TR  valign=top><TD class="rnum" > 191 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=191> IGR J17544-2619 might be 1RXS J175428.3-262035 </a></TD>
+<TR  valign=top><TD class="rnum" > 190 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=190> New source IGR J17544-2619 discovered with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 186 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=186> Prompt Shutoff of XTE J1739-302 </a></TD>
+<TR  valign=top><TD class="rnum" > 184 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=184> Radio observations of XTE J1739-302/IGR J17391-3021 </a></TD>
+<TR  valign=top><TD class="rnum" > 182 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=182> XTE J1739-302 </a></TD>
+<TR  valign=top><TD class="rnum" > 181 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=181> Possible new source IGR J17391-3021 or an outburst from XTE J1739-302 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,139 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3754: Swift detection of super soft X-ray emission in Nova V2468 Cygni </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:59 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3753">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3755">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3754%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift detection of super soft X-ray emission in Nova V2468 Cygni</h1></CENTER>
+<P ALIGN=CENTER>ATel #3754; <EM> <STRONG><A HREF="mailto:Greg.Schwarz@aas.org">G. J. Schwarz (AAS), J. P. Osborne, K. Page (U. Leicester),  J.-U. Ness (ESAC/ESA), C. E. Woodward (U. Minnesota),  S. Starrfield (Arizona State U.), M. F. Bode (Liverpool JMU)</A></STRONG><BR> on <STRONG>10 Nov 2011; 15:15 UT</STRONG><BR><EM>Credential Certification: Julian P Osborne (julo@star.le.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, X-ray, Nova</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=4286">4286</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Swift observed V2468 Cyg on August 8, October 3, and October 21, 2011. 
+The combined X-ray (0.3-10 keV) count rate, ~ 0.015 +/- 0.001 ct/s, was  
+fainter to that observed in campaigns in June-October 2009 (ATel #<A href=https://www.astronomerstelegram.org/?read=2157>2157</A>) and  
+May 2010, however, the X-ray spectrum has changed significantly.  Previously,  
+all the spectra had both hard and soft components of roughly equal intensity.   
+The recent spectra are now dominated by soft, < 1 keV, photons indicating  
+that V2468 Cyg is in its super soft source phase; the (1-10/0.3-1) keV count 
+rate hardness ratio has changed from >1 to <0.01.  The Swift UVOT was set to  
+the "filter of the day" and thus data were obtained in the uvw1 (2600  
+Angstroms) and u (3465 Angstroms) filters.  The mean uvw1 magnitude was  
+16.95 +/- 0.02 while the u band magnitude was 16.16 +/- 0.02.  The combined  
+2011 X-ray spectrum (11.8 ks) can be fit with a blackbody (kT = 36^+5_-4 eV)  
+plus an optically thin Mekal model (kT = 0.61^+0.62_-0.46 keV).  The N_H was  
+fixed at 4.6e+21 cm^-2 which is consistent with E(B-V) = 0.77 (IAUC #<a href="http://cfa-www.harvard.edu/iauc/08900/08936.html"> 8936 </a>) and  
+was used in our earlier modeling (ATel #<A href=https://www.astronomerstelegram.org/?read=2157>2157</A>).  To illustrate the changes in  
+the spectrum in the last two years the table gives the observed flux  
+(0.3-10 keV in 10^-14 erg/s/cm^2) from each model component and the total 
+flux in the last column. 
+
+<P> 
+<table align=center border="1"> 
+<tr><th>Year</th><th>BB observed flux</th><th>Mekal observed flux</th><th>Total observed flux</th></tr> 
+<tr><td align=center>2011</td><td align=center>34.8</td><td align=center>2.92</td><td align=center>37.7</td></tr> 
+<tr><td align=center>2010</td><td align=center>3.96</td><td align=center>60.3</td><td align=center>64.3</td></tr> 
+<tr><td align=center>2009</td><td align=center>9.87</td><td align=center>70.2</td><td align=center>80.0</td></tr> 
+</table> 
+
+<P> 
+We aim to continue Swift observations of V2468 Cyg in the spring of 2012 to  
+determine the duration of the super soft X-ray emission. 
+
+<P> 
+We thank the Swift PI and operations team for their support. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 4286 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4286> Swift detects a strong increase in the X-ray flux of V2468 Cyg </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3754 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3754> Swift detection of super soft X-ray emission in Nova V2468 Cygni </a></TD>
+<TR  valign=top><TD class="rnum" > 2157 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2157> X-ray detection of Nova V2468 Cygni and multiwavelength monitoring </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

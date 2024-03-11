@@ -1,0 +1,132 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15794: GBM detection of a faint magnetar-like burst temporally coincident with a CHIME/FRB radio burst </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:14 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15793">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15795">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15794%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">GBM detection of a faint magnetar-like burst temporally coincident with a CHIME/FRB radio burst</h1></CENTER>
+<P ALIGN=CENTER>ATel #15794; <EM> <STRONG><A HREF="mailto:george.a.younes@nasa.gov">G. Younes (NASA GSFC), E. Burns (LSU), O. J. Roberts (USRA), J. Wood (NASA/MSFC), P. Veres (UAH), C. Kouveliotou (GWU) On behalf of a larger collaboration</A></STRONG><BR> on <STRONG>6 Dec 2022; 16:24 UT</STRONG><BR><EM>Credential Certification: George Younes (gyounes@email.gwu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Neutron Star, Soft Gamma-ray Repeater, Pulsar, Fast Radio Burst, Magnetar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the recent report of another bright radio burst from the magnetar SGR 1935+2154 (ATEL #<A href=https://www.astronomerstelegram.org/?read=15792>15792</A>), we searched the Fermi Gamma-ray Burst Monitor (GBM) Continuous TIME Tagged Event (CTTE) data for any untriggered enhanced emission at the time of the CHIME burst (2022-12-01 22:06:59.079 UTC, topocentric arrival time at infinite frequency). Bayesian Block and Poisson likelihood searches in the 10-100 keV range both resulted in the detection of a faint signal at 2022-12-01 22:06:58 (T0 in UTC, TT), i.e., 1 second preceding the CHIME burst. This delay is larger than the 50 ms maximum expected light travel time from CHIME/FRB site to GBM. 
+</p>  
+ 
+We then utilized the Fermi-GBM Targeted Search (arXiv:1612.02395) to scan for short transients with soft, normal, and hard gamma-ray burst spectra within +/- 30 s around the FRB time. The same signal is identified with the soft spectral template beginning ~1.5 s before the FRB with a duration of approximately 0.25-0.5 s. The significance of a chance coincidence within the 1 minute search window is approximately 3 sigma. The best-fit location is RA = 287.2, Dec = +1.8 (J2000 degrees, equivalent to J2000 19h 08m, +01d 48') with a 21.5 deg error radius (68% containment, statistical + systematic uncertainty). The spatial association probability is 90%. We note that the spatial association calculation assumes an isotropic distribution of subthreshold transients, which is invalid for soft events since they preferentially arise from the Galactic plane. 
+</p>  
+ 
+Thes spectrum of the GBM source from T0-0.72 s to T0-0.21 s is best fit by a blackbody with temperature kT = 12.0+/-2.0 keV. The fluence in the 10-100 keV energy range is (4.65 +/- 0.92)E-8 erg/cm^2. 
+</p>  
+ 
+ 
+We caution that several other magnetars are in the GBM localization uncertainty region, and we cannot rule them out, or a new magnetar, as the source of this burst. The X-ray flare may also have a non-magnetar origin. A better localization, e.g., through triangulation, may exclude this association or increase the confidence of association. We encourage searches of data in other high energy monitors. 
+</p>  
+ 
+Detailed spectral and temporal analysis of this event will be reported elsewhere. 
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15794 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15794> GBM detection of a faint magnetar-like burst temporally coincident with a CHIME/FRB radio burst </a></TD>
+<TR  valign=top><TD class="rnum" > 15792 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15792> CHIME/FRB Detection of Another Bright Radio Burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15714 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15714> Addendum to ATel 15708 </a></TD>
+<TR  valign=top><TD class="rnum" > 15708 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15708> Insight-HXMT detection of an X-ray burst from SGR J1935+2154 coinciding with the radio burst on 2022-10-21 </a></TD>
+<TR  valign=top><TD class="rnum" > 15707 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15707> An intermediately bright radio burst detected from SGR 1935+2154 in S-band by Yunnan 40m radio telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15701 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15701> SGR 1935+2154 bursts: Upper limits from a neutrino search with IceCube </a></TD>
+<TR  valign=top><TD class="rnum" > 15698 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15698>  Insight-HXMT ToO observations of X-ray bursts of SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15697 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15697> GBT detection of bright 5 GHz radio bursts from SGR 1935+2154, coincident with X-ray and 600 MHz bursts </a></TD>
+<TR  valign=top><TD class="rnum" > 15690 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15690> NICER and NuSTAR observations of SGR 1935+2154 bracketing the time of the bright radio burst </a></TD>
+<TR  valign=top><TD class="rnum" > 15686 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15686> Konus-Wind detection of a short X-ray burst coincident with a bright radio burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15682 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15682> GECAM and HEBS detection of a short X-ray burst from SGR J1935+2154 associated with radio burst </a></TD>
+<TR  valign=top><TD class="rnum" > 15681 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15681> CHIME/FRB Detection of a Bright Radio Burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15674 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15674> NICER detection of over 100 bursts and enhanced persistent emission from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15672 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15672> Fermi-GBM Observations of High Bursting Activity from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15667 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15667> Multiple Bursts from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

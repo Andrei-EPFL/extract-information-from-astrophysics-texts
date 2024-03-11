@@ -1,0 +1,131 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12224: XTE J0052-723 (SXP 4.78; Swift J005139.2-721704), a newly identified Be/X-ray binary pulsar </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:22 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12223">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12225">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12224%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">XTE J0052-723 (SXP 4.78; Swift J005139.2-721704), a newly identified Be/X-ray binary pulsar</h1></CENTER>
+<P ALIGN=CENTER>ATel #12224; <EM> <STRONG><A HREF="mailto:gmaravel@physics.uoc.gr">G. Maravelias (NOA), V. Antoniou (TTU/SAO), A. Zezas (UoC/SAO), A. Strantzalis (UoA), D. Hatzidimitriou (UoA), F. Haberl (MPE)</A></STRONG><BR> on <STRONG>17 Nov 2018; 19:01 UT</STRONG><BR><EM>Credential Certification: Frank Haberl (fwh@mpe.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12234">12234</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12237">12237</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>ATel #<A href=https://www.astronomerstelegram.org/?read=12209>12209</A> reported the detection of a new X-ray transient in the Small Magellanic Cloud (SMC), Swift J005139.2-721704, exhibiting outbursting activity. The system has been classified as a new SMC high-mass X-ray binary based on its identification with the B-type star [M2002]20671. NICER followed up this source immediately (ATel #<A href=https://www.astronomerstelegram.org/?read=12219>12219</A>), reporting an absorption-corrected luminosity of L<SUB>X</SUB> ~7&times;10<SUP>37</SUP>erg s<SUP>-1</SUP> (0.5-8 keV; 60 kpc). Temporal analysis of NICER and Fermi/GBM observations (ATel #<A href=https://www.astronomerstelegram.org/?read=12222>12222</A>) identified Swift J005139.2-721704 with the known X-ray pulsar XTE J0052-723 (SXP 4.78). Evans et al. (2004, MNRAS, 353, 601) obtained a refined B0-3(III) spectral type for [M2002]20671 (= [2dFS]0811) based on optical spectroscopy, but they do not report H&alpha; emission. 
+ 
+<p> 
+Here, we report the identification of the SMC star [M2002]20671, and thus XTE J0052-723, with an H&alpha; emitting source, which confirms XTE J0052-723 as a Be/X-ray binary (Be-XRB) pulsar in the SMC. This source is identified in H&alpha; and R-band observations covering the SMC almost completely (Maravelias et al. 2017, IAUS 329, 373) using the Wide Field Imager on the 2.2m MPG/ESO telescope at La Silla (16/17 November 2011) and the MOSAIC-II camera on the 4m Blanco telescope at Cerro Tololo (15/16 December 2011).  
+ 
+<p> 
+The H&alpha; emitting source is found at RA=00:51:38.78 and DEC=-72:17:04.7 (better than 0.2&Prime; relative astrometry with respect to the 2MASS catalog). It is located 2.2&Prime; away from the Swift position (ATel #<A href=https://www.astronomerstelegram.org/?read=12209>12209</A>), with H&alpha; and R-band magnitudes equal to 15.476&plusmn;0.006 and 15.613&plusmn;0.008, respectively. The resulting H&alpha;-R color is -0.137&plusmn;0.010 mag with an SNR~13 above the continuum and an H&alpha; excess significance of ~6&sigma; above the H&alpha;-R baseline value. The only nearby source with significant H&alpha;-R excess is much fainter (H&alpha; and R ~22 mag), has a lower SNR (~4) and is located at a larger distance from the X-ray source (~6&Prime;). 
+ 
+<p>  
+Observations with the IMACS f/2 camera on the 6.5m Magellan Telescope (4 October 2004) give B=15.652&plusmn;0.009 mag and I=15.524&plusmn;0.017 mag (Strantzalis et al. 2018, IAUS 344, 453; Strantzalis et al. 2019, in prep.), compatible with an OB star.  
+ 
+<p> 
+All the identifications described above secure the nature of Swift J005139.2-721704 = XTE J0052-723 = SXP 4.78 as Be-XRB pulsar in the SMC. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12920 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12920> Variable Short Optical Periods in SXP 4.78 (XTE J0052-723) </a></TD>
+<TR  valign=top><TD class="rnum" > 12253 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12253> Citation Correction to ATel #12251 </a></TD>
+<TR  valign=top><TD class="rnum" > 12251 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12251> UV-optical classification of XTE J0052-723 (SXP 4.78; Swift J005139.2-721704) and evidence of substantial IR excess </a></TD>
+<TR  valign=top><TD class="rnum" > 12237 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12237> A B1-2e optical classification for the optical counterpart of XTE J0052-723 (SXP 4.78; Swift J005139.2-721704) </a></TD>
+<TR  valign=top><TD class="rnum" > 12234 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12234> NuSTAR observations of the transient Swift J005139.2-721704 (SXP4.78 = XTE J0052-723) in the Small Magellanic Cloud </a></TD>
+<TR  valign=top><TD class="rnum" > 12229 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12229> The X-ray transient system in the Small Magellanic Cloud, Swift J005139.2-721704 - binary period and optical  spectral class </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12224 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12224> XTE J0052-723 (SXP 4.78; Swift J005139.2-721704), a newly identified Be/X-ray binary pulsar </a></TD>
+<TR  valign=top><TD class="rnum" > 12222 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12222> Identification of Swift J005139.2-721704 with the transient SMC pulsar XTE J0052-723 (SXP 4.78) </a></TD>
+<TR  valign=top><TD class="rnum" > 12219 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12219> NICER observations of the new transient SWIFT J005139.2-721704 in the Small Magellanic Cloud </a></TD>
+<TR  valign=top><TD class="rnum" > 12209 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12209> A new X-ray transient system in the Small Magellanic Cloud, Swift J005139.2-721704 </a></TD>
+<TR  valign=top><TD class="rnum" > 9299 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9299> Swift detection of active X-ray transients in the SMC </a></TD>
+<TR  valign=top><TD class="rnum" > 8312 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8312> Swift BAT Observations of IGR J01217-7257 </a></TD>
+<TR  valign=top><TD class="rnum" > 8305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8305> Identification of IGR J01217-7257 with the transient pulsar XTE J0119-731 (SXP2.16) using XMM-Newton </a></TD>
+<TR  valign=top><TD class="rnum" > 8246 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8246> SMC transient X-ray source IGR J01217-7257 detected by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 5806 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5806> Detection of an X-ray outburst by INTEGRAL from a previously unknown SMC source IGR J01217-7257 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

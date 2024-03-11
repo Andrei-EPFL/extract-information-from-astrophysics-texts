@@ -1,0 +1,148 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12777: Swift discovers X-rays from the newly discovered tidal disruption flare candidate AT2019dsg </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:39 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12776">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12778">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12777%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift discovers X-rays from the newly discovered tidal disruption flare candidate AT2019dsg</h1></CENTER>
+<P ALIGN=CENTER>ATel #12777; <EM> <STRONG><A HREF="mailto:drreddy@mit.edu">Dheeraj Pasham (MIT), Ron Remillard (MIT) and Thomas Wevers (U. Cambridge)</A></STRONG><BR> on <STRONG>18 May 2019; 17:52 UT</STRONG><BR><EM>Credential Certification: Dheeraj Pasham (drreddy@mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Black Hole, Transient, Tidal Disruption Event</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12825">12825</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12960">12960</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13160">13160</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+The optical transient <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019dsg>AT2019dsg</a> was discovered on 4th April 2019 by the Zwicky Transient Facility. A follow-up optical spectrum revealed a blue continuum superposed with both narrow Balmer emission lines (from the host galaxy, at z=0.051) as well as a broad He II 4686 emission feature and potentially a broad H-alpha feature (ATEL#<A href=https://www.astronomerstelegram.org/?read=12752>12752</A>). Spatial coincidence with the nucleus of a galaxy combined with the blue optical spectrum and broad emission features suggest the source could be a tidal disruption flare (TDF) candidate.  
+ 
+<p> 
+Neil Gehrels Swift Observatory made 2 ks of exposure starting at 04:09:46 UTC on  2019-05-17. A point source with a mean X-ray (0.3-8.0 keV) count rate of 0.055+-0.005 counts/sec was detected at a position consistent with the optical coordinates (https://wis-tns.weizmann.ac.il/object/2019dsg). We extracted the X-ray spectrum and modeled it with a blackbody modified by galactic absorption (phabs*zashift(bbodyrad) in XSPEC). Fixing the absorbing column at the Galactic value of 0.065e22 cm**-2, the best-fit blackbody temperature is 0.06+-0.01 keV. The inferred size of the X-ray photosphere is 4.2(+3.3,-1.4)e11 cms, and the implied unabsorbed flux is 4e-12 ergs/cm**2/s. This corresponds to a model luminosity of 2.5e43 erg/sec which is similar to several previous X-ray bright TDFs in early phases of evolution. 
+ 
+<p> 
+We have requested for additional Swift (XRT+UVOT) observations and encourage follow-up observations of this rare X-ray bright TDF candidate. 
+ 
+<p> 
+We thank the Neil Gehrels Swift Observatory ToO team for approving the observation request. 
+ 
+ 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13648 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13648> X-ray brightening of 2SXPS J173508.4-292958, a candidate symbiotic star </a></TD>
+<TR  valign=top><TD class="rnum" > 13356 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13356> Low-frequency detection of Tidal Disruption Event  AT2019azh with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13221 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13221> NICER observations of late-time X-ray brightening of the tidal disruption event candidate AT2019azh </a></TD>
+<TR  valign=top><TD class="rnum" > 13160 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13160> Candidate Counterparts to IceCube-191001A with ZTF </a></TD>
+<TR  valign=top><TD class="rnum" > 13105 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13105> Mass-loss rate constraints from e-MERLIN observations of the Type Iax SN 2019muj </a></TD>
+<TR  valign=top><TD class="rnum" > 12960 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12960> Unambiguous radio detection of the tidal disruption event AT2019dsg with e-MERLIN </a></TD>
+<TR  valign=top><TD class="rnum" > 12932 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12932> New Galactic Center Transient is a nearby late-type dwarf star flare </a></TD>
+<TR  valign=top><TD class="rnum" > 12870 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12870> Radio detection of the tidal disruption event AT2019azh </a></TD>
+<TR  valign=top><TD class="rnum" > 12843 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12843> Swift Bulge Survey: X-ray activity of bursters KS 1741-293, IGR J17445-2747, SAX J1750.8-2900, and symbiotic X-ray binary XMMU J174445.5-295044 </a></TD>
+<TR  valign=top><TD class="rnum" > 12825 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12825> NICER X-ray observations of the young tidal disruption flare candidate AT2019dsg </a></TD>
+<TR  valign=top><TD class="rnum" > 12798 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12798> A possible radio detection of the TDE candidate AT2019DSG by AMI-LA </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12777 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12777> Swift discovers X-rays from the newly discovered tidal disruption flare candidate AT2019dsg </a></TD>
+<TR  valign=top><TD class="rnum" > 12752 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12752> ePESSTO+ classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 12751 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12751> Swift Bulge Survey detections of the X-ray transients SAX J1750.8-2900 and IGR J17445-2747 </a></TD>
+<TR  valign=top><TD class="rnum" > 12568 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12568> Classification of AT2019azh as an Eddington-limited tidal disruption flare </a></TD>
+<TR  valign=top><TD class="rnum" > 12530 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12530> ePESSTO spectroscopic classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 12529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12529> Spectroscopic observation of AT 2019azh by NUTS (NOT Un-biased Transient Survey) </a></TD>
+<TR  valign=top><TD class="rnum" > 12526 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12526> Discovery of 10 ASAS-SN Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 12048 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12048> INTEGRAL detects a new outburst from the NS LMXB SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" > 11324 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11324> Mass-loss rate constraints on the Type Ia SN 2018pv from e-MERLIN observations </a></TD>
+<TR  valign=top><TD class="rnum" > 10428 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10428> Chandra follow-up  </a></TD>
+<TR  valign=top><TD class="rnum" > 10422 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10422> Radio Non-Detection of the New Swift Bulge Survey Transient, Swift J175233.9-290952 </a></TD>
+<TR  valign=top><TD class="rnum" > 10419 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10419> Variability from 1SXPS  J1742150-291453: a very nearby X-ray source? </a></TD>
+<TR  valign=top><TD class="rnum" > 10395 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10395> Chandra Localization of IGR J17445-2447 </a></TD>
+<TR  valign=top><TD class="rnum" > 10355 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10355> Discovery of a new X-ray transient, Swift J175233.9-290952, in the Swift Bulge Survey </a></TD>
+<TR  valign=top><TD class="rnum" > 10305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10305> NIR follow-up observations of the IGR J17445-2747 field </a></TD>
+<TR  valign=top><TD class="rnum" > 10273 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10273> IGR J17445-2747: Updated Swift position </a></TD>
+<TR  valign=top><TD class="rnum" > 10272 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10272> Discovery of SWIFT J174429.9-274557 - a soft X-ray counterpart of the X-ray burster IGR J17445-2747 </a></TD>
+<TR  valign=top><TD class="rnum" > 10265 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10265> Activity of IGR J17445-2747 and SAX J1747.0-2853 in the Swift Bulge Survey </a></TD>
+<TR  valign=top><TD class="rnum" > 10256 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10256> First detection of a thermonuclear X-ray burst from IGR J17445-2747 (with INTEGRAL/JEM-X)  </a></TD>
+<TR  valign=top><TD class="rnum" > 1490 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1490> Chandra Positions for the Neutron Star X-ray Transients XTE J1810-189 and SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

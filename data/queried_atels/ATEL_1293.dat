@@ -1,0 +1,112 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1293: Swift and RXTE observations of MXB 0656-072 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:40 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1292">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1294">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1293%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift and RXTE observations of MXB 0656-072</h1></CENTER>
+<P ALIGN=CENTER>ATel #1293; <EM> <STRONG><A HREF="mailto:kennea@astro.psu.edu">J. A. Kennea (PSU), P. Romano (INAF-OAB &amp; Univ Bicocca), K. Pottschmidt (CRESST-UMBC/GSFC), J. Wilms (Dr. Remeis-Observatory Bamberg),  J. Cummings (CRESST-UMBC/GSFC), P. Evans (U Leicester) and D. N. Burrows (PSU)</A></STRONG><BR> on <STRONG>20 Nov 2007; 15:19 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification:  Jamie A. Kennea (kennea@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1303">1303</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+At 17:40:37 UT on November 16th, 2007, Swift/BAT triggered on the transient source MXB 0656-072 (Burrows et al., GCN #<A href=http://gcn.nasa.gov/circulars/7097>7097</A>), which has recently been reported to be in outburst by INTEGRAL (ATEL #<A href=https://www.astronomerstelegram.org/?read=1281>1281</A>). At 17:53:55 UT XRT began a 1.5ks observation of the field of MXB 0656-072, and revealed a bright variable point source detection at a position coincident with the optical counterpart of MXB 0656-072 reported by Pakull et al. (ATEL #<A href=https://www.astronomerstelegram.org/?read=202>202</A>). AT 20:39:51 UT, XRT performed a 2.3ks observation with XRT forced into Photon Counting mode in order to obtain an accurate X-ray localization of the source, which was followed by a 3.5ks observation in Window Timing Mode starting at 22:13:57 UT.Â  From analysis of the PC mode data, the following position was found for MXB 0656-072:<br><br>RA(J2000) = 06h 58m 16.8s<br>Dec(J2000) = -07d 12m 37.8s<br><br>with an estimated uncertainty of 4.1 arc-seconds radius (90% containment). We note that this position is 5.5 arc-seconds away from the GSC2.2 S100221215, reported by Pakull et al. (ATEL #<A href=https://www.astronomerstelegram.org/?read=202>202</A>) to be a Be star counterpart of MXB 0656-072 (although the spectral type of the star is actually O9.7Ve), so the optical counterpart lies outside of the XRT error circle. Therefore without a firm positional coincidence, we cannot rule out the possibility that the previously reported counterpart of MXB 0656-072 is an unrelated to the X-ray transient. <br><br>As with RXTE, Swift/XRT data shows a strong modulation in the X-ray light-curve with a period of ~160 seconds. In addition to this, the lightcurve shows strong non-periodic variability, with the source varying by almost an order of magnitude in flux during the observations. The average flux of the source over the entire observation was 1.6 x 10<sup>-9</sup> erg/s/cm<sup>2</sup> (0.3-10 keV) or ~80 mCrab. Fitting the WT mode data to an absorbed power-law model to the data gives the following spectral parameters: N_H = 0.6 (+/-0.05) x 10<sup>22</sup> cm-2, Photon Index = 0.86 +/- 0.04. The addition of a gaussian line to the spectral model did not significantly improve the fit.<br><br>In a continuation of the monitoring of the source (see Pottschmidt et al., ATEL 1283), MXB0656-072 was observed with RXTE on 2007-11-17 starting at 18:13UT (MJD 54420.943) for 1.5 ks and on 2007-11-18 at 23:24UT (MJD 54422.976) for 0.9 ks. In both cases, the data can be described by an absorbed (N_H=7.28 x 10<sup>21</sup> cm<sup>2</sup>, fixed) and exponentially cutoff power law plus a strong iron line at 6.4 keV (equivalent width around 390 eV for both observations at a width of 0.5keV). In the first observation the photon index was 0.91 +/- 0.04 and the cutoff energy was 15.5 +/- 1.5 keV at a 2-10 keV flux of 1.51 x 10<sup>-9</sup> erg/s/cm2 (75 mCrab), i.e., 1.5 times brighter than in the observations reported in ATEL #<A href=https://www.astronomerstelegram.org/?read=1283>1283</A>. The source had slightly brightened to a 2-10keV flux of 1.58 x 10<sup>-9</sup> erg/s/cm2 in the second observation, the spectrum is well fit by a cut-off power law model with photon index 1.00 +/- 0.02, E_cut = 20 +/- 1 keV. The spectral parameters correspond to 0.3-10 keV fluxes of 1.63 x 10<sup>-9</sup> erg/s/cm2 and 1.71 x 10<sup>-9</sup> erg/s/cm2 for the two observations, i.e., they are consistent with the Swift results. The RXTE ASM indicates a further brightening of the source. <br><br>We will continue the monitoring of MXB0656 with both, RXTE and Swift. Observations at other wavebands are encouraged.
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 1303 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1303> Optical spectroscopic observations of MXB 0656-072 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1293 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1293> Swift and RXTE observations of MXB 0656-072 </a></TD>
+<TR  valign=top><TD class="rnum" > 1283 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1283> RXTE observations of MXB 0656-072 </a></TD>
+<TR  valign=top><TD class="rnum" > 1281 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1281> INTEGRAL detects a new outburst of MXB 0656-072 </a></TD>
+<TR  valign=top><TD class="rnum" > 202 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=202> Be star counterpart of X-ray pulsar MX0656-072 </a></TD>
+<TR  valign=top><TD class="rnum" > 200 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=200> Cyclotron Line in XTE J0658-073  </a></TD>
+<TR  valign=top><TD class="rnum" > 199 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=199> XTEJ0658-073 (=MX0656-072) is a Pulsar </a></TD>
+<TR  valign=top><TD class="rnum" > 197 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=197> New Outburst in Recurrent X-ray transient (MX0656-072 = XTEJ0658-073) </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

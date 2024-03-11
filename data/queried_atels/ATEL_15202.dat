@@ -1,0 +1,114 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15202: Gamma-ray flare of high-redshift blazar GB 1508+5714 detected by Fermi/LAT </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:56 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15201">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15203">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15202%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Gamma-ray flare of high-redshift blazar GB 1508+5714 detected by Fermi/LAT</h1></CENTER>
+<P ALIGN=CENTER>ATel #15202; <EM> <STRONG><A HREF="mailto:andrea.gokus@fau.de">A. Gokus (Remeis-Observatory/ECAP &amp; JMU Wuerzburg), M. Kreter (NWU), M. Kadler (JMU Wuerzburg), F. McBride (PSU), S. Buson (JMU Wuerzburg), R. Ojha (NASA), E. Ros (MPIfR), J. Sinapius (DESY), on behalf of the LAT collaboration, M. Boettcher (NWU),  J. Hodgson (KASI),  J. Wilms (Remeis-Observatory/ECAP) </A></STRONG><BR> on <STRONG>5 Feb 2022; 16:24 UT</STRONG><BR><EM>Credential Certification: Andrea Gokus (andrea.gokus@fau.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Gamma Ray, >GeV, Request for Observations, AGN, Blazar, Quasar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15203">15203</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We report on the detection of a gamma-ray flare of the source 4FGL J1510.1+5702 (The Fermi-LAT collaboration 2020, ApJS, 247, 33) which is positionally consistent with the high-redshift (z=4.31; Hook et al., 1995, MNRAS, 273, L63) flat-spectrum radio quasar GB 1508+5714 at RA = 15:10:02.920, +57:02:43.367 (J2000; Gaia EDR3), also known as TXS 1508+571.</p> 
+ 
+<p>The source is one of 81 high-z sources for which we monitor their 30-day average detection significance with data from the Large Area Telescope (LAT), one of the two instruments on the Fermi Gamma-ray Space Telescope. 
+Our detection strategy follows the method described in Kreter et al. 2020, ApJ 903, 128.</p> 
+ 
+<p>Our pipeline signaled a detection of GB 1508+5714 in the energy range from 100 MeV to 300 GeV on February 4. A cross-check LAT analysis confirmed the flare, and found that the flare takes place on shorter-than 30 days time scales. In a five-day interval (January 31 0:00 UTC - February 4 23:59 UTC), the detection significance was ~7 sigma. The five-day average flux of (1.7 +/- 0.4) x 10^-7 ph/cm^2/s (statistical uncertainty only) exceeds the flux reported in the fourth Fermi-LAT catalog (4FGL) by a factor of 25. The corresponding photon index of 2.42 +/- 0.21 is significantly harder than the 10-year average in the 4FGL (2.93 +/- 0.09).</p> 
+ 
+<p>Because Fermi normally operates in an all-sky scanning mode, regular gamma-ray monitoring of GB 1508+5714 will continue. Given that the source is among the most distant blazars detectable at gamma-ray energies, multi-wavelength follow-up observations of the blazar in its current flaring state are highly encouraged.</p> 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15203 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15203> Optical follow-up of GB 1508+5714 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15202 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15202> Gamma-ray flare of high-redshift blazar GB 1508+5714 detected by Fermi/LAT </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

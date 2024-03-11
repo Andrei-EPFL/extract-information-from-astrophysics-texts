@@ -1,0 +1,170 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1716: RXTE and Swift Observations of SWIFT J1842.5-1124 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:53 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1715">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1717">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1716%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">RXTE and Swift Observations of SWIFT J1842.5-1124</h1></CENTER>
+<P ALIGN=CENTER>ATel #1716; <EM> <STRONG><A HREF="mailto:Craig.Markwardt@nasa.gov">C. B. Markwardt (CRESST/U. Md./NASA/GSFC),  J. P. Halpern (Columbia U.), S. T. Holland (CRESST/USRA/NASA/GSFC), J. A. Kennea (PSU), H. A. Krimm (CRESST/USRA/NASA/GSFC), J. H. Swank (NASA/GSFC)</A></STRONG><BR> on <STRONG>12 Sep 2008; 19:24 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification:  Craig B. Markwardt (craigm@lheamail.gsfc.nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Request for Observations, Binary, Black Hole, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1720">1720</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13762">13762</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13802">13802</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+<p>   
+We report on RXTE and Swift observations of SWIFT J1842.5-1124  
+(Krimm et al., ATel #<A href=https://www.astronomerstelegram.org/?read=1706>1706</A>), including timing, spectroscopy and a UV  
+counterpart detection.  The combined X-ray spectral and timing behaviors of  
+the source are characteristic of a black hole in the hard spectral  
+state.  
+  
+<p>  
+RXTE PCA observed on 2008-09-09 at 07:20 UT for 3 ksec. The spectrum  
+is consistent with a combined black body and power law model (black  
+body kT = 0.9 keV; photon index = 1.5), with a weak line near 6.4 keV  
+(100 eV equivalent width).  This line may be due to contamination from  
+diffuse emission in the PCA field of view.  The fluxes in the 2-10,  
+10-20 and 20-40 keV bands are 7.7, 4.8 and 6.7, in units of  
+10<sup>-10</sup> erg/s/cm<sup>2</sup>, respectively. The black body  
+component contributes about 6% of the total 2-40 keV flux.  
+  
+<p>  
+We examined the timing properties of the source by extracting a power   
+spectrum. There is a strong QPO present near a frequency of 0.8 Hz.  
+  
+<p> In observations made with the Swift Ultraviolet/Optical Telescope  
+(UVOT) on 2008-09-11 at 18:56 UT for 1.7 ksec, a bright source was  
+found coincident with the position of SWIFT J1842.5-1124 (Krimm et al,  
+ATel #<A href=https://www.astronomerstelegram.org/?read=1610>1610</A>). The refined UVOT position is  
+<pre>  
+      RA (J2000.0) =  18:42:17.45  
+     Dec (J2000.0) = -11:25:03.9  
+</pre>  
+with an estimated uncertainty of 0.6 arcsec (radius, 90% confidence,  
+statistical + systematic).  There is strong evidence for a brightening  
+in the UVOT u band between 2008-07-13 and 2008-09-11.  The magnitudes  
+are u = 19.16 +/- 0.07 on 2008-07-13 and 17.84 +/- 0.05 on 2008-09-11.  There  
+is weak evidence for variability during observations on 2008-09-09  
+following the Swift Burst Alert Telescope (BAT) trigger (Krimm et al,  
+ATel #<A href=https://www.astronomerstelegram.org/?read=1706>1706</A>).  The V magnitude varied from 17.37 +/- 0.27 to 16.79 +/-  
+0.25 at 1767.6 and 7342.7 seconds, respectively, after the Swift/BAT  
+trigger.  We note that the UVOT position differs by only 1.6" from a  
+faint star on the DSS that is listed in the USNO B-1.0 catalog at  
+(J2000.0) 18:42:17.40, -11:25:05.3.  
+  
+<p>  
+The source is highly variable as seen in the Swift/X-Ray Telescope   
+(XRT). On 2008-09-09, the count rate was in the range of 2-7 cts/s (0.3-10  
+keV).  In the first orbit on 2008-09-11 the source was approximately  
+steady at 26.5 cts/s.  In the second orbit the brightness varied  
+rapidly between 1-16 cts/s.  The 6.4 keV line is not seen in the XRT  
+data.  The XRT data is best fit by a  
+blackbody plus absorbed power law with fit parameters: nH = (3.9 +/-  
+0.3) x 10<sup>21</sup> cm<sup>-2</sup>, kT = 0.20 +/- 0.02 keV, photon  
+index = 1.25 +/- 0.4, chisq/dof = 1.5 (dof=267).  
+  
+<p>  
+The Swift/BAT count rate has remained constant between 2008-09-09  
+(Krimm et al, ATel #<A href=https://www.astronomerstelegram.org/?read=1706>1706</A>) and 2008-09-11, and the spectrum shows signs of  
+softening.  The time averaged data for observations over 10-11 Sep  
+gives a photon index of 1.4 +/- 0.3 and a flux of (1.9 +/- 0.2) x  
+10<sup>-9</sup> erg/cm<sup>2</sup>/sec (chisq/dof = 1.5; dof=22).  
+  
+
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13802 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13802> MeerKAT radio detection of the transient Galactic black hole candidate Swift J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum" > 13784 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13784> MeerKAT and Swift/XRT observations of the transient Galactic black hole candidate Swift J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum" > 13762 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13762> MAXI/GSC detects a possible new outburst from the black hole candidate Swift J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum" > 1720 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1720> The near-infrared counterpart to SWIFT J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1716 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1716> RXTE and Swift Observations of SWIFT J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum" > 1706 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1706> Swift observes an increase in activity from Swift J1842.5-1124  </a></TD>
+<TR  valign=top><TD class="rnum" > 1610 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1610> Swift/BAT reports the detection of a new galactic source Swift J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

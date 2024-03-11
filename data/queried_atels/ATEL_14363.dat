@@ -1,0 +1,108 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14363: GECAM detection of a bright thermonuclear burst from 4U 0614+091 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:29 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14362">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14364">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14363%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">GECAM detection of a bright thermonuclear burst from 4U 0614+091</h1></CENTER>
+<P ALIGN=CENTER>ATel #14363; <EM> <STRONG><A HREF="mailto:chenyp@ihep.ac.cn">Y. P. Chen (IHEP), J. Li (USTC), S. L. Xiong (IHEP), L. Ji (SYSU), S. Zhang (IHEP), W. X. Peng (IHEP),  R. Qiao, X. Y. Zhao, Y. Huang, F. J. Lu, S. N. Zhang, L. M. Song, S. Xiao, C. Cai, B. X. Zhang, Z. H. An, C. Chen, G. Chen, W. Chen, M. Gao, K. Gong, D. Y. Guo, J. J. He, B. Li, C. Li, C. Y. Li, J. H. Li, Q. X. Li, X. B. Li, X. Q. Li, Y. G. Li, X. H. Liang, J. Y. Liao, J. C. Liu, X. J. Liu, Y. Q. Liu, Q. Luo, X. Ma, G. Ou,  D. L. Shi, J. Y. Shi, X. Y. Song, G. X. Sun, X. L. Sun, Y. L. Tuo, C. W. Wang, J. Z. Wang, P. Wang, X. Y. Wen, Y. B. Xu, Y. P. Xu, W. C. Xue, S. Yang, M. Yao, Q. B. Yi, C. Y. Zhang, D. L. Zhang, Fan Zhang, Fei Zhang, H. M. Zhang, K. Zhang, P. Zhang, Y. Q. Zhang, Z. Zhang, S. Y. Zhao, Y. Zhao, C. Zheng, S. J. Zheng, X. Zhou (IHEP), report on behalf of GECAM team:</A></STRONG><BR> on <STRONG>1 Feb 2021; 05:06 UT</STRONG><BR><EM>Credential Certification: Yu-Peng Chen (chenyp@ihep.ac.cn)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>During the commissioning phase, GECAM-B detected a very bright X-ray burst at 2021-01-24T11:50:03.600 UTC (denoted as T0, GCN 29350) from a direction centered on Ra: 94.9 degree, Dec: 6.6 degree with an error circle 2.7 degree (1-sigma, statistical only). The burst has a fast rise of 10 s, an exponential fashion decay and a duration of ~60 s. With 4 detectors out of 25, the peaks flux is ~700 cts/s above the pre-burst emission.  <br> 
+  A pulsation at 413 Hz is detected with ~4 sigma. The 2-second time bin burst spectra are well represented by a blackbody, with a temperature peaking at 4.0+/-0.2 keV and a peak flux (3.3+/-0.2) x 10^-7 erg/cm2/s. The spectrum softens with the temperatures from ~4 keV to ~2 keV during the decay.  Assuming the source at a distance 3 kpc, the unabsorbed bolometric peak luminosity is (3.6+/-0.2) x 10^38 erg/s, which is well consistent with the Eddington limit with a stellar mass of 1.4 solar mass for hydrogen-poor matter.  <br> 
+  This analysis shows convincingly the burst is a genuine thermonuclear X-ray burst from 4U 0614+09, a faint and persistently accreting neutron star X-ray binary lying within the location error, from which the 415 Hz burst oscillation was first reported with data from Swift/BAT (Strohmayer et al. 2008). Since 4U 0614+091 has a burst recurrence time ~12 day (Linares et al. 2012), thanks to the very wide field of view (more than a half sky) of GECAM-B, more bursts should be detected during future observations of GECAM-B. <br> 
+<br> 
+  Gravitational wave high-energy Electromagnetic Counterpart All-sky Monitor (GECAM) mission consists of two small satellites (GECAM-A and GECAM-B) in Low Earth Orbit (600 km, 29 deg), launched on Dec 10, 2020 (Beijing Time), which was funded by the Chinese Academy of Sciences (CAS). 
+ 
+ 
+ 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,145 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15690: NICER and NuSTAR observations of SGR 1935+2154 bracketing the time of the bright radio burst </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:11 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15689">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15691">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15690%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NICER and NuSTAR observations of SGR 1935+2154 bracketing the time of the bright radio burst</h1></CENTER>
+<P ALIGN=CENTER>ATel #15690; <EM> <STRONG><A HREF="mailto:teruaki.enoto@a.riken.jp">Teruaki Enoto (RIKEN), Chin-Ping Hu (NCUE), Tolga Guver (Istanbul Univ.), George Younes (NASA GSFC/GWU), Keith C. Gendreau, Z. Arzoumanian (NASA GSFC), Zorawar Wadiasingh (UMD, NASA/GSFC), Walid A. Majid (JPL, Caltech), Aaron B. Pearlman (McGill Univ., McGill Space Institute, Caltech), and S. Guillot (IRAP/CNRS)</A></STRONG><BR> on <STRONG>18 Oct 2022; 06:35 UT</STRONG><BR><EM>Credential Certification: Teruaki Enoto (teruaki.enoto@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Soft Gamma-ray Repeater, Magnetar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15698">15698</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Magnetar SGR 1935+2154, the only known Galactic emitter of fast radio bursts (FRB), entered a burst active state on 2022 October 10 (ATel #<A href=https://www.astronomerstelegram.org/?read=15667>15667</A>, GCN 32698, 32706, and 32708). We have continued our high-cadence monitoring campaign of the source with NICER (ATel #<A href=https://www.astronomerstelegram.org/?read=15674>15674</A>). We also performed ToO observations with NuSTAR starting from 2022-10-14 02:00 UTC with an exposure totalling 50 ks (NICER Proposal 5076). 
+</p>  
+ 
+NuSTAR was observing SGR 1935+2154 during the radio burst which occurred on 2022-10-14 at 19:21:47 UTC as reported by the CHIME/FRB collaboration (ATel #<A href=https://www.astronomerstelegram.org/?read=15681>15681</A>). Unfortunately, at the arrival time of the burst, the source was Earth-occulted for NuSTAR. The closest on-target good time interval (GTI) ended approximately 12 minutes prior to the radio burst. 
+</p>  
+ 
+During the NuSTAR observation, SGR 1935+2154 exhibited a high bursting rate, most notably during the two GTIs prior to the radio burst, starting at 2022-10-14 16:53 and ending on 2022-10-14 19:10. During the span of about 4 ks of livetime, we detect over a hundred bursts, sitting on a bed of enhanced baseline emission. 
+</p>  
+ 
+We extracted the NuSTAR hard X-ray persistent spectrum from a few GTIs at the end of the observation which showed the lowest level of bursting activity, after eliminating the burst intervals. The background-subtracted source count rate was 0.3 cps in the 3-70 keV band. We also extracted a burst-free NICER spectrum from data that were simultaneous to NuSTAR. A preliminary analysis of the 1-70 keV broad-band spectrum indicates that it is best fit with an absorbed 2 blackbody and power-law model, "tbabs * (bbodyrad + bbodyrad + powerlaw)" in Xspec terminology. We derive an absorption-corrected flux of about 2.0e-11 erg/s/cm2 and 1.0e-11 erg/s/cm2 in the 0.5-10 keV and 10-70 keV ranges, respectively. 
+</p> 
+ 
+Through our continued NICER monitoring, we report that SGR 1935+2154 bursting activity has decreased.  From the time of the radio burst and up to 2022-10-17, we detected 14 burst candidates with significance above 7 sigma, corresponding to an occurrence rate of 0.7 bursts/ks. 
+</p> 
+Further NICER monitoring is planned, and the schedule can be found on the website (https://heasarc.gsfc.nasa.gov/docs/nicer/schedule/nicer_sts_current.html). Another NuSTAR observation is also planned. Detailed analysis of these observations, including the persistent temporal and spectral evolution of the source, is ongoing. We encourage contemporaneous multiwavelength observations. 
+</p> 
+ 
+We are grateful to the NuSTAR and NICER teams for the rapid scheduling of our observations. 
+</p> 
+ 
+The Neutron star Interior Composition Explorer (NICER) is a 0.2-12 keV X-ray telescope operating on the International Space Station. The NICER mission and portions of the NICER science team activities are funded by NASA. 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15794 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15794> GBM detection of a faint magnetar-like burst temporally coincident with a CHIME/FRB radio burst </a></TD>
+<TR  valign=top><TD class="rnum" > 15792 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15792> CHIME/FRB Detection of Another Bright Radio Burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15745 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15745> XMM-Newton and NuSTAR observations of SGR 1935+2154 during its latest activation in 2022 October </a></TD>
+<TR  valign=top><TD class="rnum" > 15714 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15714> Addendum to ATel 15708 </a></TD>
+<TR  valign=top><TD class="rnum" > 15708 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15708> Insight-HXMT detection of an X-ray burst from SGR J1935+2154 coinciding with the radio burst on 2022-10-21 </a></TD>
+<TR  valign=top><TD class="rnum" > 15707 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15707> An intermediately bright radio burst detected from SGR 1935+2154 in S-band by Yunnan 40m radio telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15701 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15701> SGR 1935+2154 bursts: Upper limits from a neutrino search with IceCube </a></TD>
+<TR  valign=top><TD class="rnum" > 15698 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15698>  Insight-HXMT ToO observations of X-ray bursts of SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15697 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15697> GBT detection of bright 5 GHz radio bursts from SGR 1935+2154, coincident with X-ray and 600 MHz bursts </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15690 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15690> NICER and NuSTAR observations of SGR 1935+2154 bracketing the time of the bright radio burst </a></TD>
+<TR  valign=top><TD class="rnum" > 15686 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15686> Konus-Wind detection of a short X-ray burst coincident with a bright radio burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15682 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15682> GECAM and HEBS detection of a short X-ray burst from SGR J1935+2154 associated with radio burst </a></TD>
+<TR  valign=top><TD class="rnum" > 15681 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15681> CHIME/FRB Detection of a Bright Radio Burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15674 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15674> NICER detection of over 100 bursts and enhanced persistent emission from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15672 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15672> Fermi-GBM Observations of High Bursting Activity from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15667 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15667> Multiple Bursts from SGR J1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" > 15168 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15168> GBT observations of SGR J1935+2154 during its recent high-energy bursting activity phase </a></TD>
+<TR  valign=top><TD class="rnum" > 15144 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15144> Erratum to ATel #15141 (Additional Bursts from SGR 1935+2154 Seen by Swift BAT) </a></TD>
+<TR  valign=top><TD class="rnum" > 15141 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15141> Additional Bursts from SGR 1935+2154 Seen by Swift BAT </a></TD>
+<TR  valign=top><TD class="rnum" > 13685 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13685> INTEGRAL IBIS and SPI-ACS detection of a hard X-ray counterpart of the radio burst from SGR 1935+2154 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

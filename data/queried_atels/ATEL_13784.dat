@@ -1,0 +1,129 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13784: MeerKAT and Swift/XRT observations of the transient Galactic black hole candidate Swift J1842.5-1124 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:11 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13783">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13785">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13784%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MeerKAT and Swift/XRT observations of the transient Galactic black hole candidate Swift J1842.5-1124</h1></CENTER>
+<P ALIGN=CENTER>ATel #13784; <EM> <STRONG><A HREF="mailto:wenfei@shao.ac.cn">Xian Zhang, Wenfei Yu (Shanghai Astronomical Observatory), Sara Motta (University of Oxford), Rob Fender (University of Oxford), Patrick Woudt (University of Cape Town), James Miller-Jones (Curtin University), Gregory Sivakoff (University of Alberta), on behalf of the ThunderKAT collaboration</A></STRONG><BR> on <STRONG>5 Jun 2020; 14:03 UT</STRONG><BR><EM>Credential Certification: Wenfei Yu (wenfei@shao.ac.cn)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13802">13802</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+<P>On May 23, the MAXI/GSC nova alert system triggered a possible new outburst from the Galactic black hole candidate Swift J1842.5-1124 with a significant detection of 13 +/- 3 mCrab in the 2-10 keV band. Then, on May 25 the source was detected at 17 +/- 3 mCrab in the same band (ATel #<A href=https://www.astronomerstelegram.org/?read=13762>13762</A>).  
+</P> 
+
+<P>Following the X-ray detections of Swift J1842.5-1124, we performed a radio observation on 2020 June 1 for the on-source time of about 15 minutes (from 02:58:24.2 to 03:13:19.8 UTC; MJD = 59001.12389 to 59001.13426) with the MeerKAT array, as part of the ThunderKAT Large Survey Programme (Fender et al. 2017, arXiv:1711.04132). The observation was centered at 1.284 GHz and made use of a total bandwidth of 856 MHz, during which J1939-6342 was used to set the amplitude scale and J1833-2103 was used to solve for the complex gains. We did not detect Swift J1842.5-1124, but we place a 3 sigma upper limit of ~80 microJy/beam.  
+</P> 
+
+<P>A Swift/XRT observation of Swift J1842.5-1124 taken on 2020 May 31 at 2020-05 at 11:54:04 to 12:07:55 UTC (MJD = 59000.49588 to 59000.50550) shows a spectrum that can be well-fitted with a disk blackbody plus a power-law model modified by interstellar absorption with an equivalent column density of [3.6 +/- 0.1]*10^21/cm^2. Our best fit returns a total unabsorbed flux of ~1.66e-09 ergs/cm^2/s in the 0.3-10 keV energy band, a photon index Gamma = 1.7 +/- 0.3, and disk temperature Tdisk = [0.49 +/- 0.01] keV.  
+</P> 
+
+<P>We therefore conclude that Swift J1842.5-1124 has likely reached the soft state, which is consistent with the upper limit to radio jet emission from our MeerKAT observation. The X-ray monitoring performed with MAXI suggests that the source is currently decaying during this short-duration outburst.  
+</P> 
+
+<P>ThunderKAT will run for 5 years and targets X-ray binaries, Cataclysmic Variables, Supernovae and Gamma-Ray Bursts. As part of this programme we perform weekly monitoring observations of all bright, active, southern hemisphere X-ray binaries in the radio band. For further information on this programme please contact Rob Fender and/or Patrick Woudt. 
+</P> 
+
+<P>We thank the staff at the South African Radio Astronomy Observatory (SARAO) for their rapid scheduling of this observation. The MeerKAT telescope is operated by SARAO, which is a facility of the National Research Foundation, an agency of the Department of Science and Technology. 
+</P> 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13802 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13802> MeerKAT radio detection of the transient Galactic black hole candidate Swift J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13784 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13784> MeerKAT and Swift/XRT observations of the transient Galactic black hole candidate Swift J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum" > 13762 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13762> MAXI/GSC detects a possible new outburst from the black hole candidate Swift J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum" > 1720 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1720> The near-infrared counterpart to SWIFT J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum" > 1716 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1716> RXTE and Swift Observations of SWIFT J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum" > 1706 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1706> Swift observes an increase in activity from Swift J1842.5-1124  </a></TD>
+<TR  valign=top><TD class="rnum" > 1610 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1610> Swift/BAT reports the detection of a new galactic source Swift J1842.5-1124 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

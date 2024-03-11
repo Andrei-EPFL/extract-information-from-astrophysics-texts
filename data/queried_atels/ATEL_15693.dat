@@ -1,0 +1,141 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15693: Detection and localization of FRB 20220912A with DSA-110 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:11 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15692">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15694">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15693%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Detection and localization of FRB 20220912A with DSA-110</h1></CENTER>
+<P ALIGN=CENTER>ATel #15693; <EM> <STRONG><A HREF="mailto:vikram@astro.caltech.edu">Vikram Ravi on behalf of the DSA-110 team</A></STRONG><BR> on <STRONG>18 Oct 2022; 20:01 UT</STRONG><BR><EM>Credential Certification: Liam Connor (liam.dean.connor@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Fast Radio Burst</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15699">15699</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15713">15713</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15716">15716</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15727">15727</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15735">15735</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15806">15806</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report the detection and interferometric localization of FRB 20220912A with the Deep Synoptic Array (DSA-110). A single burst was detected at 2022-10-18 05:20:48.395 UTC (arrival time at 1530 MHz) with a detection S/N of 12.2 and a detected dispersion measure (DM) of 228.3 pc/cm^3. The burst arrival time and DM were produced by the real-time detection pipeline and will be subject to offline optimization. A preliminary inspection of the data suggests complex structure in the dedispersed dynamic spectrum, and the data are consistent with the reported DM of FRB 20220912A (ATEL #<A href=https://www.astronomerstelegram.org/?read=15679>15679</A>, ATEL #<A href=https://www.astronomerstelegram.org/?read=15691>15691</A>). 
+<p> 
+The DSA-110 is a radio interferometer purpose-built for fast radio burst (FRB) detection and localization. The array is located at Caltech's Owens Valley Radio Observatory (OVRO) in California, USA.  The array is currently comprised of 48x4.65-m dishes evenly spaced on the east-west arm of a Tee, which continuously search coherently beamformed data for FRBs in a band between 1280-1530MHz. If an event is detected, raw voltage data from 15x4.65-m "outrigger" antennas are dumped to allow for interferometric localization. 
+<p> 
+DSA-110 is a transit instrument with an approximately 10 sqdeg field-of-view. The dishes were pointed at the declination of FRB 20220912A after (ATEL #<A href=https://www.astronomerstelegram.org/?read=15679>15679</A>). The burst was detected in 55 min of exposure over the 21-min transit of the source. At boresight, the search SEFD is approximately 140 Jy. 
+<p> 
+Our best-fit preliminary localization for FRB 20220912A is 
+<p> 
+23h09h05.49s +48d42m25.6s (J2000) 
+<p> 
+The reported localization is derived from voltage data preserved at the 48 core antennas on the east-west arm and the 15 outrigger antennas, and ultimately calibrated with reference to several tens of >50mJy compact sources from the NRAO VLA Sky Survey (Condon et al., 1998, AJ, 115, 1693). The synthesized beam size was 29"x14" at a position angle of 85 degrees, and the image S/N was 16. We verified the absolute astrometric calibration by imaging the VLBI calibrators J2258+4937 (separated by 2 degrees from FRB 20220912A) and J2325+4806 (separated by 2.8 degrees from FRB 20220912A), and recovered their positions at offsets of 0.7" and 0.4" respectively. Pending a formal analysis of our localization uncertainty, we consider the approximate 90% confidence localization ellipse to have semi-axes of 2" in RA and 1" in DEC, at a PA of 90 degrees. 
+<p> 
+The DSA-110 position is in agreement with the 90% uncertainty region reported by CHIME/FRB. There is a faint uncataloged object within the DSA-110 localization region in archival PanSTARRS g-band data. Further follow-up is ongoing and encouraged to assess this object and other galaxies near the DSA-110 localization region (ATEL #<A href=https://www.astronomerstelegram.org/?read=15679>15679</A>). 
+<p> 
+The DSA-110 is supported by the National Science Foundation Mid-Scale Innovations Program in Astronomical Sciences (MSIP) under grant AST-1836018. 
+ 
+Data on the DSA-110 detection of FRB 20220912A will be made available below. Note the RA and Dec in the png are from the preliminary detection and not the localization analysis.</P>
+<P ALIGN=CENTER><EM><A HREF="http://code.deepsynoptic.org/dsa110-archive/">FRB20220912A_DSA110</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16221 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16221> The Swift X-ray Observations Campaign of the Repeating FRB20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 16196 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16196> Multifrequency constraints on the burst rate of FRB20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 16130 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16130> Four new bursts from FRB 20220912A at 408 MHz </a></TD>
+<TR  valign=top><TD class="rnum" > 15817 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15817> Bright burst detections from FRB 20220912A at 332 MHz using the Westerbork-RT1 25-m telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15806 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15806> uGMRT detection of more than a hundred bursts from FRB 20220912A in 300 - 750 MHz frequency range </a></TD>
+<TR  valign=top><TD class="rnum" > 15791 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15791> Detection of bursts from FRB 20220912A at 1.4 and 2.2 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 15758 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15758> Detection of FRB 20220912A at 750 MHz with the Tianlai Dish Pathfinder Array </a></TD>
+<TR  valign=top><TD class="rnum" > 15757 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15757> A descriptive title </a></TD>
+<TR  valign=top><TD class="rnum" > 15735 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15735> Bright radio bursts from the active FRB 20220912A detected with the Allen Telescope Array </a></TD>
+<TR  valign=top><TD class="rnum" > 15734 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15734> Detection of a bright burst from FRB 20220912A at 2.3 GHz with the Arecibo 12-m telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15733 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15733> FAST detection of high activity FRB 20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 15727 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15727> PRECISE detects high activity from FRB 20220912A at 1.4 GHz but no bursts at 5 GHz using the Effelsberg telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15723 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15723> Extreme activity at 1400 MHz from FRB 20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 15720 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15720> Redshift of the candidate host galaxy of FRB 20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 15716 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15716> Erratum to ATel #15693 </a></TD>
+<TR  valign=top><TD class="rnum" > 15713 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15713> Detection of FRB 20220912A at 111 MHz with BSA radio telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 15699 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15699> Simultaneous Optical Non-detections of FRB 20220912A with KeplerCam </a></TD>
+<TR  valign=top><TD class="rnum" > 15696 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15696> Detection of a burst from the newly discovered active repeater                 FRB20220912A with the Northern Cross radio telescope (CORRIGENDUM) </a></TD>
+<TR  valign=top><TD class="rnum" > 15695 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15695> Detection of a burst from the newly discovered active repeater FRB20220912A with the Northern Cross radio telescope </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15693 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15693> Detection and localization of FRB 20220912A with DSA-110 </a></TD>
+<TR  valign=top><TD class="rnum" > 15691 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15691> Bright Pulses at 1400 MHz from FRB20220912A </a></TD>
+<TR  valign=top><TD class="rnum" > 15679 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15679> Nine Bursts in Three Days from a Newly Discovered Repeating Source of Fast Radio Bursts </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,145 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12335: Detection of FRB181228 at the Molonglo Radio Telescope </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:26 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12334">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12336">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12335%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Detection of FRB181228 at the Molonglo Radio Telescope</h1></CENTER>
+<P ALIGN=CENTER>ATel #12335; <EM> <STRONG><A HREF="mailto:wfarah@swin.edu.au">W. Farah (Swinburne University of Technology &quot;SUT&quot;), M. Bailes (SUT), A. Jameson (SUT), C. Flynn (SUT), V. Gupta (SUT), T. Bateman (The University of Sydney &quot;USyd&quot;), E. D. Barr (Max-Planck-Institut fuer Radioastronomie &quot;MPIfR&quot;), S. Bhandari (CSIRO/ATNF), M. Caleb (University of Manchester),  D. Campbell-Wilson (USyd), C. Day (SUT), A. Deller (SUT), A. J. Green (USyd), R. W. Hunstead (USyd), F. Jankowski (University of Manchester), E. F. Keane (Square Kilometer Array Organisation), M. E. Lower (SUT), S. Oslowski (SUT), A. Parthasarathy (SUT), K. Plant (Caltech), D. C. Price (SUT), V. Ravi (Harvard-Smithsonian Center for Astrophysics), R. M. Shannon (SUT), A. Sutherland (USyd), D. Temby (USyd), G. Torr (USyd), G. Urquhart (USyd), V. Venkatraman Krishnan (MPIfR)</A></STRONG><BR> on <STRONG>28 Dec 2018; 16:03 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Wael Farah (wfarah@swin.edu.au)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Transient, Fast Radio Burst</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12338">12338</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12343">12343</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12370">12370</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>At UTC 2018-12-28-13:48:50.1 (2018-12-28.5755799), we found a bright fast radio burst as part of the ongoing search program (UTMOST), at the Molonglo telescope.</p> 
+ 
+<p>Molonglo is a 1.6 km long East-West array (Bailes et al 2017, PASA, 34, 45) and was operating in drift-scan mode with pointing centred on the meridian at the time of detection. Source localisation is excellent in Right Ascension (5 arcsec at 1-sigma) but poor in 
+Declination (~1.2 deg at 1-sigma) (see Caleb et al 2017 MNRAS 468, 3746).</p> 
+ 
+<p><b>FRB181228</b> was found during a blind FRB search programme in real-time using an automated GPU-accelerated/machine learning based pipeline and the raw voltages were recorded for offline processing.</p> 
+ 
+<p>The optimal dispersion measure (DM) that maximizes the signal-to-noise ratio is: <b>354 pc cm^-3</b>. The DM estimate of NE2001 model is ~58 pc cm^-3, and YMW16 model is ~61 pc cm^-3 at this position, resulting in an intergalactic excess of ~290 pc cm^-3. The upper limit on the DM-inferred redshift is thus <b>z ~ 0.26</b>.</p> 
+ 
+<p>An early estimate (lower limit) of the apparent fluence of the event is ~ 18 Jy ms (corrected for attenuation of the primary beam in the RA direction, but not in the Dec direction), width ~ 2.19 ms, with a detection signal-to-noise ratio = 12.</p> 
+ 
+<p>The most likely position is RA = 06:09:54.5, DEC = -45:59:00, J2000, Galactic: Gl = 253.3915 deg, Gb = -26.0633 deg. The 95% confidence localisation arc is as follows: (RA, DEC) in (hours, deg) 
+ 
+<p>6.152928 -48.822722 <br> 
+6.153536 -48.321778 <br> 
+6.154128 -47.820833 <br> 
+6.154706 -47.319889 <br> 
+6.155267 -46.818972 <br> 
+6.155814 -46.318028 <br> 
+6.156344 -45.817083 <br> 
+6.156864 -45.316139 <br> 
+6.157369 -44.815167 <br> 
+6.157861 -44.314222 <br> 
+6.158342 -43.813278 <br> 
+6.158808 -43.312333 <br> 
+6.159264 -42.811389 </p> 
+ 
+ 
+<p>A formula describing the localisation arc is:<br> 
+ 
+RA = 6.016988 - 4.092281e-3*(DEC - 45.967341)  - 2.804353e-05*(DEC - 45.967341)**2 <br> 
+ 
+where RA is in hours, Dec is in deg, and is valid in the Dec range [-50.3,-41.6] </pr> 
+ 
+<p>For the dispersion sweep, and the localisation plots, follow  
+<a href=https://www.dropbox.com/sh/vciihbcfnwy3ggo/AADFfwEW-ob3hjna33y1z_Kna?dl=0>this link</a></p> 
+ 
+ 
+<p>Follow-up observations of the FRBs are encouraged.</p></P>
+<P ALIGN=CENTER><EM><A HREF="https://www.dropbox.com/sh/vciihbcfnwy3ggo/AADFfwEW-ob3hjna33y1z_Kna?dl=0">FRB181228</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12370 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12370> FRB181228: AstroSat CZTI upper limits </a></TD>
+<TR  valign=top><TD class="rnum" > 12343 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12343> SALT spectroscopy of a SN Ia in LEDA 499631, a galaxy inside the error region for FRB181228 </a></TD>
+<TR  valign=top><TD class="rnum" > 12338 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12338> MASTER PSN Discovery During FRB181228 Error Line Inspection  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12335 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12335> Detection of FRB181228 at the Molonglo Radio Telescope </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

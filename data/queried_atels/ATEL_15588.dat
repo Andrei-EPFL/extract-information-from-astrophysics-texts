@@ -1,0 +1,111 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15588: Swift XRT observations of the high redshift (z=2.1) flat spectrum radio quasar 4C+01.02 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:08 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15587">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15589">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15588%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift XRT observations of the high redshift (z=2.1) flat spectrum radio quasar 4C+01.02</h1></CENTER>
+<P ALIGN=CENTER>ATel #15588; <EM> <STRONG><A HREF="mailto:sush.agarwal16@gmail.com">Sushmita Agarwal (Department of Astronomy, Astrophysics and Space Engineering, Indian Institute of Technology Indore), Amit Shukla (Department of Astronomy, Astrophysics and Space Engineering, Indian Institute of Technology Indore)</A></STRONG><BR> on <STRONG>4 Sep 2022; 18:51 UT</STRONG><BR><EM>Credential Certification: Jayashree Roy (jayashree.roy@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Blazar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15590">15590</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The high redshift (z~2.1) flat spectrum radio quasar (FSRQ) 4C+01.02 (ICRS coordinate. (ep=J2000): RA 01 08 38.77, Dec +01 35 00.3) was observed by Fermi-LAT in gamma-ray (>100 MeV) in high activity state (https://fermi.gsfc.nasa.gov/FTP/glast/data/lat/catalogs/asp/current/lightcurves/4C+01.02 86400 1yr.png). Following the gamma-ray bright state, X-ray observations of the source were triggered with Swift-XRT. The proposed observation was conducted from September 1, 2022 (11:52:00 UTC), to September 2, 2022 (08:34:00 UTC), in the photon counting (PC) mode for a net exposure of 1.1 Ks. The ToO observation suggests that the source is in the bright state in the X-ray band. The preliminary analysis has been performed fitting the X-ray spectrum with an absorbed power-law considering the galactic absorption corresponding to hydrogen column density of N_H=2.42 x 10^20 cm^-2 (Kalberla et al. 2005, A&A, 440, 775). The observed X-ray (0.3-10 keV) flux on September 1, 2022, is found to be 4.21(+0.80,-0.80) x 10^-12 erg cm^-2 s^-1 is one of the highest flux states of the source. The power law spectral index during this observation is 1.43 (+0.41, -0.41). 
+ 
+In light of ongoing activity in Swift-XRT, we encourage further multiwavelength observation of 4C+01.02 (PKS 0106+01, OC 12).  
+ 
+We thank the Swift Team and Observatory Duty Scientists who made these observations possible.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15590 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15590> Recent optical observations of flaring blazars: 3C 66A and 4C+01.02 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15588 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15588> Swift XRT observations of the high redshift (z=2.1) flat spectrum radio quasar 4C+01.02 </a></TD>
+<TR  valign=top><TD class="rnum" > 15220 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15220> Optical follow-up of the high-redshift FSRQ 4C 01.02 after the Fermi LAT detected outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 15213 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15213> Fermi LAT detection of renewed gamma-ray activity from the high redshift FSRQ 4C +01.02 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,143 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10212: PESSTO spectroscopic classification of optical transients </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:20 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10211">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10213">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10212%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">PESSTO spectroscopic classification of optical transients</h1></CENTER>
+<P ALIGN=CENTER>ATel #10212; <EM> <STRONG><A HREF="mailto:morgan.fraser@ucd.ie">M. Fraser (UCD), F. Onori (SRON), A. Hamanowicz (Warsaw), J. Anderson (ESO), C. Inserra (Southampton), E. Kankare (QUB), I. Manulis (Weizmann), K. Maguire (QUB), S. J. Smartt (QUB), K. W. Smith (QUB), M. Sullivan (Southampton), S. Valenti (UC Davis), O. Yaron (Weizmann), D. Young (QUB), J. Tonry, B. Stalder, L. Denneau., A. Heinze, H. Weiland (IfA, Univ. of Hawaii), A. Rest (STScI)</A></STRONG><BR> on <STRONG>26 Mar 2017; 16:14 UT</STRONG><BR>Distributed as an Instant Email Notice Supernovae<BR><EM>Credential Certification: Morgan Fraser (morgan.fraser@ucd.ie)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae, Transient, Variables</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=10225">10225</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10240">10240</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+PESSTO, the Public ESO Spectroscopic Survey for Transient Objects (see Smartt et al. 2015, A&A, 579, 40<A href="http://www.pessto.org"> http://www.pessto.org </A>  ), reports the following supernova classifications. Targets were supplied by the All Sky Automated Survey for SuperNovae ASAS-SN (see Shappee et al. 2014, ApJ, 788, 48 and<A href="http://www.astronomy.ohio-state.edu/~assassin/index.shtml"> http://www.astronomy.ohio-state.edu/~assassin/index.shtml </A> ), the ATLAS survey (see Tonry et al., 2011, PASP, 123, 58) and from the ESA Gaia Photometric Science Alerts Team and DPAC (http://gsaweb.ast.cam.ac.uk/alerts). All observations were performed on the ESO New Technology Telescope at La Silla on 2017 March 25, using EFOSC2 and Grism 13 (3985-9315A, 18A resolution). Classifications were done with SNID (Blondin & Tonry, 2007, ApJ, 666, 1024) and GELATO (Harutyunyan et al., 2008,  A&A, 488, 383). Classification spectra and additional details can be obtained from<A href="http://www.pessto.org"> http://www.pessto.org </A>  (via WISeREP) and the IAU Transient Name Server.  
+</p> 
+ 
+<pre> 
+Survey Name | IAU Name  | RA (J2000)  | Dec (J2000) | Disc. Date | Source  | Disc Mag | z     | Type   | Phase | Notes 
+Gaia17atk   | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017cjx>AT2017cjx</a> | 19:04:58.99 | -16:16:37.7 | 20170319   | Gaia    | 17.4     | -     | CV     | -     | 
+ATLAS17cpj  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017cfo>SN2017cfo</a> | 10:38:12.91 | +28:07:02.0 | 20170317   | ATLAS   | 17.5     | 0.042 | SN?    | ?     | (1) 
+ATLAS17dcj  | -         | 07:48:55.24 | -10:04:19.6 | 20170324   | ATLAS   | 17.4     | -     | CV     | -     | (2) 
+Gaia17asu   | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017cir>SN2017cir</a> | 08:16:02.70 | -16:20:55.3 | 20170316   | Gaia    | 18.9     | 0.07  | Ia     | +3d   | 
+ATLAS17bdx  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017ben>SN2017ben</a> | 09:18:48.44 | -12:15:33.1 | 20170126   | ATLAS   | 19.5     | 0.036 | IIn    | >+20d | (3) 
+ATLAS17dda  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017cjv>SN2017cjv</a> | 10:10:45.64 | -03:46:39.9 | 20170324   | ATLAS   | 17.9     | 0.06  | Ia     | ~0d   | 
+ASASSN-17dm | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017cbg>AT2017cbg</a> | 10:06:57.46 | -47:43:39.1 | 20170309   | ASASSN  | 16.3     | -     | M-star | -     | (4) 
+ATLAS17cpk  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017cfp>SN2017cfp</a> | 15:21:11.51 | +25:46:41.9 | 20170317   | ATLAS   | 17.3     | 0.03  | Ia     | +5d   | 
+ASASSN-17ea | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017cjr>SN2017cjr</a> | 12:42:50.77 | -30:24:43.6 | 20170324   | ASASSN  | 16.2     | 0.02  | Ia     | -4d   | 
+ATLAS17cog  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017cfc>SN2017cfc</a> | 13:52:38.99 | -02:00:08.2 | 20170316   | ATLAS   | 17.2     | 0.03  | Ia     | +3d   | 
+ATLAS17dcd  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017ckf>SN2017ckf</a> | 12:57:49.32 | -24:43:10.8 | 20170319   | ATLAS   | 18.6     | 0.05  | Ia     | -3d   | 
+ATLAS17byo  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017cii>SN2017cii</a> | 16:33:19.80 | +23:43:51.6 | 20170314   | ATLAS   | 17.3     | 0.04  | Ia     | ~0d   | 
+ATLAS17daf  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017ciy>SN2017ciy</a> | 17:04:06.89 | +25:03:09.9 | 20170314   | ATLAS   | 18.1     | 0.04  | Ia     | ~0d   | 
+</pre> 
+ 
+<p> 
+(1) The spectrum is blue and featureless. The redshift of the apparent host is 0.042 (from SDSS), implying an absolute magnitude at peak of -19.5. Consistent with this redshift, we detect very weak, narrow Halpha emission, likely from the host. A non-detection of the source from March 05 implies a rise time of <15 days. SLSNe Ic show a featureless spectrum around maximum, however, the absolute magnitude of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2017cfo>SN2017cfo</a> is considerably fainter than that of known SLSNe, and its rise time is faster. It is more likely a young, but luminous type II. Further spectra with PESSTO will be taken.</br> 
+(2) Blue continuum, probable weak Balmer lines in the blue. Low galactic latitude strongly favours a CV.</br> 
+(3) The spectrum shows a blue continuum, and strong narrow Balmer lines in emission. Unusually, the ratio between Halpha and Hbeta is ~1:1, while the rise time to peak (at absolute magnitude -17.4) appears relatively slow.</br> 
+(4) A high signal-to-noise spectrum of the transient indicates it is an M-star or cool atmosphere. The transient is bright and clearly detected on our 20s V-band image, superimposed on resolved and extended flux. This flux is most likely from a nebula around a Galactic source (e.g. nova, or symbiotic star) and the system is in outburst. The extended flux does not have galaxy-like structure and was most likely erroneously classified as a galaxy.</br> 
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 10550 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10550> MASTER-SAAO:  contradictory SN and flaring OT </a></TD>
+<TR  valign=top><TD class="rnum" > 10424 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10424> SALT Spectroscopic classification of nuclear transients ASASSN-17fy and ASASSN-17dv/Gaia17bgr </a></TD>
+<TR  valign=top><TD class="rnum" > 10240 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10240> Spectral classification of optical transients with du Pont telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 10226 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10226> ASASSN-17dv and ASASSN-17ed: Discovery of Two Probable Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 10225 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10225> Spectroscopic Classifications of Optical Transients with SOAR </a></TD>
+<TR  valign=top><TD class="rnum" > 10218 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10218> FLOYDS Classification of DLT17ah/AT 2017ckg as a Young Type II Supernova </a></TD>
+<TR  valign=top><TD class="rnum" > 10214 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10214> The discovery of DLT17ah/AT 2017ckg </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10212 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10212> PESSTO spectroscopic classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum" > 10209 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10209> Classification of ASASSN-17dt/AT2017cig </a></TD>
+<TR  valign=top><TD class="rnum" > 10206 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10206> ASASSN-17ea and ASASSN-17eb: Discovery of Two Probable Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 10200 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10200> ASASSN-17du: Discovery of A Probable Supernova in SDSS J163319.94+234356.4 </a></TD>
+<TR  valign=top><TD class="rnum" > 10199 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10199> ASASSN-17ds and ASASSN-17dt: Discovery of Two Probable Supernovae </a></TD>
+<TR  valign=top><TD class="rnum" > 10176 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10176> ASASSN-17dm: Discovery of A Probable Supernova in AKARI J1006572-474345 </a></TD>
+<TR  valign=top><TD class="rnum" > 10165 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10165> BOSS discovery of 3 probable nearby supernovae </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,118 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15614: Support for a 244 day Period in XTE J1829-098 from Swift BAT, MAXI and RXTE PCA Observations </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:09 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15613">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15615">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15614%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Support for a 244 day Period in XTE J1829-098 from Swift BAT, MAXI and RXTE PCA Observations</h1></CENTER>
+<P ALIGN=CENTER>ATel #15614; <EM> <STRONG><A HREF="mailto:corbet@umbc.edu">Robin H. D. Corbet (UMBC/NASA GSFC/CRESST/MICA), Joel B. Coley (Howard University/CRESST/NASA GSFC), Keith C. Gendreau (NASA GSFC), S. Guillot (IRAP/CNRS), N. Islam (UMBC/NASA GSFC), Gaurava K. Jaisawal (DTU Space), C. Malacaria (ISSI), Mason Ng (MIT), Katja Pottschmidt (CRESST/UMBC/NASA GSFC), Pragati Pradhan (ERAU, Prescott), Paul S. Ray (NRL), Andrea Sanna (U. Cagliari), J. Wilms (Remeis-Observatory, FAU Erlangen-Nuernberg), Michael T. Wolff (NRL)</A></STRONG><BR> on <STRONG>12 Sep 2022; 19:34 UT</STRONG><BR><EM>Credential Certification: Robin Corbet (corbet@umbc.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The transient X-ray pulsar XTE J1829-098 was recently reported to be in outburst from MAXI GSC observations (ATel #<A href=https://www.astronomerstelegram.org/?read=15551>15551</A>), confirmed with Swift (ATel #<A href=https://www.astronomerstelegram.org/?read=15555>15555</A>) and NICER  (ATel #<A href=https://www.astronomerstelegram.org/?read=15556>15556</A>) observations.<p>Markwardt et al. (2009, ATel #<A href=https://www.astronomerstelegram.org/?read=2007>2007</A>) from RXTE PCA monitoring proposed a recurrence period of ~246 days with durations of ~7 days. Subsequently, Nakajima et al. (2021, ATel #<A href=https://www.astronomerstelegram.org/?read=14554>14554</A>) reported that MAXI outbursts were consistent with a period of 243.66 +/- 3.07 days, centered on MJD 58,341.73. The current outburst is reported to be consistent with this (ATel #<A href=https://www.astronomerstelegram.org/?read=15551>15551</A>). 
+<p>We therefore investigated the long-term light curves of XTE J1829-098 obtained with the RXTE PCA, Swift BAT, and MAXI to confirm the periodicity and further investigate its properties. 
+<p>The full RXTE PCA scans cover MJD 53,147 to 55,869 (2004-05-22 to 2011-11-04), approximately 1.5 years longer than used by Markwardt et al. However, data obtained after approximately MJD 54,800 (2008 December) do not show flux increases at the predicted times. For the earlier data, the power spectrum shows numerous harmonics of the ~244 day period, with the second harmonic at 121. 58 +/- 1.43 days (equivalent to 243.2 +/- 2.9 days) the strongest peak.<p>We investigated the Swift BAT transient monitor 15-50 keV orbital light curve covering MJD 53,416 to 59,828 (2005-02-15 to 2022-09-06). While the power spectrum of this light curve from 0.07 to 6412 days (~69,800 statistically independent steps) does not show a large signal near 244 days, even if the PCA âquiescentâ interval from MJD 54,800 to 55,869 is removed, there are a number of peaks consistent with harmonics of the 244 day period. The strongest peak is at 40.70 +/- 0.04 days which, if interpreted as the 6th harmonic, implies 244.2 +/- 0.2 days. We also conducted a periodicity search by folding the data into 14 bins and calculating the reduced chi^2 value, which can be more sensitive for non-sinusoidal waveforms. For the same period range the largest chi^2 value is at ~243.8 days, and increases if the quiescent interval is removed.<p>Folding the BAT data on the Nakajima et al. (2021) ephemeris shows emission concentrated to a narrow range around phase 0 with an average rate of ~0.002 cts/cm^2/s (~10 mCrab). At this low count rate, the outburst duration is difficult to estimate, but is suggestive of a full-width half-maximum (FWHM) of ~15 days.<p>We also analyzed the MAXI GSC 2-20 keV light curve covering MJD 55,055 to 59,828 (2009-08-12 to 2022-09-06), again removing the PCA quiescent interval. The power spectrum is dominated by the ~72 day precession period of the International Space Station. For periods longer than this, the strongest peak is at 244.5 +/- 2.0 days. Although it would not be significant for a blind search alone, the second and third strongest peaks are at the second and third harmonics. A folding-based period search is complicated by strong <b>sub</b>-harmonics of the ISS precession period. Folding the MAXI data on the Nakajima et al. ephemeris shows a similar profile to the folded BAT light curve with a narrow peak around phase 0. The maximum count rate is ~ 0.01 cts/cm^2/s (~2.7 mCrab) above the out-of-outburst rate, with a FWHM duration of ~20 days.<p>In summary:<br>All three instruments show modulation near 244 days although, without the initial PCA detection, it would have been challenging to detect the periodicity with the BAT or MAXI alone.<br>The outbursts seen with BAT and MAXI, similar to the PCA, are concentrated in a narrow phase range.<br>The PCA data show a quiescent interval during which strong outbursts ceased. <br>The later BAT and MAXI observations show that regular outbursts resumed, but more detailed analysis is required to determine when this occurred. <br>The appearance and disappearance of periodic variability is seen in Be star high-mass X-ray binaries (e.g. Reig 2011, ApSS, 332, 1).<br>Unless XTE J1829-098 becomes quiescent again, the next outburst is expected near 2023-04-13. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15614 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15614> Support for a 244 day Period in XTE J1829-098 from Swift BAT, MAXI and RXTE PCA Observations </a></TD>
+<TR  valign=top><TD class="rnum" > 15556 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15556> NICER monitoring of the outburst from the transient X-ray pulsar XTE J1829-098 </a></TD>
+<TR  valign=top><TD class="rnum" > 15555 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15555> Swift/XRT observations of XTE J1829-098 </a></TD>
+<TR  valign=top><TD class="rnum" > 15551 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15551> Detection of X-ray brightening from the X-ray pulsar XTE J1829-098 </a></TD>
+<TR  valign=top><TD class="rnum" > 15550 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15550> A descriptive title </a></TD>
+<TR  valign=top><TD class="rnum" > 14554 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14554> MAXI/GSC detection of X-ray brightening from the X-ray pulsar XTE J1829-098 </a></TD>
+<TR  valign=top><TD class="rnum" > 14521 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14521> SRG/ART-XC detection of an ongoing activity from X-ray pulsar XTE J1829-098 </a></TD>
+<TR  valign=top><TD class="rnum" > 11927 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11927> MAXI/GSC detection of X-ray activity from X-ray pulsar XTE J1829-098 </a></TD>
+<TR  valign=top><TD class="rnum" > 2007 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2007> XTE J1829-098 Predicted for Another Outburst in Early April </a></TD>
+<TR  valign=top><TD class="rnum" > 344 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=344> Optical/IR Candidates for XTE J1829-098 </a></TD>
+<TR  valign=top><TD class="rnum" > 319 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=319> XMM-Newton Detection of the 7.8 s Pulsar XTE J1829-098 </a></TD>
+<TR  valign=top><TD class="rnum" > 317 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=317> XTE J1829-098: a New 7.8 s Period Pulsar </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

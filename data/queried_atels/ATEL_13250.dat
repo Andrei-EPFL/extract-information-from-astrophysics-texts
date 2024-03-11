@@ -1,0 +1,112 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13250: MeerKAT upper limit on Swift J1713.4-4219 2019 outburst </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13249">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13251">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13250%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MeerKAT upper limit on Swift J1713.4-4219 2019 outburst</h1></CENTER>
+<P ALIGN=CENTER>ATel #13250; <EM> <STRONG><A HREF="mailto:julien.girard@cea.fr">Julien N. Girard (CEA-Saclay), Evangelia Tremou (CEA-Saclay), Stephane Corbel (CEA-Saclay), Rob Fender (Oxford &amp; UCT), Patrick Woudt (UCT), James Miller-Jones (Curtin) on behalf of the ThunderKAT collaboration</A></STRONG><BR> on <STRONG>31 Oct 2019; 17:39 UT</STRONG><BR><EM>Credential Certification: Evangelia Tremou (evangelia.tremou@cea.fr)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Binary, Black Hole, Neutron Star, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>As part of the ThunderKAT Large Survey Programme (Fender et al.2017, arXiv:1711.04132), we observed the transient reported in ATEL #<A href=https://www.astronomerstelegram.org/?read=13169>13169</A>, #<A href=https://www.astronomerstelegram.org/?read=13226>13226</A> and #<A href=https://www.astronomerstelegram.org/?read=13247>13247</A> of the candidate black hole transient Swift J1713.4-4219 (ATEL #<A href=https://www.astronomerstelegram.org/?read=2300>2300</A>). Radio measurements with MeerKAT (60 antennas) were performed on on MJD 58782.57 (2019-10-26 13:52 UTC) 3.53 days after detection and localization by Swift XRT (ATel #<A href=https://www.astronomerstelegram.org/?read=13226>13226</A>).</p> 
+<p>We observed the phase calibrator J1744-5144 for 2 minutes before and after a 15-minute scan on the J1713.4-4219. J1939-6342 was used as the primary flux and bandpass calibrator. Data were taken at a central frequency of 1.28 GHz with a bandwidth of 856 MHz over 4096 channels. Calibration and imaging were performed using standard techniques and Direction-Dependent calibration and imaging (Tasse et al. 2018, A&A 611, A87) to account for the effect of strong sources in the field.</p> 
+<p>We report a 3-sigma upper limit of 115&micro;Jy at the position of Swift J1713.4-4219. Distance to the object is unknown to deduce the associated radio luminosity.</p> 
+ 
+<p>ThunderKAT will run for 5 years and targets X-ray binaries, Cataclysmic Variables, Supernovae and Gamma-Ray Bursts. As part of this programme we perform weekly monitoring observation of all bright, active, southern hemisphere X-ray binaries in the radio band. For further information on this programme please contact Rob Fender and/or Patrick Woudt. We thank the staff at the South African Radio Astronomy Observatory (SARAO) for scheduling and carrying out these observations. The MeerKAT telescope is operated by SARAO, which is a facility of the National Research Foundation, and agency of the Department of Science and Technology. We acknowledge the use of the Inter-University Institute for Data Intensive Astronomy (IDIA) data intensive research cloud for data processing. IDIA is a South African university partnership involving the University of Cape Town, the University of Pretoria and the University of the Western Cape. We acknowledge the use of the Nan&ccedil;ay Data Center computing facility  (CDN - Centre de Donn&eacute;es de Nan&ccedil;ay). The NDC is hosted by the Station de Radioastronomie de Nan&ccedil;ay in partnership with Observatoire de Paris, Universit&eacute; d'Orl&eacute;ans, OSUC and the CNRS. The CDN is supported by the Region Centre Val de Loire, d&eacute;partement du Cher.</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 13250 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13250> MeerKAT upper limit on Swift J1713.4-4219 2019 outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 13247 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13247> Chandra Localization of Swift J1713.4-4219 </a></TD>
+<TR  valign=top><TD class="rnum" > 13226 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13226> A possible optical counterpart and refined position for the X-ray transient Swift J1713.4-4219 </a></TD>
+<TR  valign=top><TD class="rnum" > 13169 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13169> INTEGRAL observations of renewed activity of Swift J1713.4-4219  </a></TD>
+<TR  valign=top><TD class="rnum" > 2300 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2300> Swift and RXTE report the detection of a new galactic transient source  Swift J1713.4-4219 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

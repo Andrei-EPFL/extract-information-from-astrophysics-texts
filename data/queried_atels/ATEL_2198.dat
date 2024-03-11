@@ -1,0 +1,161 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2198: Swift follow-up of the newly discovered burster millisecond pulsar IGR J17511-3057 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:08 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2197">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2199">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2198%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift follow-up of the newly discovered burster millisecond pulsar IGR J17511-3057</h1></CENTER>
+<P ALIGN=CENTER>ATel #2198; <EM> <STRONG><A HREF="mailto:enrico.bozzo@unige.ch">E. Bozzo (ISDC), C. Ferrigno (ISDC/IAAT), E. Kuulkers (ESA/ESAC, Spain), M. Falanga (ISSI Bern), J. Chenevez, S. Brandt (National Space Institute, Denmark), V. Beckmann (APC, France), A. Bird (Southampton, UK), A. Domingo (LAEFF/INTA, Spain), K. Ebisawa (ISAS, Japan), P. Jonker (SRON, The Netherlands), P. Kretschmar (ESA/ESAC, Spain), C. Markwardt (GSFC, USA), T. Oosterbroek (ESA/ESTEC, The Netherlands), A. Paizis (INAF-IASF, Italy), D. Risquez (LAEFF/INTA, Spain), C. Sanchez-Fernandez (ESA/ESAC, Spain), S. Shaw (Southampton, UK), R. Wijnands (UvA, The Netherlands)</A></STRONG><BR> on <STRONG>14 Sep 2009; 12:37 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification:  Nami Mowlavi (Nami.Mowlavi@obs.unige.ch)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=2199">2199</a>,   <A HREF="https://www.astronomerstelegram.org/?read=2215">2215</a>,   <A HREF="https://www.astronomerstelegram.org/?read=2216">2216</a>,   <A HREF="https://www.astronomerstelegram.org/?read=2220">2220</a>,   <A HREF="https://www.astronomerstelegram.org/?read=2221">2221</a>,   <A HREF="https://www.astronomerstelegram.org/?read=2232">2232</a>,   <A HREF="https://www.astronomerstelegram.org/?read=7288">7288</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+Following the discovery of the new hard X-ray transient IGR J17511-3057 by INTEGRAL (Atel #<A href=https://www.astronomerstelegram.org/?read=2196>2196</A>)   
+and its classification as a millisecond pulsar by RXTE (Atel #<A href=https://www.astronomerstelegram.org/?read=2197>2197</A>),   
+a Swift ToO was performed. <p>  
+  
+Swift/XRT observed IGR J17511-3057 on 2009-09-13 at 19:53:31 for a total exposure time of 4 ks.   
+The first 2.5 ks were accumulated in window timing (WT) mode. A thermonuclear type-I X-ray burst was discovered in the WT light curve of the source at 2009-09-14 00:51:37  UTC with an exponential decay time of ~12.5 s.  This burst is most likely a He burst. <p>   
+  
+The WT 0.5-10 keV X-ray spectrum is well described (reduced chi^2 of 1.08 for 283 dof) by applying an absorbed cut-off power-law model. We obtained an absorption column density of (0.6+/-0.1)E22 cm^(-2), compatible with the Galactic absorption in the direction of the source, a cut-off energy of 3.3+/-0.6 keV,   
+and a power-law photon index of 0.2+/-0.2. The absorbed 0.5-10 keV X-ray flux is 6.0e-10 ergs/cm^2/s.  <p>  
+  
+The latest 1.5 ks were accumulated by Swift/XRT in photon counting (PC) mode.   
+These data were strongly affected by pile up, due to the high source count rate.   
+The PC spectrum is thus only poorly determined and the results of the fit provided   
+values of the parameters in agreement with those of the WT spectrum.    
+By using the PC data and the XRTCENTROID tool, we determined a newly improved   
+source position at:  <p>  
+  
+RA: 17:51:09.0    <p>  
+DEC: -30:57:40.0 <p>  
+  
+The 90 % confidence error circle is 3.5 arcsec.  <p>  
+  
+More detailed analysis of the Swift/XRT data are in progress.   
+We thanks the Swift team for the rapid follow up on this source.   
+
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 7288 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7288>  IGR J17511-3057:  Swift follow-up and INTEGRAL JEM-X detection of a type-I X-ray burst </a></TD>
+<TR  valign=top><TD class="rnum" > 7275 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7275> INTEGRAL detects a new outburst from the millisecond X-ray pulsar IGR J17511-3057 </a></TD>
+<TR  valign=top><TD class="rnum" > 5790 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5790> MAXI/GSC and Swift/BAT detection of enhanced hard X-ray emission from the Galactic center region, renewed activity of GRO J1744-28 ? </a></TD>
+<TR  valign=top><TD class="rnum" > 2905 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2905> OCRA monitoring of V407 Cyg at 30GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 2741 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2741> EVLA monitoring of V407 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 2546 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2546> Discovery of coronal emission lines in V407 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 2536 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2536> VLBI detection of V407 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 2529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2529> V407 Cyg: Allen Telescope Array Observations </a></TD>
+<TR  valign=top><TD class="rnum" > 2514 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2514> 15-GHz flux density of V </a></TD>
+<TR  valign=top><TD class="rnum" > 2511 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2511> Radio detection of V407 Cyg at 30GHz with OCRA-p on the Torun telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 2506 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2506> Radio detection of V407 Cyg - the possible counterpart of the new Fermi LAT Gamma-ray Transient J2102+4542 with the Effelsberg 100-m, OVRO 40-m and IRAM 30-m telescopes </a></TD>
+<TR  valign=top><TD class="rnum" > 2498 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2498> INTEGRAL view of the sky field containing Fermi J2102+4542 </a></TD>
+<TR  valign=top><TD class="rnum" > 2487 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2487> Fermi LAT Detection of a New Galactic Plane Gamma-ray Transient in the Cygnus Region: Fermi J2102+4542, and its Possible Association with V407 Cyg </a></TD>
+<TR  valign=top><TD class="rnum" > 2237 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2237> RXTE and Swift: IGR J17511-3057 fading, XTE J1751-305 detected </a></TD>
+<TR  valign=top><TD class="rnum" > 2236 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2236> Swift/XRT detection of GRS 1741.9-2853 in outburst  </a></TD>
+<TR  valign=top><TD class="rnum" > 2235 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2235> INTEGRAL sees transient activity in the Galactic Bulge: XTE J1751-305 and GRS 1741.9-2853 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2233 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2233> Confirmation of the NIR counterpart to IGR J17511-3057 </a></TD>
+<TR  valign=top><TD class="rnum" > 2232 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2232> Radio upper limits for the accreting millisecond X-ray pulsar IGR J17511-3057 </a></TD>
+<TR  valign=top><TD class="rnum" > 2221 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2221> Precise orbital ephemeris for the Accreting Millisecond Pulsar IGR J17511-3057 </a></TD>
+<TR  valign=top><TD class="rnum" > 2220 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2220> XMM-Newton gives spectral modeling and updated ephemeris of the Accreting Millisecond Pulsar IGR J17511-3057 </a></TD>
+<TR  valign=top><TD class="rnum" > 2216 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2216> A candidate near-infrared counterpart to IGRJ 17511-3057 </a></TD>
+<TR  valign=top><TD class="rnum" > 2215 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2215> Chandra Observations of IGR J17511-3057: A Revised Source Position </a></TD>
+<TR  valign=top><TD class="rnum" > 2199 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2199> Discovery of 245 Hz burst oscillations from the accreting millisecond pulsar IGR J17511-3057 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2198 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2198> Swift follow-up of the newly discovered burster millisecond pulsar IGR J17511-3057 </a></TD>
+<TR  valign=top><TD class="rnum" > 2197 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2197> RXTE Detects 245 Hz X-ray Pulsations from IGR J17511-305 </a></TD>
+<TR  valign=top><TD class="rnum" > 2196 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2196> INTEGRAL discovered a new hard X-ray source: IGRJ17511-3057 </a></TD>
+<TR  valign=top><TD class="rnum" > 1944 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1944> INTEGRAL detects an X-ray burst from SAX J1747.0-2853 with no detectable persistent emission </a></TD>
+<TR  valign=top><TD class="rnum" > 1667 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1667> A WSRT radio observation of IGR J00291+5934 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1660 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1660> D. Chakrabarty (MIT), J. H. Swank (NASA/GSFC), C. B. Markwardt (U.Md./CRESST/NASA/GSFC), E. Smith (WIS/NASA/GSFC) </a></TD>
+<TR  valign=top><TD class="rnum" > 1051 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1051> RXTE and Swift observations of XTE J1751-305 Show a Return to Quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 361 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=361> The radio counterpart of IGR J00291+5934 </a></TD>
+<TR  valign=top><TD class="rnum" > 355 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=355> IGR J00291+5934 - radio observation </a></TD>
+<TR  valign=top><TD class="rnum" > 352 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=352> IGR J00291+5934, a new X-ray transient discovered with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

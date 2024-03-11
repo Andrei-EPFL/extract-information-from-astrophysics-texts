@@ -1,0 +1,115 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15353: Spectroscopic classification of transients with the Lick Shane telescope </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:01 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15352">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15354">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15353%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Spectroscopic classification of transients with the Lick Shane telescope</h1></CENTER>
+<P ALIGN=CENTER>ATel #15353; <EM> <STRONG><A HREF="mailto:stinyanont@ucsc.edu">S. Tinyanont, A. Dhara, K. Taggart, K. W. Davis, R. J. Foley (UCSC)</A></STRONG><BR> on <STRONG>28 Apr 2022; 21:28 UT</STRONG><BR>Distributed as an Instant Email Notice Supernovae<BR><EM>Credential Certification: Samaporn Tinyanont (stinyanont@ucsc.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We report the following classifications from spectroscopic observations with the KAST spectrograph on the Shane telescope obtained on 2022 April 27 UT. The targets were supplied by ATLAS and ZTF. The classifications were performed with SNID (Blondin & Tonry, 2007, ApJ, 666, 1024). 
+<pre> 
+Name        | IAU Name  | RA (J2000)   | Dec (J2000)  |   z    | Type   | Phase | Notes<br> 
+ATLAS22mhs  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022hss>AT2022hss</a> | 12:25:38.388 | +07:11:33.07 | 0.0247 | II     |       | (1) 
+ATLAS22mqi  | <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022idx>AT2022idx</a> | 12:53:12.208 | -06:23:06.86 | 0.0141 | Ia-91T | -15   |  
+ZTF22aahhzqi| <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022ies>AT2022ies</a> | 16:27:33.522 | +46:38:09.47 | 0.0684 | Ia     | -5    | (2) 
+ZTF22aahhgjh| <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022ihb>AT2022ihb</a> | 13:46:13.414 | +23:05:11.03 | 0.0300 |        |       | (3) 
+ZTF22aahnkdv| <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022iid>AT2022iid</a> | 18:15:38.661 | +73:08:05.87 | 0.014  |        |       | (4) 
+</pre> 
+<p> 
+Notes: 
+When the redshift is given to 2 decimal places, it is derived from the SN spectrum. Otherwise, the redshift is determined from the host galaxy. 
+(1) The spectrum has two strong absorption features near the wavelength of H-alpha.  The redder feature is consistent with photospheric H-alpha P-Cygni absorption at -8,000 km/s.  The bluer component is consistent with either high-velocity H-alpha absorption at -17,500 km/s or a strong Si II absorption at -8,000 km/s. 
+(2) We measure a Si II velocity of -10,000 km/s. 
+(3) Blue featureless continuum. 
+(4) The spectrum is blue and relatively featureless.  The redshift of z = 0.014 is estimated by assuming that a weak narrow emission line in the spectrum is H alpha from the host galaxy.  Assuming that redshift, there is a broad emission feature around 4600 A in the observer frame.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

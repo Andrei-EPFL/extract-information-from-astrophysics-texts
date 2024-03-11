@@ -1,0 +1,273 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11414: AGN classification for X-ray sources in the 105 month Swift/BAT survey </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:57 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11413">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11415">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11414%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">AGN classification for X-ray sources in the 105 month Swift/BAT survey</h1></CENTER>
+<P ALIGN=CENTER>ATel #11414; <EM> <STRONG><A HREF="mailto:masetti@iasfbo.inaf.it">N. Masetti, L. Bassani, E. Palazzi, A. Malizia, J. B. Stephen (INAF-OAS, Bologna) and P. Ubertini (INAF-IAPS, Rome)</A></STRONG><BR> on <STRONG>13 Mar 2018; 13:32 UT</STRONG><BR><EM>Credential Certification: Nicola Masetti (masetti@iasfbo.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, AGN</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We here provide classifications for 8 hard X-ray sources listed as 'unknown AGN' in the 105 month Swift/BAT all-sky survey catalogue (Oh et al. 2018, ApJS, 235, 4).<br>  
+The corresponding optical spectra were extracted from the 6dF Galaxy Survey (Jones et al. 2009, MNRAS, 399, 683). They were classified using the criteria of Veilleux & Osterbrock (1987, ApJS, 63, 295) and the line ratio diagnostics of Ho et al. (1993, ApJ, 417, 63) and Kauffmann et al. (2003, MNRAS, 346, 1055); regarding the definition of subclasses for Seyfert 1 galaxies, the H_beta/[O III] line flux ratio criterion described in Winkler (1992, MNRAS, 257, 667) was used.<br> 
+If not indicated otherwise, the coordinates reported below are extracted from the Simbad database.<br> 
+ 
+
+<P> 
+ 
+<table align="center" border="0" cellpadding="8" cellspacing="5"> 
+ 
+ 
+  <tbody> 
+ 
+ 
+    <tr> 
+ 
+ 
+      <td style="text-align: center;"><span style="font-weight: bold;">ID</span></td> 
+ 
+      <td style="text-align: center;"><b>Swift Name</b></td> 
+ 
+      <td style="text-align: center;"><b>RA(J2000)</b></td> 
+ 
+      <td style="text-align: center;"><b>dec(J2000)</b></td> 
+       
+      <td style="text-align: center;"><b>6dFGS counterpart</b></td> 
+ 
+      <td style="text-align: center;"><b>class and redshift</b></td> 
+ 
+    </tr> 
+ 
+ 
+    <tr> 
+ 
+      <td style="text-align: right;">1226</td> 
+ 
+      <td>J0120.7-1444</td> 
+ 
+      <td>01 20 43.032</td> 
+ 
+      <td>-14 43 55.66</td> 
+ 
+      <td>6dFGS g0120431-144356</td> 
+ 
+      <td>Sy1.9 @ z=0.03937</td> 
+ 
+    </tr> 
+ 
+ 
+    <tr> 
+ 
+      <td style="text-align: right;">280</td> 
+ 
+      <td>J0528.1-3933</td> 
+ 
+      <td>05 28 02.01*</td> 
+ 
+      <td>-39 34 44.7*</td> 
+ 
+      <td>6dFGS g0528020-393445</td> 
+ 
+      <td>Starburst/composite @ z=0.03669</td> 
+ 
+    </tr> 
+ 
+ 
+    <tr> 
+ 
+      <td style="text-align: right;">1311</td> 
+ 
+      <td>J0726.6-4634</td> 
+ 
+      <td>07 26 24.240</td> 
+ 
+      <td>-46 20 57.43</td> 
+             
+      <td>6dFGS g0726242-462057</td> 
+ 
+      <td>Sy2 @ z=0.03036</td> 
+ 
+    </tr> 
+ 
+ 
+    <tr> 
+ 
+      <td style="text-align: right;">1377</td> 
+ 
+      <td>J1048.6-3901</td> 
+ 
+      <td>10 48 33.82</td> 
+ 
+      <td>-39 02 38.0</td> 
+ 
+      <td>6dFGS g1048338-390238</td> 
+ 
+      <td>Sy1.5 @ z=0.04464</td> 
+ 
+    </tr> 
+ 
+ 
+    <tr> 
+ 
+      <td style="text-align: right;">1413</td> 
+ 
+      <td>J1300.5-0759</td> 
+ 
+      <td>13 00 19.080</td> 
+ 
+      <td>-08 05 14.58</td> 
+ 
+      <td>6dFGS g1300191-080515</td> 
+ 
+      <td>Sy2 @ z=0.02694</td> 
+ 
+    </tr> 
+ 
+ 
+    <tr> 
+ 
+      <td style="text-align: right;">1589</td> 
+ 
+      <td>J2043.8-0958</td> 
+ 
+      <td>20 44 22.141</td> 
+ 
+      <td>-09 57 35.64</td> 
+ 
+      <td>6dFGS g2044222-095735</td> 
+ 
+      <td>Sy1.8 @ z=0.14186</td> 
+ 
+    </tr> 
+ 
+ 
+    <tr> 
+ 
+      <td style="text-align: right;">1601</td> 
+ 
+      <td>J2117.7-0208</td> 
+ 
+      <td>21 17 41.623</td> 
+ 
+      <td>-02 08 34.15</td> 
+ 
+      <td>6dFGS g2117416-020834</td> 
+ 
+      <td>Sy1 @ z=0.09022</td> 
+ 
+    </tr> 
+ 
+ 
+    <tr> 
+ 
+      <td style="text-align: right;">1625</td> 
+ 
+      <td>J2306.3-5147</td> 
+ 
+      <td>23 06 16.560</td> 
+ 
+      <td>-51 47 46.27</td> 
+ 
+      <td>6dFGS g2306166-514747</td> 
+ 
+      <td>Sy1.9 @ z=0.09588</td> 
+ 
+    </tr> 
+ 
+   
+  </tbody> 
+</table> 
+ 
+ 
+<br> 
+ 
+<span style="font-weight: bold;">Note.</span><br style="font-weight: bold;"> 
+*: Coordinates from 6dF Galaxy Survey. The source is the southern component of the pair of interacting galaxies ESO 306 and it is consistent, within the corresponding positional uncertainty, with the X-ray source 3XMM J052802.1-393445 (Rosen et al. 2016, A&A, 590, A1).<br></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

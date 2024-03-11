@@ -1,0 +1,156 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2071: Swift and RXTE observe an extended low state of 4U 1820-30 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:04 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2070">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2072">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2071%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift and RXTE observe an extended low state of 4U 1820-30</h1></CENTER>
+<P ALIGN=CENTER>ATel #2071; <EM> <STRONG><A HREF="mailto:hans.krimm@nasa.gov">H. A. Krimm (CRESST/GSFC/USRA), C. B. Markwardt (CRESST/GSFC/UMD), M. D. Still (MSSL), S. D. Barthelmy (GSFC), W. Baumgartner (CRESST/GSFC/UMBC), J. Cummings (CRESST/GSFC/UMBC), E. Fenimore (LANL), N. Gehrels (GSFC), D. Palmer (LANL),  T. Sakamoto (CRESTT/GSFC/UMBC), G. Skinner (CRESST/GSFC/UMD), J. Tueller (GSFC), T. Ukwatta (GSFC/GWU) (MSSL), S. D. Barthelmy (GSFC), W. Baumgartner (CRESST/GSFC/UMBC), J. Cummings (CRESST/GSFC/UMBC), E. Fenimore (LANL), N. Gehrels (GSFC), D. Palmer (LANL),  T. Sakamoto (CRESTT/GSFC/UMBC), G. Skinner (CRESST/GSFC/UMBC), J. Tueller (GSFC), T. Ukwatta (GSFC/GWU)</A></STRONG><BR> on <STRONG>8 Jun 2009; 22:36 UT</STRONG><BR><EM>Credential Certification:  Hans A. Krimm (Hans.Krimm@nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Ultra-Violet, X-ray, Globular Cluster, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=2167">2167</a>,   <A HREF="https://www.astronomerstelegram.org/?read=2533">2533</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14871">14871</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15071">15071</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+The low-mass X-ray binary neutron star system 4U 1820-30 (also known as H   
+1820-303) has been in a soft X-ray low-hard state since late April 2009 as seen in the   
+X-ray monitors on Swift and RXTE. The source has been steadily brightening in   
+the Swift/Burst Alert Telescope (BAT) 15-50 keV band  since about 24 April 2009 (MJD 54945) and its most   
+recent daily average (7 June 2009) is 0.032 Â± 0.002 cts/cm^2/s (145 mCrab).   
+This is in contrast to an average rate of 0.14 cts/cm^2/s and represents the   
+highest sustained rate for this source during the Swift mission,  
+<p>  
+The RXTE All-Sky Monitor (ASM) and Proportional Counter Array (PCA) light curves   
+shows that 4U 1820-30 has been in an unusually long-lived low state since late   
+April 2009.  The ASM count rate took a sharp drop at the same time (MJD 534944)   
+that the flux began rising in the BAT monitor. The ASM count rate has averaged   
+approximately 6.0 Â± 0.5 cts/sec since this time, compared to a long-term average   
+count rate of ~20 cts/sec.  The RXTE PCA shows a  similar decline from ~4000   
+cts/sec/5PCU to ~1000 cts/sec/5PCU over the same time period.  
+<p>  
+This type of behavior is atypical for 4U 1820-30 over the past 10-15 years.  Usually, soft X-ray low states last one to two weeks.  
+<p>  
+The source was brought to our attention by a recent BAT trigger by a  
+thermonuclear X-ray burst at 09:28:18.74 on 6 June 2009 (MJD 54988; Swift trigger 354224).   
+Swift automatically slewed to the source location and began observations at T+85   
+sec with the Swift X-Ray Telescope (XRT) and UltraViolet-Optical Telescope (UVOT).  
+<p>  
+Swift/BAT event data was collected for the time interval from T-240 to T+502  
+seconds, when a pre-planned slew took the source out of the field of view.  
+Except for the 1.024-second trigger interval, the mask-weighted light curve  
+shows no significant variations in source intensity during this period. The  
+spectrum for this total interval (persistent emission) is best fit by a simple power-law model.  The  
+power law photon index is 2.83 Â± 0.27.  The flux in the 15-150 keV band is 2.3  
+Â± 0.3 X 10^-9 erg/cm^2/sec.  The trigger interval (thermonuclear X-ray burst; T+0.0 to T+1.0 sec) is best fit   
+to a black body model with kT = 2.71 Â± 0.65 keV and a flux of 1.2 Â± 0.4 X   
+10^-8 erg/cm^2/sec.  
+<p>  
+Swift/XRT data was collected for a total of 1.3 ksec, beginning at T+85 seconds  
+and ending at T+17360 sec.  The source flux did not vary appreciably over this  
+interval.  Fitting an absorbed power law to the combined XRT and BAT data yields  
+nH = 2.7 Â± 0.6 X 10^21 cm^2, alpha = 1.69 Â± 0.05 and 0.3-10 keV flux = 2.6   
+Â± 0.2 X 10^9 erg/cm^2/s.  There is no thermal component required statistically   
+within the fit.  
+<p>  
+The Swift-UVOT does not resolve 4U 1820-30 within the globular cluster NGC 6624.   
+Five arcsec aperture photometry centered upon the transient position reveals no   
+long-term photometric variation through the uvw2, u, b or v filters relative to   
+Swift data obtained on MJD 53175.  
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://swift.gsfc.nasa.gov/docs/swift/results/transients/H1820-303/">Swift/BAT Hard X-ray Monitor light curves for 4U 1820-30 ( = H 1820-303)</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15071 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15071> MAXI/GSC detection of a new long X-ray burst from 4U 1820-30 </a></TD>
+<TR  valign=top><TD class="rnum" > 14871 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14871> MAXI/GSC detection of a long X-ray burst from 4U 1820-30 </a></TD>
+<TR  valign=top><TD class="rnum" > 4622 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4622> MAXI/GSC detection of a possible superburst from SLX 1735-269 </a></TD>
+<TR  valign=top><TD class="rnum" > 3625 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3625> MAXI and RXTE-ASM detect superburst candidate for 4U 1820-30 </a></TD>
+<TR  valign=top><TD class="rnum" > 2533 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2533> 4U 1820-303 is entering a low/hard X-ray state </a></TD>
+<TR  valign=top><TD class="rnum" > 2167 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2167> Detection of 27 Hz QPO and type-I X-ray burst during state transition from recent RXTE-PCA observation of 4U 1820-303 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2071 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2071> Swift and RXTE observe an extended low state of 4U 1820-30 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

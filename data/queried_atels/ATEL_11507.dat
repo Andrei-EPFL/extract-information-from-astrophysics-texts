@@ -1,0 +1,122 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11507: NICER discovers millisecond pulsations from the neutron star LMXB IGR J17379-3747 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:00 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11506">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11508">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11507%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NICER discovers millisecond pulsations from the neutron star LMXB IGR J17379-3747</h1></CENTER>
+<P ALIGN=CENTER>ATel #11507; <EM> <STRONG><A HREF="mailto:tod.strohmayer@nasa.gov">T. E. Strohmayer (NASA/GSFC), P. S. Ray (NRL), K. C. Gendreau (NASA/GSFC), P. M. Bult (NASA/GSFC), S. Guillot (IRAP, CNES), S. Mahmoodifar (NASA/GSFC), G. K. Jaisawal (DTU Space), Z. Arzoumanian (NASA/GSFC), D. Altamirano (Univ. of Southampton), S. Bogdanov (Columbia), D. Chakrabarty (MIT), T. Enoto (Kyoto Univ.), C. B. Markwardt (NASA/GSFC), F. Ozel (Univ. of Arizona), S. M. Ransom (NRAO)</A></STRONG><BR> on <STRONG>6 Apr 2018; 02:22 UT</STRONG><BR><EM>Credential Certification: Tod Strohmayer (tod.strohmayer@nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Request for Observations, Binary, Neutron Star, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11520">11520</a>,   <A HREF="https://www.astronomerstelegram.org/?read=14051">14051</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following a 2018 March 19 MAXI alert of a new outburst of the neutron star low-mass X-ray binary IGR J17379-3747 (ATel #<A href=https://www.astronomerstelegram.org/?read=11447>11447</A>), NICER has observed the source daily since 2018 March 29.  From that date onward, the mean count rates detected each day through April 1 were 12.9, 11.0, 8.7, and 4.7 ct/s (0.5-12 keV), respectively. The background count rate in this band is less than 1 ct/s. 
+ 
+ 
+After applying barycenter corrections to the event times using the radio position reported in ATel #<A href=https://www.astronomerstelegram.org/?read=11487>11487</A>, we computed a combined power spectrum of the full ~9 ks collected exposure and detected a clear pulsation (> 7 sigma significance for a single trial) at a frequency of 468.05 Hz. The data consist of 11 segments of varying uninterrupted exposure between 500 s and 1000 s duration. We searched these segments for pulsations individually using the PRESTO acceleration search code. We detected a power-spectrum excess near 468.05 Hz in seven of those segments (at a significance ranging from 6 to 8 sigma in each segment, with frequencies ranging from 468.05 to 468.12 Hz). Fitting the observed frequency modulation with a circular orbit model yielded an excellent fit, with an orbital period of 1.88 hrs and a minimum companion mass of 0.055 Msun (assuming a 1.4 Msun neutron star). The barycentric pulsar spin frequency is 468.0832 Hz. 
+ 
+ 
+We extracted a 0.5-10 keV spectrum for each day, and find they are all consistent with an absorbed power-law model. However, adding a blackbody component significantly improves the fits (reduced Chi^2 = 0.97 for 1278 d.o.f.). The blackbody temperature decreases from 0.52+/-0.06 keV to 0.39+/-0.03 keV as the flux declines. At the same time, the power-law component softens slightly, with the photon index evolving from 2.1+/-0.1 to 2.4+/-0.1. The measured hydrogen column density is N_H=(0.7+/-0.1)e22 cm^-2, consistent with a previously reported value (ATel #<A href=https://www.astronomerstelegram.org/?read=1714>1714</A>), but significantly lower than the most recently reported value (ATel #<A href=https://www.astronomerstelegram.org/?read=11487>11487</A>). The unabsorbed flux decreases from 7.4e-11 ergs/cm^2/s (2018 March 29) to 2.5e-11 ergs/cm^2/s (2018 April 1).   
+ 
+ 
+Our pulsation detection conclusively identifies IGR J17379-3747 as an accreting millisecond X-ray pulsar. NICER monitoring of the source continues. Given its rapidly declining X-ray flux, prompt follow up at other wavelengths is encouraged.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14061 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14061> VLA radio non-detection of IGR J17379-3747 as the X-ray flux drops </a></TD>
+<TR  valign=top><TD class="rnum" > 14056 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14056> NICER detects pulsations from a new outburst of the accreting millisecond X-ray pulsar IGR J17379-3747 </a></TD>
+<TR  valign=top><TD class="rnum" > 14051 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14051> SRG/ART-XC detects an increased activity from IGR J17379-3747 - 468 Hz AMXP/burster </a></TD>
+<TR  valign=top><TD class="rnum" > 11520 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11520> X-ray re-brightening of the accreting millisecond X-ray pulsar IGR J17379-3747 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11507 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11507> NICER discovers millisecond pulsations from the neutron star LMXB IGR J17379-3747 </a></TD>
+<TR  valign=top><TD class="rnum" > 11487 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11487> VLA radio detection of the very-faint X-ray transient IGR J17379-3747 </a></TD>
+<TR  valign=top><TD class="rnum" > 11447 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11447> MAXI/GSC detection of renewed activity from the gamma-ray source IGR J17379-3747 </a></TD>
+<TR  valign=top><TD class="rnum" > 1714 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1714> Swift/XRT determines a precise location for IGR J17379-3747  </a></TD>
+<TR  valign=top><TD class="rnum" > 1711 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1711>  X-ray activity of IGR J17379-3747 confirmed with INTEGRAL  </a></TD>
+<TR  valign=top><TD class="rnum" > 1709 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1709> New and Old Outbursts of IGR J17379-3747 ( = XTE J1737-376) </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

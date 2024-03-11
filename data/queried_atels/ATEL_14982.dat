@@ -1,0 +1,115 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14982: S-CUBED confirmation of 22.3 day orbital period of XMMU J010429.4-723136 / SXP 164	 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:49 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14981">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14983">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14982%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">S-CUBED confirmation of 22.3 day orbital period of XMMU J010429.4-723136 / SXP 164	</h1></CENTER>
+<P ALIGN=CENTER>ATel #14982; <EM> <STRONG><A HREF="mailto:jak51@psu.edu">Jamie A. Kennea (Penn State), Malcolm J. Coe (Southampton) and Phil A. Evans (Leicester)</A></STRONG><BR> on <STRONG>18 Oct 2021; 14:53 UT</STRONG><BR><EM>Credential Certification: Jamie A. Kennea (kennea@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>The BeXRB XMMU J010429.4-723136 was recently reported by Carpano et al (arXiv:2106.14536) to have a 164s pulsar period in eROSITA observations, and was therefore named SXP 164. We note that this source was previously erroneously known as SXP 707 (ATEL #<A href=https://www.astronomerstelegram.org/?read=3154>3154</A>), however the 707s period was in fact the dithering period of Chandra (ATEL #<A href=https://www.astronomerstelegram.org/?read=5674>5674</A>).  
+ 
+<p>Carpano et al. also report a new analysis of OGLE data, reporting the detection of a 22.35+/-0.11 day period, which they suggest to be the orbital period of SXP 164.  
+ 
+<p>We have analyzed over 5 years of data from S-CUBED, the Swift SMC Survey (Kennea et al, 2018), in order to search for any signature of this orbital period in X-ray data. We note that although S-CUBED has a weekly cadence, the long baseline of observations make detection of relatively short orbital periods possible.  
+ 
+<p>Performing a Lomb-Scargle analysis on the S-CUBED X-ray data searching over periods in the range 7 to 100 days, we the detect strongest a peak in the periodogram to be at 22.34 days, with a false alarm probability of 0.02%.  
+ 
+<p>This period is in good agreement with the OGLE measured value reported by Carpano et al. The detection of this period in S-CUBED data is likely the signature of repeated Type I outbursts from this BeXRB, which are expected to repeat once per orbit. Therefore we confirm the 22.3 day orbital period of SXP 164 reported by Carpano et al. </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 14982 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14982> S-CUBED confirmation of 22.3 day orbital period of XMMU J010429.4-723136 / SXP 164	 </a></TD>
+<TR  valign=top><TD class="rnum" > 13312 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13312> Discovery of X-ray pulsations from the Be/X-ray binary XMMU J010429.4-723136 in the SMC with SRG/eROSITA </a></TD>
+<TR  valign=top><TD class="rnum" > 5674 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5674> Confirmation of XMMU J010429.4-723136 as a high-mass X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 3154 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3154> New SMC X-ray Pulsar in 37 d binary and showing large amplitude super-orbital variations. </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

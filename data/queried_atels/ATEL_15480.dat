@@ -1,0 +1,182 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15480: ATLAS photometry of 1308+326 shows continued brightening </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:05 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15479">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15481">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15480%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ATLAS photometry of 1308+326 shows continued brightening</h1></CENTER>
+<P ALIGN=CENTER>ATel #15480; <EM> <STRONG><A HREF="mailto:eurbach@g.harvard.edu">E. K. Urbach and C. W. Stubbs (Harvard University),  L. Denneau, J. Tonry, A. Lawrence. R. Siverd, H. Weiland (IfA, University of Hawaii), K. W. Smith, D. R. Young,  S. J. Smartt, (Queenâs University Belfast), L. Shingles (GSI/QUB) N. Erasmus, W. Koorts (South African Astronomical Observatory), J. Anderson (ESO), A. Clocchiatti (PUC), F. Forster (CMM), G. Pignata (MAS), A. Rest (STScI)</A></STRONG><BR> on <STRONG>28 Jun 2022; 19:19 UT</STRONG><BR><EM>Credential Certification: Elana Urbach (eurbach@g.harvard.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, AGN, Blazar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15483">15483</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15492">15492</a>,   <A HREF="https://www.astronomerstelegram.org/?read=16360">16360</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Multiple reports show an outburst of 1308+326 as recently reaching a record optical brightness (see ATel #<A href=https://www.astronomerstelegram.org/?read=15476>15476</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=15474>15474</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=15459>15459</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=15447>15447</A>). Here we present the recent light curve of this object from the ATLAS survey's public photometry server[1]. ATLAS images the sky ~nightly in the custom visible c (420-650 nm) and o (560-820 nm) bands[2], and has imaged 1308+326 over more than 5 years. Data are made immediately available and can be accessed at the link provided below, for both regular and frame-subtraction photometry[1].<br><br> 
+ 
+We compare the magnitude of 1308+326 to reference star C from Smith et al[3], and present evidence of the increase in brightness consistent with previous observations. Comparison star C has mean c-band and o-band AB magnitudes of C_c=13.96 and C_o=13.58, respectively.<br><br> 
+ 
+Tables 1 and 2 present delta-c = c-mag(1380+326) minus C_c and o-mag(1380+326) minus C_o. Prior and subsequent data can be obtained from the ATLAS photometry server[1]. Typical photometric uncertainties per measurement are 0.07 mag. The source continues to increase in brightness.<br><br> 
+ 
+Table 1: c-band magnitude differences 1380+326 minus star C.  
+<table><tr> 
+<th>MJD</th><th>delta-c</th></tr><tr> 
+<td>59750.2770</td><td>0.986</td></tr><tr> 
+<td>59750.2989</td><td>1.042</td></tr><tr> 
+<td>59750.3025</td><td>0.974</td></tr><tr> 
+<td>59750.3188</td><td>0.999</td></tr><tr> 
+<td>59753.3208</td><td>0.24</td></tr><tr> 
+<td>59753.3263</td><td>0.265</td></tr><tr> 
+<td>59753.3304</td><td>0.267</td></tr><tr> 
+<td>59753.3442</td><td>0.227</td></tr><tr> 
+<td>59754.3227</td><td>-0.167</td></tr><tr> 
+<td>59754.3328</td><td>-0.341</td></tr><tr> 
+<td>59754.3383</td><td>0.107</td></tr><tr> 
+<td>59754.3397</td><td>0.091</td></tr><tr> 
+<td>59754.3415</td><td>0.123</td></tr><tr> 
+<td>59754.3429</td><td>0.122</td></tr><tr> 
+<td>59754.3484</td><td>0.116</td></tr><tr> 
+<td>59754.3585</td><td>0.078</td></tr><tr> 
+<td>59757.3376</td><td>-0.485</td></tr><tr> 
+<td>59757.3412</td><td>-0.600</td></tr><tr> 
+<td>59757.3526</td><td>-0.172</td></tr><tr> 
+<td>59757.3590</td><td>-0.225</td></tr><tr> 
+<td>59757.3594</td><td>-0.179</td></tr><tr> 
+<td>59757.3695</td><td>-0.183</td> 
+</tr></table> 
+ 
+Table 2: o-band magnitude differences 1380+326 minus star C.     
+<table><tr> 
+<th>MJD</th><th>delta-o</th></tr><tr> 
+<td>59751.2833</td><td>0.756</td></tr><tr> 
+<td>59751.2888</td><td>0.696</td></tr><tr> 
+<td>59751.3054</td><td>0.728</td></tr><tr> 
+<td>59751.3211</td><td>0.724</td></tr><tr> 
+<td>59752.3156</td><td>0.655</td></tr><tr> 
+<td>59752.3188</td><td>0.623</td></tr><tr> 
+<td>59752.3257</td><td>0.65</td></tr><tr> 
+<td>59752.3377</td><td>0.645</td></tr><tr> 
+<td>59755.3448</td><td>0.03</td></tr><tr> 
+<td>59755.3480</td><td>0.036</td></tr><tr> 
+<td>59755.3535</td><td>-0.023</td></tr><tr> 
+<td>59755.3711</td><td>0.009</td></tr><tr> 
+<td>59756.3240</td><td>-0.106</td></tr><tr> 
+<td>59756.3277</td><td>-0.108</td></tr><tr> 
+<td>59756.3341</td><td>-0.097</td></tr><tr> 
+<td>59756.3480</td><td>-0.089</td> 
+</tr></table><br> 
+ 
+[1] Shingles L. et al. Astronote 2021-7, https://fallingstar-data.com/forcedphot/.<br> 
+[2] Tonry J. et al. 2018, PASP, 130:064505.<br> 
+[3] Smith et al. 1985, AJ, 90, 1184.<br><br> 
+ 
+The Asteroid Terrestrial-impact Last Alert System (ATLAS) project is primarily funded to search for Near-Earth asteroids through NASA grants NN12AR55G, 80NSSC18K0284, and 80NSSC18K1575; byproducts of the NEO search include images and catalogs from the survey area. This work was partially funded by Kepler/K2 grant J1944/80NSSC19K0112 and HST GO-15889, and STFC grants ST/T000198/1 and ST/S006109/1. The ATLAS science products have been made possible through the contributions of the University of Hawaii Institute for Astronomy, the Queen's University Belfast, the Space Telescope Science Institute, the South African Astronomical Observatory, and The Millennium Institute of Astrophysics (MAS), Chile. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://fallingstar-data.com/forcedphot/">ATLAS Public Photometry Server</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16381 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16381> First detection of VHE gamma-ray emission from FSRQ OP 313 with LST-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 16360 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16360> Optical follow-up of the gamma-ray flare of the blazar OP 313 reveals a bright state with high polarization degree </a></TD>
+<TR  valign=top><TD class="rnum" > 15931 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15931> Polarimetric results of B2 1308+326 </a></TD>
+<TR  valign=top><TD class="rnum" > 15930 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15930> POLARIMETRIC RESULTS OF B2 1308+326 </a></TD>
+<TR  valign=top><TD class="rnum" > 15895 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15895> Correction to ATel #15893 </a></TD>
+<TR  valign=top><TD class="rnum" > 15515 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15515> The FSRQ B2 1308+326: an unusual gently sloping dimming after absolute maximum at R~12.6 </a></TD>
+<TR  valign=top><TD class="rnum" > 15513 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15513> NICER observes a decay of the U Sco X-ray flux  </a></TD>
+<TR  valign=top><TD class="rnum" > 15508 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15508> NICER continued to monitor U Sco in X-rays </a></TD>
+<TR  valign=top><TD class="rnum" > 15496 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15496> B2 1308+326 is dimming after the highest optical state </a></TD>
+<TR  valign=top><TD class="rnum" > 15492 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15492> FSRQ B2 1348+30B: Upper limits from a neutrino search with IceCube </a></TD>
+<TR  valign=top><TD class="rnum" > 15485 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15485> NIR Flare of the Blazar HB89 1308+326 </a></TD>
+<TR  valign=top><TD class="rnum" > 15483 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15483> Fermi-LAT detection of enhanced gamma-ray activity from the FSRQ OP 313 (B2 1308+32) </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15480 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15480> ATLAS photometry of 1308+326 shows continued brightening </a></TD>
+<TR  valign=top><TD class="rnum" > 15476 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15476> The FSRQ B2 1308+326: new absolute maximum at R~12.8 without dimming signs </a></TD>
+<TR  valign=top><TD class="rnum" > 15474 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15474> Unprecedented Optical Flare Continues in Blazar 1308+326, Reaching Historic Maximum Brightness </a></TD>
+<TR  valign=top><TD class="rnum" > 15459 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15459> The FSRQ B2 1308+326: reaching the new absolute maximum and still brightening </a></TD>
+<TR  valign=top><TD class="rnum" > 15447 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15447> An update on B2 1308+326 </a></TD>
+<TR  valign=top><TD class="rnum" > 15428 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15428> A recent NIR flare of the Blazar GB6J1310+3220 </a></TD>
+<TR  valign=top><TD class="rnum" > 15334 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15334> Continued Optical Flaring in Blazar 1308+326 </a></TD>
+<TR  valign=top><TD class="rnum" > 12898 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12898> Rapid Optical Flaring of the Quasar 1308+326 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

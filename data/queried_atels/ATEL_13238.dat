@@ -1,0 +1,134 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13238: The X-ray Spectral Change and Light Curve of the TDE Candidate AT2019pev/ZTF19abvgxrq </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13237">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13239">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13238%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">The X-ray Spectral Change and Light Curve of the TDE Candidate AT2019pev/ZTF19abvgxrq</h1></CENTER>
+<P ALIGN=CENTER>ATel #13238; <EM> <STRONG><A HREF="mailto:hhchung@gapp.nthu.edu.tw">Hui-Hsuan Chung, Albert K. H. Kong, and Kwan-Lok Li (National Tsing Hua University, Taiwan)</A></STRONG><BR> on <STRONG>29 Oct 2019; 15:22 UT</STRONG><BR><EM>Credential Certification: K. L.  Li (lilirayhk@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient, Tidal Disruption Event</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We analyze thirteen of the Swift-XRT data for the TDE candidate <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019pec>AT2019pec</a>/ZTF19abvgxrq (ATel #<A href=https://www.astronomerstelegram.org/?read=13127>13127</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13132>13132</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13135>13135</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13163>13163</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13170>13170</A>, ATel #<A href=https://www.astronomerstelegram.org/?read=13213>13213</A>) detected between late-September and late-October in 2019. The spectra and light curves are extracted with the online Swift-XRT data product generator. We model the spectra by fitting an absorbed power-law model, an absorbed disk blackbody model, and an absorbed power-law plus a disk blackbody component.  All the extracted spectra (except for 27th October) have been grouped by at least 20 counts per spectral bin for chi2 statistics. 
+</p> 
+<p> 
+The first observation on 24th September shows a soft-dominated spectrum, fitted better with a fixed Galactic column density and a disk blackbody Tin of 0.12 +/- 0.006 keV. The model flux is 3.2e-12 ergs/cm^2/s (0.3-5.0 keV) or a model luminosity of 8.0e43 ergs/s assumed at a redshift of 0.096. 
+</p> 
+<p> 
+On 29th September, the source is captured at its peak flux of 1.4e-11 ergs/cm^2/s (0.3-5.0 keV), fitted with an absorbed power-law (photon index=3.0 +/- 0.2) plus a disk blackbody spectrum (Tin=0.16 +/- 0.02 keV). One day later, the source shows a similar spectrum with a photon index of 3.0 +/- 0.2 and temperature of 0.15 +/- 0.06 keV. The flux slightly dropped to 1.2e-11 ergs/cm^2/s. These two observations show evident variability. 
+</p> 
+<p> 
+The following observations starting from 3rd October have indicated that the spectra are dominated by power-law. The source's photon indices range from 2.4 +/- 0.18 to 3.0 +/- 0.25, with flux varying between 3.3e-12 ergs/cm^2/s and 6.3e-12 ergs/cm^2/s. In some cases, we fixed the absorption to Galactic column density to obtain a better reduced chi2 value. The last observation on 27th October has the shortest exposure time, leading to a spectrum with the lowest counts. We instead binned the spectrum with at least 10 counts and fit it with an absorbed power-law model, obtaining a photon index of 3.0 +/- 0.61. We also note that the Swift spectrum on 15th October has a photon index of 3.0 +/- 0.2, which is close to the photon index obtained from the Chandra LETG X-ray observation (ATel #<A href=https://www.astronomerstelegram.org/?read=13213>13213</A>) on 14/15 October.  
+</p> 
+<p> 
+We investigated and plotted the <a href="https://raw.githubusercontent.com/zephyr-hhchung/SwiftTransient/master/light_curve.png">Swift-XRT light curve</a> by setting a bin length of 500 seconds. The light curve suggests the observations from 29th to 30th in September show evident variability, while the following observations show slight variability. We also examined the flux evolution over all the observations and the time dependence of the <a href="https://raw.githubusercontent.com/zephyr-hhchung/SwiftTransient/master/flux_change.png">flux decay</a> after the peak observation on 29th September. We found the flux decay is proportional to t^(-0.89) instead of a typical TDE profile of t^(-5/3). 
+</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13718 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13718> Erratum to ATel #13717 </a></TD>
+<TR  valign=top><TD class="rnum" > 13717 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13717> Spectroscopic classification of AT2019avd/ZTF19aaiqmgl/eRASSt J082337+042303 as a NLSy1 </a></TD>
+<TR  valign=top><TD class="rnum" > 13716 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13716> VLA radio detection of the new X-ray transient SRGt J071522.1-191609 </a></TD>
+<TR  valign=top><TD class="rnum" > 13712 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13712> eRASSt J082337+042303: A bright, ultra-soft, high-amplitude transient in the direction of 2MASX J08233674+042300 </a></TD>
+<TR  valign=top><TD class="rnum" > 13334 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13334> Rising radio emission from TDE AT2019qiz </a></TD>
+<TR  valign=top><TD class="rnum" > 13310 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13310> Radio observations of the TDE AT2019qiz </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13238 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13238> The X-ray Spectral Change and Light Curve of the TDE Candidate AT2019pev/ZTF19abvgxrq </a></TD>
+<TR  valign=top><TD class="rnum" > 13213 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13213> Chandra LETG X-ray Grating Observations of AT2019pev/ZTF19abvgxrq </a></TD>
+<TR  valign=top><TD class="rnum" > 13193 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13193> The optical transient AT2019qiz started a decay as seen with Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 13170 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13170> INTEGRAL observation of the nuclear transient AT2019pev and the TDE candidate AT2019qiz </a></TD>
+<TR  valign=top><TD class="rnum" > 13163 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13163> Early Chandra X-ray Spectroscopy of the Nuclear Transient AT2019pev </a></TD>
+<TR  valign=top><TD class="rnum" > 13146 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13146> UV/optical brightening of the TDE candidate AT2019qiz as detected by Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 13143 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13143> Title: X-ray non-detection of TDE Candidate AT2019qiz using the Swift XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13135 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13135> AMI-LA radio upper limits of the nuclear optical transient AT2019PEV </a></TD>
+<TR  valign=top><TD class="rnum" > 13132 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13132> NICER follow-up of rapidly variable and rising nuclear transient AT2019pev </a></TD>
+<TR  valign=top><TD class="rnum" > 13131 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13131> Keck/LRIS Spectroscopic Classification of AT2019qiz as a Tidal Disruption Event </a></TD>
+<TR  valign=top><TD class="rnum" > 13127 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13127> X-ray Bright Nuclear Transient with Bowen Fluorescence Lines </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,125 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3437: The candidate 31.4 day periodicity from Cyg X-3 is an artifact of ASM data sampling </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:49 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3436">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3438">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3437%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">The candidate 31.4 day periodicity from Cyg X-3 is an artifact of ASM data sampling</h1></CENTER>
+<P ALIGN=CENTER>ATel #3437; <EM> <STRONG><A HREF="mailto:jtomsick@ssl.berkeley.edu">John A. Tomsick (SSL/UC Berkeley), Osmi Vilhu (Univ. Helsinki), Joern Wilms (ECAP, Bamberg), Arash Bodaghee (SSL/UC Berkeley), Katja Pottschmidt (CRESST &amp; NASA-GSFC), Jerome Rodriguez (CEA-SAp/Lab. AIM Saclay), Al Levine (MIT), Pasi Hakala (Univ. Turku, Finland), Diana Hannikainen (Aalto University Metsahovi Radio Observatory, Finland)</A></STRONG><BR> on <STRONG>17 Jun 2011; 21:43 UT</STRONG><BR><EM>Credential Certification: John A. Tomsick (jtomsick@ssl.berkeley.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole, Neutron Star, Variables</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Cyg X-3 is a High-Mass X-ray Binary (HMXB) with a 4.8 hour orbital period that is well-measured using the strong X-ray modulation exhibited by this system.  Recently, a candidate third period at 31.4 days was reported in ATEL#<A href=https://www.astronomerstelegram.org/?read=3325>3325</A> that was suggested to be caused by either a tertiary body in the Cyg X-3 system or a precessing disk.  Both possibilities would have important implications for the interpretation of the gamma-rays detected from Cyg X-3 (Tavani et al. 2009, Nature, 462, 620; Abdo et al. 2009, Science, 326, 1512) as well as for HMXB evolution (e.g., Lommen et al. 2005, A&A, 443, 231). 
+</p> 
+We have re-analyzed the All-Sky Monitor (ASM) Cyg X-3 data from 15 years of the Rossi X-ray Timing Explorer mission.  We used a slightly longer light curve than the one reported in ATEL#<A href=https://www.astronomerstelegram.org/?read=3325>3325</A> (through 2011 March instead of 2010 October).  As described in ATEL#<A href=https://www.astronomerstelegram.org/?read=3325>3325</A>, we used the DYNPSRCH software to produce a periodogram of the Observed-Computed (O-C) minima of the 4.8 hour period.  While we reproduced the detection of a 31.3 day period with a power of 34.2, we note that the method for finding the observed minima (see ATEL#<A href=https://www.astronomerstelegram.org/?read=3325>3325</A>) is to pick the lowest ASM count rate measured in a phase range (-0.1 to 0.1) around the calculated minimum.  In nearly half the cases (47%), there are only one or two ASM measurements in the phase range, making the observed minimum times highly susceptible to ASM data sampling. 
+</p> 
+After reproducing the result, we tested whether ASM data sampling could lead to such a period by re-calculating a periodogram with the same sampling cadence but with replacing the ASM count rates actually measured with random count rates selected from a Gaussian distribution with a mean of 13.0 c/s and a standard deviation of 3.0 c/s (the mean and standard deviation of the actual Cyg X-3 ASM light curve).  The fact that we still find a signal with a period of 31.3 days and a power of 34.4 indicates that the signal is an artifact of data sampling. 
+</p> 
+An inspection of the O-C plot appears to show strong patterns before approximately MJD 52,050 (2001 May 21) that do not appear after MJD 52,050.  Thus, we divided the light curve into these two parts and produced periodograms for these two segments.  During the first segment, the power for the signal at 31.3 days increases to 86.2, while there are no significant signals in the periodogram from the second segment (the highest power is 9.2).  These two periodograms as well as the others described above have been posted on-line (http://sprg.ssl.berkeley.edu/~jtomsick/). 
+</p> 
+In summary, from the first (random light curve) test, we conclude that the 31.3-31.4 day period is spurious and that it is likely caused by the ASM data sampling.  The second test suggests that the ASM sampling was only obtained in this way until approximately 2001 May.  A deeper understanding of the spurious signal could likely be obtained via an analysis of ASM surveying procedures.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 8591 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8591> Fermi-LAT Observation of Increased Gamma-ray Emission from the Microquasar Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3437 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3437> The candidate 31.4 day periodicity from Cyg X-3 is an artifact of ASM data sampling </a></TD>
+<TR  valign=top><TD class="rnum" > 3389 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3389> The post-flare quiet state of Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 3325 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3325> 31.4 day periodicity in Cyg X-3 ASM-data: evidence for a tertiary body or precessing disc ? </a></TD>
+<TR  valign=top><TD class="rnum" > 3239 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3239> AGILE detection of Cygnus X-3 above 400 MeV </a></TD>
+<TR  valign=top><TD class="rnum" > 3233 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3233> Fermi LAT detection of increasing gamma-ray activity from the microquasar Cygnus X-3 associated with a giant radio flare. </a></TD>
+<TR  valign=top><TD class="rnum" > 3141 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3141> AGILE detection of enhanced gamma-ray emission from Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 3139 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3139> The state transition of Cyg X-3: MAXI/GSC data </a></TD>
+<TR  valign=top><TD class="rnum" > 2646 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2646> Fermi LAT detection of increasing gamma-ray activity from the microquasar Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 2645 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2645> AGILE detection of gamma-ray emission from Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 2644 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2644> INTEGRAL observations of Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 2635 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2635> MAXI/GSC observes Cyg X-3 in a soft-high state </a></TD>
+<TR  valign=top><TD class="rnum" > 2611 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2611> Fermi LAT Observations of Cyg X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 2609 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2609> AGILE detection of gamma-ray emission from the Cygnus X-3 region </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

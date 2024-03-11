@@ -1,0 +1,154 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15703: Insight-HXMT observation on the prompt emission and afterglow of GRB 221009A </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:12 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15702">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15704">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15703%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Insight-HXMT observation on the prompt emission and afterglow of GRB 221009A</h1></CENTER>
+<P ALIGN=CENTER>ATel #15703; <EM> <STRONG><A HREF="mailto:chenyp@ihep.ac.cn">M. Y. Ge, Y. P. Chen, J. Y. Liao, S. N. Zhang, S. L. Xiong, S. Zhang, C. Z. Liu, Y. Chen,  X. B. Li, F. J. Lu, L. M. Song, C. K. Li, W. J. Tan, Y. Q. Zhang (IHEP) report on behalf of the Insight-HXMT team </A></STRONG><BR> on <STRONG>20 Oct 2022; 09:00 UT</STRONG><BR><EM>Credential Certification: Yu-Peng Chen (chenyp@ihep.ac.cn)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Gamma-Ray Burst</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report the Insight-HXMT observations on both the prompt emission and the afterglow of the record-breaking GRB 221009A (GCN 32632, ATel #<A href=https://www.astronomerstelegram.org/?read=15650>15650</A>).  
+<br> 
+<br> 
+Insight-HXMT is mainly composed of three X-ray telescopes: the High Energy X-ray telescope (HE, Liu et al. 2022, SCPMA, 63, 249503), the Medium Energy X-ray telescope (ME, Cao et al. 2022, SCPMA, 63, 249504) and the Low Energy X-ray telescope (LE, Chen et al. 2022, SCPMA, 63, 249505). As a subsystem of the HE, the Anti-coincidence Detector (ACD, Liu et al. 2022, SCPMA, 63, 249503) is composed of 18 detector units with large-area plastic scintillators, which are primarily sensitive to the charged particles and used as particle veto for the main detector (NaI/CsI) of HE. There are also three Particle Monitor (PM) detectors around the HE, which are mainly used to monitor particle flux in the orbit to indicate whether the satellite is in the SAA area and thus the telescopes should be turned on and off accordingly.  
+<br> 
+<br> 
+In principle, all these detectors mentioned above could measure gamma-rays (with different efficiency though) which could penetrate the shielding material or structures of the satellite, especially the CsI of HE (Zhang et al. 2022 SCPMA, 63, 249502) which has been used to monitor gamma-ray bursts routinely. The Insight-HXMT trigger time given by the ground search of CsI light curve is 2022-10-09T13:17:00.050 (T0, ATel #<A href=https://www.astronomerstelegram.org/?read=15660>15660</A>).  
+<br> 
+<br> 
+Although some detectors (e.g. ACD and PM) have very low detection efficiency to gamma-rays, GRB 221009A is so bright that all detectors mentioned above recorded the prompt emission. 
+However, there are some data gaps in HE, ME and ACD during the most bright part of the burst as they all went into SAA mode (i.e. turned off) which was triggered by the large count rate of PM. 
+Fortunately, the lightcurves of LE and PM are well recovered or recorded for the peaks of main burst (T0+200s to T0+300s).  
+<br> 
+<br> 
+With all these detectors, Insight-HXMT has observed the full history of the prompt emission of GRB 221009A.  
+Please note that the lightcurves of HE, ME LE, ACD and PM are scaled for clarity.  
+The spectral and timing analyses of the prompt emission are ongoing and will be reported. The prompt emission measured by Insight-HXMT:<A href="http://twiki.ihep.ac.cn/pub/HXMT/GRBList/GRB221009A_mainemission.png"> http://twiki.ihep.ac.cn/pub/HXMT/GRBList/GRB221009A_mainemission.png </A>   
+<br> 
+<br> 
+Moreover, Insight-HXMT also made observations on the afterglow phase of GRB 221009A, which include one scan observation from T0+10 ks to T0+30 ks and 20 pointing observations from T0+70 ks to T0+309 ks.  
+<br> 
+<br> 
+From a preliminary analysis, the 1.5-10 keV spectra of these observations are well fitted by an absorbed power law with a photon index of ~2.5 and a column density of ~1.0&times10<sup>22</sup> cm<sup>-2</sup>. The unabsorbed flux in 1.5-10 keV band declined from 1.0&times10<sup>-8</sup> (2&times10<sup>-10</sup>) at T0+11006 s to 3.4&times10<sup>-11</sup> (2&times10<sup>-11</sup>) erg/s/cm<sup>-2</sup> at T0+253790.11 s, following a power law with an index ~-1.66. The data above can be found at<A href="http://hxmten.ihep.ac.cn/grb/735.jhtml"> http://hxmten.ihep.ac.cn/grb/735.jhtml </A>  
+<br> 
+<br> 
+Combining the observations of prompt emission and afterglow, the Insight-HXMT light curve of the full burst of GRB 221009A could be found at:<A href="http://twiki.ihep.ac.cn/pub/HXMT/GRBList/GRB221009A_afterglow.png"> http://twiki.ihep.ac.cn/pub/HXMT/GRBList/GRB221009A_afterglow.png </A>  . 
+The flux (in 0.25-3 MeV) for prompt emission is derived from HE CsI data, while the flux (in 1.5-10 keV) of afterglow is from LE data. All these results are preliminary. 
+<br> 
+<br> 
+In summary, Insight-HXMT have made a comprehensive observation of GRB 221009A from the very beginning of the burst to the mid-late afterglow in the X-ray and gamma-ray range, providing an important and unique data set to characterize this historical burst. 
+<br> 
+<br> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15712 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15712> Detection of the emerging supernova spectrum from the afterglow of GRB221009A </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15703 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15703> Insight-HXMT observation on the prompt emission and afterglow of GRB 221009A </a></TD>
+<TR  valign=top><TD class="rnum" > 15685 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15685> GRB221009A/Swift J1913.1+1946: RT-22 Simeiz observations </a></TD>
+<TR  valign=top><TD class="rnum" > 15677 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15677> MAXI/GSC refined analysis of the bright X-ray afterglow of GRB 221009A/Swift J1913.1+1946  </a></TD>
+<TR  valign=top><TD class="rnum" > 15675 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15675> Swift J1913.1+1946/GRB 221009A: Galactic sources of &gt; 100 TeV-photon in spatial coincidence with the 250-TeV photon-like air shower reported by Carpet-2 </a></TD>
+<TR  valign=top><TD class="rnum" > 15671 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15671> GRB221009A/Swift J1913.1+1946: RATAN-600 measurements </a></TD>
+<TR  valign=top><TD class="rnum" > 15669 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15669> Swift J1913.1+1946/GRB 221009A: detection of a 250-TeV photon-like air shower by Carpet-2 </a></TD>
+<TR  valign=top><TD class="rnum" > 15668 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15668> BVRI photometry of the GRB 220019A afterglow </a></TD>
+<TR  valign=top><TD class="rnum" > 15665 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15665> GRB 221009A: NuSTAR Detection </a></TD>
+<TR  valign=top><TD class="rnum" > 15664 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15664> GRB 221009A: NICER follow-up observations </a></TD>
+<TR  valign=top><TD class="rnum" > 15663 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15663> GRB221009A: INTEGRAL detection of Hard X-ray emission up to 38 hours after trigger </a></TD>
+<TR  valign=top><TD class="rnum" > 15662 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15662> GRB 221009A/Swift J1913.1+1946: AGILE-GRID detection </a></TD>
+<TR  valign=top><TD class="rnum" > 15661 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15661> Swift/XRT discovery of multiple dust-scattering X-ray rings around GRB 221009A </a></TD>
+<TR  valign=top><TD class="rnum" > 15660 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15660> Insight-HXMT observation of GRB221009A/Swift J1913.1+1946 </a></TD>
+<TR  valign=top><TD class="rnum" > 15656 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15656> GRB 221009A: Fermi-LAT refined analysis </a></TD>
+<TR  valign=top><TD class="rnum" > 15655 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15655> GRB221009A/Swift J1913.1+1946: ATA follow-up observations </a></TD>
+<TR  valign=top><TD class="rnum" > 15653 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15653> AMI-LA observations of the candidate gamma-ray burst GRB221009A/Swift J1913.1+1946 </a></TD>
+<TR  valign=top><TD class="rnum" > 15651 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15651> MAXI/GSC detection of the new X-ray transient Swift J1913.1+1946 </a></TD>
+<TR  valign=top><TD class="rnum" > 15650 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15650> Swift J1913.1+1946 a new bright hard X-ray and optical transient </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

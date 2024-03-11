@@ -1,0 +1,151 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11957: IGR J17591-2342 is a 527-Hz accreting millisecond pulsar in outburst </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:14 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11956">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11958">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11957%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">IGR J17591-2342 is a 527-Hz accreting millisecond pulsar in outburst</h1></CENTER>
+<P ALIGN=CENTER>ATel #11957; <EM> <STRONG><A HREF="mailto:carlo.ferrigno@unige.ch">C. Ferrigno, E. Bozzo (ISDC, U. of Geneva, CH) A. Sanna (U. of Cagliari, Italy) A. Papitto (Observatory of Rome, Italy) P. S. Ray (NRL, USA), P. M. Bult, T. E. Strohmayer, K. C. Gendreau, Z. Arzoumanian (NASA GSFC, USA), S. Guillot (IRAP/CNRS/CNES, France), G. K. Jaisawal (DTU Space, Denmark), D. Altamirano (U. of Southampton, UK), D. Chakrabarty (MIT, USA), S. Bogdanov (Columbia U., USA), T. Enoto (Kyoto U., Japan)</A></STRONG><BR> on <STRONG>16 Aug 2018; 08:29 UT</STRONG><BR><EM>Credential Certification: Carlo Ferrigno (Carlo.Ferrigno@unige.ch)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11981">11981</a>,   <A HREF="https://www.astronomerstelegram.org/?read=11988">11988</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12000">12000</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12004">12004</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12050">12050</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the INTEGRAL discovery of the new transient IGR J17591-2342 
+and its precise localization by the Neil Gehrels Swift observatory (ATel #<A href=https://www.astronomerstelegram.org/?read=11941>11941</A>, #<A href=https://www.astronomerstelegram.org/?read=11942>11942</A>), 
+we asked for target-of-opportunity observations with NuSTAR and NICER. 
+
+<P> 
+NuSTAR observed the source from 2018-08-13 at 22:36 to 08-14 at 14:26 for 
+an exposure of 27 ks. NICER observed from 2018-08-15 at 00:01 to 08-15 at 14:08:00 for a total exposure of 7.2 ks. 
+Timing analysis of both data sets revealed that the new transient is an accreting millisecond pulsar (AMSP) 
+in outburst with a spin frequency of ~527 Hz, an orbital period of 0.37 days, 
+projected semi-major axis of ~1.23 lt-s, and ascending node epoch MJD 58343.7. 
+The 3-30 keV flux as measured by NuSTAR was 4.2 &times;10<sup>-10</sup> erg/s/cm<sup>-2</sup>, 
+corresponding to a luminosity of 3&times;10<sup>36</sup>erg/s at 8 kpc distance. 
+The 0.1-10 keV flux measured by NICER was 1.3&times;10<sup>-10</sup> ergs/cm<sup>2</sup>/s. 
+The spectrum could be described with absorbed thermal Comptonization plus a soft black-body, 
+as usually observed for this class of sources. 
+
+<P> 
+The significance of the periodicity detection is more than five sigmas in <~ 1 ksec exposures in both datasets, 
+but the spin and orbital parameter values should be considered as preliminary at the current status of analysis. 
+We note that the ATCA radio flux reported in ATel #<A href=https://www.astronomerstelegram.org/?read=11954>11954</A> is about three times larger than for other 
+two AMSP (see e.g., Fig. 6 in <a href="http://adsabs.harvard.edu/abs/2017MNRAS.470..324T", target="_blank">Tudor at al., 2017</a>). 
+
+<P> 
+Multi-wavelength observations are encouraged to follow up the source outburst evolution 
+together with the approved Swift monitoring. We thank the Swift, NuSTAR and NICER teams for 
+scheduling and performing these observations on a short notice. 
+NICER is a 0.2-12 keV X-ray telescope operating on the International Space Station; the NICER mission and portions of the NICER science team activities are funded by NASA. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12050 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12050> IGR J17591-2342 second re-brightening observed with NICER </a></TD>
+<TR  valign=top><TD class="rnum" > 12004 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12004> Deep INTEGRAL, NuSTAR and Swift ToO observations of accretion-powered millisecond pulsar IGR J17591-2342: a peculiar outburst profile showing a re-brightening onset on Aug. 18, 2018 </a></TD>
+<TR  valign=top><TD class="rnum" > 12000 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12000> INTEGRAL detects a rebrightening of the accreting millisecond X-ray pulsar IGR J17591-2342 </a></TD>
+<TR  valign=top><TD class="rnum" > 11988 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11988> Chandra High Energy Transmission Gratings Observations of the Accreting millisecond Pulsar IGR J17591-2342 </a></TD>
+<TR  valign=top><TD class="rnum" > 11985 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11985> Correction to ATel #11981, Swift/BAT observations of IGR J17591-2342 </a></TD>
+<TR  valign=top><TD class="rnum" > 11981 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11981> Swift/BAT observations of IGR J15791-2342 </a></TD>
+<TR  valign=top><TD class="rnum" > 11970 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11970> Detection of the NIR counterpart of the accreting millisecond pulsar IGR J17591-2342 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11957 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11957> IGR J17591-2342 is a 527-Hz accreting millisecond pulsar in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 11954 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11954> ATCA radio detection of the new X-ray transient IGR J17591-2342 suggests a black hole candidate </a></TD>
+<TR  valign=top><TD class="rnum" > 11946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11946> On the optical counterpart of IGR J17591-2342 </a></TD>
+<TR  valign=top><TD class="rnum" > 11942 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11942> IGR J17591-2342: Swift/XRT localization and characterization </a></TD>
+<TR  valign=top><TD class="rnum" > 11941 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11941> IGR J17591-2342: a new X-ray transient discovered by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 11603 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11603> NuSTAR observations of Swift J1756.9-2508 during its April 2018 outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 11581 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11581> Further NICER observations of the accreting millisecond pulsar Swift J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 11566 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11566> Astrosat broadband characterization of the 2018 outburst of Swift J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 11523 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11523> INTEGRAL observation of SWIFT J1756.9-2508 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 11505 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11505> Swift/BAT confirms the outburst of Swift J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 11502 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11502> NICER Detects Pulsations from Swift J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 11497 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11497> New X-ray outburst of accreting millisecond pulsar SWIFT J1756.9-2508 detected by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 2129 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2129> RXTE PCA and Swift BAT detects the Millisecond Pulsar Swift J1756.9-2508 in Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 1107 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1107> Swift/XRT detection of SWIFT J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

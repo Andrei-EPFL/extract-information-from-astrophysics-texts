@@ -1,0 +1,155 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13195: Swift J1845.7-0037: 199s period detection, possible BeXRB? </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:53 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13194">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13196">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13195%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift J1845.7-0037: 199s period detection, possible BeXRB?</h1></CENTER>
+<P ALIGN=CENTER>ATel #13195; <EM> <STRONG><A HREF="mailto:jak51@psu.edu">J. A. Kennea (PSU), P. A. Evans, A. P. Beardmore (U Leicester), A. Bahramian (ICRAR), H. A. Krimm (NSF/USRA), P. Romano (INAF-OAB), K. Yamaoka (Nagoya U.), M. Serino (RIKEN) and H. Negoro (Nihon U.)</A></STRONG><BR> on <STRONG>16 Oct 2019; 12:18 UT</STRONG><BR><EM>Credential Certification: Jamie A. Kennea (kennea@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13208">13208</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13211">13211</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13218">13218</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13219">13219</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13222">13222</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13255">13255</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We report on the observations performed by Swift of the X-ray transient Swift J1845.7-0037 (ATEL#<A href=https://www.astronomerstelegram.org/?read=4130>4130</A>, ATEL #<A href=https://www.astronomerstelegram.org/?read=13191>13191</A>) which was recently found to be in outburst again by MAXI (ATEL #<A href=https://www.astronomerstelegram.org/?read=13189>13189</A>), the first detection since it was first discovered in 2012. On October 14 and 15, 2019, Swift/XRT performed 2 additional 1ks Windowed Timing mode observations of the source. The source was well detected, and the light-curve in both observations shows a clear modulation. A periodicity search finds a period of 199.2s is present, but due to the small number of cycles in these short observations, the detection is relatively low significance. However, analysis of archival data from the 2012 observations by Swift, show a clear detection of a periodicity at 199.4s, suggesting that this period is real. 
+ 
+<p>This period detection would suggest that Swift J1845.7-0037 contains an accreting neutron star. The relatively short outburst time seen in the 2012 observation may indicate that the X-ray flaring is due to Type 1 outbursts from a Be/X-ray Binary. This would naively suggest a ~7.5 year orbital period for the system, if the outbursts occurred at periastron, although it's not possible to determine this without further outburst detections, or observations at other wavelengths.  
+ 
+<p>The spectrum of the source is hard, and well fit with a power-law of photon index 0.63 +/- 0.20. The detected flux from the system is 2 x 10<sup>-10</sup> erg/s/cm<sup>2</sup> (0.3 - 10 keV), not corrected for absorption, which is high (5 x 10<sup>22</sup> cm<sup>-2</sup>). 
+ 
+<p>Further observations have been requested in order to monitor the current outburst, and better determine the source type.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13725 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13725> Quiescent X-ray observations of Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 13719 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13719> Fading of low-mass X-ray binary Swift J1858.6-0814 to quiescence level </a></TD>
+<TR  valign=top><TD class="rnum" > 13563 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13563> NICER and NuSTAR detections of Type I bursts and periodic dips in Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 13536 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13536> NICER detection of flux increase and spectral state change in Swift 1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 13455 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13455> MAXI/GSC detection of a probable new soft X-ray transient MAXI J1857-086 or renewed activity of Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 13344 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13344> Swift Monitoring of the Black Hole Candidate EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 13255 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13255> Transient Activity in recent GPS observations </a></TD>
+<TR  valign=top><TD class="rnum" > 13223 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13223> Swift J1845.7-0037: Lulin optical observation </a></TD>
+<TR  valign=top><TD class="rnum" > 13222 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13222> Revised SED of the Probable Infrared Counterpart to Swift J1845.7-0037 </a></TD>
+<TR  valign=top><TD class="rnum" > 13220 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13220> Near-Infrared archival data on  2MASS J18455462-0039341 / Swift J1845.7-0037 </a></TD>
+<TR  valign=top><TD class="rnum" > 13219 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13219> Swift J1845.7-0037: Comparison of X-ray and optical positions </a></TD>
+<TR  valign=top><TD class="rnum" > 13218 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13218> 2MASS J18455462-0039341 /  Swift J1845.7-0037 is a double star </a></TD>
+<TR  valign=top><TD class="rnum" > 13214 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13214> Erratum to ATEL#13208 </a></TD>
+<TR  valign=top><TD class="rnum" > 13211 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13211> Evidence of a B Star Counterpart to  Swift J1845.7-0037 </a></TD>
+<TR  valign=top><TD class="rnum" > 13208 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13208> A descriptive title </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13195 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13195> Swift J1845.7-0037: 199s period detection, possible BeXRB? </a></TD>
+<TR  valign=top><TD class="rnum" > 13191 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13191> MAXI J1847-004: Swift observation and identification with Swift J1845.7-0037 </a></TD>
+<TR  valign=top><TD class="rnum" > 13189 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13189> MAXI/GSC discovery of a new hard X-ray transient MAXI J1847-004 </a></TD>
+<TR  valign=top><TD class="rnum" > 13037 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13037> Insight-HXMT monitoring of the Type-C QPO in the black hole candidate EXO 1846-031  </a></TD>
+<TR  valign=top><TD class="rnum" > 13036 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13036> Insight-HXMT detection of the hard-to-soft state transition in the black hole candidate EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 13012 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13012> Disk Reflection and Winds in a NuSTAR Observation of the Black Hole Candidate EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 12992 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12992> MeerKAT detection of EXO 1846-031 at 1.3 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 12991 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12991> ZTF limits on optical emission from EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 12977 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12977> VLA radio detection of the black hole candidate X-ray binary EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 12976 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12976> NICER detection of QPOs from EXO 1846-031 </a></TD>
+<TR  valign=top><TD class="rnum" > 12969 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12969> Localization of EXO 1846-031 by Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 12968 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12968> MAXI/GSC detection of renewed activity of the black hole candidate EXO 1846-031 after 34 years </a></TD>
+<TR  valign=top><TD class="rnum" > 12881 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12881> Detection of optical P-Cygni profiles in Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12704 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12704> INTEGRAL&#39;s detection of two Galactic X-ray transient sources: SWIFT J1858.6-0814 and 4U 1901+014 </a></TD>
+<TR  valign=top><TD class="rnum" > 12512 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12512> NuSTAR shows continued X-ray activity of Swift J1858.6-0814 in an unusual spectral state </a></TD>
+<TR  valign=top><TD class="rnum" > 12499 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12499> ULTRASPEC observations of SWIFT J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12220 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12220> Significant Intrinsic Absorption in Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12197 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12197> Blue Oscillations and Rapid Red Flares in Swift J1858.6-0814 Observed with ULTRACAM/NTT </a></TD>
+<TR  valign=top><TD class="rnum" > 12186 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12186> More optical follow-up of Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12184 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12184> AMI-LA radio observations of the galactic X-ray transient Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12180 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12180> Optical observations of the rapidly varying newly discovered transient Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12167 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12167> INTEGRAL detection of the X-ray transient Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12164 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12164> Swift J1858.6-0814: Localization and variability of the optical counterpart  </a></TD>
+<TR  valign=top><TD class="rnum" > 12163 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12163> MAXI/GSC observations of the X-ray transient Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12160 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12160> Swift J1858.6-0814: Swift XRT and UVOT localization </a></TD>
+<TR  valign=top><TD class="rnum" > 12158 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12158> Initial NICER observation of the new X-ray transient Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 12151 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12151> Swift reports the detection of a new galactic transient source Swift J1858.6-0814 </a></TD>
+<TR  valign=top><TD class="rnum" > 4130 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4130> Swift reports the detection of the transient source XMMSL1 J184555.4-003941 = Swift J1845.7-0037 </a></TD>
+<TR  valign=top><TD class="rnum" > 1375 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1375> Optical identification of IGR J00333+6122 as a Seyfert 1 AGN </a></TD>
+<TR  valign=top><TD class="rnum" > 1326 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1326> A Chandra HRC-I observation of IGR J00335+6126 </a></TD>
+<TR  valign=top><TD class="rnum" > 1322 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1322> Swift/XRT follow-up observations of unidentified INTEGRAL sources (1) </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

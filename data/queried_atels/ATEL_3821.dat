@@ -1,0 +1,134 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3821: Swift observes the XMM-Newton Slew Survey bright transient XMMSL1 J063045.9-603110 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:01 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3820">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3822">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3821%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift observes the XMM-Newton Slew Survey bright transient XMMSL1 J063045.9-603110</h1></CENTER>
+<P ALIGN=CENTER>ATel #3821; <EM> <STRONG><A HREF="mailto:amr30@star.le.ac.uk">A M Read (University of Leicester), R D Saxton (ESAC), P Esquej (CAB, CSIC-INTA)</A></STRONG><BR> on <STRONG>22 Dec 2011; 17:45 UT</STRONG><BR><EM>Credential Certification: Dr. Andy Read (amr30@star.le.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, X-ray, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The new bright soft X-ray source XMMSL1 J063045.9-603110, discovered on 1st 
+December 2011 by ESA's XMM-Newton in its Slew Survey mode [ATel #<A href=https://www.astronomerstelegram.org/?read=3811>3811</A>] has 
+been observed by Swift on 20th December 2011 for 2.9 ksec. 
+ 
+<p> The Swift-XRT position, enhanced by Swift-UVOT field astrometry, is RA: 06 
+30 45.52 Dec: -60 31 12.9, with an error radius of 2.1 arcseconds (90% 
+confidence). This is coincident with the new object not visible in DSS or 
+2MASS, but recently detected with GROND [ATel #<A href=https://www.astronomerstelegram.org/?read=3813>3813</A>]. Swift-UVOT (using the 
+UVW1 filter; ~2000-3300 Angstrom) also detects this new object at RA: 06 30 
+45.42 Dec: -60 31 12.54 (error radius 0.44 arcseconds). 
+ 
+<p> The Swift-XRT X-ray spectrum is very soft and can be best fit with a 
+blackbody of kT = 48 (+/-5) eV, freezing the column density at the Galactic 
+value in the direction of the source; 5.11 E20 cm^-2. The observed 0.2-2 keV 
+flux in the Swift-XRT observation is 3.4 (+0.8, -1.2) E-12 ergs/s/cm^2. This 
+is a reduction in flux from the XMM-Newton Slew observation by a factor of 
+approximately 12 (in ATel #<A href=https://www.astronomerstelegram.org/?read=3811>3811</A> the flux was incorrectly described as 
+unabsorbed, when it should have been absorbed). There is essentially no flux 
+above 2 keV. 
+ 
+<p> The Swift-XRT lightcurve shows no significant variability in flux or 
+spectral hardness. 
+ 
+<p> The Swift-UVOT lightcurve is suggestive of flux variability, with UVW1 
+magnitudes between 17.2 and 17.5. 
+ 
+<p> We would like to thank the Swift team for their rapid scheduling of this 
+follow-up observation.  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 3821 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3821> Swift observes the XMM-Newton Slew Survey bright transient XMMSL1 J063045.9-603110 </a></TD>
+<TR  valign=top><TD class="rnum" > 3813 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3813> GROND observation of optical counterpart of XMMSL1 J063045.9-603110 </a></TD>
+<TR  valign=top><TD class="rnum" > 3811 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3811> XMMSL1 J063045.9-603110 : A new bright soft X-ray transient from the XMM-Newton Slew Survey </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

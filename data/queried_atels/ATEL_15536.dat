@@ -1,0 +1,126 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15536: ATCA finds a long-term radio outburst of PKS1424-418 coincident with optical/gamma-ray flaring activity </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:06 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15535">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15537">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15536%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ATCA finds a long-term radio outburst of PKS1424-418 coincident with optical/gamma-ray flaring activity</h1></CENTER>
+<P ALIGN=CENTER>ATel #15536; <EM> <STRONG><A HREF="mailto:matthias.kadler@astro.uni-wuerzburg.de">Matthias Kadler (JMU Wuerzburg), Jamie Stevens (CSIRO Space and Astronomy), Roopesh Ojha (NASA HQ), Philip G. Edwards (CSIRO Space and Astronomy), and Florian Roesch (JMU Wuerzburg)</A></STRONG><BR> on <STRONG>2 Aug 2022; 12:33 UT</STRONG><BR><EM>Credential Certification: Matthias Kadler (matthias.kadler@astro.uni-wuerzburg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Optical, Gamma Ray, AGN, Blazar, Quasar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15552">15552</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15807">15807</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>The blazar PKS1424-418 (z=1.522, White et al. 1988, ApJ, 327, 561) is currently showing an episode of rapid and bright flaring activity in the optical and gamma-ray band (ATel#<A href=https://www.astronomerstelegram.org/?read=15525>15525</A>, ATel#<A href=https://www.astronomerstelegram.org/?read=15527>15527</A>, ATel#<A href=https://www.astronomerstelegram.org/?read=15533>15533</A>). We report on contemporary radio observations of PKS1424-418, demonstrating that this high-energy flaring is associated with a long-term outburst in the radio band.</p> 
+ 
+<p>ATCA has monitored PKS1424-418 at multiple frequencies ranging from 2.1GHz to 40GHz since 2004. Most observations took place within the scope of the TANAMI/C1730 program to monitor gamma-ray bright blazars in the southern sky. In 2012-2015, the source showed a dramatic radio outburst , reaching almost 10Jy in the 13mm band. That outburst was found to occur in temporal and positional coincidence with multiwavelength flaring and a petaelectronvolt-energy neutrino event detected by IceCube and has been discussed as a possible origin of this neutrino event (Kadler et al. 2016, Nature Physics 12, 807). </p> 
+ 
+<p> Our monitoring observations show a new long-term increase of PKS1424-418 that started in late 2021 and is seen at all frequencies at 5.5GHz and above. The flux-density increase goes along with a strong inversion of the radio spectrum between 5.5GHz and higher frequencies. In contrast to this, the rising light curve exhibits a flat spectral index between the higher frequencies above 9GHz. As of Jun 25, 2022, the monotonic increase at the high frequencies has reached values of 4.81+-0.01 Jy at 9GHz, 4.90+-0.02 Jy at 16.7GHz, 4.73+-0.02 Jy at 21.2GHz, 4.02+-0.02 Jy at 38GHz, and 3.96+-0.02Jy at 40GHz, respectively.</p> 
+ 
+<p> Primary flux density calibration was performed against similar scans on PKS 1934-638 at all frequencies and epochs. Quoted uncertainties are statistical only. Systematic errors can be conservatively estimated to about 5% at the lower frequencies and about 10% at the higher frequencies.</p> 
+ 
+<p> The Australia Telescope Compact Array is part of the Australia Telescope National Facility (https://ror.org/05qajvd42) which is funded by the Australian Government for operation as a National Facility managed by CSIRO. We acknowledge the Gomeroi people as the traditional owners of the Observatory site.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16406 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16406> Fermi-LAT detection of renewed gamma-ray activity from the FSRQ PKS 1424-41 </a></TD>
+<TR  valign=top><TD class="rnum" > 16400 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16400> AGILE detection of gamma-ray rebrightening of the blazar PKS 1424-418 </a></TD>
+<TR  valign=top><TD class="rnum" > 15818 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15818> AGILE detection of increasing gamma-ray activity of blazar PKS 1424-418 </a></TD>
+<TR  valign=top><TD class="rnum" > 15807 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15807> Fermi-LAT detection of renewed gamma-ray activity from the FSRQ PKS 1424-41 </a></TD>
+<TR  valign=top><TD class="rnum" > 15552 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15552> Further optical brightening of the blazar PKS 1424-418 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15536 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15536> ATCA finds a long-term radio outburst of PKS1424-418 coincident with optical/gamma-ray flaring activity </a></TD>
+<TR  valign=top><TD class="rnum" > 15533 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15533> Gamma-ray rebrightening of the blazar PKS 1424-418 detected by AGILE </a></TD>
+<TR  valign=top><TD class="rnum" > 15527 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15527> Ongoing gamma-ray flare from the blazar PKS 1424-418 detected by AGILE </a></TD>
+<TR  valign=top><TD class="rnum" > 15525 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15525> Bright optical/GeV-ray flares in Blazars PKS 1424-418 and PKS 1406-076 </a></TD>
+<TR  valign=top><TD class="rnum" > 4714 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4714> Detection of a strong optical and gamma-ray flare from blazar PKS 1424-41 </a></TD>
+<TR  valign=top><TD class="rnum" > 2613 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2613> Detection of an optical flare from blazar PKS 1424-41 </a></TD>
+<TR  valign=top><TD class="rnum" > 2583 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2583> Fermi LAT detection of a GeV flare from blazar PKS 1424-41 </a></TD>
+<TR  valign=top><TD class="rnum" > 2104 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2104> Fermi LAT detection of increasing gamma-ray activity of blazar PKS 1424-418 </a></TD>
+<TR  valign=top><TD class="rnum" > 2103 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2103> Detection of an optical flare from 3EG J1429-4217 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

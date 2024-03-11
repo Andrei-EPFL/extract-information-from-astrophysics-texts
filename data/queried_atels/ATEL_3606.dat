@@ -1,0 +1,148 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3606: Chandra Localization of the Accretion-Powered Millisecond Pulsar IGR J17498-2921 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3605">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3607">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3606%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Chandra Localization of the Accretion-Powered Millisecond Pulsar IGR J17498-2921</h1></CENTER>
+<P ALIGN=CENTER>ATel #3606; <EM> <STRONG><A HREF="mailto:deepto@space.mit.edu">Deepto Chakrabarty (MIT), Craig B. Markwardt (NASA/GSFC), Manuel Linares (MIT), Peter G. Jonker (SRON)</A></STRONG><BR> on <STRONG>29 Aug 2011; 18:08 UT</STRONG><BR><EM>Credential Certification: Deepto Chakrabarty (deepto@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3622">3622</a>,   <A HREF="https://www.astronomerstelegram.org/?read=3638">3638</a>,   <A HREF="https://www.astronomerstelegram.org/?read=3643">3643</a>,   <A HREF="https://www.astronomerstelegram.org/?read=3646">3646</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>As part of an ongoing Chandra program for precise localization of transient low-mass X-ray binaries, we obtained a short Chandra observation of the 401 Hz transient accreting millisecond X-ray pulsar  IGR J17498-2921 during its 2011 August discovery outburst (ATEL #<A href=https://www.astronomerstelegram.org/?read=3551>3551</A>, #<A href=https://www.astronomerstelegram.org/?read=3555>3555</A>, #<A href=https://www.astronomerstelegram.org/?read=3556>3556</A>).  Our observation was made on 2011 August 22, 00:40 TT with an exposure time of 1183.2 s using the HRC-S instrument in timing mode.  The source was detected with a count rate of 1.96(4) count/s. The best-fit position is: 
+ 
+<p> 
+RA(J2000) = 17h 49m 55.35s <br> 
+Dec (J2000) = -29d 19' 19.6" <br> 
+ 
+<p> 
+with an error radius of 0.6 arcsec (90% containment).   This position is consistent with the Swift XRT position (7 arcsec error radius; 
+ATEL #<A href=https://www.astronomerstelegram.org/?read=3555>3555</A>), the Swift XRT-UVOT enhanced position (1.9 arcsec error radius; ATEL #<A href=https://www.astronomerstelegram.org/?read=3558>3558</A>), and the presumed quiescent X-ray counterpart identified in archival Chandra data from 2006 October (0.6 arcsec error radius; ATEL #<A href=https://www.astronomerstelegram.org/?read=3559>3559</A>), lying 4.6 arcsec, 1.1 arcsec, and 0.43 arcsec away, respectively.  It is also consistent with the candidate infrared counterpart (ATEL #<A href=https://www.astronomerstelegram.org/?read=3562>3562</A>), lying 0.25 arcsec away.  
+ 
+<p> 
+With regard to the accuracy of the Chandra position, we note that the Chandra X-ray Center (CXC) recently reported an 8 arcsec shift in the aim point for Chandra data taken since July 11 (CXC Announcement 75, 2011 August 22,<A href="http://cxc.harvard.edu/announcements/announce_75.html"> http://cxc.harvard.edu/announcements/announce_75.html </A> ).  However, CXC has determined that this offset does not affect Chandra's astrometric accuracy (T. Gokas, 2011, private comm.).  
+ 
+<p> 
+We searched for 401 Hz pulsations in the Chandra data by correcting the photon arrival times to the solar system barycenter and folding the data at 400.99 Hz, using the updated pulsar orbital ephemeris of Markwardt and Strohmayer (ATEL #<A href=https://www.astronomerstelegram.org/?read=3601>3601</A>).  Pulsations were detected at the 99.1 percent confidence level, with a fractional r.m.s. amplitude of 11 percent. This is consistent with the value observed by RXTE (ATEL #<A href=https://www.astronomerstelegram.org/?read=3601>3601</A>), although the HRC-S instrument is primarily sensitive to photons at lower energies than RXTE. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15998 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15998> NICER confirms a new outburst from IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 15996 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15996> X-ray activity of the transient burster IGR J17498-2921 detected with INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 5332 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5332> Report on (non-)activity in the Galactic bulge region as seen by INTEGRAL  </a></TD>
+<TR  valign=top><TD class="rnum" > 5041 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5041> MAXI/GSC detection of an X-ray outburst probably from SAX J1747.0-2853 and Swift followup observation of the Galactic center region </a></TD>
+<TR  valign=top><TD class="rnum" > 4848 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4848> INTEGRAL/JEM-X detects a new outburst of the Rapid Burster (MXB 1730-335) </a></TD>
+<TR  valign=top><TD class="rnum" > 4840 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4840> Transient X-ray burster KS 1741-293 active again </a></TD>
+<TR  valign=top><TD class="rnum" > 3661 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3661> Swift observations of the accreting millisecond pulsar IGR J17498-2921: from outburst to quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 3646 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3646> INTEGRAL Galactic Bulge monitoring: transient activity from KS 1741-293, MXB 1730-335, and IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3643 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3643> Thermonuclear burst oscillations from the 401 Hz pulsar IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3638 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3638> Outburst near-infrared and Chandra observations of the ms-pulsar IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3634 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3634> Pre-outburst optical/NIR observations of the field around the accreting millisecond X-ray pulsar IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3632 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3632> Swift detects an X-ray burst and renewed activity from KS 1741-293 </a></TD>
+<TR  valign=top><TD class="rnum" > 3622 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3622> The optical counterpart of the accreting millisecond X-ray pulsar IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3606 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3606> Chandra Localization of the Accretion-Powered Millisecond Pulsar IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3601 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3601> Refined Orbital Timing Solution for IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3568 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3568> RXTE detection of a thermonuclear burst from IGR J17498-2921: distance estimate and burst oscillations </a></TD>
+<TR  valign=top><TD class="rnum" > 3563 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3563> A preliminary orbital solution for the newly discovered AMSP, IGRJ17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3562 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3562> Search for the NIR counterpart to IGR J17498-2921 in quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 3561 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3561> Preliminary Candidate Binary Orbit Solutions for IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3560 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3560> INTERGAL detects a Type I X-ray burst from IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3559 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3559> Chandra detection of IGR J17498-2921 in quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 3558 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3558> IGR J17498-2921: improved Swift/XRT position </a></TD>
+<TR  valign=top><TD class="rnum" > 3556 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3556> RXTE detects a coherent signal at ~ 401 Hz from IGR J17498-2921. </a></TD>
+<TR  valign=top><TD class="rnum" > 3555 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3555> Swift localization of the new hard X-ray transient IGR J17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 3551 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3551> A new hard X-ray transient discovered by INTEGRAL: IGRJ17498-2921 </a></TD>
+<TR  valign=top><TD class="rnum" > 2465 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2465> INTEGRAL reports renewed activity from KS 1741-293 </a></TD>
+<TR  valign=top><TD class="rnum" > 1541 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1541> Swift/XRT observations of the X-ray transients KS1741-293 and XTE J1719-291 </a></TD>
+<TR  valign=top><TD class="rnum" > 1531 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1531> Chandra detects activity from the Galactic X-ray transients KS 1741-293, Swift J174535.5-290135.6 and CXOGC J174535.5-290124 </a></TD>
+<TR  valign=top><TD class="rnum" > 1398 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1398> Recent activity of the Rapid Burster (MXB 1730-335) </a></TD>
+<TR  valign=top><TD class="rnum" > 1385 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1385> INTEGRAL Galactic bulge monitoring observations of GRO J1750-27 (AX J1749.1-2639), H1743-322 and SLX 1746-331 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

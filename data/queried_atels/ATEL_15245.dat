@@ -1,0 +1,115 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15245: ATCA finds a long-term radio flare of PKS0215+015 coincident with IceCube-220225A </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:57 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15244">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15246">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15245%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">ATCA finds a long-term radio flare of PKS0215+015 coincident with IceCube-220225A</h1></CENTER>
+<P ALIGN=CENTER>ATel #15245; <EM> <STRONG><A HREF="mailto:matthias.kadler@astro.uni-wuerzburg.de">Matthias Kadler (JMU Wuerzburg), Jamie Stevens (CSIRO Astronomy and Space Science), Roopesh Ojha (NASA HQ), and Philip G. Edwards (CSIRO Astronomy and Space Science)</A></STRONG><BR> on <STRONG>27 Feb 2022; 07:30 UT</STRONG><BR><EM>Credential Certification: Matthias Kadler (matthias.kadler@astro.uni-wuerzburg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Gamma Ray, Neutrinos, Request for Observations, AGN, Blazar, Quasar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15247">15247</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15248">15248</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We report on contemporary radio observations of PKS0215+015, a radio and gamma-bright AGN possibly associated with the recently detected high-energy neutrino IceCube-220225A (GCN#<A href=http://gcn.nasa.gov/circulars/31650>31650</A>) on Feb 22, 2022, and the flaring gamma-ray source 4FGL J0217.8+0144 (ATel#<A href=https://www.astronomerstelegram.org/?read=15243>15243</A>).</p> 
+ 
+<p>ATCA has monitored PKS0215+015 at multiple frequencies ranging from 
+2.1GHz to 50GHz since 2004. The observations showed a long relatively low emission state with flux densities around 0.8Jy to 1.3Jy between 2014 and February 2021. Since May 2021, the data show a strong long-term increase of the source flux density at all wavelengths. On May 22, 2021, flux densities of 1.703+-0.025Jy and 1.667+-0.025Jy were measured at 33GHz and 35GHz, respectively. On Oct 31, 2021, substantially higher flux densities of 3.243+-0.032Jy and 3.081+-0.032Jy were measured at 16.8GHz and 21.2GHz, respectively. The most recent fully calibrated measurements were made at the lower frequencies of 5.5GHz and 8.5GHz on Nov 18, 2021, and showed 2.418+-0.021Jy and 2.967+-0.021Jy, respectively. Additional observations made in February 2022, which are currently being calibrated and tested, show a persisting long-term radio flaring activity. Primary flux density calibration was performed against similar scans on PKS 1934-638 at all frequencies and epochs. </p> 
+ 
+<p>We acknowledge that other long-term radio programs have also registered the radio flare of PKS0215+015 (priv. com.) preceding the neutrino detection and we encourage more observations to better constrain the correlation with the gamma-ray emission. </p> 
+ 
+<p>The Australia Telescope Compact Array is part of the Australia Telescope National Facility which is funded by the Australian Government for operation as a National Facility managed by CSIRO. </p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15248 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15248> PKS 0215+015 optically bright </a></TD>
+<TR  valign=top><TD class="rnum" > 15247 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15247> The flaring radio-bright blazar PKS 0215+015 coincident with the high energy neutrino alert IceCube-220225A </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15245 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15245> ATCA finds a long-term radio flare of PKS0215+015 coincident with IceCube-220225A </a></TD>
+<TR  valign=top><TD class="rnum" > 15243 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15243> Fermi-LAT Gamma-ray Observations of IceCube-220225A </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

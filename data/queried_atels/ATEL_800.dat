@@ -1,0 +1,135 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #800: IGR J19140+0951 simultaneously observed with INTEGRAL, Swift and RXTE </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:24 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=799">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=801">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel..800%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">IGR J19140+0951 simultaneously observed with INTEGRAL, Swift and RXTE</h1></CENTER>
+<P ALIGN=CENTER>ATel #800; <EM> <STRONG><A HREF="mailto:jrodriguez@cea.fr">J. Rodriguez (CEA/AIM Saclay, France), V. Beckmann (NASA/GSFC/UMBC, USA), D. C Hannikainen (Obs. of Helsinki, Finland), F. Lebrun (CEA/APC, France), S. E. Shaw (Univ. of Southampton, UK), D. Willis (MPE Garching, Germany)</A></STRONG><BR> on <STRONG>28 Apr 2006; 14:19 UT</STRONG><BR><EM>Credential Certification:  Jerome Rodriguez (jrodriguez@cea.fr)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Black Hole, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+The INTEGRAL source IGR J19140+0951 (Hannikainen et al. 2004, A&A, 423, L17)  
+has been simultaneously targeted with INTEGRAL, Swift, and RXTE on April 26-27  
+2006, for 21, ~7, and ~7 ks respectively.  
+</P>  
+The source is not detected by INTEGRAL/ISGRI with a 20-40 keV 3-sigma upper limit  
+of 4.5 mCrab, indicating that the source was in a faint luminosity state.  
+The Swift XRT image shows a single, although dim,  point source  at a position consistent with that  
+of IGR J19140+0951, from which a spectrum was extracted.  
+Given the faintness of the source, seen in the Swift data, we further corrected the RXTE/PCA data  
+ for the emission of the Galactic Ridge at the position of IGR J19140+0951, using   
+ Valinia & Marshall 1998 (ApJ 505, 134).  
+</P>  
+All spectra have been rebinned so as to have a minimum of 20 counts per channel.  
+A simple absorbed powerlaw gives a reasonable representation of the Swift/XRT and RXTE/PCA  
+spectrum between 1 and 18 keV.  The value of the absorption is 9.1(-3.0 +3.5) 10<sup>22</sup>  
+cm<sup>-2</sup>(errors are at the 90%  
+level), the power law photon index Gamma=1.7 (+-0.3). Note that a multiplicative constant has been  
+included to account for uncertainties in the instrumental cross calibrations.  
+If set to 1.0 for PCA the value obtained for Swift is 0.77, which may suggest that the PCA spectrum still  
+suffers from contamination by the Galactic Ridge emission.  
+</P>  
+The 1-20 flux is 1.54 x10<sup>-11</sup> erg/s/cm<sup>2</sup> (Swift normalization),   
+and the 1-20 keV unabsorbed flux is 2.47 x10<sup>-11</sup> erg/s/cm<sup>2</sup>.  
+This is the faintest flux at which this source has ever been detected, in particular it is about 5 times  
+fainter than the dimmest observation published so far (Rodriguez et al. 2005, A&A, 432, 235),  
+and about 150 times fainter than the brightest state of the source seen with INTEGRAL.  
+This gives a lower limit on the amplitudes of the X-ray emission that this source can show.  
+</P>  
+Finally the large absorption column density, its variation with time, the large amplitude of  
+the variations of the X-ray flux of the source suggest  that IGR J19140+0951 is truly another  
+member of the class of heavily absorbed source revealed by INTEGRAL, similar to  
+e.g.  IGR J16320-4751.  
+</P>  
+We will continue our high energy monitoring campaign on this source in the future.  
+</P>  
+The authors acknowledge the great efforts of the INTEGRAL, RXTE and Swift planners in allowing us to have strictly simultaneous pointings with the three satellites. 
+</P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

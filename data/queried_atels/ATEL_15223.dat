@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15223: Recovery of PSR J1713+0747 from a sustained pulse shape change </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:57 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15222">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15224">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15223%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Recovery of PSR J1713+0747 from a sustained pulse shape change</h1></CENTER>
+<P ALIGN=CENTER>ATel #15223; <EM> <STRONG><A HREF="mailto:ross.jennings@nanograv.org">Ross J. Jennings (WVU) on behalf of the NANOGrav and CHIME/Pulsar Collaborations</A></STRONG><BR> on <STRONG>14 Feb 2022; 14:32 UT</STRONG><BR><EM>Credential Certification: Ross Jennings (ross.jennings@nanograv.org)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>As originally reported in ATel #<A href=https://www.astronomerstelegram.org/?read=14642>14642</A> (see also ATels #<A href=https://www.astronomerstelegram.org/?read=14652>14652</A>, #<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=14667>14667</A>), the millisecond pulsar PSR J1713+0747 underwent an abrupt change in pulse shape on 2021 April 17 (MJD 59321), with the new pulse shape being sustained for several months thereafter. We report new observations of PSR J1713+0747 which show that the pulse shape had almost completely recovered to its original state by 2022 January 10 (MJD 59589). To the extent that the recovery is not complete, the pulse shape continues to trend toward its pre-event state.</p> 
+ 
+<p>The NANOGrav and CHIME/Pulsar collaborations observe PSR J1713+0747 regularly using the 100-meter Green Bank Telescope (GBT) at 820 and 1500 MHz (200 and 800 MHz bandwidths, respectively), and the Canadian Hydrogen Intensity Mapping Experiment (CHIME) at 600 MHz (400 MHz bandwidth). Observations are acquired using timing backends that perform real-time coherent dedispersion and folding (Ford et al., 2014; CHIME/Pulsar Collaboration et al., 2021). The observing cadence is monthly at the GBT and daily at CHIME. Pulse profiles derived from recent observations at each observing band are compared with those immediately before and after the shape change event in <a href="http://astro.phys.wvu.edu/J1713+0747-recovery-atel/index.html#<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A>Figure-1">Figure 1</a>. The profiles shown for the GBT are based on individual 20-30 minute observations, while those shown for CHIME are averaged over the six-week periods immediately preceding and following the date of the shape change (MJD 59321) and immediately preceding 2022 January 10 (MJD 59589). While the difference between the recent profiles and the average pulse shape before the change remains measurable, the recent profiles are much closer to the state before the change than that immediately after it.</p> 
+ 
+<p>Unlike the onset of the shape change, which was abrupt, the recovery of the pulse shape to its original state has taken place gradually over the course of several months. This is illustrated by the profile residuals shown in <a href="http://astro.phys.wvu.edu/J1713+0747-recovery-atel/index.html#<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A>Figure-2">Figure 2</a>, which are computed by subtracting from each profile the best-fit scaled and shifted copy of a template derived from the average pulse shape before the change.</p> 
+ 
+<p>ATels #<A href=https://www.astronomerstelegram.org/?read=14642>14642</A> and #<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=14652>14652</A> reported that the change in pulse shape was accompanied by a frequency-dependent change in pulse time-of-arrival (TOA), which was interpreted as a change in dispersion measure (DM). We also observe this effect, but note that the dispersive interpretation may not be correct, as it is difficult to distinguish a change in DM from a frequency-dependent change in profile shape using only TOA information. Additionally, when compared across all three observing bands, the TOA change does not appear to have the inverse-frequency-squared shape expected of a purely dispersive delay. As the profile has recovered over the past several months, the TOA change has also gradually diminished.</p> 
+ 
+<p>We are continuing to monitor the pulsar with regular observations, and recommend that others do the same.</p> 
+ 
+<p>References:</p> 
+ 
+<p>Ford, J. M., Prestage, R. M., & Bloss, M. 2014, in SPIE Conference Series, Vol. 9152, 915218, doi: <a href="http://doi.org/10.1117/12.2056883">10.1117/12.2056883</a></p> 
+ 
+<p>CHIME/Pulsar Collaboration, Amiri, M., Bandura, K. M., et al. 2021, ApJS 255, 5, doi: <a href="http://doi.org/10.3847/1538-4365/abfdcb">10.3847/1538-4365/abfdcb</a></p></P>
+<P ALIGN=CENTER><EM><A HREF="http://astro.phys.wvu.edu/J1713+0747-recovery-atel/">Supporting figures</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15223 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15223> Recovery of PSR J1713+0747 from a sustained pulse shape change </a></TD>
+<TR  valign=top><TD class="rnum" > 14667 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14667> Low frequency view of profile change event in PSR J1713+0747 with the uGMRT </a></TD>
+<TR  valign=top><TD class="rnum" > 14652 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14652> Confirmation of a change in the emission properties of PSR J1713+0747 </a></TD>
+<TR  valign=top><TD class="rnum" > 14642 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14642> A sustained pulse shape change in PSR J1713+0747 possibly associated with timing and DM events </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

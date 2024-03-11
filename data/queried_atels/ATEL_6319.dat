@@ -1,0 +1,125 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6319: Swift observations of a flare from UX Ari  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:18 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6318">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6320">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6319%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift observations of a flare from UX Ari </h1></CENTER>
+<P ALIGN=CENTER>ATel #6319; <EM> <STRONG><A HREF="mailto:hans.krimm@nasa.gov">H. A. Krimm (CRESST/GSFC/USRA), S. A. Drake (CRESST/GSFC/USRA), L. M. Z. Hagen (PSU), P. Kuin (UCL/MSSL), R. Osten (STScI), C. Pagani (U Leicester), D. M. Palmer (LANL)</A></STRONG><BR> on <STRONG>16 Jul 2014; 20:41 UT</STRONG><BR><EM>Credential Certification: Hans A. Krimm (Hans.Krimm@nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, X-ray, Cataclysmic Variable, Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=6337">6337</a>,   <A HREF="https://www.astronomerstelegram.org/?read=6940">6940</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>The Swift team reports on its observations of a flare from the RS CVn star UX Ari.  This source triggered the Swift/BAT onboard (Baumgartner, et al., GCN Circ. 16594) and observations were carried out by all Swift instruments.  The trigger time was 21:14:11 UT on 15 July 2014. 
+<p> 
+For the BAT, using the event data set from T-239 to T+963 sec from the recent telemetry downlink, the time-averaged spectrum from T+0 to T+320 sec (with some short data gaps) is best fit by a simple power-law model.  The power law index of the time-averaged spectrum is 2.94 +/- 0.38.  The fluence in the 15-150 keV band is 7.2 +/- 1.4 x 10^-7 erg/cm2.  All the quoted errors are at the 90% confidence level. 
+<p> 
+The BAT mask weighted light curve shows a flat peak from T-40, when the source came into the BAT field of view, until T+963, at the end of the event data.  The source was already in outburst when the observations started. Data from the Swift/BAT transient monitor show activity from the source beginning at 15 July 2014, 19:38:37 UT (96 minutes before the trigger) and continuing until 16 July 2014, 00:48:37 UT.  There was no detection in an observation starting at starting at 01:58 UT on July 16. The peak rate in the monitor (15-50 keV) is 0.03 +/- 0.004 ct/s/cm^2 (~135 mCrab). 
+<p> 
+The XRT observations consist of a total of 6.0 ks of Windowed Timing mode data. 
+The XRT light curve can be modeled with a broken power-law, with an initial shallow decay with index alpha1 = 0.06 (+/-0.02) followed by a steeper decay after a break at T0+4.3 ks with an index alpha2 = 0.92 (+/-0.01) 
+The XRT spectrum can be fitted with an absorbed two APEC model, with temperatures kT1 = 1.66 (+0.04, -0.05) keV and kT2 = 7.84 (+/-0.20) keV and a best-fitting absorption column of 3.8 (+/-0.1) x 10^20 cm^-2. The observed (unabsorbed) 0.3-10 keV flux is 4.37 x 10^-9 (4.51 x 10^-9) erg cm^-2 s^-1. The temperatures are consistent with what is expected for a large flare from this type of source.  The column density to UX Ari (based on EUVE and other soft X-ray observations) is typically a few times 10^18 cm^-2, so the column derived from the flare spectrum, if real, would imply a major associated coronal mass ejection. 
+<p> 
+UX Ari is too bright for UVOT aperture photometry, and during the flare initially exceeded the brightness limits for using UVOT readout streak photometry (Page et al, 2013, MNRAS Vol. 436, p. 1684.). The lower limits to the flare brightness exceeded uvw2 < 8.80, uvm2 < 8.27, uvw1 < 8.86. On 2014-07-15 at 22:50 UT the uvm2 magnitude had faded within the observable range, with uvm2=8.46+/-0.13, while on 2014-07-16 at 1:43UT the magnitude was uvm2=9.64+/-0.24. 
+<p> 
+We note that the recent flare was also detected by MAXI (Kawagoe et al., ATel #<A href=https://www.astronomerstelegram.org/?read=6315>6315</A>). This source has been detected several times earlier in the BAT as reported by Krimm et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=5907>5907</A>), the most recent being in mid-February 2014.  The only other on board trigger was on 7 January 2012, reaching a peak of 0.013 +/- 0.002 ct/s/cm^2 (~60 mCrab). 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 7983 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7983> A gigantic X-ray flare from the star Trumpler 14 Y442 in the Carina star forming complex </a></TD>
+<TR  valign=top><TD class="rnum" > 6940 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6940> The Swift Detection of a Large Flare from the RS CVn Binary SZ Psc </a></TD>
+<TR  valign=top><TD class="rnum" > 6337 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6337> Optical spectra of UX Ari with BOOTES-2 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 6319 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6319> Swift observations of a flare from UX Ari  </a></TD>
+<TR  valign=top><TD class="rnum" > 6315 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6315> MAXI/GSC detection of a big flare from UX Ari </a></TD>
+<TR  valign=top><TD class="rnum" > 6121 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6121> Swift Detection of a Superflare from DG CVn </a></TD>
+<TR  valign=top><TD class="rnum" > 5907 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5907> Swift/BAT detects an outburst from UX Ari  </a></TD>
+<TR  valign=top><TD class="rnum" > 3737 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3737> MAXI/GSC detection of a possible flare from the RS CVn type star SZ Psc </a></TD>
+<TR  valign=top><TD class="rnum" > 3308 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3308> MAXI/GSC detection of an active state of the RS CVn type star UX Ari </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

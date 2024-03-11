@@ -1,0 +1,180 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15410: MeerKAT radio detection of the 2022 outburst from 1A 1744-361 / XTE J1748-361  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:02 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15409">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15411">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15410%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MeerKAT radio detection of the 2022 outburst from 1A 1744-361 / XTE J1748-361 </h1></CENTER>
+<P ALIGN=CENTER>ATel #15410; <EM> <STRONG><A HREF="mailto:hughes1@ualberta.ca">Andrew K. Hughes, Gregory R. Sivakoff (UAlberta), Rob Fender (University of Oxford), Patrick Woudt (University of Cape Town), James Miller-Jones (Curtin University), Jakob van den Eijnden (University of Oxford), on behalf of the ThunderKAT collaboration</A></STRONG><BR> on <STRONG>1 Jun 2022; 16:26 UT</STRONG><BR><EM>Credential Certification: Gregory R Sivakoff (sivakoff@ualberta.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15429">15429</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the MAXI detection of an X-ray outburst consistent with the position of the neutron star X-ray binary 1A 1744-361 / XTE J1748-361 (ATel #<A href=https://www.astronomerstelegram.org/?read=15277>15277</A>), we targeted 1A 1744-361 with MeerKAT as part of the ThunderKAT Large Survey Programme (Fender et al. 2017, arXiv:1711.04132). We observed the field of 1A 1744-361 on 2022 May 31 for 15 minutes, starting at 23:15 UT (MJD 59730.97). The observation was performed with 60 antennas, at a central frequency of 1.28 GHz (L-band) and with a total bandwidth of 860 MHz. 
+ 
+<p> Our preliminary radio analysis of the SARAO-provided quick look image detects an unresolved 1.20 +/- 0.03 mJy radio source at<br> 
+RA(J2000) = 17:48:13.07 +/- 0.06, and <br> 
+Dec(J2000) = -36 07 57.5 +/- 0.7.<br> 
+Here, the 1 sigma astrometric errors are set by standard systematic limits. This position is consistent with X-ray (ATels #<A href=https://www.astronomerstelegram.org/?read=5301>5301</A>, #<A href=https://www.astronomerstelegram.org/?read=15408>15408</A>), optical (ATel #<A href=https://www.astronomerstelegram.org/?read=267>267</A>), and radio (ATel #<A href=https://www.astronomerstelegram.org/?read=210>210</A>) detections of XTE J1748-361, which is also assumed to be the source 1A 1744-361. We note that the previous radio detection at this position during the 2003 outburst had a flux density at 4.86 GHz of 0.57 +/- 0.07 mJy, approximately half as bright as MeerKAT detects. Assuming a flat spectral index (flux density S_&nu; &prop; &nu;^0), the most recent 5 GHz radio luminosity of the source is L_R,5 GHz = 4.6e29 (d/8 kpc)^2 erg/s, where d is the distance to the source. We estimate a 10% systematic error on this luminosity due to flux calibration limitations. 
+ 
+<p>The recent Swift confirmation of this outburst reports an unabsorbed 0.3-10 keV X-ray flux of ~5e-9 erg/s/cm^2 from observations on 2022 June 1starting at 00:55 UT (ATel #<A href=https://www.astronomerstelegram.org/?read=15408>15408</A>). This corresponds to an unabsorbed 1-10 keV X-ray flux of ~3e-9 erg/s/cm^2, with a 20% error on this flux due to imprecise knowledge of the source spectrum. At nearly the same time as the radio observations, the source had a 1-10 keV X-ray luminosity of ~2e37 (d/8 kpc)^2 erg/s.  
+ 
+<p>At an assumed distance of 8 kpc, this would be among the radio brightest hard state neutron star X-ray binaries detected to date, although accreting millisecond X-ray pulsars have reached similar radio luminosities at about a tenth of the X-ray luminosity. We note that this source is more consistent with the radio-X-ray luminosity relations of radio quieter black hole X-ray binaries than typical hard state neutron star X-ray binaries. 
+ 
+<p>ThunderKAT will run for 5 years and targets X-ray binaries, Cataclysmic Variables, Supernovae and Gamma-Ray Bursts. As part of this programme, we perform weekly monitoring observations of all bright, active, southern hemisphere X-ray binaries in the radio band. For further information on this programme please contact Rob Fender and/or Patrick Woudt. 
+ 
+<p>We thank the staff at the South African Radio Astronomy Observatory (SARAO) for their rapid scheduling of these observations. The MeerKAT telescope is operated by SARAO, which is a facility of the National Research Foundation, an agency of the Department of Science and Technology. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16200 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16200> Fading of the black hole transient MAXI J1820+070 in X-rays and UV </a></TD>
+<TR  valign=top><TD class="rnum" > 16192 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16192> MAXI J1820+070 drops to its pre-outburst quiescent level after 5 years of activity </a></TD>
+<TR  valign=top><TD class="rnum" > 15430 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15430> Erratum to Atel #15429 </a></TD>
+<TR  valign=top><TD class="rnum" > 15429 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15429> NuSTAR observations reveal relativistic reflection and strong absorption features in the spectrum of 1A 1744-361 </a></TD>
+<TR  valign=top><TD class="rnum" > 15424 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15424> NICER follow-up observations of 1A 1744-361 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15410 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15410> MeerKAT radio detection of the 2022 outburst from 1A 1744-361 / XTE J1748-361  </a></TD>
+<TR  valign=top><TD class="rnum" > 15408 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15408> Swift XRT confirms outburst of 1A 1744-361 </a></TD>
+<TR  valign=top><TD class="rnum" > 15407 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15407> MAXI/GSC detection of a new X-ray outburst from 1A 1744-361 </a></TD>
+<TR  valign=top><TD class="rnum" > 15277 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15277> New radio detection of MAXI J1820+070 with MeerKAT </a></TD>
+<TR  valign=top><TD class="rnum" > 14582 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14582> Low level optical activity in MAXI J1820+070  </a></TD>
+<TR  valign=top><TD class="rnum" > 14495 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14495> NICER and Swift observations of the new outburst of MAXI J1820+070 </a></TD>
+<TR  valign=top><TD class="rnum" > 14492 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14492>  XB-NEWS detects a new outburst from the black hole X-ray binary MAXI J1820+070 </a></TD>
+<TR  valign=top><TD class="rnum" > 14047 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14047> MAXI/GSC detection of a new outburst from RX J1709.5-2639 (XTE J1709-267) </a></TD>
+<TR  valign=top><TD class="rnum" > 13530 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13530> MAXI/GSC detects renewed activity from MAXI J1820+070 </a></TD>
+<TR  valign=top><TD class="rnum" > 13502 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13502> Optical Rebrightening of MAXI J1820+070 = ASASSN-18ey </a></TD>
+<TR  valign=top><TD class="rnum" > 13041 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13041> Radio and X-ray Observations of the rebrightening Black Hole MAXI J1820+070 </a></TD>
+<TR  valign=top><TD class="rnum" > 13025 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13025> Rebrightening of MAXI J1820+070 (ASASSN-18ey) in X-rays </a></TD>
+<TR  valign=top><TD class="rnum" > 13014 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13014> Optical Rebrightening of ASASSN-18ey = MAXI J1820+070 </a></TD>
+<TR  valign=top><TD class="rnum" > 12596 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12596> Optical observations of MAXI J1820+070 confirm the rebrightening </a></TD>
+<TR  valign=top><TD class="rnum" > 12577 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12577> AMI-LA and Swift confirm the multi-wavelength rebrigtening of MAXI J1820+070 </a></TD>
+<TR  valign=top><TD class="rnum" > 12573 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12573> Swift observation of the rebrightening in MAXI J1820+070 </a></TD>
+<TR  valign=top><TD class="rnum" > 12569 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12569> MASTER: 3 OT outbursts discovery </a></TD>
+<TR  valign=top><TD class="rnum" > 12567 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12567> Rebrightening of ASASSN-18ey = MAXI J1820+070  </a></TD>
+<TR  valign=top><TD class="rnum" > 12534 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12534> MAXI J1820+070 is close to quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 12128 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12128> Optical brightening of MAXI J1820+070 over the soft to hard transition observed with LCO and the Al Sadeem Observatory </a></TD>
+<TR  valign=top><TD class="rnum" > 12057 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12057> MAXI/GSC detection of a rapid increase in the hard X-ray flux of MAXI J1820+070 </a></TD>
+<TR  valign=top><TD class="rnum" > 11827 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11827> AMI-LA 15.5 GHz observations of radio flaring from the black hole candidate MAXI J1820+070 in transition </a></TD>
+<TR  valign=top><TD class="rnum" > 11820 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11820> A rapid state transition in MAXI J1820+070 </a></TD>
+<TR  valign=top><TD class="rnum" > 11533 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11533> A bright mid-infrared excess in MAXI J1820+070 </a></TD>
+<TR  valign=top><TD class="rnum" > 11439 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11439> A flat radio spectrum of MAXI J1820+070 </a></TD>
+<TR  valign=top><TD class="rnum" > 11418 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11418> Optical observations of MAXI J1820+070 suggest it is a black hole X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 11400 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11400> Optical follow-up of MAXI J1820+070 and possible identity with ASASSN-18ey </a></TD>
+<TR  valign=top><TD class="rnum" > 10671 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10671> MAXI/GSC detection of a weak X-ray outburst from RX J1709.5-2639 (XTE J1709-267) </a></TD>
+<TR  valign=top><TD class="rnum" > 5332 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5332> Report on (non-)activity in the Galactic bulge region as seen by INTEGRAL  </a></TD>
+<TR  valign=top><TD class="rnum" > 5319 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5319> MAXI/GSC detection of a new X-ray outburst from RX J1709.5-2639(=XTE J1709-267) </a></TD>
+<TR  valign=top><TD class="rnum" > 5301 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5301> A new outburst from LMXB 1A 1744-361 </a></TD>
+<TR  valign=top><TD class="rnum" > 5246 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5246> Swift/XRT detects activity of the Galactic center transient GRS 1741-2853 </a></TD>
+<TR  valign=top><TD class="rnum" > 5241 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5241> MAXI/GSC detection of a renewed outburst from the black hole candidate H 1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 5226 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5226> New Swift/XRT observations confirm that the active Galactic center transient is AX J1745.6-2901 </a></TD>
+<TR  valign=top><TD class="rnum" > 5222 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5222> Swift/XRT monitoring observations detect an active X-ray transient near the Galactic center </a></TD>
+<TR  valign=top><TD class="rnum" > 5009 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5009> Swift/BAT detection of an SGR-like flare from near Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5008 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5008> Ongoing X-ray activity from Sgr A* </a></TD>
+<TR  valign=top><TD class="rnum" > 5006 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5006> Large Flare from Sgr A* Detected by Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 4840 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4840> Transient X-ray burster KS 1741-293 active again </a></TD>
+<TR  valign=top><TD class="rnum" > 4471 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4471> 1E 1740.7-2942 (the Great Annihilator) enters a low-intensity state </a></TD>
+<TR  valign=top><TD class="rnum" > 2425 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2425> MAXI/GSC detects an increase in X-ray flux from 4U 1711-34 </a></TD>
+<TR  valign=top><TD class="rnum" > 2305 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2305> New X-ray Outburst in X1744-361 (A1744-36) </a></TD>
+<TR  valign=top><TD class="rnum" > 1587 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1587> New X-ray Outburst in X1744-361 </a></TD>
+<TR  valign=top><TD class="rnum" > 1513 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1513> Chandra detects Swift J174535.5-290135.6 in a relatively bright state </a></TD>
+<TR  valign=top><TD class="rnum" > 904 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=904> Announcement of the Swift/BAT Hard X-ray Transient Monitor </a></TD>
+<TR  valign=top><TD class="rnum" > 753 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=753> Swift/XRT detection of a transient source in the Galactic Center </a></TD>
+<TR  valign=top><TD class="rnum" > 567 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=567> New Outburst of A1744-36 = XTE J1748-361 </a></TD>
+<TR  valign=top><TD class="rnum" > 267 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=267> Discovery of the optical counterpart to XTEJ1748-361=A1744-36 </a></TD>
+<TR  valign=top><TD class="rnum" > 266 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=266> INTEGRAL observes A1744-361 (XTE J1748-361) in hard X-rays </a></TD>
+<TR  valign=top><TD class="rnum" > 265 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=265> A Second Recent Outburst of XTE J1748-361 (or A1744-36) </a></TD>
+<TR  valign=top><TD class="rnum" > 255 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=255> RXTE PCA Detections of Transient Activity of X-ray Bursters in the Galactic Center Region </a></TD>
+<TR  valign=top><TD class="rnum" > 238 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=238> Correction to ATEL #233 (2S 1711-339) and addendum to ATEL #205 (A1744-36) </a></TD>
+<TR  valign=top><TD class="rnum" > 233 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=233> First Detection of the X-ray Burster 2S 1711-339 in Quiescence and a  Suggested Optical Counterpart. </a></TD>
+<TR  valign=top><TD class="rnum" > 210 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=210> Radio observations of XTE J1748-361 (=A1744-36?) </a></TD>
+<TR  valign=top><TD class="rnum" > 208 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=208> Radio observations of XTE J1748-361 (= A1744-36?)   </a></TD>
+<TR  valign=top><TD class="rnum" > 206 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=206> OIR observations of A1744-36 (=XTE J1748-361?) </a></TD>
+<TR  valign=top><TD class="rnum" > 205 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=205> Precise X-ray position of A1744-36 (=XTE J1748-361?) </a></TD>
+<TR  valign=top><TD class="rnum" > 204 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=204> New X-ray Transient XTE J1748-361 (may be A1744-36) </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

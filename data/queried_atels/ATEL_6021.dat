@@ -1,0 +1,146 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6021: Cygnus X-1 in the intermediate state </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:09 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6020">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6022">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6021%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Cygnus X-1 in the intermediate state</h1></CENTER>
+<P ALIGN=CENTER>ATel #6021; <EM> <STRONG><A HREF="mailto:grinberg@space.mit.edu">V. Grinberg (MIT), M. Nowak (MIT), J. Wilms (Remeis/ECAP/FAU), G. G. Pooley (MRAO), K. Pottschmidt (CRESST/GSFC, UMBC), N. Hell (Remeis/ECAP/FAU, LLNL), J. A. Tomsick (SSL/UCB), P. Uttley (UVA), J. Rodriguez (CEA)</A></STRONG><BR> on <STRONG>28 Mar 2014; 15:42 UT</STRONG><BR><EM>Credential Certification: Victoria Grinberg (grinberg@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Binary, Black Hole</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=6115">6115</a>,   <A HREF="https://www.astronomerstelegram.org/?read=6244">6244</a>,   <A HREF="https://www.astronomerstelegram.org/?read=6344">6344</a>,   <A HREF="https://www.astronomerstelegram.org/?read=7316">7316</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We follow up on ATel #<A href=https://www.astronomerstelegram.org/?read=5995>5995</A> that announced Cygnus X-1 to be entering the hard state.</p> 
+ 
+<p>To assess the state of the source we analyze the publicly available MAXI and BAT data following the state definition method for Cyg X-1 introduced in Grinberg et al. 2013 (A&A 554, A88) that simultaneously uses MAXI count rates and hardnesses. For both instruments, we use satellite-orbit-wise resolved data (i.e., a measurement every 2-4 hours) as Cyg X-1 can show state transitions on time scales as short as hours (Boeck et al., 2011, A&A 533, A8) so that a daily average may be misleading for the true behavior of the source.</p> 
+ 
+<p>MAXI HIDs (see below for link to PDF) shows a trend toward the hard state, in agreement with the previous result of ATel #<A href=https://www.astronomerstelegram.org/?read=5995>5995</A>. However, for any given 3 day period within the last 18 days the individual MAXI observations cover all three states as defined on MAXI HIDs. The increase in the fraction of the soft state data points in the recent three days is not necessarily indicative of a return into the soft state, but does clearly demonstrate that the source behavior is currently highly variable.</p> 
+ 
+<p>BAT data can only be used to define the soft state, not to differentiate between intermediate and hard states. Cyg X-1 shows a clear trend away from the soft state (see below for link to PDF), with all measurement in the last 9 days above the soft state threshold of 0.09 cps/cm^2.</p> 
+ 
+<p>AMI radio data (at 15 GHz) showed a flare of ~22 mJy around MJD 56733. The radio flux has been at ~10 mJy since then, i.e., at a value typical outside of the soft state.</p> 
+ 
+<p>We conclude that the source has not fully transited into the hard state yet, but is rather predominantly in an intermediate state, punctuated by short excursions towards hard and soft states. No projections of the source's future behavior are currently possible, especially given the behavior of Cyg X-1 in the last ~4 years where a stable soft state was interrupted only by short hard states and failed soft to hard transitions. We encourage further monitoring and observations covering the intermediate state.</p> 
+ 
+<p>MAXI HIDs and BAT lightcurve plots used in this analysis are available at:</br> 
+<a href="http://www.sternwarte.uni-erlangen.de/~grinberg/perm/201403_atel_maxi_hid.pdf">http://www.sternwarte.uni-erlangen.de/~grinberg/perm/201403_atel_maxi_hid.pdf</a></br> 
+ 
+<a href="http://www.sternwarte.uni-erlangen.de/~grinberg/perm/201403_atel_bat_lc.pdf">http://www.sternwarte.uni-erlangen.de/~grinberg/perm/201403_atel_bat_lc.pdf</a></p></P>
+<P ALIGN=CENTER><EM><A HREF="http://www.sternwarte.uni-erlangen.de/~grinberg/perm/201403_cygx1_atel_maxi_bat.pdf"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 10459 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10459> Ongoing radio monitoring of Cyg X-1  with the RATAN-600 radio telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 10322 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10322> Unusual soft X-ray activity of Cygnus X-1 detected with MAXI/GSC </a></TD>
+<TR  valign=top><TD class="rnum" > 9089 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9089> New RATAN-600 data for Cygnus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 7327 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7327> Fermi/LAT observations of Cygnus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 7322 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7322> The current RATAN-600 observations of Cygnus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 7316 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7316> Cyg X-1 transiting into the hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 6344 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6344> Cygnus X-1 has returned to soft state </a></TD>
+<TR  valign=top><TD class="rnum" > 6244 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6244> Title: Cygnus X-1 - a (failed?) state transition </a></TD>
+<TR  valign=top><TD class="rnum" > 6119 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6119> Fermi GBM detection of a rise in Hard X-rays from Cyg X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 6115 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6115> MAXI/GSC detection of a transition back into the hard state in Cygnus X-1 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 6021 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=6021> Cygnus X-1 in the intermediate state </a></TD>
+<TR  valign=top><TD class="rnum" > 5995 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5995> Cygnus X-1 is entering its X-ray hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 3880 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3880> Fermi GBM observes another decrease in hard x-rays from Cyg X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 3802 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3802> FERMI GBM Observes Increase in Hard X-rays from Cyg X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 3636 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3636> Fermi GBM Observes Decrease in Hard X-rays from Cyg X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 3616 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3616> Cygnus X-1 entered the soft state </a></TD>
+<TR  valign=top><TD class="rnum" > 3546 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3546> The RATAN observations of Cygnus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 3535 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3535> Cygnus X-1 radio observations </a></TD>
+<TR  valign=top><TD class="rnum" > 3534 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3534> MAXI/GSC detected a possible hard-to-soft state transition in Cygnus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 3307 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3307> Cyg X-1 entered a transitional state, may be on its way from the soft state back to the hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 2755 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2755> Radio observations of Cyg X-1 in the soft X-ray state </a></TD>
+<TR  valign=top><TD class="rnum" > 2751 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2751> RXTE Monitoring of Cyg X-1 in its current transitional state </a></TD>
+<TR  valign=top><TD class="rnum" > 2734 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2734> Radio and X-ray monitoring of Cygnus X-1 during the recent state change </a></TD>
+<TR  valign=top><TD class="rnum" > 2724 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2724> Swift/XRT observations of Cyg X-1 during state transition </a></TD>
+<TR  valign=top><TD class="rnum" > 2721 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2721> Fermi GBM detects a rapid hard X-ray decline in Cyg X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2715 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2715> AGILE gamma-ray detection of Cygnus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2714 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2714> RXTE-ASM detects the start of a possible state transition in Cygnus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2711 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2711> MAXI/GSC detected a rapid soft X-ray brightening in Cyg X-1 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,167 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12737: X-ray flux ratio changes in the two gravitationally lensed images of the blazar PKS 1830-211 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:38 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12736">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12738">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12737%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">X-ray flux ratio changes in the two gravitationally lensed images of the blazar PKS 1830-211</h1></CENTER>
+<P ALIGN=CENTER>ATel #12737; <EM> <STRONG><A HREF="mailto:joern.wilms@sternwarte.uni-erlangen.de">J. Wilms (Remeis-Observatory and ECAP, D), S. Buson (Wuerzburg, D, UMBC, USA), A. Gokus (Wuerzburg and Remeis-Observatory &amp; ECAP, D), T. C. Cheung (NRL, USA), M. A. Nowak (WUSTL, USA), S. Ciprini (INFN Roma Tor Vergata and ASI, I)</A></STRONG><BR> on <STRONG>8 May 2019; 22:56 UT</STRONG><BR><EM>Credential Certification: Joern Wilms (j.wilms@sternwarte.uni-erlangen.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, AGN, Blazar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>PKS 1830-211 is a blazar at z~2.5 (Lidman et al., 1999, ApJ 514, L57) 
+which is gravitationally lensed by a foreground spiral galaxy at 
+z~0.886 (Wiklind and Combes, 1996, Nature 379, 139, Winn et al., 2005, 
+ApJ 575, 103). The source is currently undergoing a record-setting 
+gamma-ray outburst (ATEL #<A href=https://www.astronomerstelegram.org/?read=12541>12541</A>, #<A href=https://www.astronomerstelegram.org/?read=12601>12601</A>, #<A href=https://www.astronomerstelegram.org/?read=12685>12685</A>, #<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=12705>12705</A> and therein). In 
+order to facilitate broad-band monitoring of the source, we initiated 
+Swift monitoring of the source, which also revealed potential flux 
+variations in the X-rays (ATEL #<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=12696>12696</A>). Enhanced radio flaring (ATEL 
+#<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=12667>12667</A>) and hard X-ray activity (ATEL #<A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=></A><A href=https://www.astronomerstelegram.org/?read=12659>12659</A>) are also seen.</p> 
+ 
+<p>Motivated by the large source brightness, we triggered Chandra DDT 
+observations, which were performed 2018-04-19, 06:55-11:26 UT (12.8ks 
+exposure) and 2018-05-07, 12:25-18:41 UT (18.2ks exposure). To avoid 
+pile up, ACIS-S was operated with the HETGS in the optical path.</p> 
+ 
+<p>Both Chandra images clearly show the two gravitationally lensed images as 
+well as diffuse emission which appears to coincide with the Einstein 
+ring that is seen in the radio (Jauncey et al., 1991, Nature 351, 
+132).</p> 
+ 
+<p>Between the two observations, the northern image decreased in flux and 
+the southern image increased in flux. The count rate ratio 
+(north/south) changed from 1.39&#x00B1;0.09 to 1.03&#x00B1;0.05. These changes 
+are likely due to source intrinsic variability combined with the 26d 
+light travel time delay and gravitational lensing effects (Lovell et 
+al, 1998 ApJ 508, 51).</p> 
+ 
+<p>A preliminary spectral analysis shows slight indications for changes 
+in the absorbing column (see also Dai et al., 2008, ApJ 135, 333), as 
+well as a hardening of the underlying power law continuum.</p> 
+ 
+<p>Further high spatial resolution monitoring of PKS 1830-211 is strongly 
+encouraged.</p> 
+ 
+<p>The scientific results reported in this ATEL are based on 
+observations made with the Chandra X-ray Observatory using Director's 
+Discretionary Time. We thank the Chandra Director's office for 
+granting the time and the CXC for the extra work necessitated by the 
+planning and execution of the observations.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15770 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15770> Fermi-LAT detection of renewed gamma-ray activity from the gravitationally-lensed FSRQ PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 15649 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15649> AGILE detection of gamma-ray activity from the FSRQ PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 13065 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13065> AGILE detection of renewed gamma-ray activity from the FSRQ PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 13030 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13030> Fermi-LAT detection of renewed gamma-ray activity from the gravitationally lensed FSRQ PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 12739 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12739> The brightest radio state of PKS 1830-21 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12737 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12737> X-ray flux ratio changes in the two gravitationally lensed images of the blazar PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 12705 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12705> DAMPE detection of strong variable GeV gamma-ray emission from the FSRQ PKS1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 12696 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12696> Swift follow-up observations of the gamma-ray flaring blazar PKS 1830-211, a gravitationally lensed system  </a></TD>
+<TR  valign=top><TD class="rnum" > 12685 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12685> New gamma-ray flux record from the FSRQ PKS1830-211 detected by AGILE </a></TD>
+<TR  valign=top><TD class="rnum" > 12667 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12667> Strong radio flare emission from the FSRQ PKS 1830-211 detected with the Medicina radio telescope at 8.3 GHz and 25.4 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 12659 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12659> INTEGRAL IBIS detection of PKS 1830-211 during the GeV gamma-ray outburst observed by the Fermi LAT </a></TD>
+<TR  valign=top><TD class="rnum" > 12622 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12622> AGILE detection of a very strong gamma-ray flaring activity from the FSRQ PKS1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 12603 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12603> AGILE detection of the brightest gamma-ray flare ever detected from blazar PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 12601 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12601> Fermi-LAT detection of renewed gamma-ray activity from the gravitationally lensed FSRQ PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 12594 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12594> AGILE detection of renewed gamma-ray flaring activity from the FSRQ PKS1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 12541 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12541> AGILE detection of enhanced gamma-ray activity from the FSRQ PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 12327 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12327> Fermi LAT detection of the brightest ever gamma-ray flare from the FSRQ TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 12293 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12293> Optical flare observed in the flaring gamma-ray QSO TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 12252 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12252> Fermi LAT detection of long-duration enhanced GeV gamma-ray emission of PKS 1830-211 and a flare of TXS 0646-176 </a></TD>
+<TR  valign=top><TD class="rnum" > 12136 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12136> Fermi LAT detection of renewed GeV gamma-ray activity from the gravitationally lensed blazar PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 6361 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6361> Fermi LAT detection of a GeV flare from the gravitationally lensed FSRQ PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 4158 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4158> Fermi LAT detection of renewed GeV gamma-ray activity from the gravitationally lensed blazar PKS 1830-211  </a></TD>
+<TR  valign=top><TD class="rnum" > 2950 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2950> AGILE detection of prolonged gamma-ray activity from the blazar PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 2943 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2943> Fermi LAT detection of an intense GeV flare from the high-redshift and gravitationally lensed blazar PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" > 2242 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2242> AGILE detection of the gamma-ray blazar PKS 1830-211 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

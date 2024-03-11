@@ -1,0 +1,119 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #5347: VLBA Observations of AGN Activity in NGC 2617 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 19:48 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=5346">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=5348">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.5347%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">VLBA Observations of AGN Activity in NGC 2617</h1></CENTER>
+<P ALIGN=CENTER>ATel #5347; <EM> <STRONG><A HREF="mailto:amiodusz@nrao.edu">J. Jencson (Ohio State), Kara Kundert (National Radio Astronomy Observatory), Amy Mioduszewski (National Radio Astronomy Observatory), Adrian Lucy (University of Oklahoma), Jennifer Kadowaki (University of California, Los Angeles), Samuel N. Mellon (Westminster College)</A></STRONG><BR> on <STRONG>30 Aug 2013; 18:20 UT</STRONG><BR><EM>Credential Certification: Michael P. Rupen (mrupen@nrao.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, AGN</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>NGC 2617 is an active galaxy at z=0.0142 (~60 Mpc, 1 mas = 0.3 pc). A strong outburst was discovered by the All Sky Automated Survey for SuperNovae (ASAS-SN) in NGC 2617 at 2013 UT Apr. 10.27. A follow-up optical spectrum indicated a dramatic spectral type change from a Type 1.8 Seyfert to a Type 1 Seyfert within the last decade (Shappee et al. 2013, ATel #<A href=https://www.astronomerstelegram.org/?read=5010>5010</A>). Additional follow-up observations by Swift/BAT (Shappee et al. 2013, ATel #<A href=https://www.astronomerstelegram.org/?read=5059>5059</A>) and INTEGRAL (Tsygankov et al. 2013, ATel #<A href=https://www.astronomerstelegram.org/?read=5103>5103</A>) showed increasing X-ray activity. European VLBI Network observations were carried out on 2013 June 7 and detected compact radio emission with a flux density of 1.5 &plusmn 0.3 mJy at 1.6 GHz positionally coincident with the nucleus of NGC 2617. These data constrained the source size to less than 4 milliarcseconds and implied a lower limit on the brightness temperature of 8.7 &times 10<sup>7</sup> K (Yang et al. 2013, ATel #<A href=https://www.astronomerstelegram.org/?read=5125>5125</A>).</p> 
+ 
+<p>We conducted VLBA observations of the nucleus of NGC 2617 at 5 and 1.7 GHz on 2013 June 29. Radio emission was detected with flux densities of 1.5 &plusmn 0.1 mJy at 5 GHz and 1.6 &plusmn 0.3 mJy at 1.7 GHz, indicating little to no variability since the e-EVN observations in June.  See our naturally weighted detection images <a href="http://www.aoc.nrao.edu/~amiodusz/NGC2617.html">here</a>.  From our measurements we find a spectral index of -0.1 &plusmn 0.7, which is consistent with a flat spectrum. We believe the source is barely resolved at 5 GHz, with a major and minor axis of 2.6 &plusmn .6 mas  and 1.5 &plusmn .2 mas, respectively. Adopting the redshift of the host galaxy, this corresponds to a physical size of ~ 0.8 by 0.5 pc.  However, because the size and position angle of the source is very near to that of the beam, higher resolution observations are required to verify this result.  Utilizing data on our calibration source (J0834-0437) and a well-known check source (J0847-0520), we solved for a position for the nucleus of NGC 2617 of 08:35:38.7845 right ascension and -04:05:17.802 declination (J2000).  Further observations at higher frequencies to achieve better resolution and improved measurements of the spectral index are encouraged.</p> 
+ 
+<p>We would like to thank Vivek Dhawan for his invaluable contributions and guidance along the course of this observing project. We also thank NRAO for granting us the time for the this observation, and the observatory crew.  This research was supported by the National Science Foundation under Grant No. ATM-1062154.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://www.aoc.nrao.edu/~amiodusz/NGC2617.html"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16324 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16324> The Changing Look AGN NGC 2617 is in the deepest low state </a></TD>
+<TR  valign=top><TD class="rnum" > 11703 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11703> NGC 2617 brightens again after long very low state  </a></TD>
+<TR  valign=top><TD class="rnum" > 9050 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9050> New outburst of NGC 2617 </a></TD>
+<TR  valign=top><TD class="rnum" > 9030 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9030> Changing-type Seyfert NGC 2617 brightens again </a></TD>
+<TR  valign=top><TD class="rnum" > 9015 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9015> The changing-type Seyfert NGC 2617 remains in a high state </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 5347 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=5347> VLBA Observations of AGN Activity in NGC 2617 </a></TD>
+<TR  valign=top><TD class="rnum" > 5125 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5125> e-EVN detection of AGN activity in NGC 2617 </a></TD>
+<TR  valign=top><TD class="rnum" > 5103 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5103> INTEGRAL sees brightening of NGC 2617  </a></TD>
+<TR  valign=top><TD class="rnum" > 5059 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5059> Swift Monitoring of the AGN Outburst in NGC2617: Significant X-ray and UV Brightening </a></TD>
+<TR  valign=top><TD class="rnum" > 5039 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5039> Swift XRT and UVOT Observations of an Outburst in NGC 2617 </a></TD>
+<TR  valign=top><TD class="rnum" > 5010 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5010> ASAS-SN Discovery of a Strong AGN Outburst and Dramatic Seyfert Type Change in NGC 2617 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

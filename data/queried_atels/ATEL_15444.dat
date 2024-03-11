@@ -1,0 +1,143 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15444: NICER discovers 314 Hz pulsations from MAXI J1957+032 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:04 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15443">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15445">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15444%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NICER discovers 314 Hz pulsations from MAXI J1957+032</h1></CENTER>
+<P ALIGN=CENTER>ATel #15444; <EM> <STRONG><A HREF="mailto:masonng@mit.edu">M. Ng (MIT), P. M. Bult, K. C. Gendreau, Z. Arzoumanian (NASA/GSFC), A. Sanna (University of Cagliari), W. C.G. Ho (Haverford), S. Guillot (IRAP/CNRS), G. K. Jaisawal (DTU Space), T. Guver (Istanbul Univ.), D. Chakrabarty (MIT), on behalf of the NICER team </A></STRONG><BR> on <STRONG>19 Jun 2022; 20:19 UT</STRONG><BR><EM>Credential Certification: Mason Ng (masonng@mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Neutron Star, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15446">15446</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15448">15448</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15456">15456</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15457">15457</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15460">15460</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15462">15462</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15466">15466</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>MAXI/GSC reported the detection of a faint X-ray transient in the direction of and likely associated with MAXI J1957+032 (ATel #<A href=https://www.astronomerstelegram.org/?read=15440>15440</A>). NICER proceeded to begin raster scan observations near the MAXI coordinates, finding a source position that is consistent with the Chandra coordinates of MAXI J1957+032 obtained during the previous outburst of the source in 2016 (ATel #<A href=https://www.astronomerstelegram.org/?read=9591>9591</A>): R.A. = 299.162950 deg. and Dec. = 3.445461 deg. (J2000). NICER collected a 1.3 ks pointed observation at these coordinates starting on 2022-06-19 14:54:14 UTC. 
+ 
+<p> 
+Coherent pulsation searches over 0.3-10.0 keV with a Fourier power spectrum and acceleration searches yielded a significant (over 10 sigma, single-trial) signal at 313.6 Hz. The acceleration search also yielded a weaker (2 sigma) signal at the second harmonic frequency of 627.2 Hz.  
+ 
+<p> 
+A broadband 0.4-10.0 keV spectral analysis found that an absorbed power law and disk blackbody provided a good fit, with a chi-squared value of 158 for 109 degrees of freedom. We find an absorption column density of nH = 0.072 (-0.011, +0.013) &times; 10<sup>22</sup>cm<sup>-2</sup>, a photon index of 1.32 (-0.16, +0.13), and an inner disk temperature of 0.79 (-0.02, +0.02) keV. This translates to a 0.3-10.0 keV absorbed flux of 2.57 (-0.07, +0.02) &times; 10<sup>-10</sup> erg/s/cm<sup>-2</sup> and an unabsorbed flux of about 2.8 &times; 10<sup>-10</sup> erg/s/cm<sup>-2</sup>. Uncertainties are reported at 90% confidence. 
+ 
+<p> 
+NICER will continue to observe MAXI J1957+032. We encourage further observations of this source with other observatories.  
+ 
+<p> 
+NICER is a 0.2-12 keV X-ray telescope operating on the International Space Station. The NICER mission and portions of the NICER science team activities are funded by NASA.  
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15466 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15466> Optical non-detection of MAXI J1957+032 with LCO </a></TD>
+<TR  valign=top><TD class="rnum" > 15462 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15462> MeerKAT radio non-detection of the accreting millisecond X-ray pulsar MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 15460 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15460> Swift/XRT non-detection of the X-ray transient MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 15457 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15457> Swift detects rapid outburst decay from MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 15456 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15456> NICER discovers the ultracompact binary orbit of MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 15455 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15455> ZTF observations of AMXP MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 15448 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15448> Optical observations of the Accreting Millisecond X-ray Pulsar MAXI J1957+032 with LCO </a></TD>
+<TR  valign=top><TD class="rnum" > 15446 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15446> Swift Observations of MAXI J1957+032 during its 2022 outburst </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15444 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15444> NICER discovers 314 Hz pulsations from MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 15440 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15440> MAXI/GSC detection of the X-ray transient MAXI J1957+032 (J1956+035) </a></TD>
+<TR  valign=top><TD class="rnum" > 13946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13946> MAXI/GSC detection of a possible new short X-ray transient MAXI J1216-655 </a></TD>
+<TR  valign=top><TD class="rnum" > 9649 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9649> SALT observations of the optical counterpart of MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 9591 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9591> Chandra Localization of the X-ray Transient MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 9572 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9572> Swift observations confirm a bright new outburst of MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 9565 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9565> MAXI/GSC detection of renewed activity of the short X-ray transient MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 8529 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8529> Recent short-term X-ray activity of MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 8197 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8197> Spectroscopy of the optical counterpart of MAXI J1957+032 (=IGR J19566+0326) </a></TD>
+<TR  valign=top><TD class="rnum" > 8149 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8149> Optical observations of MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 8146 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8146> Swift observations confirm new outburst of MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 8143 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8143> MAXI/GSC detection of a new X-ray brightening of MAXI J1957+032/IGR J19566+0326 </a></TD>
+<TR  valign=top><TD class="rnum" > 7524 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7524> IGR J19566+0326: GROND optical/near-IR counterpart discovery </a></TD>
+<TR  valign=top><TD class="rnum" > 7520 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7520> A quick outburst decay from IGRJ19566+326 </a></TD>
+<TR  valign=top><TD class="rnum" > 7506 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7506> New hard X-ray source IGRJ19566+0326 discovered with INTEGRAL  </a></TD>
+<TR  valign=top><TD class="rnum" > 7504 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7504> MAXI/GSC detection of a faint X-ray transient MAXI J1957+032 </a></TD>
+<TR  valign=top><TD class="rnum" > 6012 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6012> MAXI/GSC detection of an X-ray enhancement of MAXI J0243-582 (= BL Lac object BZB J0244-5819) </a></TD>
+<TR  valign=top><TD class="rnum" > 5946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5946> MAXI J1930+093: Likely a flare of the BL Lac 2FGL J1931.1+0938 </a></TD>
+<TR  valign=top><TD class="rnum" > 5943 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5943> MAXI/GSC detection of an X-ray transient MAXI J1930+093 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

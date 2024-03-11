@@ -1,0 +1,114 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14552: INTEGRAL hard X-ray constrains on the new X-ray transient Swift J174038.1-273712 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:35 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14551">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14553">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14552%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">INTEGRAL hard X-ray constrains on the new X-ray transient Swift J174038.1-273712</h1></CENTER>
+<P ALIGN=CENTER>ATel #14552; <EM> <STRONG><A HREF="mailto:vito.sguera@inaf.it"> V. Sguera (INAF-OAS Bologna, Italy), L. Sidoli (INAF-IASF MIlano, Italy), E. Kuulkers (ESA/ESTEC, Noordwijk, Netherlands) on behalf of the Galactic bulge monitoring team</A></STRONG><BR> on <STRONG>15 Apr 2021; 13:04 UT</STRONG><BR><EM>Credential Certification: Vito Sguera (sguera@iasfbo.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14626">14626</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Swift J174038.1-273712 is a new X-ray transient recently discovered during  
+the Swift Bulge Survey (ATel #<A href=https://www.astronomerstelegram.org/?read=14536>14536</A>) on 9 April 2021, when the source was detected at a flux level equal to about 3 x 10<sup>-11</sup> erg cm<sup>-2</sup> s<sup>-1</sup> (0.5-10 keV). Follow-up observations were performed with NICER approximately 19 hours later (ATel #<A href=https://www.astronomerstelegram.org/?read=14545>14545</A>) and with Neil Gehrels Swift 5 days  later (ATel #<A href=https://www.astronomerstelegram.org/?read=14550>14550</A>). In particular, the latter Neil Gehrels Swift observation measured a flux smaller by less than a factor of 2 over 5 days, suggesting that  the transient activity had already reached its peak but that it was not rapidly decaying (ATel #<A href=https://www.astronomerstelegram.org/?read=14550>14550</A>). 
+<p></p> 
+The sky region of Swift J174038.1-273712 was covered by INTEGRAL observations of the Galactic Center region carried out from 8 April 2021 at 23:04 UTC to 12 April 2021 at 12:59 UTC, for a total on source exposure time of about 8.5 ks. Swift J174038.1-273712 was not detected in the energy bands 25-60 keV and 60-100 keV; the inferred 3 sigma upper limits are of the order of 6 mCrab or 5.4 x 10<sup>-11</sup> erg cm<sup>-2</sup> s<sup>-1</sup> (25-60 keV) and 16 mCrab or 7.8 x 10<sup>-11</sup> erg cm<sup>-2</sup> s<sup>-1</sup> (60-100 keV). Assuming a source distance of 8 kpc, the 25-60 keV upper limit implies a relatively low luminosity (i.e. smaller than 4 x 10<sup>35</sup> erg  s<sup>-1</sup>). Clearly, INTEGRAL did not detect any bright hard X-ray activity from the transient source; our measured flux upper limits and the fluxes reported in other ATels (#<A href=https://www.astronomerstelegram.org/?read=14536>14536</A>, #<A href=https://www.astronomerstelegram.org/?read=14545>14545</A>,  
+#<A href=https://www.astronomerstelegram.org/?read=14550>14550</A>) are not compatible with standard bright outburst X-ray activity (i.e. Lx about 10<sup>36</sup> erg  s<sup>-1</sup> or more) from both Low Mass X-ray binaries and High Mass X-ray binaries. Conversely, they are more typical of the so-called Very Faint X-ray Transients.  
+<p></p> 
+In order to constrain possible transient activity from the source that may have occurred before its discovery with Swift, we considered preceding INTEGRAL observations of the sky region. Swift J174038.1-273712 was in the INTEGRAL field of view during Galactic Center region observations performed from 2 April 2021 at 06:32 UTC to 3 April 2021 at 05:08 UTC (3.3 ks on source exposure). No detection was achieved, with inferred 3 sigma upper limits of the order of 10 mCrab or 8.7 x 10<sup>-11</sup> erg cm<sup>-2</sup> s<sup>-1</sup>  (25-60 keV) and 24 mCrab or 1.2 x 10<sup>-10</sup> erg cm<sup>-2</sup> s<sup>-1</sup> (60-100 keV). </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14626 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14626> VVV near-IR observations of the X-ray transient Swift J174038.1-273712 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14552 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14552> INTEGRAL hard X-ray constrains on the new X-ray transient Swift J174038.1-273712 </a></TD>
+<TR  valign=top><TD class="rnum" > 14550 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14550> Swift Bulge Survey: Follow-up observations of the transient source Swift J174038.1-273712 </a></TD>
+<TR  valign=top><TD class="rnum" > 14545 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14545> NICER observations the new X-ray transient SWIFT J174038.1-273712 </a></TD>
+<TR  valign=top><TD class="rnum" > 14536 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14536> Swift Bulge Survey: Discovery of a new X-ray transient, Swift J174038.1-273712 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

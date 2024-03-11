@@ -1,0 +1,112 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #11222: AGILE observations of gamma-ray emission from the blazar PKS B1424-418 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:51 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=11221">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=11223">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel11222%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">AGILE observations of gamma-ray emission from the blazar PKS B1424-418</h1></CENTER>
+<P ALIGN=CENTER>ATel #11222; <EM> <STRONG><A HREF="mailto:carlotta.pittori@ssdc.asi.it">A. Ursi, M. Cardillo (INAF/IAPS), C. Pittori (SSDC and INAF/OAR), M. Tavani (INAF/IAPS, and Univ. Roma Tor Vergata), F. Verrecchia, F. Lucarelli (SSDC and INAF/OAR), S. Vercellone (INAF/OA-Brera), A. Bulgarelli (INAF/IASF-Bo), N. Parmiggiani (INAF/IASF-Bo), G. Piano (INAF/IAPS), V. Fioretti, N. Parmiggiani (INAF/IASF-Bo), M. Pilia (INAF/OA-Cagliari), I. Donnarumma (ASI), F. Gianotti, M. Trifoglio (INAF/IASF-Bo), A. Giuliani, S. Mereghetti, P. Caraveo, F. Perotti (INAF/IASF-Mi), A. Chen (Wits University), A. Argan, E. Costa, E. Del Monte, Y. Evangelista, M. Feroci, F. Lazzarotto, I. Lapshov, L. Pacciani, P. Soffitta, S. Sabatini, V. Vittorini (INAF/IAPS), G. Pucella, M. Rapisarda (ENEA-Frascati), G. Di Cocco, F. Fuschino, M. Galli, C. Labanti, (INAF/IASF-Bo), M. Marisaldi (INAF/IASF-Bo and Bergen University), A. Pellizzoni, A. Trois (INAF/OA-Cagliari), G. Barbiellini, E. Vallazza (INFN Trieste), F. Longo (Univ. Trieste and INFN Trieste), A. Morselli, P. Picozza (INFN and Univ. Roma Tor Vergata), M. Prest (Univ. dell&#39;Insubria), P. Lipari, D. Zanello (INFN and Univ. Roma Sapienza), P. W. Cattaneo, A. Rappoldi (INFN Pavia), A. Ferrari (Univ. Torino and CIFS), F. Paoletti (East Windsor RSD Hightstown and INAF/IAPS), A. Antonelli (SSDC), S. Colafrancesco (INAF/OAR and Wits University), P. Giommi, L. Salotti, G. Valentini, and F. D&#39;Amico (ASI)</A></STRONG><BR> on <STRONG>24 Jan 2018; 19:02 UT</STRONG><BR><EM>Credential Certification: Carlotta Pittori (carlotta.pittori@asdc.asi.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Gamma Ray, AGN, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11235">11235</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>AGILE is detecting a gamma-ray emission above 100 MeV from a source consistent with the Flat Spectrum Radio Quasar PKS B1424-418 (also known as 3FGL J1427.9-4206 and BZQ J1427-4206) at z=1.52. 
+<p> 
+For a two-day integration, from 2018-01-22 09:50 UT to 2018-01-24 09:50 UT, a maximum likelihood analysis yields a detection at a significance level above 5 sigma, and a flux F = (2.9 +/- 0.9) x 10-6 ph/cm^2/s (E > 100 MeV).  
+<p> 
+The AGILE-GRID detection was obtained while AGILE is observing in spinning mode, surveying a large fraction of the sky each day. The source can be monitored with the public mobile application "AGILEScience" developed by the AGILE Team, available for both Android and iOS devices. 
+<p> 
+Multifrequency observations of PKS B1424-418 are strongly encouraged. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11235 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11235> Exceptional NIR flare in gamma-ray loud FSRQ PKS B1424-418 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 11222 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=11222> AGILE observations of gamma-ray emission from the blazar PKS B1424-418 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

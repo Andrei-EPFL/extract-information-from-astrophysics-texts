@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2671: Swift/XRT detection of an X-ray flare and jet emission from Cir X-1 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:24 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2670">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2672">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2671%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT detection of an X-ray flare and jet emission from Cir X-1</h1></CENTER>
+<P ALIGN=CENTER>ATel #2671; <EM> <STRONG><A HREF="mailto:akong@phys.nthu.edu.tw">A. K.H. Kong (NTHU, Taiwan), Y.-J. Yang (Amsterdam)</A></STRONG><BR> on <STRONG>12 Jun 2010; 22:05 UT</STRONG><BR><EM>Credential Certification:  Albert Kong (akong@phys.nthu.edu.tw)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=2674">2674</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+Following the detection of a brightening and several X-ray bursts of Cir X-1 (ATel #<A href=https://www.astronomerstelegram.org/?read=2608>2608</A>,#<A href=https://www.astronomerstelegram.org/?read=2643>2643</A>,#<A href=https://www.astronomerstelegram.org/?read=2650>2650</A>,#<A href=https://www.astronomerstelegram.org/?read=2651>2651</A>,#<A href=https://www.astronomerstelegram.org/?read=2653>2653</A>; Linares et al. arXiv:1006.1379), the source has returned to low flux level since June based on observations taken with RXTE/ASM and MAXI/GSC. We examined the Swift/XRT imaging mode data taken on 2010 June 6 and June 10. On June 6 (at orbital phase 0.8; defined by Stewart et al. 1993), the 0.3-10 keV XRT count rate of Cir X-1 is about 0.07 c/s while it brightened to 0.8 c/s on June 10 (at phase 0.03). By comparing with the single-orbit 1.5-20 keV MAXI/GSC data, the source intensity varied only by a factor of 2 between the two periods. We therefore conclude that the Swift observation on June 10 was taken during a short flaring. It is worth noting that radio flares are common during zero phase (Stewart et al. 1993). The energy spectrum during the flaring can be best described by an absorbed two-blackbody model with N_H=(4.3+/-1.4)e22 cm^-2, kT_1=0.14+/-0.04 keV, and kT_2=1.36+/-0.17 keV. The 2-10 keV unabsorbed flux is 8.3e-11 erg/s/cm^2.  
+  
+<p>The Swift/XRT image taken on June 6 clearly shows an extended X-ray emission around Cir X-1 (see <a href='http://www.astr.nthu.edu.tw/download/cirx1.pdf'> Figure 1</a>). In particular, two extended structures are located along the southeast and northwest direction, at a distance of 30 arcsec from Cir X-1. Both features are consistent with the X-ray jets detected by previous Chandra HETGS and HRC-I observations (Heinz et al. 2007; Soleri et al. 2009). The X-ray knot along the northeast direction reported in Soleri et al. (2009) is also evident. We further examined a recent 100ks Chandra ACIS-S image taken on 2009 May 1; the jet emission is clearly detected and is roughly consistent with the Swift data (see <a href='http://www.astr.nthu.edu.tw/download/cirx1.pdf'> Figure 1</a>). For the data taken at much higher flux level (May 29 and June 10), while the extended X-ray emission is evident, the jet features are not clear presumably due to the bright central source. It is also possible that the jets quench during X-ray high state.  
+  
+<p>On 2010 June 12 (at phase 0.16), the XRT count rate of Cir X-1 increased dramatically to 14 c/s. This suggests that Cir X-1 may be re-brightening. We encourage multi-wavelength observations to monitor the evolution of the jet emission.  
+
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://www.astr.nthu.edu.tw/download/cirx1.pdf">Swift and Chandra images of Cir X-1</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13557 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13557> SRG/eROSITA observations of a bright X-ray outburst from Circinus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 9547 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9547> Swift-XRT detected a new outburst of Cir X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 4661 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4661> MAXI/GSC detection of X-ray brightening of Cir X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 3505 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3505> Swift/BAT reports renewed activity from Cir X-1  </a></TD>
+<TR  valign=top><TD class="rnum" > 2699 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2699> Radio brightening of Circinus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2674 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2674> X-ray re-brightening of Cir X-1 confirmed by MAXI/GSC </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2671 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2671> Swift/XRT detection of an X-ray flare and jet emission from Cir X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2653 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2653> Conclusive evidence of Cir X-1 as an accreting neutron star </a></TD>
+<TR  valign=top><TD class="rnum" > 2651 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2651> Swift-XRT detects X-ray burst from Circinus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2650 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2650> Swift observations of Circinus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2643 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2643> RXTE detects X-ray bursts from Circinus X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 2608 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2608> MAXI/GSC detects X-ray brightening of Cir X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 1037 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1037> e-VLBI detection of Circinus X-1 at 1.6 and 8.4 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 985 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=985> Circinus X-1 -- Return to high radio flaring state </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,152 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #9125: SCP16L01: discovery of an unusual transient in MOO-J1142 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:46 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=9124">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=9126">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.9125%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">SCP16L01: discovery of an unusual transient in MOO-J1142</h1></CENTER>
+<P ALIGN=CENTER>ATel #9125; <EM> <STRONG><A HREF="mailto:kboone@berkeley.edu">Kyle Boone (UC Berkeley), Greg Aldering (LBNL), Rahman Amanullah (Stockholm), Kyle Barbary (LBNL), Hans Boehringer (MPI), Mark Brodwin (Missouri - Kansas City), Carlos Cunha (Stanford), Susana E. Deustua (STSCI), Sam Dixon (UC Berkeley), Peter Eisenhardt (JPL), Rene Fassbender (INAF, OA Roma), Andrew S. Fruchter (STSCI), Michael Gladders (Chicago), Anthony H. Gonzalez (Florida), Ariel Goobar (Stockholm), Brian Hayden (LBNL), Hendrik Hildebrandt (Bonn, Argelander), Matt Hilton (KwaZulu-Natal), Henk Hoekstra (Leiden), Isobel Hook (Lancaster), Xiaosheng Huang (UC Berkeley), Dragan Huterer (Michigan), Myungkook J. Jee (UC Davis), Alex G. Kim (LBNL), Marek Kowalski (Humboldt), Chris Lidman (AAO), Eric Linder (LBNL), Kyle Luther (UC Berkeley), Joshua Meyers (Stanford), Adam Muzzin (Cambridge), Jakob Nordin (Humboldt), Reynald Pain (LPNHE), Saul Perlmutter (UC Berkeley), Johan Richard (CRAL), Piero Rosati (Ferrara), Eduardo Rozo (Stanford), David Rubin (STSCI), Eli S. Rykoff (Stanford), Joana S. Santos (OA Arcetri), Clare M. Saunders (UC Berkeley), Caroline Sofiatti (UC Berkeley), Anthony L. Spadafora (LBNL), Spencer Adam Stanford (UC Davis), Daniel Stern (JPL), Nao Suzuki (IPMU), Tracy Webb (McGill), Risa H. Wechsler (Stanford), Steven C. Williams (Lancaster), Jon Willis (Victoria), Gillian Wilson (UC Riverside), Michael Yen (UC Berkeley)</A></STRONG><BR> on <STRONG>8 Jun 2016; 02:13 UT</STRONG><BR><EM>Credential Certification: Kyle Boone (kboone@berkeley.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Infra-Red, Optical, Supernovae, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We report the discovery of an unusual transient found while monitoring the 
+galaxy cluster MOO-J1142 (z = 1.19) for type Ia supernovae. This transient 
+(named SCP16L01) was discovered with cadenced observations from the Hubble 
+Space Telescope (HST) using the Wide Field Camera 3 (WFC3) instrument as part 
+of the See Change program (HST GO: 13677, 14327; PI: Perlmutter). The transient 
+was discovered on March 10th, 2016 with imaging in the F814W, F105W and F140W 
+filters, with a brightness of 25.47 +/- 0.09 mag AB in the F105W filter.</p> 
+ 
+<p>Additional imaging was taken on both April 14th, 2016 and May 15th, 2016. 
+The transient declined rapidly in the F814W (e-folding time of 21 observer 
+days), while simultaneously brightening by a factor of 1.7 in F140W over the 67 
+observer days between the first and last observations. The AB magnitudes in 
+each of the filters measured using forward modeling photometry are shown in the 
+following table:</p> 
+ 
+<table border=â1â> 
+<tr> 
+<td>MJD</td> 
+<td>F814W</td> 
+<td>F105W</td> 
+<td>F140W</td> 
+</tr> 
+<tr> 
+<td>57457.7</td> 
+<td>25.18 +/- 0.19</td> 
+<td>25.47 +/- 0.09</td> 
+<td>26.01 +/- 0.13</td> 
+</tr> 
+<tr> 
+<td>57492.5</td> 
+<td>26.79 +/- 0.87</td> 
+<td>25.93 +/- 0.12</td> 
+<td>25.74 +/- 0.09</td> 
+</tr> 
+<tr> 
+<td>57523.5</td> 
+<td>&lt 27.04 (1 sigma limit)</td> 
+<td>26.20 +/- 0.16</td> 
+<td>25.43 +/- 0.08</td> 
+</tr> 
+</table> 
+ 
+<p>A machine readable table, cutouts, and plots of the lightcurve can be found 
+at <a href="http://supernova.lbl.gov/seechange/SCP16L01/">http://supernova.lbl.gov/seechange/SCP16L01/</a>. 
+There is no host detected in the reference images, with 3-sigma limiting 
+magnitudes of 26.5, 27.7 and 27.7 for the F814W, F105W and F140W filters 
+respectively. The redshift of SCP16L01 is not known, and we do not know where 
+it is relative to the cluster. The transient is 0.6 arcminutes from the core of 
+the cluster. The J2000 coordinates for SCP16L01 are 11:42:44.88 
++15:27:51.72.</p> 
+ 
+<p>The See Change collaboration has no cadenced visits remaining on this field. 
+Additional external observations are encouraged, but they will be very 
+challenging.</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://supernova.lbl.gov/seechange/SCP16L01/">Additional data for SCP16L01</A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

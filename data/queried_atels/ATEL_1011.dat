@@ -1,0 +1,123 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1011: Swift X-ray flux limits for the recent novae V1280 and V1281 Sco </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:31 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1010">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1012">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1011%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift X-ray flux limits for the recent novae V1280 and V1281 Sco</h1></CENTER>
+<P ALIGN=CENTER>ATel #1011; <EM> <STRONG><A HREF="mailto:julo@star.le.ac.uk">J P Osborne, K Page (Leicester), S Starrfield, J-U Ness (Arizona State), J Krautter (Heidelberg), M Bode (Liverpool John Moores), M Orio (INAF, Padova), G Schwarz (West Chester), T O'Brien (Manchester), T Belloni (INAF, Brera)</A></STRONG><BR> on <STRONG>23 Feb 2007; 17:22 UT</STRONG><BR><EM>Credential Certification:  Julian P Osborne (julo@star.le.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Nova</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=2063">2063</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+Swift observed V1280 Sco and V1281 Sco shortly after their discovery by Nakamura & Sakurai (IAUC #<a href="http://cfa-www.harvard.edu/iauc/08800/08803.html"> 8803 </a>) and by Nakamura & Nakano (IAUC #<a href="http://cfa-www.harvard.edu/iauc/08800/08810.html"> 8810 </a>), respectively. No X-ray flux was detected in either case.  
+ 
+
+<P>  
+V1280 Sco was observed by Swift at 21-Feb-2007 12:17 UT for 1.0 ksec, this was 16.7 days after discovery and ~2.5 days from visual maximum. Because of the brightness of this object at the time (www.aavso.org V~4.7), the UVOT filter wheel was set to the blank position. The X-ray telescope was set to observe in Windowed Timing mode (resolution = 1.8 msec) to minimise the effects of optical light in the on-board X-ray event recognition process. The one-dimensional nature of WT mode data reduces the sensitivity of the XRT to faint point sources however. V1280 Sco was not detected, we derive a 3-sigma upper limit to the 0.3-10 keV WT grade 0-2 count rate of 26 c/ks. Assuming an optically thin thermal spectrum with kT=10 keV absorbed by NH=1x10^20 cm^-2, this corresponds to an unabsorbed 0.3-10 keV flux of <1.7x10^-12 erg/cm^2/s and a luminosity limit at 1 kpc of L<2.9x10^32 erg/s.  
+ 
+
+<P>  
+V1281 Sco was observed by Swift at 22-Feb-2007 17:20 UT for 3.9 ksec, this was 2.9 days after discovery. This object was at V~9-10 at the time (www.aavso.org), the UVOT UV grism was used and the XRT was in its normal Photon Counting mode. V1281 was not detected, we derive a 3-sigma upper limit to the 0.3-10 keV PC grade 0-12 count rate of 0.87 c/ks. Assuming an optically thin thermal spectrum with kT=10 keV absorbed by NH=1x10^20 cm^-2, this corresponds to a 0.3-10 keV flux of <5.0x10^-14 erg/cm^2/s and a luminosity limit at 1 kpc of L<6.1x10^30 erg/s.  
+ 
+
+<P>  
+The luminosity limits we derive, while admittedly uncertain because of the unknown distances, are orders of magnitude below the luminosity of 4.5x10^34 erg/s measured from V382 Vel at 20.5 days by Mukai & Ishida (ApJ, 551, 1024, 2001). RXTE has also measured an X-ray flux limit for V1280 Sco (Swank 2007, ATEL #<A href=https://www.astronomerstelegram.org/?read=1010>1010</A>).  
+ 
+
+<P>  
+We acknowledge with thanks the variable star observations from the AAVSO International Database contributed by observers worldwide and used in this research. We thank the Swift PI, Neil Gehrels, the Swift science team, and the Swift mission operations team for their support of these observations. 
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 2063 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2063> The first X-ray detection of the dust-forming C-rich nova V1280 Sco </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1011 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1011> Swift X-ray flux limits for the recent novae V1280 and V1281 Sco </a></TD>
+<TR  valign=top><TD class="rnum" > 1010 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1010> RXTE PCA Upper Limit on X-Ray Flux from V1280 Sco </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

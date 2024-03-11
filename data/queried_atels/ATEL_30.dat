@@ -1,0 +1,138 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #30: RXTE/ASM observations of new SGR 1627-41 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 16:55 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=29">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=31">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel...30%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">RXTE/ASM observations of new SGR 1627-41</h1></CENTER>
+<P ALIGN=CENTER>ATel #30; <EM> <STRONG><A HREF="mailto:dasmith@space.mit.edu">D. A. Smith &amp; A. M. Levine (MIT)</A></STRONG><BR> on <STRONG>19 Jun 1998; 19:16 UT</STRONG><BR><EM>Credential Certification:  Donald A. Smith (dasmith@space.mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Soft Gamma-ray Repeater, Supernova Remnant</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+Although the ASM did not observe any of the BATSE-detected events from
+SGR 1627-41, during the interval from Jun 15 to Jun 19, three short
+(<~1 s) burst events were detected in SSC 3 at May 17.943917,
+17.954243, and 18.010803 (UTC).
+ 
+During the first event, the original BATSE location (ATEL #<A href=https://www.astronomerstelegram.org/?read=29>29</A>) was
+outside the FOV of the ASM.  The full width of the FOV of SSC 3 during
+the first event restricts the range of declination values along the
+IPN annulus (GCN #<A href=http://gcn.nasa.gov/circulars/115>115</A>) between -44.4 and -56.4 degrees.  This is fully
+consistent with the revised BATSE position reported in GCN #<A href=http://gcn.nasa.gov/circulars/113>113</A>.
+ 
+Due to low signal-to-noise, our standard cross-correlation technique
+was unable to isolate these events in our position data, but given the
+IPN annulus, we were able to search along it for a best-fit location.
+We find a minimum reduced chi-squared at R.A. = 16h35m50s, Decl.=
+-47o32' for event 1 and R.A. = 16h35m50s, Decl.= -47o39' for event 2
+(1-sigma error of 4' in Decl. in both cases).  Both positions are
+consistent with the location of the SNR (g337.0-0.1) mentioned in
+GCN #<A href=http://gcn.nasa.gov/circulars/113>113</A>.
+ 
+If we assume these bursts are coming from SNR G337.0-0.1, we can use
+its location to measure the burst fluxes:
+ 
+Event           Fluence                 Peak Flux (2-12 keV)
+                (10^{-7} erg/cm^2)      (10^{-7} erg/cm^2/s)
+        1.5-3    3-5    5-12 kev        (1-s averages)
+ 
+1       <0.6    <0.4    2.1 (+- 0.3)            1.1
+2       <0.8    <0.4    2.9 (+- 0.5)            2.8
+ 
+Upper limits are 2-sigma.  We do not yet have pointing information for
+the observation of the third burst.
+
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 30 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=30> RXTE/ASM observations of new SGR 1627-41 </a></TD>
+<TR  valign=top><TD class="rnum" > 29 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=29> BATSE Discovery of Previously Unknown Soft Gamma-ray Repeater SGR1627-41 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

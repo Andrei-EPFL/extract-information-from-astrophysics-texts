@@ -1,0 +1,118 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15133: eRASSU J050810.4-660653 in the LMC: Discovery of X-ray pulsations with XMM-Newton and NuSTAR </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:54 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15132">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15134">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15133%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">eRASSU J050810.4-660653 in the LMC: Discovery of X-ray pulsations with XMM-Newton and NuSTAR</h1></CENTER>
+<P ALIGN=CENTER>ATel #15133; <EM> <STRONG><A HREF="mailto:fwh@mpe.mpg.de">F. Haberl (MPE), A. Salganik (St. Petersburg State University, IKI), C. Maitra (MPE), V. Doroshenko, L. Ducci (IAAT Tuebingen), D. Kaltenbrunner (MPE), I. Kreykenbohm (Remeis-Observatory/ECAP, FAU Erlangen), A. Lutovinov (IKI), P. Maggi (Universite de Strasbourg), I. Mereminskiy, S. Molkov (IKI), A. Rau (MPE), A. Semena (IKI), S. Tsygankov (IKI, University of Turku), G. Vasilopoulos (Universite de Strasbourg), P. Weber, J. Wilms (Remeis-Observatory/ECAP, FAU Erlangen)</A></STRONG><BR> on <STRONG>22 Dec 2021; 21:05 UT</STRONG><BR><EM>Credential Certification: Frank Haberl (fwh@mpe.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>eRASSU J050810.4-660653 is a new Be/X-ray binary in the LMC, which was discovered during the beginning of the first all-sky survey of the eROSITA instrument on board the Russian/German Spektrum-Roentgen-Gamma (SRG) mission (ATel#<A href=https://www.astronomerstelegram.org/?read=13609>13609</A>). During the end of the second survey (eRASS2) the source was bright again and we triggered one of our anticipated target of opportunity (TOO) observations with XMM-Newton.  
+<br><br> 
+The XMM-Newton observation was performed on 17 Dec, 2020 for a total exposure of about 32 ks. The derived X-ray source position of RA (J2000) = 05:08:09.99, DEC (J2000) = -66:06:51.6 with an estimated uncertainty of 0.5" radius (including systematics) is within 0.6" of the position of the proposed optical counterpart. 
+<br><br> 
+A power spectrum of the EPIC-pn data revealed X-ray pulsations with a period of about 40.6 s, together with five harmonics. Using a Bayesian approach (Gregory & Loredo 1996) we determined the fundamental period to 40.60254(8) s. The pulse profile is characterized by a deep narrow dip which causes the large number of harmonics and a pulsed fraction of about 25%. 
+<br><br> 
+During the ongoing all-sky survey we have detected an enhanced X-ray activity from the source with the Mikhail Pavlinsky ART-XC telescope. The source was registered on 16-17 Dec, 2021 at the level of ~2 mCrab (3&times;10<sup>-11</sup> erg cm<sup>-2</sup> s<sup>-1</sup>) 
+in the 4-12 keV band. For LMC distance this corresponds to a luminosity of about 10<sup>37</sup> erg s<sup>-1</sup>, that is an order of magnitude higher, than at the moment of its discovery with eROSITA in 2019 (ATel#<A href=https://www.astronomerstelegram.org/?read=13609>13609</A>). 
+<br><br> 
+We have triggered a NuSTAR TOO observation, which allowed us to independently detect the pulse period at ~40.578 s, a value similar to that measured one year ago. The spectrum is typical for X-ray pulsars and could be described by a cutoff power-law. 
+<br><br> 
+We are grateful to the NuSTAR team for approving and rapid scheduling of the follow-up observation.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15133 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15133> eRASSU J050810.4-660653 in the LMC: Discovery of X-ray pulsations with XMM-Newton and NuSTAR </a></TD>
+<TR  valign=top><TD class="rnum" > 13650 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13650> X-ray pulsations from the recently discovered Be/X-ray binary eRASSU J052914.9-662446 in the LMC </a></TD>
+<TR  valign=top><TD class="rnum" > 13610 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13610> eRASSU J052914.9-662446: SRG/eROSITA discovery of a second Be/X-ray binary in the LMC </a></TD>
+<TR  valign=top><TD class="rnum" > 13609 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13609> eRASSU J050810.4-660653: SRG/eROSITA discovery of a new Be/X-ray binary in the LMC </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

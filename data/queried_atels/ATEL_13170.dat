@@ -1,0 +1,146 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13170: INTEGRAL observation of the nuclear transient AT2019pev and the TDE candidate AT2019qiz </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:52 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13169">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13171">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13170%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">INTEGRAL observation of the nuclear transient AT2019pev and the TDE candidate AT2019qiz</h1></CENTER>
+<P ALIGN=CENTER>ATel #13170; <EM> <STRONG><A HREF="mailto:carlo.ferrigno@unige.ch">C. Ferrigno V. Savchenko, E. Bozzo, L. Ducci (ISDC, Unige CH) E. Kuulkers (ESTEC/ESA, NL), C. Sanchez-Fernandez (ESAC/ESA, Spain)</A></STRONG><BR> on <STRONG>7 Oct 2019; 20:38 UT</STRONG><BR><EM>Credential Certification: Carlo Ferrigno (Carlo.Ferrigno@unige.ch)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13193">13193</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13213">13213</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13238">13238</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13310">13310</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13334">13334</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the detection of the nuclear transient <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019pev>AT2019pev</a> (ATeL 
+#<A href=https://www.astronomerstelegram.org/?read=13127>13127</A>, #<A href=https://www.astronomerstelegram.org/?read=13132>13132</A>, #<A href=https://www.astronomerstelegram.org/?read=13163>13163</A>), INTEGRAL performed a target of opportunity 
+observation in spacecraft revolution 2143 (from 2019-10-01 02:26:21 to 2019-10-03 
+05:06:15 UTC) with a total observation time of 176 ks. 
+
+<P> 
+We derive the following 3-sigma upper limits on the flux of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019pev>AT2019pev</a>:<br> 
+3-10 keV: 1 mCrab = 1.6e-11 erg/s/cm^2;  L < 3e44 erg/s 
+<br> 
+28-40 keV: 2 mCrab = 8e-12 erg/s/cm^2; L < 1.6e44 erg/s 
+<br> 
+40-80 keV: 3 mCrab =  2e-11 erg/s/cm^2; L <  4e44 erg/s 
+<br> 
+which are compatible with the measurements performed with NICER (ATeL 
+#<A href=https://www.astronomerstelegram.org/?read=13132>13132</A>) and Chandra (ATel #<A href=https://www.astronomerstelegram.org/?read=13163>13163</A>). 
+The limits are close to the extrapolation of the NICER measurement with 
+the reported powerlaw spectrum of -2 and therefore disfavour any harder 
+spectrum. The luminosity limit is estimated for a redshift of 0.096. 
+
+<P> 
+We also derive 3-sigma upper limits on the hard X-ray emission of the tidal disruption event  
+candidate <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019qiz>AT2019qiz</a> (ATeL #<A href=https://www.astronomerstelegram.org/?read=13131>13131</A>, #<A href=https://www.astronomerstelegram.org/?read=13143>13143</A>, #<A href=https://www.astronomerstelegram.org/?read=13146>13146</A>), which is located in the partially coded ISGRI field of view and outside the JEM-X reach. They are:<br> 
+28-40 keV: 4 mCrab = 1.6e-11 erg/s/cm^2; L < 8e42 erg/s 
+<br> 
+40-80 keV: 6 mCrab =  4e-11 erg/s/cm^2; L <  2e43 erg/s 
+<br> 
+with luminosity limit computed for a redshift of 0.0151. </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13718 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13718> Erratum to ATel #13717 </a></TD>
+<TR  valign=top><TD class="rnum" > 13717 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13717> Spectroscopic classification of AT2019avd/ZTF19aaiqmgl/eRASSt J082337+042303 as a NLSy1 </a></TD>
+<TR  valign=top><TD class="rnum" > 13716 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13716> VLA radio detection of the new X-ray transient SRGt J071522.1-191609 </a></TD>
+<TR  valign=top><TD class="rnum" > 13712 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13712> eRASSt J082337+042303: A bright, ultra-soft, high-amplitude transient in the direction of 2MASX J08233674+042300 </a></TD>
+<TR  valign=top><TD class="rnum" > 13334 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13334> Rising radio emission from TDE AT2019qiz </a></TD>
+<TR  valign=top><TD class="rnum" > 13310 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13310> Radio observations of the TDE AT2019qiz </a></TD>
+<TR  valign=top><TD class="rnum" > 13238 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13238> The X-ray Spectral Change and Light Curve of the TDE Candidate AT2019pev/ZTF19abvgxrq </a></TD>
+<TR  valign=top><TD class="rnum" > 13213 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13213> Chandra LETG X-ray Grating Observations of AT2019pev/ZTF19abvgxrq </a></TD>
+<TR  valign=top><TD class="rnum" > 13193 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13193> The optical transient AT2019qiz started a decay as seen with Swift </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13170 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13170> INTEGRAL observation of the nuclear transient AT2019pev and the TDE candidate AT2019qiz </a></TD>
+<TR  valign=top><TD class="rnum" > 13163 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13163> Early Chandra X-ray Spectroscopy of the Nuclear Transient AT2019pev </a></TD>
+<TR  valign=top><TD class="rnum" > 13146 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13146> UV/optical brightening of the TDE candidate AT2019qiz as detected by Swift </a></TD>
+<TR  valign=top><TD class="rnum" > 13143 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13143> Title: X-ray non-detection of TDE Candidate AT2019qiz using the Swift XRT </a></TD>
+<TR  valign=top><TD class="rnum" > 13135 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13135> AMI-LA radio upper limits of the nuclear optical transient AT2019PEV </a></TD>
+<TR  valign=top><TD class="rnum" > 13132 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13132> NICER follow-up of rapidly variable and rising nuclear transient AT2019pev </a></TD>
+<TR  valign=top><TD class="rnum" > 13131 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13131> Keck/LRIS Spectroscopic Classification of AT2019qiz as a Tidal Disruption Event </a></TD>
+<TR  valign=top><TD class="rnum" > 13127 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13127> X-ray Bright Nuclear Transient with Bowen Fluorescence Lines </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

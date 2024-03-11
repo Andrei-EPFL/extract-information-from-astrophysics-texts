@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #6589: Spectroscopic Classification of DES Supernova Candidates with Magellan </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:27 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=6588">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=6590">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.6589%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Spectroscopic Classification of DES Supernova Candidates with Magellan</h1></CENTER>
+<P ALIGN=CENTER>ATel #6589; <EM> <STRONG><A HREF="mailto:chris.dandrea@port.ac.uk">P. Challis, A. Avelino, R. P. Kirshner, K. Mandel (Harvard-Smithsonian Center for Astrophysics); E. Ahn, D. A. Finley, J. Frieman, J. Marriner, W. Wester (Fermilab); G. Aldering, A. G. Kim, R. C. Thomas (Lawrence Berkeley National Laboratory); K. Barbary, J. S. Bloom, D. Goldstein, P. Nugent, S. Perlmutter (Lawrence Berkeley National Laboratory + University of California, Berkeley); R. J. Foley (University of Illinois); F. J. Castander (ICE, IEEC/CSIC, Barcelona); S. Desai, K. Paech (Ludwig Maximilians University, Munich); R. C. Smith (NOAO/CTIO);  M. Schubnell (University of Michigan); R. Kessler, D. Scolnic (University of Chicago); R. A. Covarrubias (University of Illinois / NCSA); R. C. Wolf, J. A. Fischer, J.-L. Fischer, L. Gladney, M. March, M. Sako (University of Pennsylvania); P. J. Brown, K. Krisciunas, N. Suntzeff (Texas A&amp;M University); C. D&#39;Andrea, R. Nichol, A. Papadopoulos (University of Portsmouth); M. Smith, M. Sullivan (University of Southampton); R. Maartens (University of the Western Cape); R. Gupta, E. Kovacs, S. Kuhlmann, H. Spinka (Argonne National Laboratory)</A></STRONG><BR> on <STRONG>17 Oct 2014; 16:34 UT</STRONG><BR><EM>Credential Certification: Chris D&#39;Andrea (chris.dandrea@port.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report optical spectroscopy of supernova candidates discovered by the Dark Energy Survey (ATel 
+#<A href=https://www.astronomerstelegram.org/?read=4668>4668</A>). The spectra (420-950 nm) were obtained using LDSS-3C on the 6.5m Clay telescope at the Las 
+Campanas Observatory on Sept 23,24, 2014. Object classification was performed using SNID (Blondin & Tonry, 2007, ApJ, 666, 1024).  
+<pre> 
+Name       |  RA (J2000) |  Dec (J2000) | Disc.       |Disc.  | Spectrum    |Redshift|Type      |Phase |Notes 
+                                        | Date (UT)   |Mag (r)| Date (UT)   |        |          |      |  
+DES14E2f   | 00 42 01.13 | -43 31 27.7  | 2014 Aug 17 | 21.6  | 2014 Sep 23 |0.349   |galaxy    |      |  
+DES14E2aqu | 00 40 10.75 | -44 01 48.8  | 2014 Sep 11 | 23.0  | 2014 Sep 23 |0.193   |blue cont.|      | 1 
+DES14X2cy  | 02 22 51.25 | -07 11 18.3  | 2014 Aug 17 | 22.1  | 2014 Sep 23 |0.232   |II        |+200  | 2 
+DES14X3aeb | 02 24 24.61 | -04 40 29.7  | 2014 Sep 02 | 21.2  | 2014 Sep 23 |0.314   |Ia        |+13   | 
+DES14S1td  | 02 52 22.94 | +00 37 20.0  | 2014 Aug 20 | 22.3  | 2014 Sep 23 |0.170   |galaxy    |      |   
+DES14S1aot | 02 51 12.85 | -00 40 08.8  | 2014 Sep 02 | 22.9  | 2014 Sep 23 |0.364   |Ia        |0     |   
+DES14S1aow | 02 50 35.72 | +00 56 16.6  | 2014 Sep 02 | 23.1  | 2014 Sep 23 |0.472   |Ia        |0     | 
+DES14C1es  | 03 36 41.40 | -27 50 24.0  | 2014 Aug 17 | 20.9  | 2014 Sep 23 |0.219   |Ia        |+26   |   
+DES14C2pw  | 03 38 02.38 | -29 19 49.2  | 2014 Aug 20 | 21.2  | 2014 Sep 23 |0.101   |Ia        |+80   |   
+DES14C2apq | 03 40 21.49 | -29 02 54.9  | 2014 Sep 03 | 23.3  | 2014 Sep 23 |0.303   |II        |      | 3 
+DES14C3aol | 03 30 09.97 | -28 42 27.4  | 2014 Sep 02 | 21.7  | 2014 Sep 23 |0.075   |II        |+25   |   
+</pre> 
+ 
+Notes: 
+<br><br> 
+(1) DES14E2aqu displays a blue continuum consistent with a young core-collapse SN.  At z = 0.193, it was discovered at M ~ -17.0 mag. 
+<br><br> 
+(2) DES14X2cy is an old SN II.  SNID matches include the SN IIn 1998S at +200 days and SN IIL 1979C at +80 days.  On examination of Year 1 DES data, we detect the SN in the last images of our first campaign, Feb. 9, 2014.  It is detected in all 4 griz filters.  This implies that the SN was at about 185 days (in the rest frame) after explosion at the time the Magellan spectrum was obtained. 
+<br><br> 
+(3) DES14C2apq appears to be a SN II, with the best SNID matches consistent with the SN IIb "hypernova" 2003bg, although there are no obvious He lines.  There are some, lower-quality matches with SNe Ic-BL as well.  The absorption feature at ~6240 A in the rest frame, if H alpha, would be at about -15,000 km/s, consistent with <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2003bg>SN 2003bg</a>.  If this feature were Si II, as is the case in SNe Ic-BL, it would be at only -5300 km/s, making such an identification unlikely.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

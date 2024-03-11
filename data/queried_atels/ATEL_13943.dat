@@ -1,0 +1,124 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13943: Spectral Type of the Cataclysmic Variable ASASSN-20jo </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:16 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13942">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13944">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13943%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Spectral Type of the Cataclysmic Variable ASASSN-20jo</h1></CENTER>
+<P ALIGN=CENTER>ATel #13943; <EM> <STRONG><A HREF="mailto:mccollum@american.edu">B. McCollum (American Univ.), S. Laina (Caltech/IPAC)</A></STRONG><BR> on <STRONG>14 Aug 2020; 04:07 UT</STRONG><BR><EM>Credential Certification: Bruce McCollum (mccollub@cua.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Infra-Red, Optical, Cataclysmic Variable, Star, Variables</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We performed SED fitting of the unusual cataclysmic variable ASASSN-20jo (ATel # <A href=https://www.astronomerstelegram.org/?read=13942>13942</A>) to the BT-Settle-CIFIST set of model atmospheres (Baraffe et al. 2015, A&A 577A, 42B) using archival photometry in the bandpasses V, r, i, z, y, J, H, Ks, and WISE W1, W2, and W3, along with an upper limit in the WISE W4 band.  Because this is a candidate CV, we excluded measurements in bandpasses shorter than V in order to avoid possible contamination from disk emission. 
+<br> 
+<br> 
+The best fit Teff = 6800 +/- 156 K, corresponding to a spectral type of F1 to F4.  The Av was allowed to vary along with the Teff as a free parameter from 0 to 4 to allow for possible strong circumstellar extinction.  The best fit value of Av = 0.81 +/- 0.16.  This suggests the possibility of significant circumstellar extinction, because as noted by Way et al. (ATel # <A href=https://www.astronomerstelegram.org/?read=13942>13942</A>) the expected Av in this direction is ~0.64.  However, the fitting finds no IR excess. The WISE W3 bandpass covers from approximately 8 um to 17 um, which places an upper limit on any thermal emission from material warmer than a few hundred K. 
+<br> 
+<br> 
+The emission in the shortest-wavelength bandpasses is consistent with a hotter component, because including the g magnitude in the fitting produces a best fit which is a few hundred degrees hotter but of a significantly lower quality as measured by the chi-square value.  Including B and GALEX FUV and NUV magnitudes produces a fit which is hotter and lower quality than when g is included.  However, including or excluding the V magnitude does not affect the fitting outcome. 
+<br> 
+<br> 
+A plot of the best model fit and data is available at   
+<br> 
+<br><A href="http://web.ipac.caltech.edu/staff/seppo/plots/ASASSN-20jo-fit.png"> http://web.ipac.caltech.edu/staff/seppo/plots/ASASSN-20jo-fit.png </A>  
+ 
+<br> 
+<br> 
+This research has made use of the VizieR catalogue access tool, CDS, Strasbourg, France.   This publication makes use of VOSA, developed under the Spanish Virtual Observatory project supported from the Spanish MINECO through grant AyA2017-84089.  This publication makes use of data products from the Two Micron All Sky Survey, which is a joint project of the University of Massachusetts and the Infrared Processing and Analysis Center/California Institute of Technology, funded by the National Aeronautics and Space Administration and the National Science Foundation.  This publication makes use of data products from the Wide-field Infrared Survey Explorer, which is a joint project of the University of California, Los Angeles, and the Jet Propulsion Laboratory/California Institute of Technology, funded by the National Aeronautics and Space Administration.  The Guide Star Catalog-I was produced at the Space Telescope Science Institute under U.S. Government grant. These data are based on photographic data obtained using the Oschin Schmidt Telescope on Palomar Mountain and the UK Schmidt Telescope.  The Pan-STARRS1 Surveys (PS1) and the PS1 public science archive have been made possible through contributions by the Institute for Astronomy, the University of Hawaii, the Pan-STARRS Project Office, the Max-Planck Society and its participating institutes, the Max Planck Institute for Astronomy, Heidelberg and the Max Planck Institute for Extraterrestrial Physics, Garching, The Johns Hopkins University, Durham University, the University of Edinburgh, the Queen's University Belfast, the Harvard-Smithsonian Center for Astrophysics, the Las Cumbres Observatory Global Telescope Network Incorporated, the National Central University of Taiwan, the Space Telescope Science Institute, the National Aeronautics and Space Administration under Grant No. NNX08AR22G issued through the Planetary Science Division of the NASA Science Mission Directorate, the National Science Foundation Grant No. AST-1238877, the University of Maryland, Eotvos Lorand University (ELTE), the Los Alamos National Laboratory, and the Gordon and Betty Moore Foundation. 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 13943 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13943> Spectral Type of the Cataclysmic Variable ASASSN-20jo </a></TD>
+<TR  valign=top><TD class="rnum" > 13942 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13942> ASAS-SN Discovery of an Unusual Cataclysmic Variable (ASASSN-20jo) </a></TD>
+<TR  valign=top><TD class="rnum" > 13829 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13829> Archival Images of the Nebula Associated with ASASSN-V J205457.73+515731.9 </a></TD>
+<TR  valign=top><TD class="rnum" > 13824 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13824> ASAS-SN Discovery of an Unusually Luminous Cataclysmic Variable Candidate Undergoing a Dimming Episode </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

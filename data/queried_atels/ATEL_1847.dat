@@ -1,0 +1,166 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1847: Swift detection of Super Soft X-ray emission in nova CSS081007:030559+054715 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:57 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1846">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1848">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1847%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift detection of Super Soft X-ray emission in nova CSS081007:030559+054715</h1></CENTER>
+<P ALIGN=CENTER>ATel #1847; <EM> <STRONG><A HREF="mailto:julo@star.le.ac.uk">G. J. Schwarz (West Chester), J.-U. Ness (Arizona State University), J. P. Osborne and K. Page (University of Leicester), R. M. Wagner (LBT/ Ohio State University), S. Starrfield (Arizona State University), J. Prieto, O. Pejcha, and K. Denney (Ohio State University)</A></STRONG><BR> on <STRONG>17 Nov 2008; 14:30 UT</STRONG><BR><EM>Credential Certification:  Julian P Osborne (julo@star.le.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, X-ray, Nova</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1873">1873</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1910">1910</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1938">1938</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1942">1942</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+Swift obtained simultaneous X-ray and UV observations of the recent ONe  
+nova CSS081007:030559+054715 (ATEL #<A href=https://www.astronomerstelegram.org/?read=1825>1825</A>, ATEL #<A href=https://www.astronomerstelegram.org/?read=1835>1835</A>) on November 10 and 14, 2008.  
+The ~ 4 ks observation revealed a strong and variable source in both the XRT  
+and UVOT detectors.  The average X-ray count rate was 0.183+/-0.009 counts/s  
+while the UVW2 band (lambda_c ~ 1928 Angstroms) was 15.1+/-0.1 mag.  The  
+source is very soft in the X-ray spectrum with most photons below 0.6 keV.  
+The X-ray spectrum can be modelled with an absorbed blackbody with  
+kT ~ (38 +5/-7) eV and NH ~ (1.6 +0.9/-0.5)x10^21 cm^-2.  The 0.3-1 keV  
+X-ray flux is 6.3x10^-12 erg cm^-2 s^-1 (1.1x10^-10 unabsorbed).  
+ 
+
+<P>  
+The unabsorbed bolometric flux of the model is 2.8x10^-9 erg cm^-2 s^-1.  
+To convert this to a bolometric luminosity we estimate the distance through  
+indirect methods since the initial outburst was not observed.  Converting  
+the SDSS ugriz photometry of the quiescent source to UBVRI photometry using  
+the stellar transformations of Jester et al. (2005, AJ, 130, 873) gives  
+V = 18.5 mag.  The extinction maps of Schlegel et al. (1998 ApJ, 500, 525)  
+show E(B-V) = 0.15 in the direction of CSS081007:030559+054715.  
+ 
+
+<P>  
+The first method assumes an absolute visual magnitude of M_V(max) ~ -9 mag  
+and an outburst amplitude between 12 and 15 magnitudes (e.g. Table 5.4 in  
+Warner's "Cataclysmic Variable Stars" 1995), both are typical of very fast  
+novae and CSS081007:030559+054715 is likely to be a member of this speed  
+class based on the similarity of its optical nebular spectrum with the very  
+fast novae V838 Her and V4160 Sgr (see Schwarz et al. 2007, ApJ, 657, 453).  
+These assumptions suggest a distance range of 2.5 to 10 kpc.  A second  
+method assumes that the absolute visual magnitude at minimum for post-novae and  
+some cataclysmic variables is 7 > M_V(min) > 4 mag (e.g. Fig. 4.20 in Warner  
+1995) for a wide range of orbital periods and inclination angles.  The distance  
+based on this second method is between 1.6 and 6.4 kpc.  
+ 
+
+<P>  
+Therefore the bolometric luminosity ranges from 9x10^35 to 1.4x10^37 erg  
+s^-1  
+for distances of 2.5 and 6.4 kpc.  Note that luminosities based on  
+blackbodies generally overestimate the true luminosity while underestimating the  
+effective temperature.  Interestingly, our distance estimate and the galactic  
+coordinates (l,b = 172.6,-43.7) imply that the z-distance from the Galactic  
+plane exceeds 1.7 kpc which is well above where most classical novae,  
+particularly the ONe type, are found.  Additional observations at other  
+wavelengths of this interesting nova are strongly encouraged.  
+ 
+
+<P>  
+We thank the Swift PI, Neil Gehrels, the Swift science team, and the Swift  
+mission operations team for their support of these observations.  
+
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 2338 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2338> A pre-outburst spectrum of KT Eri from the Digitized First Byurakan Survey (DFBS) </a></TD>
+<TR  valign=top><TD class="rnum" > 2331 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2331> The pre-Nova Lightcurve of KT Eri (Nova Eridani 2009) </a></TD>
+<TR  valign=top><TD class="rnum" > 2327 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2327> Optical observations of KT Eri = Nova Eridani 2009 </a></TD>
+<TR  valign=top><TD class="rnum" > 1942 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1942> CSS081007:030559+054715: Swift confirmation of 1.77 day period in X-ray and UV, and a suggestion of a ~45 day period. </a></TD>
+<TR  valign=top><TD class="rnum" > 1940 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1940> The pre-Nova light curve of CSS081007:030559+054715 </a></TD>
+<TR  valign=top><TD class="rnum" > 1938 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1938> BVRc photometry of optical and soft X-ray transient CSS 081007:030559+054715 </a></TD>
+<TR  valign=top><TD class="rnum" > 1910 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1910> Chandra grating observation of Nova CSS 081007:030559+054715 </a></TD>
+<TR  valign=top><TD class="rnum" > 1901 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1901> New Swift/BAT survey source Swift J045106.8-694803 is a HMXB with a 187 s X-ray period and 21.6 day optical period in the Large Magellanic Cloud. </a></TD>
+<TR  valign=top><TD class="rnum" > 1873 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1873> Swift detects a large flux increase and a probable period of 1.77 days in the X-ray and UV emission of the nova CSS081007:030559+054715 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1847 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1847> Swift detection of Super Soft X-ray emission in nova CSS081007:030559+054715 </a></TD>
+<TR  valign=top><TD class="rnum" > 1835 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1835> Strong Neon Emission in CSS081007:030559+054715: A Possible Oxygen/Neon Nova  </a></TD>
+<TR  valign=top><TD class="rnum" > 1825 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1825> Optical spectroscopy of transient CSS081007:030559+054715 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

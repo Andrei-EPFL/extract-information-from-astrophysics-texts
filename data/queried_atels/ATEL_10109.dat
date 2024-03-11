@@ -1,0 +1,152 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10109: Enhanced high-energy gamma-ray emission from the microquasar Cygnus X-3 detected by Fermi/LAT </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:16 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10108">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10110">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10109%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Enhanced high-energy gamma-ray emission from the microquasar Cygnus X-3 detected by Fermi/LAT</h1></CENTER>
+<P ALIGN=CENTER>ATel #10109; <EM> <STRONG><A HREF="mailto:alan.loh@obspm.fr">Alan Loh (LESIA, Paris Observatory) &amp; Stephane Corbel (SAp-AIM, CEA, Paris Diderot University), on behalf of the Fermi Large Area Telescope Collaboration</A></STRONG><BR> on <STRONG>22 Feb 2017; 13:23 UT</STRONG><BR><EM>Credential Certification: Alan Loh (alan.loh.up7@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, X-ray, Gamma Ray, >GeV, Request for Observations, Black Hole, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=10126">10126</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10179">10179</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10243">10243</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10257">10257</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10274">10274</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the recent decrease of the hard X-ray emission from the high-mass X-ray binary Cygnus X-3 as seen by the Swift/Burst Alert Telescope (https://swift.gsfc.nasa.gov/results/transients/CygX-3/), the Large Area Telescope (LAT), one of the two instruments on the Fermi Gamma-ray Space Telescope, has observed significant gamma-ray emission originating from the microquasar. 
+ 
+Preliminary analysis of LAT data has unveiled a gamma-ray flare from Cyg X-3, with a flux (E > 100 MeV) of (1.6 +/- 0.3) x 10^-6 ph cm^-2 s^-1 (errors are statistical only) on MJD 57799 (~5 sigma significance over 24 hours). Integrating from MJD 57798 to MJD 57801 yields a detection significance of nearly 7 sigma with a corresponding flux of (1.1 +/- 0.3) x 10^-6 ph cm^-2 s^-1. The gamma-ray detection time interval matches the soft state of Cygnus X-3, while the source was likely reaching the so-called ultra-soft state as defined by Corbel et al. 2012, MNRAS 421, 2947. 
+ 
+Multiple high-energy gamma-ray flares of Cyg X-3 have been previously detected by the LAT and AGILE since 2009 (Fermi/LAT Collaboration et al. 2009, Science 326, 1512, Tavani et al. 2009, Nature 462, 620) until recently (ATel#<A href=https://www.astronomerstelegram.org/?read=8591>8591</A>, ATel#<A href=https://www.astronomerstelegram.org/?read=9502>9502</A>), often when Cyg X-3 was in the soft state. The Swift/BAT and MAXI light curves may indicate that Cyg X-3 is currently in the ultra-soft state, where the radio emission from the jet is likely quenched. A major jet ejection event may therefore be coming in the next days, which would probably be associated with enhanced gamma-ray emission (see for e.g. Corbel et al. 2012). 
+ 
+We thus strongly encourage multi-wavelength observations of Cyg X-3 as it may undergo a giant flaring episode in the coming days. 
+ 
+Because Fermi operates in an all-sky scanning mode, regular gamma-ray monitoring of this source will continue. For this source the Fermi LAT contact persons are Alan Loh (alan.loh@obspm.fr) and Stephane Corbel (stephane.corbel@cea.fr). 
+ 
+The Fermi LAT is a pair conversion telescope designed to cover the energy band from 20 MeV to greater than 300 GeV. It is the product of an international collaboration between NASA and DOE in the U.S. and many scientific institutions across France, Italy, Japan and Sweden.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14397 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14397> Detection of flaring activity from Cygnus X-3 in soft X-ray bands by MAXI/GSC </a></TD>
+<TR  valign=top><TD class="rnum" > 12510 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12510> Cygnus X-3 entered in the quenched radio and hard X-ray state </a></TD>
+<TR  valign=top><TD class="rnum" > 11814 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11814> AGILE detection of prolonged and intense gamma-ray emission from Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 11805 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11805> Increase of the  radio fluxes of Cygnus X-3 after  </a></TD>
+<TR  valign=top><TD class="rnum" > 11804 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11804> AGILE detection of enhanced gamma-ray emission from Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 10274 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10274> Observations of recent Cyg X-3 activities with Nasu telescope array at 1.4GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 10257 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10257> IRAM 30m telescope flux measurement of Cyg X-3 during a major outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 10252 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10252> VERITAS observations of Cygnus X-3 during a major radio flare </a></TD>
+<TR  valign=top><TD class="rnum" > 10243 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10243> Gamma-ray emission from Cygnus X-3 detected by Fermi/LAT at the onset of a major radio flare </a></TD>
+<TR  valign=top><TD class="rnum" > 10179 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10179> Enhanced Gamma-Ray Emission from the Microquasar Cygnus X-3 Detected by AGILE </a></TD>
+<TR  valign=top><TD class="rnum" > 10138 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10138> AGILE Detection of Enhanced Gamma-Ray Emission from the Microquasar Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 10126 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10126> Ongoing radio monitoring of Cyg X-3  with the RATAN-600 radio telescope </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10109 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10109> Enhanced high-energy gamma-ray emission from the microquasar Cygnus X-3 detected by Fermi/LAT </a></TD>
+<TR  valign=top><TD class="rnum" > 9508 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9508> Monitoring of Cyg X-3 giant flare with Medicina and the Sardinia Radio Telescope </a></TD>
+<TR  valign=top><TD class="rnum" > 9502 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9502> Fermi-LAT Detection of a Gamma-ray Flare from Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 9501 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9501> The predicted giant flare of Cyg X-3 occurs </a></TD>
+<TR  valign=top><TD class="rnum" > 9481 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9481> A third bright  radio  flare of  SS433 during 2016 </a></TD>
+<TR  valign=top><TD class="rnum" > 9444 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9444> The beginning of a giant radio flare from Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 9429 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9429> AGILE Detection of Gamma-Ray Emission from the Microquasar Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 9416 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9416> A new state of quenched radio emission from microquasar Cyg X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 8597 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8597> AGILE confirms the enhanced gamma-ray emission from Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 8591 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8591> Fermi-LAT Observation of Increased Gamma-ray Emission from the Microquasar Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 3389 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3389> The post-flare quiet state of Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 3386 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3386> Enhanced gamma-ray emission detected by AGILE from the Cygnus X-3 region </a></TD>
+<TR  valign=top><TD class="rnum" > 3325 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3325> 31.4 day periodicity in Cyg X-3 ASM-data: evidence for a tertiary body or precessing disc ? </a></TD>
+<TR  valign=top><TD class="rnum" > 3239 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3239> AGILE detection of Cygnus X-3 above 400 MeV </a></TD>
+<TR  valign=top><TD class="rnum" > 3233 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3233> Fermi LAT detection of increasing gamma-ray activity from the microquasar Cygnus X-3 associated with a giant radio flare. </a></TD>
+<TR  valign=top><TD class="rnum" > 3151 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3151> Gamma-ray flaring emission from Cygnus X-3 detected by AGILE </a></TD>
+<TR  valign=top><TD class="rnum" > 3141 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3141> AGILE detection of enhanced gamma-ray emission from Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 3139 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3139> The state transition of Cyg X-3: MAXI/GSC data </a></TD>
+<TR  valign=top><TD class="rnum" > 3135 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3135> No Radio Flaring Detected from Cygnus X-3 at 3 GHz by Allen Telescope Array </a></TD>
+<TR  valign=top><TD class="rnum" > 3130 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3130> Cyg X-3 is flaring in radio </a></TD>
+<TR  valign=top><TD class="rnum" > 2646 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2646> Fermi LAT detection of increasing gamma-ray activity from the microquasar Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 2645 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2645> AGILE detection of gamma-ray emission from Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 2644 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2644> INTEGRAL observations of Cygnus X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 2635 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2635> MAXI/GSC observes Cyg X-3 in a soft-high state </a></TD>
+<TR  valign=top><TD class="rnum" > 2611 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2611> Fermi LAT Observations of Cyg X-3 </a></TD>
+<TR  valign=top><TD class="rnum" > 2609 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2609> AGILE detection of gamma-ray emission from the Cygnus X-3 region </a></TD>
+<TR  valign=top><TD class="rnum" > 1881 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1881> Cygnus X-3 is in flare: observation by RATAN and GMRT </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

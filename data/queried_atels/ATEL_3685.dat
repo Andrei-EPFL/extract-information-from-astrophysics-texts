@@ -1,0 +1,193 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3685: Swift detects an outburst of IGR J17407-2808/CXOU J174042.0-280724 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:56 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3684">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3686">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3685%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift detects an outburst of IGR J17407-2808/CXOU J174042.0-280724</h1></CENTER>
+<P ALIGN=CENTER>ATel #3685; <EM> <STRONG><A HREF="mailto:romano@ifc.inaf.it">P. Romano (INAF-IASF Palermo), S. D. Barthelmy (GSFC), H. A. Krimm (CRESST/GSFC/USRA), P. Esposito (INAF-OAC), V. Mangano (INAF-IASF Palermo),  M. Siegel (PSU), D. N. Burrows (PSU), P. A. Evans (LU), R. Farinelli (INAF-IASF Palermo, U Ferrara),  J. A. Kennea (PSU), D. M. Palmer (LANL), S. Vercellone (INAF-IASF Palermo),  N. Gehrels (GSFC)</A></STRONG><BR> on <STRONG>15 Oct 2011; 18:08 UT</STRONG><BR><EM>Credential Certification: Pat Romano (romano@ifc.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Binary, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3688">3688</a>,   <A HREF="https://www.astronomerstelegram.org/?read=3695">3695</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+On 2011 October 15 at 01:12:40 UT the Swift BAT triggered  
+on an outburst from the fast hard X-ray transient IGR J17407-2808  
+(Kretschmar et al. 2004,ATel #<A href=https://www.astronomerstelegram.org/?read=345>345</A>).  
+Sguera et al (2006,ApJ,646,452) proposed IGR J17407-2808 as a  
+candidate Supergiant Fast X-ray Transient (SFXT), based on its hard  
+X-ray behaviour, although they noted the peculiarly quick strong  
+flares (20-60 keV, peak flux 800 mCrab, lasting a couple of minutes),  
+thus not ruling out an alternative source nature.  
+</p> 
+ 
+<p> 
+We analized the BAT observations using the data set from  
+T-239 to T+502 s from recent telemetry downlinks.  
+The partial coding was 92%. The BAT ground-calculated position is  
+RA, Dec = 265.209, -28.090 deg, or <br> 
+   RA(J2000)  =  17h 40m 50.1s <br> 
+   Dec(J2000) = -28d 05' 25.8" <br> 
+with an uncertainty of 3.2 arcmin, (radius, sys+stat, 90% c.l.). 
+The mask-weighted light curve shows a single peak  
+starting at ~T-20 s, peaking at ~T+30 s, and ending at ~T+90 s.  
+There is a possible increase (at ~T+900 s) as the source left  
+the BAT FoV (at T+950 s) due to a spacecraft slew.  
+T90 (15-350 keV) is 80+/-36 s (including systematics).  
+</p> 
+ 
+<p> 
+The BAT time-averaged spectrum from T-31.0 to T+65.0 s is best fit by  
+a simple power-law model, with a photon index of 1.89+/-0.38.  
+The 1-s peak photon flux measured from T+40.5 s is 0.3+/-0.1 ph/cm2/s  
+(15-150 keV). All quoted errors are at the 90% confidence level.  
+The results of the batgrbproduct analysis are available at<A href="http://gcn.gsfc.nasa.gov/notices_s/505516/BA/"> http://gcn.gsfc.nasa.gov/notices_s/505516/BA/ </A>  .  
+</p> 
+ 
+<p> 
+Swift slewed immediately. The XRT began observing the field  
+131.3 s after the BAT trigger.  
+Using the first 772 s of Photon Counting (PC) mode data,   
+and correcting for the astrometric errors by utilizing   
+Swift/UVOT data (methods of Evans et al. 2009,MNRAS,397,1177),  
+we find the source at the following location:  
+RA,Dec (J2000) = 265.17532, -28.12403, or <br> 
+RA(J2000) = 17h 40m 42.08s, <br>  
+Dec(J2000) = -28d 07m 26.5s, <br> 
+with an estimated error of 2.4 arcsec radius (90% c.l.). 
+This position is 1.6 arcsec from CXOU J174042.0-280724  
+(Tomsick et al. 2008,ApJ,685,1143) that Heinke et al.  
+(2009,ApJ,701,1627) proposed as the likely counterpart of  
+IGR J17407-2808.  
+The XRT position is inconsistent (1.4 arcmin) with the position of 2RXP  
+J174040.9-280852, previously indicated as the soft X-ray  
+counterpart of IGR J17407-2808. The simultaneous BAT and XRT data can  
+therefore unequivocally establish CXOU J174042.0-280724 as the soft  
+X-ray counterpart of IGR J17407-2808.  
+</p> 
+ 
+<p> 
+The XRT light curve shows a sharp rise to a bright flare that  
+reached ~10 counts/s at ~T+900 s, and a total dynamic range of 100.  
+The XRT spectrum (PC data, T+139 s to T+911 s, 772 s integration)  
+can be fitted with an absorbed power law, with a photon  
+index of -0.06-0.70+0.79, an absorbing column density of  
+NH=(1.46-1.33+2.20)E+22 cm-2 (consistent with the Galactic value of  
+7.30E21 cm-2, Kalberla et al. 2005) and an average flux of  
+~6E-11 erg/cm2/s (2-10 keV, unabsorbed).  
+</p> 
+ 
+<p> 
+The UVOT began observing the field 137 s after the BAT trigger.   
+We do not detect the source in any of the 7 UV/optical filters  
+down to a limit in the white filter of 20.7 mag. Galactic extinction  
+along this line of sight is expected to be  E(B-V) = 1.92 (Schlegel et  
+al. 1998). 
+</p> 
+ 
+<p> 
+In the soft X-ray, the present outburst is several times  
+brighter than the brightest Chandra flare of CXOU J174042.0-280724  
+((8-2+4)E-12 erg/cm2/s, Heinke et al. 2009), observed in 2007   
+while the source was not in outburst.   
+As the faintest Chandra flux reported is 1.7E-13 erg/cm2/s,  
+the soft X-ray dynamic range of this source is at least 200.  
+We also note that the flares observed by BAT are shorter than the 
+flares we typically observe in confirmed SFXTs, as previously  
+reported by Sguera et al (2006) for INTEGRAL observations.   
+</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 3695 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3695> Confirmation of near-infrared counterpart of IGR J17407-2808/CXOU J174042.0-280724 </a></TD>
+<TR  valign=top><TD class="rnum" > 3688 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3688> Search for the NIR and Optical counterpart to IGRJ17407-2808 in quiescence </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3685 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3685> Swift detects an outburst of IGR J17407-2808/CXOU J174042.0-280724 </a></TD>
+<TR  valign=top><TD class="rnum" > 345 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=345> Flares from a new Integral hard X-ray source, IGR J17407-2808, likely associated with the ROSAT source SBM 10 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

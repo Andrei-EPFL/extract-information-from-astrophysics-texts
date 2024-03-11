@@ -1,0 +1,145 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15910: Swift/XRT detection of the nova candidate TCP J17562787-1714548 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:18 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15909">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15911">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15910%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT detection of the nova candidate TCP J17562787-1714548</h1></CENTER>
+<P ALIGN=CENTER>ATel #15910; <EM> <STRONG><A HREF="mailto:kirx@kirx.net">Kirill Sokolovsky (UIUC), Kim Page (U. Leicester), Elias Aydi, Laura Chomiuk, Jay Strader (MSU), Jennifer Sokoloski (Columbia), Justin Linford (NRAO), Koji Mukai (NASA/GSFC)</A></STRONG><BR> on <STRONG>21 Feb 2023; 01:02 UT</STRONG><BR><EM>Credential Certification: Kirill Sokolovsky (kirx@scan.sai.msu.ru)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Ultra-Violet, X-ray, Nova, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15911">15911</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15914">15914</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+The candidate nova TCP J17562787-1714548 was discovered by  
+Y. Sakurai, H. Nishimura, and A. Pearce using DSLR camera images  
+with the first reported detection on 2022-02-18.834 UT at  
+an unfiltered magnitude of 11. Follow-up astrometry by multiple  
+observers reported via CBAT Transient Object Followup Reports page  
+suggests Gaia DR3 4144602552564272000 (G=18.1, Plx=0.20+/-0.18 mas)  
+as a possible progenitor that shows irregular variability  
+in archival ZTF and ATLAS photometry (T. Kato, vsnet-alert 27432).  
+</p> 
+<p> 
+Swift observed TCP J17562787-1714548 for 1.9ks on 2023-02-20.58.  
+Swift/XRT detected an X-ray source with a net count rate  
+of 0.043 +/-0.006 cts/s at the position of the transient.  
+Most of the counts are above 3 keV, consistent with  
+heavily absorbed (n_H > 10^23 cm^-2) thermal emission  
+with kT > 1 keV. The Galactic absorbing column density in  
+the direction of the source is n_H = 3.86x10^21 cm^-2  
+(Kalberla et al. 2005 A&A, 440, 775), suggesting the presence of  
+source-intrinsic absorption. The XRT detection cannot be attributed  
+to optical loading that should manifest itself as spurious  
+soft (rather than hard) emission. Swift/UVOT detected  
+a UVW1= 12.35 +/-0.02 (Vega system) ultraviolet source at  
+the position of the transient.  
+</p> 
+<p> 
+It is somewhat unusual for a nova to show shock-powered X-rays  
+visible to Swift/XRT less than two days after eruption. This may  
+suggest that the transient is a very fast nova and/or a nova  
+embedded in the wind of an evolved donor star.  
+</p> 
+<p> 
+We thank the Neil Gehrels Swift Observatory team and PI,  
+Brad Cenko, for rapid execution this ToO observation. 
+</p> 
+<p> 
+<a href="https://ztf.snad.space/dr13/view/332207100098232">ZTF photometry of the possible progenitor</a> 
+</p> 
+ 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://www.cbat.eps.harvard.edu/unconf/followups/J17562787-1714548.html">CBAT Transient Object Followup Reports page</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15914 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15914> OGLE-IV Pre-discovery Observations of Nova Sagittarii 2023 </a></TD>
+<TR  valign=top><TD class="rnum" > 15911 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15911> Spectroscopic Classification of TCP J17562787-1714548 as a He/N-type Classical Nova </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15910 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15910> Swift/XRT detection of the nova candidate TCP J17562787-1714548 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

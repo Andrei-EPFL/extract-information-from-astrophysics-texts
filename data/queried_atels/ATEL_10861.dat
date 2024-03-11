@@ -1,0 +1,174 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10861: VLA Radio Observations of the blazar TXS 0506+056 associated with the IceCube-170922A neutrino event </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:40 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10860">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10862">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10861%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">VLA Radio Observations of the blazar TXS 0506+056 associated with the IceCube-170922A neutrino event</h1></CENTER>
+<P ALIGN=CENTER>ATel #10861; <EM> <STRONG><A HREF="mailto:tetarenk@ualberta.ca">A. J. Tetarenko, G. R. Sivakoff (UAlberta), A. E. Kimball (NRAO), and J. C.A. Miller-Jones (Curtin-ICRAR)</A></STRONG><BR> on <STRONG>17 Oct 2017; 14:08 UT</STRONG><BR><EM>Credential Certification: Alexandra Tetarenko (tetarenk@ualberta.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Neutrinos, AGN, Blazar, Quasar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+We report VLA radio observations of the blazar TXS 0506+056, following its identification as the potential astrophysical origin of the extremely high energy neutrino event IceCube-170922A (GCN #<A href=http://gcn.nasa.gov/circulars/21916>21916</A>). This blazar source has recently been reported to be in a flaring state by Fermi LAT and AGILE (ATel #<A href=https://www.astronomerstelegram.org/?read=10791>10791</A>, #<A href=https://www.astronomerstelegram.org/?read=10801>10801</A>), although HAWC (ATel #<A href=https://www.astronomerstelegram.org/?read=10802>10802</A>)  and VERITAS (ATel #<A href=https://www.astronomerstelegram.org/?read=10833>10833</A>) reported no detection of its  E>160 GeV and E= 300 GeV - 100 TeV emission, respectively. Followup observations at near-IR through X-ray wavelengths have also been reported (ATel #<A href=https://www.astronomerstelegram.org/?read=10792>10792</A>, #<A href=https://www.astronomerstelegram.org/?read=10794>10794</A>, #<A href=https://www.astronomerstelegram.org/?read=10830>10830</A>, #<A href=https://www.astronomerstelegram.org/?read=10831>10831</A>, #<A href=https://www.astronomerstelegram.org/?read=10838>10838</A> #<A href=https://www.astronomerstelegram.org/?read=10840>10840</A>, #<A href=https://www.astronomerstelegram.org/?read=10844>10844</A>, #<A href=https://www.astronomerstelegram.org/?read=10845>10845</A>). 
+ 
+<p> 
+We observed TXS 0506+056 over four epochs with the VLA, 2017 Oct 5 (15:15:48-15:35:42 UTC), Oct 6 (08:26:24-08:46:18 UTC), Oct 9 (13:13:33-13:33:27 UTC), and Oct 12 (08:06:21-08:26:15 UTC). Through splitting the array into three sub-arrays, we simultaneously measure the source across three receiver sets S (2-4 GHz), C (4-8 GHz), and X bands (8-12 GHz). We centered our 1.024 GHz basebands at 2.5, 3.5, 5.25, 7.45, 9.0, and 11.0 GHz. The array was in the B configuration during all of our observations, with (10, 9 , and 8)  antennas in each subarray selected so that all subarrays have similar beam patterns. 
+ 
+<p> 
+We significantly detect TXS 0506+056 in all bands/epochs. Through fitting a point source in the image plane we measure the following preliminary flux densities: 
+<pre> 
+date     | mjd   | freq | flux (mJy) | err (mJy) 
+20171005   58031    2.5   517.1        8.7 
+20171005   58031    3.5   535.3        7.4 
+20171005   58031   5.25   550.5        6.0 
+20171005   58031   7.45   591.0       11.5 
+20171005   58031   9.0    607.0       10.1 
+20171005   58031  11.0    600.0       19.9 
+20171006   58032   2.5    511.3        5.4 
+20171006   58032   3.5    518.9        5.2 
+20171006   58032   5.25   498.0        9.3 
+20171006   58032   7.45   486.0       19.6 
+20171006   58032   9.0    523.0       18.3 
+20171006   58032   11.0   471.0       27.8 
+20171009   58035   2.5    510.7        2.1 
+20171009   58035   3.5    528.2        3.0 
+20171009   58035   5.25   559.6        4.1 
+20171009   58035   7.45   618.3        6.2 
+20171009   58035   9.0    627.0        8.9 
+20171009   58035  11.0    636.0       12.8 
+20171012   58038   2.5    520.0        1.5 
+20171012   58038   3.5    534.2        2.0 
+20171012   58038   5.25   567.1        2.0 
+20171012   58038   7.45   612.1        2.7 
+20171012   58038   9.0    651.5       10.3 
+20171012   58038  11.0    702.0       13.4 
+</pre> 
+ 
+<p> 
+Given these measurements, we find evidence for variability between epochs in all of our sampled bands, except for 2 GHz, where the variance in the data is much less than the measurement errors (fractional RMS of 1%, 5%, 10%, 9%, and 15% in the 3.5, 5.25, 7.45, 9.0, and 11.0 GHz bands).  
+ 
+<p> 
+The flux density is clearly rising with frequency on October 5, 9, and 12 (<a href="https://sites.ualberta.ca/~tetarenk/atels/TSX0506p056_atel.pdf">see figures</a>, where solid lines guide the eye but do not represent fits to the data). We measure spectral indices, &alpha;, where F<sub>&nu;</sub> &prop; &nu;<sup>&alpha;</sup> of 0.12 &plusmn; 0.02, 0.15 &plusmn; 0.008, and 0.14  &plusmn; 0.005 in these epochs. This type of radio spectrum is typical of emission from a compact jet. However, on Oct 6 we see a different spectral index, -0.02 &plusmn; 0.01. This temporary flattening may be associated with decreased steady-state jet emission combined with the launching of a discrete, optically thin jet ejecta that undergoes strong, and rapid adiabatic losses (for the spectral index to have returned to ~0.15 on Oct 9). Alternatively, a change in the opening angle or the velocity profile, resulting in more/less boosting at different distances downstream in the jet, could be causing the change in the spectral slope. 
+ 
+<p> 
+We thank the NRAO for granting us DDT VLA time to observe this source, and the NRAO staff for rapidly executing our observations.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12274 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12274> Search for neutrinos from TXS 0506+056 with the ANTARES neutrino telescope  </a></TD>
+<TR  valign=top><TD class="rnum" > 12267 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12267> IceCube search for neutrinos from TXS 0506+056 between November 28, 2018 and December 4, 2018 </a></TD>
+<TR  valign=top><TD class="rnum" > 12260 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12260> MAGIC detects enhanced flux of VHE gamma rays from TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 11850 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11850> MASTER: IceCube 171106A follow up  observations </a></TD>
+<TR  valign=top><TD class="rnum" > 11489 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11489> Optical and near-infrared polarimetric observations of the IceCube-170922A counterpart candidate TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 11430 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11430> Optical polarimetry of TXS 0506+056 (possible counterpart of IceCube-170922A) </a></TD>
+<TR  valign=top><TD class="rnum" > 11419 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11419> Fermi-LAT detection of enhanced gamma-ray activity and hard spectrum of TXS 0506+056, located inside the IceCube-170922A error region </a></TD>
+<TR  valign=top><TD class="rnum" > 10942 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10942> IceCube-171106A: Swift observations </a></TD>
+<TR  valign=top><TD class="rnum" > 10890 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10890> Subaru/FOCAS Optical Spectroscopy for a possible IceCube-170922A counterpart TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10861 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10861> VLA Radio Observations of the blazar TXS 0506+056 associated with the IceCube-170922A neutrino event </a></TD>
+<TR  valign=top><TD class="rnum" > 10845 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10845> Joint Swift XRT and NuSTAR Observations of TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10844 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10844> Kanata optical imaging and polarimetric follow-ups for possible IceCube counterpart TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10840 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10840> VLT/X-Shooter spectrum of the blazar TXS 0506+056 (located inside the IceCube-170922A error box) </a></TD>
+<TR  valign=top><TD class="rnum" > 10838 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10838> MAXI/GSC observations of IceCube-170922A and TXS 0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10833 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10833> VERITAS follow-up observations of IceCube neutrino event 170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10831 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10831> Optical photometry of TX0506+056 </a></TD>
+<TR  valign=top><TD class="rnum" > 10830 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10830> SALT-HRS observation of the blazar TXS 0506+056 associated with IceCube-170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10817 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10817> First-time detection of VHE gamma rays by MAGIC from a direction consistent with the recent EHE neutrino event IceCube-170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10802 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10802> HAWC gamma ray data prior to IceCube-170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10801 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10801> AGILE confirmation of gamma-ray activity from the IceCube-170922A error region </a></TD>
+<TR  valign=top><TD class="rnum" > 10799 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10799> Optical Spectrum of TXS 0506+056 (possible counterpart to IceCube-170922A) </a></TD>
+<TR  valign=top><TD class="rnum" > 10794 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10794> ASAS-SN optical light-curve of blazar TXS 0506+056, located inside the IceCube-170922A error region, shows increased optical activity </a></TD>
+<TR  valign=top><TD class="rnum" > 10792 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10792> Further Swift-XRT observations of IceCube 170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10791 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10791> Fermi-LAT detection of increased gamma-ray activity of TXS 0506+056, located inside the IceCube-170922A error region. </a></TD>
+<TR  valign=top><TD class="rnum" > 10787 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10787> H.E.S.S. follow-up of IceCube-170922A </a></TD>
+<TR  valign=top><TD class="rnum" > 10773 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10773> Search for counterpart to IceCube-170922A with ANTARES </a></TD>
+<TR  valign=top><TD class="rnum" > 6457 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6457> AGILE detects enhanced gamma-ray emission from the FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" > 6425 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6425> Fermi and Swift Observations of High Activity in the FSRQ PKS 0502+049 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

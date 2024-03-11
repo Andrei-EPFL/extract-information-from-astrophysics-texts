@@ -1,0 +1,160 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1806: Swift XRT detections of X-ray transients in M 31 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:56 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1805">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1807">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1806%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift XRT detections of X-ray transients in M 31</h1></CENTER>
+<P ALIGN=CENTER>ATel #1806; <EM> <STRONG><A HREF="mailto:wnp@mpe.mpg.de">M. Henze, W. Pietsch, J. Greiner, V. Burwitz (Max-Planck-Institut fuer  extraterrestrische Physik)</A></STRONG><BR> on <STRONG>23 Oct 2008; 15:58 UT</STRONG><BR><EM>Credential Certification:  Wolfgang Pietsch (wnp@mpe.mpg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1815">1815</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1859">1859</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1870">1870</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+<b>This is a re-submission of ATel #<A href=https://www.astronomerstelegram.org/?read=1805>1805</A> correcting formating of the table at the end.</b><br>  
+<br>  
+We report Swift X-Ray Telescope (XRT) detections of outbursts of two recurrent X-ray transients in M 31 in October 2008 and give information about the luminosity evolution of two X-ray transients that were discovered in July and August 2008 (see ATels #<A href=https://www.astronomerstelegram.org/?read=1647>1647</A> and #<A href=https://www.astronomerstelegram.org/?read=1674>1674</A>).<br>  
+<br>  
+1.) A new outburst of XMMM31 J004224.5+412401 (VG2007 233) (Voss & Gilfanov 2007, A&A 468, 49; Stiele et al. 2008, A&A 480, 599) was detected with 12+-4 counts (corrected for exposure and vignetting) in a 2.5 ks Swift XRT observation starting on 2008-10-15.15 UT (ObsID 31255009). This corresponds to an unabsorbed luminosity of (1.9+-0.4)e37 erg/s, assuming an absorbed power law with hydrogen column density of 6.6e-20 cm^-2 and photon index of 1.7, for a M 31 distance of 780 kpc. The transient was still visible, with a similar luminosity (26+-6 counts in 6.0 ks), in a Swift XRT observation starting on 2008-10-21.63 UT (ObsID 31255010), but was not detected (3 sigma upper limit of 1.4e37 erg/s) in ObsID 31255006 (4.7 ks), starting on 2008-09-25.51. XMMM31 J004224.5+412401 was previously detected in a XMM-Newton observation starting on 2004-07-16.69 (ObsID 0202230201) and was classified as a X-ray binary candidate according to its time variability. The source was not known before as a recurrent transient.<br>  
+<br>  
+2.) A new outburst of the recurrent transient XMMM31 J004205.8+411329 (r3-125) (Stiele et al. 2008, A&A 480, 599; Williams et al. 2004, ApJ 609, 735) was detected with 62+-9 counts (corrected for exposure and vignetting) on 2008-10-21.63 UT (ObsID 31255010, 6.0 ks). This corresponds to an unabsorbed luminosity of (4.5+-0.7)e37 erg/s. The transient was not detected during observations 31255006 (starting on 2008-09-25.51 UT) and 31255009 (starting on 2008-10-15.15 UT) with 3 sigma upper limits of 4.3e-3 cts/s (1.6e37 erg/s) and 8.4e-3 cts/s (3.13e37 erg/s), respectively. The source was also not detected during an XMM-Newton observation starting on 2008-07-18.26 UT (see ATel #<A href=https://www.astronomerstelegram.org/?read=1647>1647</A>) with an EPIC pn 3 sigma upper limit for the unabsorbed luminosity of 8.4e35 erg/s (0.5-5 keV). The spectral parameters and source distance assumed were the same as for XMMM31 J004224.5+412401 above.<br>  
+ <br>  
+3.) The transient XMMU J004245.9+411036 that was discovered in July 2008 (ATel #<A href=https://www.astronomerstelegram.org/?read=1647>1647</A>) was still active on 2008-10-21.63 UT (ObsID 31255010) with a count rate of (2.2+-0.2)e-2 cts/s which corresponds to an unabsorbed luminosity of (6.1+-0.7)e37 erg/s (0.5-5 keV), comparable to the luminosity reported in ATel #<A href=https://www.astronomerstelegram.org/?read=1674>1674</A>, assuming the same spectral parameters (absorbed power law with hydrogen column density of 1.9e21 cm^-2 and photon index of 2.4). <br>  
+<br>  
+4.) The transient SWIFT J004320.5+411528 was discovered in August 2008 (ATel #<A href=https://www.astronomerstelegram.org/?read=1674>1674</A>). It shows a declining luminosity during the last four weeks as it is shown in the table below:<br>  
+<pre>   
+ObsID    date [UT]      count rate [cts/s]<br>  
+31255001 2008-08-21.31  8.93e-02 Â± 4.4e-03<br>  
+31255002 2008-08-28.68  1.32e-01 Â± 8.5e-03<br>  
+31255003 2008-09-04.23  1.16e-01 Â± 8.0e-03<br>  
+31255004 2008-09-06.59  9.78e-02 Â± 5.3e-03<br>  
+31255005 2008-09-11.48  1.10e-01 Â± 5.2e-03<br>  
+31255006 2008-09-25.51  7.39e-02 Â± 4.8e-03<br>  
+31255008 2008-10-14.74  6.31e-02 Â± 6.4e-03<br>  
+31255009 2008-10-15.15  5.50e-02 Â± 5.4e-03<br>  
+31255010 2008-10-21.63  5.17e-02 Â± 3.5e-03<br>  
+</pre>   
+<br>  
+We would like to thank the Swift Team for making these observations possible, in particular N. Gehrels, the duty scientists as well as the science planners.
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 8826 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8826> New and recurrent X-ray transients in M31 observed with XMM-Newton in January 2016 - part 1 </a></TD>
+<TR  valign=top><TD class="rnum" > 8227 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8227> Recent X-ray transients in the M31 disk found with XMM-Newton </a></TD>
+<TR  valign=top><TD class="rnum" > 7682 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7682> Renewed optical activity of  the Be/X-ray binary V 0332+53/BQCam </a></TD>
+<TR  valign=top><TD class="rnum" > 1870 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1870> Amendment to ATel 1859: CXOM31 J004245.9+411036 is Previously Reported XMMU J004245.9+411036 </a></TD>
+<TR  valign=top><TD class="rnum" > 1859 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1859> Chandra Detection of a New Transient X-Ray Source in M31: CXOM31 J004245.9+411036; and Non-Detection of SWIFT J004320.5+411528 </a></TD>
+<TR  valign=top><TD class="rnum" > 1820 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1820> M31GC J004234+405709 (Bol 117) Observed by Chandra Is a New Transient X-Ray Source in M31: CXOM31 J004234.2+405709 </a></TD>
+<TR  valign=top><TD class="rnum" > 1815 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1815> Two New X-Ray Sources in M31 and M31GC J004234+405709 Observed by Chandra </a></TD>
+<TR  valign=top><TD class="rnum" > 1807 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1807> Optical photometric observations of the Be/X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1806 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1806> Swift XRT detections of X-ray transients in M 31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1805 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1805> Swift XRT detections of X-ray transients in M 31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1792 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1792> Swift/BAT detects renewed activity from V0332+53 </a></TD>
+<TR  valign=top><TD class="rnum" > 1698 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1698> Chandra Detection of Two New Transient X-Ray Sources in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1693 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1693> Chandra Observations of the M31 X-Ray Transient SWIFT J004320.5+411528 </a></TD>
+<TR  valign=top><TD class="rnum" > 1674 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1674> Swift detection of a new bright X-ray transient in M 31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1671 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1671> Swift detection of X-ray transients in M 31  </a></TD>
+<TR  valign=top><TD class="rnum" > 1658 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1658> Chandra Observations of the M31 X-Ray Transients XMMU J004245.9+411036 and XMMU J004241.2+411821 </a></TD>
+<TR  valign=top><TD class="rnum" > 1647 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1647> XMM-Newton detection of X-ray transients in M 31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1360 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1360> Supersoft X-ray Emission from the Optical Nova M31N 2007-12b in M31  </a></TD>
+<TR  valign=top><TD class="rnum" > 1344 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1344> Swift Monitoring Observations of the Supersoft X-ray Transient in the M31 Globular Cluster Bol 111 </a></TD>
+<TR  valign=top><TD class="rnum" > 1335 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1335> A Search for the Optical Counterpart to the X-ray Transient Discovered Serendipitously in the Field of Bol 111 </a></TD>
+<TR  valign=top><TD class="rnum" > 1334 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1334> Rebrightening of the Supersoft X-ray Transient in the M31 Globular Cluster Bol 194 </a></TD>
+<TR  valign=top><TD class="rnum" > 1333 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1333> Swift Observations of the Supersoft X-ray Transient in the M31 Globular Cluster Bol 111 </a></TD>
+<TR  valign=top><TD class="rnum" > 1332 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1332> The Spectroscopic Classes of M31N 2007-12a and M31N 2007-12b </a></TD>
+<TR  valign=top><TD class="rnum" > 1331 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1331> Spectroscopic Confirmation of Nova in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1329 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1329> Possible optical nova in M 31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1324 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1324> M31 Nova Candidate </a></TD>
+<TR  valign=top><TD class="rnum" > 1306 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1306> Verification of the transient in the M31 globular cluster Bol 194 as super-soft X-ray source </a></TD>
+<TR  valign=top><TD class="rnum" > 1296 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1296> Detection of a new X-ray transient in a globular cluster in M31 </a></TD>
+<TR  valign=top><TD class="rnum" > 1294 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1294> Detection of supersoft X-ray emission from the He/N nova M31N 2007-06b in the  globular cluster in M 31  </a></TD>
+<TR  valign=top><TD class="rnum" > 1118 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1118> Discovery of a Nova in the M31 Globular Cluster Bol 111 </a></TD>
+<TR  valign=top><TD class="rnum" > 388 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=388> Optical observations of BQ Cam (=V0332+53) in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 245 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=245> Optical Brightening of Be/X-ray Binary BQ Cam/V0332+53. </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

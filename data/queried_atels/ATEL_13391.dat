@@ -1,0 +1,130 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13391: Early ZTF and UVOT Observations of ZTF20aaelulu, a Supernova Candidate in M100 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:59 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13390">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13392">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13391%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Early ZTF and UVOT Observations of ZTF20aaelulu, a Supernova Candidate in M100</h1></CENTER>
+<P ALIGN=CENTER>ATel #13391; <EM> <STRONG><A HREF="mailto:ah@astro.caltech.edu">A. Y. Q. Ho (Caltech), S. Schulze (Weizmann), D. Perley (LJMU), J. Sollerman (OKC), Y. Yang (Weizmann), O. Yaron (Weizmann), M. M. Kasliwal (Caltech) on behalf of the Zwicky Transient Facility collaboration</A></STRONG><BR> on <STRONG>9 Jan 2020; 04:01 UT</STRONG><BR><EM>Credential Certification: Mansi Manoj Kasliwal (mansi@astro.caltech.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Infra-Red, Optical, Ultra-Violet, X-ray, Supernovae, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13398">13398</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13400">13400</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13401">13401</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13404">13404</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13448">13448</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report early photometry of ZTF20aaelulu (<a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2020oi>AT2020oi</a>) from the Zwicky Transient Facility (ZTF; ATel #<A href=https://www.astronomerstelegram.org/?read=11266>11266</A>) and Swift/UVOT. ZTF20aaelulu is a rapidly rising transient coincident with M100 (z=0.0052) that was announced to TNS by the ALeRCE event broker (TNS report 51926, Forster et al.) based on a single r-band detection in the public ZTF alert stream.  
+  
+The first ZTF detection of ZTF20aaelulu was on UT 2020 Jan 07.46 (JD 2458855.9588) at g=16.97 mag, and the next detection showed a rise of nearly 1 mag (to g=16.09) in the next 1 day (JD 2458857.0417). The color in the first epoch is blue (g-r=-0.31).  
+  
+The Neil Gehrels Swift Observatory began observing ZTF20aaelulu on 8 January 2020 at 10:48 UT (PI: Foley and Schulze). A sequence of images in all UVOT filters was obtained. We measured the brightness of the galaxy at the explosion site using archival Swift data and the same source and background regions like for the new UVOT observations. Afterwards, we numerically subtracted the host flux from the recent observations to obtain the brightness of the transient. 
+  
+We report the following magnitudes: <br> 
+  
+JD FILTER MAG_AB ERROR <br> 
+2458856.95600 UVW2       17.97     0.33 <br> 
+2458856.96320 UVM2       18.16     0.34 <br> 
+2458856.95120 UVW1       17.54     0.25 <br> 
+2458856.95260 U             16.54     0.14 <br> 
+2458856.95360 B             16.22     0.15 <br> 
+2458856.95840 V             15.94     0.20 <br> 
+  
+using a circular aperture with a radius of 3ââ and centred at RA, DEC (J2000) = 12:22:54.910,+15:49:24.97. Further Swift observations are scheduled and additional follow-up is encouraged. 
+  
+ZTF is a project led by PI S. R. Kulkarni at Caltech (see ATEL #<A href=https://www.astronomerstelegram.org/?read=11266>11266</A>), and includes IPAC; WIS, Israel; OKC, Sweden; JSI/UMd, USA; UW,USA; DESY, Germany; NRC, Taiwan; UW Milwaukee, USA and LANL USA. ZTF acknowledges the generous support of the NSF under AST MSIP Grant No 1440341. Alert distribution service provided by DIRAC@UW. Alert filtering is being undertaken by the GROWTH marshal system, supported by NSF PIRE grant 1545949. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://ztf.caltech.edu"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13448 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13448> e-MERLIN radio detection of SN 2020oi at 5 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 13404 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13404> Optical spectrum of SN 2020oi (ZTF20aaelulu) </a></TD>
+<TR  valign=top><TD class="rnum" > 13401 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13401> AMI-LA 15.5 GHz Observations of the Nearby Supernova SN2020oi </a></TD>
+<TR  valign=top><TD class="rnum" > 13400 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13400> A VLA Radio Detection of Supernova SN2020oi </a></TD>
+<TR  valign=top><TD class="rnum" > 13398 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13398> An Initial Analysis of the VLA Observation of the Nearby Supernova SN2020oi in M100 </a></TD>
+<TR  valign=top><TD class="rnum" > 13396 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13396> Photometric follow-up observations of ZTF20aaelulu (AT2020oi) with PROMPT3 </a></TD>
+<TR  valign=top><TD class="rnum" > 13393 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13393> Spectroscopic Classification of 2020oi with SOAR/Goodman </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13391 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13391> Early ZTF and UVOT Observations of ZTF20aaelulu, a Supernova Candidate in M100 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

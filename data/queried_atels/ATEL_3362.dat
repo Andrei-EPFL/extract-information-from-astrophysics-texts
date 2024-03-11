@@ -1,0 +1,154 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3362: MAXI J1543-564: Swift/XRT confirmation of transition to soft state  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:46 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3361">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3363">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3362%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI J1543-564: Swift/XRT confirmation of transition to soft state </h1></CENTER>
+<P ALIGN=CENTER>ATel #3362; <EM> <STRONG><A HREF="mailto:kennea@swift.psu.edu">J. A. Kennea (PSU), A. P. Beardmore, P. A. Evans (U Leicester), H. A. Krimm (CRESST/GSFC/USRA), P. Romano, V. Mangano (INAF-IASFPA), P. Curran (CEA-Saclay), K. Yamaoka (AGU) and H. Negoro (Nihon U.)  </A></STRONG><BR> on <STRONG>18 May 2011; 17:49 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Jamie A. Kennea (kennea@astro.psu.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3364">3364</a>,   <A HREF="https://www.astronomerstelegram.org/?read=3407">3407</a>,   <A HREF="https://www.astronomerstelegram.org/?read=3662">3662</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>Swift has been performing approximately daily monitoring of the BHC transient MAXI J1543-564 (e.g. Negoro et al., ATEL #<A href=https://www.astronomerstelegram.org/?read=3300>3300</A>, Kennea et al., ATEL #<A href=https://www.astronomerstelegram.org/?read=3331>3331</A>, Munoz-Darias ATEL #<A href=https://www.astronomerstelegram.org/?read=3341>3341</A>). The source has recently been reported to have entered the soft state (Munoz-Darias, ATEL #<A href=https://www.astronomerstelegram.org/?read=3355>3355</A>). Here we report on the X-ray spectral and flux evolution of MAXI J1543-564 during the initial monitoring of the source since detection.  
+ 
+<p>Swift observations began on MJD 55689.7, and between that time and MJD 55696.7 showed a steady rise from ~6 XRT ct/s to ~30 XRT ct/s. After MJD 55696.7 MAXI J1543-564 appears to have peaked, and the two most recent observations show the source count rate is dropping (~25.8 XRT ct/s on MJD 55698.6). The source also also showing significant softening, which can be likely attributed to a state transition from the hard to the soft state. 
+ 
+<p>We have performed X-ray spectral fitting on each XRT observation in Windowed Timing mode taken by Swift so far. The spectra were fit by an absorbed power-law plus disk blackbody (diskbb) model to evaluate the strength of each component, as well as absorbed power-law and absorbed diskbb models to evaluate the need for both components. We have fixed absorption for all fits to N<sub>H</sub> = 2 x 10<sup>22</sup> cm<sup>-2</sup>.  
+ 
+<p>We found that for the data taken between MJD 55690.6 and MJD 55694.1 can be well fit by a simple absorbed power-law model. However, starting MJD 55695.1, the power-law fit becomes poor (reduced chi<sup>2</sup> = 1.4) compared to a combined diskbb and powerlaw model (reduced chi<sup>2</sup> = 0.92). After MJD 55697.7 the power-law component is no longer needed to fit the spectrum, as the disk component dominates. The results are reported in the table below. Note that for MJD 55693.6 and MJD 55694.1 we show the 2 component model fit, although for these observations the fit improvement over a simple power-law is marginal. 
+<pre> 
+MJD     Seg  kT_diskbb      Photon Index   Red.   Disk    Model Flux 
+               (keV)                       chi^2  Frac.   (0.5-10 keV) 
+---------------------------------------------------------------------------- 
+55690.6	 2        N/A       1.86 +/- 0.03  1.08    0.0%   0.7e-9  erg/s/cm^2 
+55692.1	 3        N/A	    2.27 +/- 0.04  0.99    0.0%   1.0e-9  erg/s/cm^2 
+55693.6  4   1.10 +/- 0.15  2.42 +/- 0.18  0.99   30.8%   1.6e-9  erg/s/cm^2 
+55694.1  5   1.00 +/- 0.13  2.34 +/- 0.15  0.92   37.7%   1.6e-9  erg/s/cm^2 
+55695.1	 6   1.09 +/- 0.08  2.52 +/- 0.25  0.98   45.8%   2.0e-9  erg/s/cm^2 
+55696.7	 7   1.27 +/- 0.07  1.88 +/- 0.93  1.01   84.1%   2.6e-9  erg/s/cm^2 
+55697.7	 8   1.21 +/- 0.04       N/A       0.99    100%   2.5e-9  erg/s/cm^2 
+55698.6	 9   1.23 +/- 0.02       N/A       0.88    100%   2.2e-9  erg/s/cm^2 
+---------------------------------------------------------------------------- 
+</pre> 
+Note that the "Disk Frac." is the fraction of the total flux in the 0.5-10 keV band that is contributed by the disk component, "Seg" is the observation segment. Where a component is marked "N/A" it means that this component is not required for the fit. The model flux is corrected for absorption. As can be seen the Swift/XRT spectral fits confirm that the source entered the canonical soft state around MJD 55696.7, confirming the RXTE result of Munoz-Darias et al. (ATEL #<A href=https://www.astronomerstelegram.org/?read=3355>3355</A>), and the spectrum has become completely dominated by emission from the accretion disk. 
+ 
+<p>The BAT hard X-ray flux in the 15-50 keV band also showed a marked decrease over the time period when the spectrum of MAXI J1543-564 evolved from a hard to a soft state.  The daily average rate dropped from 0.007 +/- 0.001 ct/s/cm<sup>2</sup> on MJD 55697 to 0.002 +/- 0.001 ct/s/cm<sup>2</sup> on MJD 55699. 
+ 
+<p>Further monitoring observations of MAXI J1543-564 by Swift are planned.</P>
+<P ALIGN=CENTER><EM><A HREF="http://swift.gsfc.nasa.gov/docs/swift/results/transients/weak/MAXIJ1543-564/">BAT Transient Monitor page for MAXI J1543-564</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 14457 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14457> NICER follow-up of the Be X-ray pulsar Swift J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 14454 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14454> MAXI/GSC detection of a new outburst from the Be X-ray pulsar Swift J1626.6-5156 after 15 years </a></TD>
+<TR  valign=top><TD class="rnum" > 8582 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8582> MAXI/GSC detection of an increased soft x-ray flux in the black hole transient MAXI J1543-564 </a></TD>
+<TR  valign=top><TD class="rnum" > 3664 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3664> Correction: MAXI J1543-564 in hard intermediate state  </a></TD>
+<TR  valign=top><TD class="rnum" > 3662 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3662> Swift detects MAXI J1543-564 transition into hard state  </a></TD>
+<TR  valign=top><TD class="rnum" > 3407 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3407> Chandra Localization of the Black Hole X-ray Transient MAXI J1543-564 </a></TD>
+<TR  valign=top><TD class="rnum" > 3372 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3372> VVV near-infrared observations of the MAXI J1543-564 field </a></TD>
+<TR  valign=top><TD class="rnum" > 3365 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3365> MAXI J1543-564: optical-nearIR observations with GROND </a></TD>
+<TR  valign=top><TD class="rnum" > 3364 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3364> ATCA radio observations of MAXI J1543-564 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3362 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3362> MAXI J1543-564: Swift/XRT confirmation of transition to soft state  </a></TD>
+<TR  valign=top><TD class="rnum" > 3359 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3359> Candidate optical counterparts of MAXI J1543-564 </a></TD>
+<TR  valign=top><TD class="rnum" > 3355 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3355> MAXI J1543-564 is in the soft state </a></TD>
+<TR  valign=top><TD class="rnum" > 3341 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3341> MAXI J1543-564 is probably a black hole candidate evolving through the hard intermediate state </a></TD>
+<TR  valign=top><TD class="rnum" > 3336 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3336> MAXI J1543-564: Follow-up Swift observation and timing analysis  </a></TD>
+<TR  valign=top><TD class="rnum" > 3334 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3334> Discovery of 1 Hz quasi-periodic oscillations in an RXTE observation of MAXI J1543-564 </a></TD>
+<TR  valign=top><TD class="rnum" > 3331 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3331> MAXI J1543-564: Swift/XRT localization  </a></TD>
+<TR  valign=top><TD class="rnum" > 3330 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3330> MAXI/GSC detection of a new X-ray transient MAXI J1543-564 </a></TD>
+<TR  valign=top><TD class="rnum" > 3300 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3300> SWIFT J1626.6-5156 is a Be/X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 2036 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2036> Light curve oscillations and flux decline in the Be/X-ray binary Swift J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 962 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=962> INTEGRAL observation of SWIFT J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 739 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=739> Confirmation of counterpart to SWIFT J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 713 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=713> SWIFT J1626.6-5156 is not a high mass X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 688 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=688> Swift XRT observations of SWIFT J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 687 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=687> More RXTE PCA observations of SWIFT J1626.6-5156: a peculiar pulsating object </a></TD>
+<TR  valign=top><TD class="rnum" > 679 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=679> RXTE PCA observations of SWIFT J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" > 678 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=678> Swift-BAT discovery of a transient pulsar SWIFT J1626.6-5156 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

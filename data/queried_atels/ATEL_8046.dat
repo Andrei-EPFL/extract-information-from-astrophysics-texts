@@ -1,0 +1,131 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #8046: Swift follow-up observations of outburst from H 1658-298 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 21:13 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=8045">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=8047">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.8046%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift follow-up observations of outburst from H 1658-298</h1></CENTER>
+<P ALIGN=CENTER>ATel #8046; <EM> <STRONG><A HREF="mailto:bahramia@ualberta.ca">A. Bahramian, C. O. Heinke (Alberta), R. Wijnands (Amsterdam), N. Degenaar (Cambridge), G. Ponti (MPE)</A></STRONG><BR> on <STRONG>12 Sep 2015; 19:33 UT</STRONG><BR><EM>Credential Certification: Arash Bahramian (bahramia@ualberta.ca)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=8699">8699</a>,   <A HREF="https://www.astronomerstelegram.org/?read=10169">10169</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following reports of the new outburst from the X-ray binary H 1658-298 (ATels #<A href=https://www.astronomerstelegram.org/?read=7943>7943</A>, #<A href=https://www.astronomerstelegram.org/?read=7946>7946</A>, #<A href=https://www.astronomerstelegram.org/?read=7947>7947</A>), we monitored the source with Swift/XRT. Here we report an initial analysis of these observations: 
+ 
+<p> 
+ 
+Observations on Sep. 7th and 9th were taken in multiple segments a few hours apart and we extracted the spectrum from each segment separately. In the first observation of this campaign on Aug 25, 2015 (ATel #<A href=https://www.astronomerstelegram.org/?read=7947>7947</A>), the source had shown an unabsorbed flux of 6e-10 erg/s/cm2 (0.5-10 keV band). However, later observations of our campaign indicate an increase to an average flux of 1.2e-9 and 1.0e-9 erg/s/cm2 on September 7th and 9th respectively. We performed spectral fitting in the 0.3-10 keV range for the XRT photon counting mode data and 0.6-10 keV for the XRT windowed timing mode data. We find that the spectra are slightly better described by a power-law model (reduced chi-squared of 1.1 for 515 d.o.f), compared to a disk-blackbody model (reduced chi-squared of 1.2 for 515 d.o.f) in which we notice a clear trend in residuals in the high energy tail (> 5 keV) of the spectra. However, the power-law fit shows a trend in residuals at low-energy (< 1.0 keV). Adding a partial covering absorption model (pcfabs in XSPEC) improves the fit and eliminates these trends (reduced chi-squared of 1.0 for 513 d.o.f). 
+ 
+<p> 
+ 
+Fitting with the absorbed partially covered power-law model yields a variable NH between 1e21 and 4e21 cm^-2 and power-law photon index between 1.6 and 2.0. We tied the partial covering parameters between all epochs - excluding epochs with detected dips - and found a covering fraction of 0.6(+/-0.2) and absorption of 1.1(-0.3/+0.5)e22 cm^-2. 
+ 
+<p> 
+ 
+This partial covering is consistent with the previous observations of the source as it has shown eclipses and dipping behaviour in the past indicating an edge-on view (Cominsky & Wood 1984, ApJ, 283, 765). We also observed evidence of dips (in observations on Sep 7th and 9th) and a faint X-ray burst (on Sep 9th).  
+ 
+<p> 
+ 
+The burst shows a peak flux of 6.7e-9 erg/s/cm2  which, assuming a distance of 10 kpc (e.g. Oosterbroek et al. 2001, A&A, 376, 532) corresponds to a luminosity of ~ 5e37 erg/s (0.5-10 keV). We tried fitting the spectrum from the burst with either a power-law or blackbody. In both cases we used absorption and partial covering models and fixed their parameters to values found from spectral analysis of the epoch in which the burst occurred (analysis performed with excluding the burst interval). Fitting the burst with a power-law gives a very hard photon index of 0.5(+/-0.2) and reduced chi-squared of 1.0 for 23 d.o.f. However replacing this with a blackbody model gives a blackbody temperature of 1.6 keV and reduced chi-squared of 0.9 for 23 d.o.f. The normalization of the blackbody gives an inferred radius of ~7(+/-2)*(d/10 kpc)^2 km.  Considering the uncertainties in the distance to this source, and that X-ray burst spectra are slightly harder than blackbodies causing the radius to be underestimated, this is consistent with emission from the neutron star surface. 
+ 
+<p> 
+ 
+Further Swift/XRT observations of this source are planned. We thank the Swift team for rapidly scheduling our observations. 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 10169 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10169> The neutron-star low-mass X-ray binary H 1658-298 back in quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 8699 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=8699> Continuing outburst from H 1658-298 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 8046 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=8046> Swift follow-up observations of outburst from H 1658-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 7957 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7957> Swift/XRT confirmation of activity from H 1658-298, no detection of MAXI J1327-627 </a></TD>
+<TR  valign=top><TD class="rnum" > 7947 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7947> Swift/XRT follow up on X-ray burst from SAX J1324.5-63.13 </a></TD>
+<TR  valign=top><TD class="rnum" > 7946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7946> INTEGRAL confirms the detection of renewed activity from the NS  transient H 1658-298 </a></TD>
+<TR  valign=top><TD class="rnum" > 7943 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7943> MAXI/GSC detection of renewed X-ray activities of SAX J1324.5-6313/MAXI J1327-627 and H 1658-298/MAXI J1702-301 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

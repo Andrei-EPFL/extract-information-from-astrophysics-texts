@@ -1,0 +1,140 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13913: Swift Detection of an SGR-like flare from AX J1846.4-0258 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:15 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13912">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13914">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13913%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift Detection of an SGR-like flare from AX J1846.4-0258</h1></CENTER>
+<P ALIGN=CENTER>ATel #13913; <EM> <STRONG><A HREF="mailto:palmer@lanl.gov">H. A. Krimm (NSF), A. Y. Lien (GSFC/UMBC), K. L. Page (U Leicester), D. M. Palmer (LANL), A. Tohuvavohu (U Toronto)</A></STRONG><BR> on <STRONG>1 Aug 2020; 21:04 UT</STRONG><BR><EM>Credential Certification: David M. Palmer (palmer@lanl.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Neutron Star, Soft Gamma-ray Repeater, Pulsar, Magnetar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=13922">13922</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13950">13950</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13985">13985</a>,   <A HREF="https://www.astronomerstelegram.org/?read=13988">13988</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><i>This is an ATEL courtesy copy of GCN #<A href=http://gcn.nasa.gov/circulars/28187>28187</A>, which is the publication of record for citation purposes.</i> 
+
+<P> 
+At 20:11:47 UT, the Swift Burst Alert Telescope (BAT) triggered and 
+located a flare from AX J1846.4-0258 (trigger=985320).   
+Swift did not slew immediately due to an observing constraint.  
+The BAT on-board calculated location is  
+<br>RA, Dec 281.630, -2.990 which is  
+<br>  RA(J2000) = 18h 46m 31s 
+ <br> Dec(J2000) = -02d 59' 24" 
+<br>with an uncertainty of 3 arcmin (radius, 90% containment, including  
+systematic uncertainty).  The BAT light curve showed a single-peaked 
+structure with a duration of 0.1 sec or less.  The peak count rate 
+was ~3300 counts/sec (15-350 keV), at ~0 sec after the trigger.  
+
+<P> 
+Due to a Moon observing constraint, Swift cannot slew to the BAT 
+position until 23:30 UT on 2020 August 01. Follow-up observations 
+will be made at that time.  
+
+<P> 
+Based on the short pulse length (16 ms trigger duration), the soft 
+spectrum (no emission detected above above 100 keV) and the 
+proximity of the source to the Galactic plane (latitude = 0.27 degrees) 
+and to a known pulsar, we suspect that this burst is from a  
+Soft Gamma Repeater or similar source.  
+
+<P> 
+The BAT position is consistent with the pulsar PSR J1846-0258 
+(=Swift J1846.5-0257 =  AX J1846.4-0258) in supernova remnant Kes 75.  
+
+<P> 
+Fermi-GBM also triggered on this event (Trigger #618005512).</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 13988 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13988> DSN Radio and NICER X-ray Observations of PSR J1846-0258 Following Its Recent Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 13985 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13985> A NICER X-ray view on the magnetar-like 2020 outburst of PSR J1846-0258 </a></TD>
+<TR  valign=top><TD class="rnum" > 13950 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13950> Radio observations of the magnetar AX J1846.4-0258 </a></TD>
+<TR  valign=top><TD class="rnum" > 13922 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13922> MAXI/GSC detection of the magnetar AX J1846.4-0258 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 13913 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13913> Swift Detection of an SGR-like flare from AX J1846.4-0258 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

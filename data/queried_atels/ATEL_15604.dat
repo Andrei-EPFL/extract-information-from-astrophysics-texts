@@ -1,0 +1,125 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15604: e-MERLIN radio observations of M15 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:09 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15603">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15605">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15604%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">e-MERLIN radio observations of M15</h1></CENTER>
+<P ALIGN=CENTER>ATel #15604; <EM> <STRONG><A HREF="mailto:david.williams-7@manchester.ac.uk">David Williams (JBCA/Manchester), Nick Wrigley (JBCA/Manchester), Rob Beswick (JBCA/Manchester), Arash Bahramian (Curtin)</A></STRONG><BR> on <STRONG>9 Sep 2022; 15:43 UT</STRONG><BR><EM>Credential Certification: David Williams (david.williams-7@manchester.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Globular Cluster, Neutron Star</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15640">15640</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>A new outburst in M15 was reported by MAXI/GSC on 2022 September 3 (ATel #<A href=https://www.astronomerstelegram.org/?read=15586>15586</A>), and subsequently followed up with Swift (ATel #<A href=https://www.astronomerstelegram.org/?read=15589>15589</A>) and NICER (ATel #<A href=https://www.astronomerstelegram.org/?read=15593>15593</A>). In particular, the Swift observations showed that the X-ray emission was likely coming from one of the sources AC 211 or M15 X-2 and the NICER observations detected a Type I X-ray burst from the M15 field, though it is not possible to pinpoint which source it was emitted from.</p> 
+ 
+<p>Upon the discovery of the outburst, we observed the M15 field, centred on the pointing given in ATel #<A href=https://www.astronomerstelegram.org/?read=15586>15586</A>, while some antennas in the array were undergoing maintenance or unable to take part. This test observation (TS14001) was performed at a central frequency of 1.5 GHz, had a bandwidth of 512 MHz and lasted from 2022 September 06 14:30:00 UT until 2022 September 07 08:30:00, including 8.4 hours of on source time. 3C286 and OQ208 were used as flux and band pass calibrators, with 2123+1007 used as the interleaved phase reference calibrator. The e-MERLIN CASA Pipeline (Moldon 2021) was used to perform standard flagging, calibration and imaging of the target field, using CASA version 5.6.2. Our observations achieved a synthesised beam size of 0.27 x 0.10 arcsec, with a beam position angle of 24 degrees. </p> 
+ 
+<p>The nearby source NVSS J213000+120609 (3.9 arcmin away) was used as an in-beam calibrator to perform self calibration to improve the image quality of the data. After three rounds of self calibration, we produced a large image approximately 5.5'x5.5' in size, with a cell size of 0.02". This is well within the primary beam of e-MERLIN, which is ~30' at 1.5 GHz.</p> 
+ 
+<p>Our final image achieved an r.m.s. sensitivity of 50 microJy/beam. In the central region of the image, we detect a radio source at position of 21:29:58.311 +012.10.02.64, with an error of 0.03", conservatively estimated as 10% of the synthesised beam. The source has an integrated flux of 0.78+-0.10 mJy, which aligns well with the position of AC 211 (White and Angelini, 2001). This radio flux, at a distance of 10.9 kpc (ATel #<A href=https://www.astronomerstelegram.org/?read=15589>15589</A>) would indicate a radio luminosity of ~1.7E29 erg/s at 1.5 GHz. We do not detect a source coincident with M15 X-2, to a 3 sigma noise level of 0.15 mJy/beam.</p>  
+ 
+<p>The previous two outbursts of the central region of M15 were localised to M15 X-2. Radio observations at the time detected both AC 211 and M15 X-2 at 5 GHz flux densities of 276 and 199 microJy/beam, respectively (ATel #<A href=https://www.astronomerstelegram.org/?read=3378>3378</A>). As we have not detected M15 X-2 above our 3 sigma 0.15 mJy/beam limit during this outburst but AC 211 is detected at ~3 times the aforementioned radio detection, we suggest that AC 211 may be the source of the X-ray outburst this time. However, higher resolution X-ray observations would need to be made to confirm this.</p> 
+ 
+<p>We thank the e-MERLIN scheduling team for scheduling these observations. e-MERLIN is a National Facility operated by the University of Manchester at Jodrell Bank Observatory on behalf of STFC, part of UK Research and Innovation.</p></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15640 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15640> Chandra identifies M15 X-2 as the source currently in outburst in M15 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15604 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15604> e-MERLIN radio observations of M15 </a></TD>
+<TR  valign=top><TD class="rnum" > 15593 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15593> NICER detects a type I X-ray burst from the M15 field </a></TD>
+<TR  valign=top><TD class="rnum" > 15589 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15589> Swift confirms outburst of transient in M15 </a></TD>
+<TR  valign=top><TD class="rnum" > 15586 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15586> MAXI/GSC detection of a new X-ray outburst from M15 </a></TD>
+<TR  valign=top><TD class="rnum" > 5490 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5490> Chandra observation of the globular cluster M15: X-2 is the source of the current activity </a></TD>
+<TR  valign=top><TD class="rnum" > 5396 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5396> Swift/XRT associates X-ray brightening episode in M15 to a source in its core </a></TD>
+<TR  valign=top><TD class="rnum" > 5327 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5327> MAXI/GSC detection of an outburst of an X-ray source in  M15 following a bright X-ray burst </a></TD>
+<TR  valign=top><TD class="rnum" > 3393 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3393> Chandra HRC confirms that M15 X-2 is the currently flaring source in M15  </a></TD>
+<TR  valign=top><TD class="rnum" > 3378 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3378> EVLA observations suggest that M15 X-2 is the currently flaring source in M15  </a></TD>
+<TR  valign=top><TD class="rnum" > 3363 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3363> Swift/XRT measurement of position and X-ray spectrum of M15 X-ray binary </a></TD>
+<TR  valign=top><TD class="rnum" > 3356 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3356> MAXI/GSC detection of X-ray activities in the globular cluster M15 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

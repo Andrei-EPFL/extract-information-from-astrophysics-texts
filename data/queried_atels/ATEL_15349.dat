@@ -1,0 +1,128 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15349: Late Time Swift Observations of the Relativistic TDE candidate AT2022cmc </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:01 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15348">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15350">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15349%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Late Time Swift Observations of the Relativistic TDE candidate AT2022cmc</h1></CENTER>
+<P ALIGN=CENTER>ATel #15349; <EM> <STRONG><A HREF="mailto:markrey@umich.edu">C. Han, M. T. Reynolds, J. M. Miller, B. Gediman, Y. Hemrattaphan, M. K. Zak (Univ. Michigan)</A></STRONG><BR> on <STRONG>26 Apr 2022; 00:33 UT</STRONG><BR><EM>Credential Certification: Mark Reynolds (markrey@umich.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Optical, Ultra-Violet, X-ray, Black Hole, Transient, Tidal Disruption Event</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p><a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022cmc>AT2022cmc</a>/ZTF22aaajecp is a fast red optical transient discovered by the Zwicky Transient Factory on Feb. 11, 2022 (Andreoni et al. 2022, GCN #<A href=http://gcn.nasa.gov/circulars/31590>31590</A>), lying at a redshift of z = 1.19 (Tanvir et al. GCN #<A href=http://gcn.nasa.gov/circulars/31602>31602</A>). <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022cmc>AT2022cmc</a> was identified as a candidate relativistic tidal disruption event (Pasham et al., ATEL#<A href=https://www.astronomerstelegram.org/?read=15232>15232</A>) and has been observed to exhibit variations in the soft and hard X-ray bands (Yao et al, ATEL#<A href=https://www.astronomerstelegram.org/?read=15230>15230</A>). To further investigate the late time evolution of this source, we examined observations of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022cmc>AT2022cmc</a> obtained by the Neil Gehrels Swift Observatory, X-Ray Telescope (XRT).</p>  
+ 
+<p>Source counts are extracted from a 20 arcsec radius circle centered on the source position, with background extracted from a neighboring source-free region. In a 12.5 ks observation sequence on March 19th, after rebinning utilizing a bin size of 1ks, the X-ray light curve shows an average count rate of ~ 0.01 ct/s (see table) with significant variability.  In the observing sequence, the count rate peaked at 0.0347 +- 0.0076 ct/s, and had a minimum value of 0.0067 +- 0.0038 ct/s. This confirms the continued presence of hourly variations (e.g., Atel #<A href=https://www.astronomerstelegram.org/?read=15230>15230</A>).  Further observations have revealed continuing flux variability at X-ray energies.</p> 
+ 
+<pre> 
+  Time [UT]	    Exposure Time [ks]     Count Rate [ct/s (0.5 - 10.0 keV)] 
+===================================================================== 
+March 19 23:18 		12.46			0.010  +/- 0.0009 
+March 23 18:56 		0.45 			0.012  +/- 0.0054 
+March 27 19:36 		1.16 			0.013  +/- 0.0034 
+March 30 06:50 		1.96 			0.020  +/- 0.0032 
+April 01 04:48 		0.32			0.025  +/- 0.0089 
+April 01 07:51 		0.71 			0.018  +/- 0.0049 
+April 02 03:22 		0.16			0.051  +/- 0.018 
+April 04 10:36 	        0.36			0.0079 +/- 0.0058 
+April 07 05:54 		1.60			0.0086 +/- 0.0023 
+April 09 22:43		1.37			0.0064 +/- 0.0022 
+</pre> 
+ 
+<p>We also examined the UVOT data obtained simultaneously with the X-ray data above. Utilizing a 5 arcsec extraction region, the source is not detected in individual UV exposures in the M2 filter. We stacked frames of um2 filter together (March 23rd - April 9th) and found statistically significant emission at the source position in the resulting 2.8ks exposure, with um2 AB magnitude of um2 = 22.17 +/- 0.19(stat) +/- 0.03(sys) mag. There is no statistically significant evidence for the evolution of the UV flux at the current time.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15349 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15349> Late Time Swift Observations of the Relativistic TDE candidate AT2022cmc </a></TD>
+<TR  valign=top><TD class="rnum" > 15269 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15269> GBT/MUSTANG-2 90 GHz Observations of AT2022cmc </a></TD>
+<TR  valign=top><TD class="rnum" > 15239 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15239> AT2022cmc/ZTF22aaajecpc: IceCube neutrino search </a></TD>
+<TR  valign=top><TD class="rnum" > 15232 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15232> High-cadence NICER X-ray observations of AT2022cmc/ZTF22aaajecpc: flux variability and spectral evolution suggest it could be a relativistic tidal disruption event  </a></TD>
+<TR  valign=top><TD class="rnum" > 15230 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15230> NuSTAR observation of AT2022cmc, and joint spectral fitting with NICER </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

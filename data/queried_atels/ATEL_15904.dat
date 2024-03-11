@@ -1,0 +1,113 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15904: MAXI/GSC detection of X-ray outburst probably from XTE J1901+014 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 01:18 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15903">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15905">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15904%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">MAXI/GSC detection of X-ray outburst probably from XTE J1901+014</h1></CENTER>
+<P ALIGN=CENTER>ATel #15904; <EM> <STRONG><A HREF="mailto:taiki.kawamuro@riken.jp">T. Kawamuro (RIKEN),  H. Negoro, M. Nakajima, K. Kobayashi, M. Tanaka, Y. Soejima (Nihon U.), T. Mihara, S. Yamada, T. Tamagawa, M. Matsuoka (RIKEN), T. Sakamoto, M. Serino, S. Sugita, H. Hiramatsu, H. Nishikawa, A. Yoshida (AGU), Y. Tsuboi, J. Kohara, S. Urabe, S. Nawa, N. Nemoto (Chuo U.), W. Iwakiri (Chiba U.), M. Shidatsu, M. Iwasaki (Ehime U.), N. Kawai, M. Niwano, R. Hosokawa, Y. Imai, N. Ito, Y. Takamatsu (Tokyo Tech), S. Nakahira, S. Ueno, H. Tomida, M. Ishikawa, T. Kurihara (JAXA), Y. Ueda, S. Ogawa, K. Setoguchi, T. Yoshitake, K. Inaba (Kyoto U.), M. Yamauchi, T. Sato, R. Hatsuda, R. Fukuoka, Y. Hagiwara, Y. Umeki (Miyazaki U.), K. Yamaoka (Nagoya U.), Y. Kawakubo (LSU), M. Sugizaki (NAOC)</A></STRONG><BR> on <STRONG>15 Feb 2023; 08:44 UT</STRONG><BR><EM>Credential Certification: Taiki Kawamuro (taiki.kawamuro@riken.jp)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15958">15958</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>At UT 17:54 on February 14, the MAXI/GSC nova alert system triggered on a bright X-ray transient source spatially consistent with XTE J1901+014 at a 90% confidence level. Assuming that the source flux was constant over the transit, we obtain the source position at (R.A., Dec) = (285.410 deg, 1.393 deg) = (19 01 38, +01 23 34) (J2000) with a statistical 90% C.L. elliptical error region with long and short radii of 0.16 deg and 0.11 deg, respectively. The roll angle of long axis from the north direction is 72.0 deg counterclockwise. There is an additional systematic uncertainty of 0.1 deg (90% containment radius). The X-ray flux averaged over the scan was 658 +- 75 mCrab (4.0-10.0keV, 1 sigma error).  
+ 
+Historically, two outbursts were discovered from XTE J1901+014 based on RXTE/ASM data (ATel #<A href=https://www.astronomerstelegram.org/?read=88>88</A>). The first and second outbursts in 1997 and 2002 reached 0.9 Crab and 0.4 Crab (2--12 keV), respectively. Later, the Swift/BAT captured an outburst from the object on 2010 January 8, and its 15--50 keV flux was estimated to be 0.25 Crab (ATel #<A href=https://www.astronomerstelegram.org/?read=2375>2375</A>). Thus, in terms of flux, the outburst detected this time by MAXI is similar to those found so far.    
+ 
+The nature of XTE J1901+014 is not so clear. The outbursts found by RXTE look like the supergiant fast X-ray transient (Karasev, Lutovinov & Burenin 2008; Smith et al. 2012), often considered to be associated with a neutron star. However, with the RXTE data, Karasev, Lutovinov & Grebenev (2007) found a black-hole-like spectrum (i.e., a power-law without any cutoff between 20--30 keV) and then concluded that the primary object of XTE J1901+014 is a black hole. To better understand the nature, multi-wavelength follow-up observations would be helpful. </P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15958 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15958> A NuSTAR Observation of the Rapid Outburst of X-ray Binary XTE J1901+014 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15904 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15904> MAXI/GSC detection of X-ray outburst probably from XTE J1901+014 </a></TD>
+<TR  valign=top><TD class="rnum" > 13328 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13328> MAXI/GSC detection of the fast X-ray transient XTE J1901+014 </a></TD>
+<TR  valign=top><TD class="rnum" > 2375 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2375> Swift/BAT Detects an Outburst from XTE J1901+014  </a></TD>
+<TR  valign=top><TD class="rnum" > 1268 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1268> XMM-Newton localization of the fast x-ray transient XTE J1901+014 </a></TD>
+<TR  valign=top><TD class="rnum" > 88 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=88> XTE J1901+014: a new, fast X-ray transient </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

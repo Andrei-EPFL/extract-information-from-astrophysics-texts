@@ -1,0 +1,123 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #12974: Optical follow-up of IceCube-190730A with ZTF </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 23:46 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=12973">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=12975">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel12974%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Optical follow-up of IceCube-190730A with ZTF</h1></CENTER>
+<P ALIGN=CENTER>ATel #12974; <EM> <STRONG><A HREF="mailto:anna.franckowiak@desy.de">R. Stein (DESY), A. Franckowiak (DESY), M. M. Kasliwal (Caltech), I. Andreoni (Caltech), M. Coughlin (Caltech), L. P. Singer (NASA GSFC), F. Masci (IPAC), S. van Velzen (UMD)</A></STRONG><BR> on <STRONG>31 Jul 2019; 23:18 UT</STRONG><BR><EM>Credential Certification: Anna Franckowiak (anna.franckowiak@desy.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Neutrinos</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=12983">12983</a>,   <A HREF="https://www.astronomerstelegram.org/?read=12985">12985</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>On behalf of the Zwicky Transient Facility (ZTF) and Global Relay of Observatories Watching Transients Happen (GROWTH) collaborations: </p> 
+ 
+<p>We observed the localization region of the high-energy neutrino event IceCube-190730A (#12967) with the Palomar 48-inch telescope equipped with the 47-square-degree ZTF camera (Bellm et al. 2019, Graham et al. 2019).</p> 
+ 
+<p>We obtained target-of-opportunity observations for two field covering the 90% confidence region, beginning at UT 2019-07-31 04:32 in the r-band filter and UT 2019-07-31 05:02 in the g-band filter (8 hours after the neutrino detection), each with an exposure length of 300s. </p> 
+ 
+<p>The neutrino was reported in #12967 to be in coincidence with the FSRQ source PKS 1502+106. Forced photometry was performed on images processed through the ZTF reduction and image subtraction pipelines at IPAC (Masci et al. 2019) at the position of this source. We detect the blazar in g-band at a magnitude of 18.48+/-0.02, but not in r-band due to poor observing conditions. The median 5 sigma upper limit for an isolated point source in our images was r > 18.19  and g > 20.78 mag for the observations made on July 31.</p> 
+ 
+<p>The g-band detection is consistent with previous quiescent detections of this source, and there is no evidence of flaring activity either in these observations or in many previous detections over the past six months. The source has previously been detected as part of the public ZTF alert stream (#11685), under the name ZTF18aaqnqzx. The apparent lack of flaring activity is consistent with observations reported in other wavelengths (e.g #12972).</p> 
+ 
+<p>A search for other potential counterparts in the neutrino error region is ongoing. The area will continue to be imaged as part of regular survey observations.</p> 
+ 
+<p>The ZTF forced-photometry service was funded under the Heising-Simons Foundation grant #12540303 (PI: Graham). ZTF and GROWTH are worldwide collaborations comprising Caltech, USA; IPAC, USA, WIS, Israel; OKC, Sweden; JSI/UMd, USA; U Washington, USA; DESY, Germany; MOST, Taiwan; UW Milwaukee, USA; LANL USA; Tokyo Tech, Japan; IIT-B, India; IIA, India; LJMU, UK; TTU, USA; and USyd, Australia. ZTF acknowledges the generous support of the NSF under AST MSIP Grant No 1440341. GROWTH acknowledges generous support of the NSF under PIRE Grant No 1545949. Alert distribution service provided by DIRAC@UW (Patterson et al. 2019). Alert filtering and follow-up coordination is being undertaken by the GROWTH marshal system (Kasliwal et al. 2019).</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 12996 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12996> Neutrino candidate source FSRQ PKS 1502+106 at highest flux density at 15 GHz </a></TD>
+<TR  valign=top><TD class="rnum" > 12985 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12985> IceCube-190730A: Swift XRT and UVOT Follow-up and prompt BAT Observations </a></TD>
+<TR  valign=top><TD class="rnum" > 12983 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12983> Optical fluxes of candidate neutrino blazar PKS 1502+106 </a></TD>
+<TR  valign=top><TD class="rnum" > 12981 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12981> ASKAP observations of blazars possibly associated with neutrino events IC190730A and IC190704A </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 12974 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=12974> Optical follow-up of IceCube-190730A with ZTF </a></TD>
+<TR  valign=top><TD class="rnum" > 12971 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12971> IceCube-190730A: MASTER alert observations and analysis </a></TD>
+<TR  valign=top><TD class="rnum" > 12967 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12967> IceCube-190730A an astrophysical neutrino candidate in spatial coincidence with FSRQ PKS 1502+106 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

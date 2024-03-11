@@ -1,0 +1,143 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #10968: Determination of the distance to SWIFT J0243.6+6124 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 22:43 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=10967">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=10969">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel10968%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Determination of the distance to SWIFT J0243.6+6124</h1></CENTER>
+<P ALIGN=CENTER>ATel #10968; <EM> <STRONG><A HREF="mailto:aal@hea.iki.rssi.ru">I. Bikmaev, V. Shimansky, E. Irtuganov, M. Glushkov, N. Sakhibullin (KFU/AST, Kazan, Russia), I. Khamitov (TUG, Antalya, Turkey, KFU, Kazan, Russia), R. Burenin, A. Lutovinov, I. Zaznobin, M. Pavlinsky (IKI RAN, Moscow, Russia), R. Sunyaev (IKI RAN, Moscow, Russia, MPA, Garching, Germany), S. Dodonov, V. Afanasiev,  S. Kotov (SAO RAS, NiznijArkhyz, Russia), V. Doroshenko (IAAT, Germany), S. Tsygankov (Tuorla Observatory, Turku, Finland)</A></STRONG><BR> on <STRONG>14 Nov 2017; 09:21 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Alexander Lutovinov (aal@hea.iki.rssi.ru)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, X-ray, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=11517">11517</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We have performed an optical photometry and spectroscopy of the Be counterpart of a newly discovered transient X-Ray pulsar SWIFT J0243.6+6124 (Kennea et al, 2017, ATel #<A href=https://www.astronomerstelegram.org/?read=10809>10809</A>)  using facilities of the 1.5-meter Russian-Turkish telescope (RTT-150, TUBITAK National Observatory, Antalya, Turkey) and the 6-meter Russian telescope (BTA, Special Astrophysical Observatory of the Russian Academy of Sciences).</p>  
+ 
+<p>TFOSC instrument equipped with 2K x 2K ANDOR DW436 CCD was used at RTT-150 and SCORPIO-2 instrument equipped with 4K x 2K CCD was used at BTA.  BVRI images and 2.5 A resolution echelle-spectra (4000-9000 AA) were obtained at RTT-150 in the period Oct 9 - 17, 2017, and 5 A resolution spectra (3600-10000 AA)  were obtained at BTA in the night Oct 23/24, 2017.</p> 
+ 
+<p>Most of the hydrogen and helium lines show emission components from the Be-star disc in agreement with the results of Kouroubatzakis et al. (ATel #<A href=https://www.astronomerstelegram.org/?read=10822>10822</A>). At the same time presence of the HeII absorption lines in the spectra indicates an early B spectral class. In particular,  HeI (5047) and HeII (4541, 4686) absorption lines and Bowen blend  at 4630-4650 AA were detected in the spectra of the star. We calculated their  profiles using the  Kurucz grid of atmospheric models and our own original spectral synthesis code, which also includes non-LTE corrections.</p> 
+ 
+<p>As the result  main parameters of  the atmosphere of the  B-star were determined: Teff = 29500 +/- 1000 K,  logg = 3.7 - 4.0. Using the evolutionary tracks of Martins and Palacios (A&A, 2013, 560, A16) we have estimated  parameters of the  Be star itself: the mass  M = 16+/-2 Msun, radius R=7+/-2 Rsun, luminosity  log (L/Lsun) = 4.5 +/- 0.2 dex.</p>  
+ 
+<p>Using these  parameters we can estimate the intrinsic color (B-V)<sub>0</sub> = -0.30, bolometric luminosity M<sub>bol</sub> = -6.45+/-0.5 mag, and the bolometric correction  BC= -3.1+/-0.2 mag.</p> 
+ 
+<p>We have determined the reddening value to be in range of   E(B-V) = 1.07 - 1.57 based on measured  equivalent widths (EWs) of  several DIBs absorption lines (at 5487.7, 5797.1, 5780.5, 6283.8, 6613.6 AA) and calibrations from Friedman et al. (ApJ, 2013, 723, 33). Independently,  we obtained  E(B-V) = 1.15 +/- 0.1 by fitting the observed  spectral energy distribution (corrected for  E(B-V)) with calculated flux based on model atmosphere. Note the N(H) ~10<sup>22</sup> column density value, derived from HI Tables (Dickey and Lockman, 1990) and X-ray spectra of the source (Kennea et al., 2017, ATel #<A href=https://www.astronomerstelegram.org/?read=10809>10809</A>)  corresponds to  much higher value of  E(B-V) ~ 2.0.</p> 
+ 
+<p>During our RTT-150 photometric observations the Be-star did not show  any photometric variations within 0.02 mag. We have calibrated our photometric measurements against Landolt  standards. The observed magnitudes are  B = 13.67,  V = 12.68, R = 12.07, I = 11.42.  Using the observed (B-V)=+0.99+/-0.03 mag and intrinsic (B-V)<sub>0</sub> =-0.30 mag  values we determine E(B-V) = 1.29.  Supposing the standard interstellar absorption with Rv = 3.1 we can estimate Av = 4.00 mag.</p> 
+ 
+<p>Based on the values of the absolute magnitude Mv = -3.35 mag, the observed magnitude V=12.68 mag, and Av=4.0  - we can  estimate the  distance to the SWIFT J0243.6+6124 as D = 2.5+/- 0.5 kpc. This distance and Galactic coordinates (LII = 136 deg, BII = 1.4 deg) indicate that source is likely located in the Perseus spiral arm of the Milky Way. </p> 
+ 
+<p>Obtained distance value allows us to estimate the X-ray luminosity of the source as ~5 x 10<sup>38</sup> erg/s in the peak of  the outburst. Such luminosity is typical for giant outbursts from Be/XRPs and supports the conclusion that SWIFT J0243.6+6124 entered into the super-Eddington regime (Doroshenko et al., 2017, arXiv:1710.10912; J. van den Eijnden et al., ATel #<A href=https://www.astronomerstelegram.org/?read=10946>10946</A>).</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 16149 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16149> Hard X-ray emission from the Ultra-luminous X-ray Source Swift J0243.6+6124  detected with INTEGRAL   </a></TD>
+<TR  valign=top><TD class="rnum" > 16139 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16139> NuSTAR looks at Swift J0243.6+6124 during the rise of the 2023 outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 16121 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16121> NICER Monitors the Rise of the Be/X-ray Binary Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 16101 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16101> Radio detection of the 2023 outburst of Be/X-ray binary Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 16076 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=16076> Swift-BAT detection of the outburst and current rise of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 15987 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15987> NICER Detects Pulsations from Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 15984 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15984> Swift/XRT confirms outburst of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 15983 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15983> MAXI/GSC detection of a new X-ray brightening from Swift J0243.6+6124, LS I +61 303, or a new X-ray transient MAXI J0242+611 </a></TD>
+<TR  valign=top><TD class="rnum" > 11517 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11517> X-ray rebrightening of the Be/X-ray transient Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 11280 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11280> Fermi/GBM Update on the Orbital Ephemeris of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10989 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10989> Historic light curve of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 10968 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=10968> Determination of the distance to SWIFT J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10946 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10946> VLA radio detection of the newly discovered transient and super-Eddington X-ray pulsar Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10907 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10907> Orbital ephemeris of Swift 0243.6+6124 estimated jointly with Insight-HXMT and Fermi/GBM </a></TD>
+<TR  valign=top><TD class="rnum" > 10886 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10886> Radio non-detection of the new accreting neutron star transient and X-ray pulsar Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10866 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10866> Swift and NuSTAR observations of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10822 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10822> The optical counterpart to the new accreting pulsar Swift J0243.6+6124 is a Be star </a></TD>
+<TR  valign=top><TD class="rnum" > 10815 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10815> OISTER follow-up optical and near-infrared observations of Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10813 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10813> The outburst detected by MAXI/GSC (ATel. 10803) was not from LS I +61 303 but from the new X-ray transient Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10812 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10812> Fermi GBM detects pulsations from Swift J0243.6+6124 </a></TD>
+<TR  valign=top><TD class="rnum" > 10811 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10811> ASAS-SN Optical Light Curve of Swift J0243.6+6124 Shows Long Term Variability </a></TD>
+<TR  valign=top><TD class="rnum" > 10809 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10809> Swift J0243.6+6124: Swift discovery of an accreting NS transient </a></TD>
+<TR  valign=top><TD class="rnum" > 10803 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10803> MAXI/GSC detection of an increase in X-ray intensity from LS I +61 303 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

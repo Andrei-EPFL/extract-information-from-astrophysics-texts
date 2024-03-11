@@ -1,0 +1,143 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13623: The X-ray transient 4U 1630-47 transitioned from the hard to soft spectral state </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:06 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13622">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13624">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13623%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">The X-ray transient 4U 1630-47 transitioned from the hard to soft spectral state</h1></CENTER>
+<P ALIGN=CENTER>ATel #13623; <EM> <STRONG><A HREF="mailto:rconnors@caltech.edu">Riley M. T. Connors (Caltech), John A. Tomsick (SSL/UCB), Javier A. Garcia (Caltech)</A></STRONG><BR> on <STRONG>7 Apr 2020; 21:27 UT</STRONG><BR><EM>Credential Certification: Riley Connors (rconnors@caltech.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Black Hole</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report on X-ray observations of the black hole X-ray binary 4U 1630-47 made with the Neil Gehrels Swift Observatory (Swift) X-ray telescope (XRT) on MJD 58940, and MAXI (The MAXI Mission on the ISS: Science and Instruments for Monitoring All-Sky X-ray Images, Matsuoka, M. et al., PASJ, 61, 999, 2009) on MJD 58920-58924, roughly 20 days prior, showing the source transitioned from the hard to the soft spectral state during this 20 day period.   
+</p> 
+Swift-XRT observed 4U 1630-47 on 2020 April 1, at 17:33:35 UTC, MJD 58940, with the sequence ID 00031224062. The source was observed for ~ 1 ks at a count rate of ~ 50 cts/s, yielding a total of 4.8e4 source counts in the 0.3-10 keV band. The source appears to have reached the very soft, thermally dominated state, well known for 4U 1630-47 (e.g., Tomsick et al. 2005, ApJ, 630, 413). We processed the cleaned event file from the Swift XRT quick look data. We extracted source counts from a circle with a radius of 47'', and took the background from an annular region away from the source. We then rebinned the source spectrum with S/N = 5. The 0.3-10 keV Swift XRT spectrum can be with with a highly absorbed multi-temperature disk blackbody (Tbabs*diskbb; abundances from Wilms et al. 2000, ApJ, 542, 914), with a hydrogen column density of 1.26 +/- 0.02 x 10^23 cm^-2, inner disk temperature of 1.68 +/- 0.03 keV, and disk normalization 120 +/- 10. The high disk temperature indicates the source is well into the soft state. The absorbed 2-10 keV source flux was 6.9e-9 erg/cm^2/s.  
+</p> 
+We obtained a MAXI Gas Slit Camera (GSC) spectrum for MJD 58920-58924, a 4-day period prior to the reported INTEGRAL observations made on MJD 58925 (Onori et al., ATel #<A href=https://www.astronomerstelegram.org/?read=13564>13564</A>), using the on-demand data processing (http://maxi.riken.jp/mxondem/). The average absorbed MAXI-GSC 2-10 keV flux over the 4 days was 6e-10 erg/cm^2/s, an order of magnitude lower than the 2-10 keV Swift-XRT flux obtained 15-20 days later. The spectrum can be fit with a 2-10 keV absorbed power law with photon index 1.6 (+0.6,-0.4), and hydrogen column density 4 (+8,-4) x 10^22 cm^-2. The INTEGRAL flux reported during observations made just a day later appears to show a slight increase with respect to the MAXI flux, suggesting the MAXI observations caught 4U 1630-47 in its hard state before it then brightened and transitioned into the soft state, confirmed by Swift-XRT 15 days later.  
+</p> 
+For black hole transients, plasma ejections leading to radio flares are often seen after the hard states at the beginnings of outbursts.  Thus, we suggest a connection between the observed X-ray evolution of this outburst and the radio flare reported by Girard et al. (ATEL#<A href=https://www.astronomerstelegram.org/?read=13592>13592</A>).  This particular source showed a similar radio flare during a 1998 outburst, but 4U 1630-47 more typically has radio-quiet X-ray outbursts. 
+</p> 
+We thank the Swift PI Brad Cenko for approving this ToO request and allowing us to complete this analysis. This research has made use of MAXI data provided by RIKEN, JAXA and the MAXI team.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 13623 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=13623> The X-ray transient 4U 1630-47 transitioned from the hard to soft spectral state </a></TD>
+<TR  valign=top><TD class="rnum" > 13592 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13592> Radio detection of 4U1630-47 during March 2020 outburst with MeerKAT </a></TD>
+<TR  valign=top><TD class="rnum" > 13572 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13572> Swift-BAT detection of bursts from XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 13564 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13564> INTEGRAL/GPS detections of a new outburst from 4U 1630-47 and XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 12617 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12617> MAXI/GSC detection of a bright X-ray burst from XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 11771 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11771> NICER Observation of Strong Wind Absorption in the Soft Outburst of 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 11722 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11722> A new outburst of 4U 1630-472 and its very soft X-ray spectra  </a></TD>
+<TR  valign=top><TD class="rnum" > 9515 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9515> AstroSat/LAXPC observed  4U 1630-472 on very first day of a new outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 9462 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9462> Initial Swift observations of the Aug 2016 outburst of the Black Hole Candidate 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 9427 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9427> MAXI/GSC detection of a new X-ray outburst of 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 6991 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=6991> MAXI/GSC detection of a new outburst from 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 3830 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3830> MAXI/GSC detection of an outburst from a black hole candidate 4U 1630-472 </a></TD>
+<TR  valign=top><TD class="rnum" > 3654 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3654> X-ray re-brightening detected from the neutron star transient XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 3604 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3604> The neutron star transient XTE J1701-407 has returned to quiescence after a 3-year long outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2814 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2814> A photospheric radius-expansion burst observed from XTE J1701-407 by INTEGRAL: an update on distance </a></TD>
+<TR  valign=top><TD class="rnum" > 2794 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2794> Evidence for Hard State Activity from the Black Hole Transient 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 2390 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2390> Retraction of ATel #2374 (flaring activity from 3C 111) </a></TD>
+<TR  valign=top><TD class="rnum" > 2370 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2370> ATCA non detection of 4U 1630-47 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2365 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2365> RXTE observes further brightening of 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 2363 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2363> MAXI/GSC detection of an increase in X-ray intensity from 4U 1630-47 </a></TD>
+<TR  valign=top><TD class="rnum" > 1813 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1813> Transition of H 1743-322 to the HIMS/SIMS confirmed and preliminary spectral fit results </a></TD>
+<TR  valign=top><TD class="rnum" > 1795 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1795> A Chandra Position for the Neutron Star X-ray Transient XTE J1701-407  </a></TD>
+<TR  valign=top><TD class="rnum" > 1791 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1791> XTE J1701-407 INTEGRAL and Swift observations </a></TD>
+<TR  valign=top><TD class="rnum" > 1777 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1777> Swift detects increased activity of the neutron star transient SAX J1750.8-2900 </a></TD>
+<TR  valign=top><TD class="rnum" > 1635 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1635> Discovery of kilohertz QPOs in XTE J1701-407  </a></TD>
+<TR  valign=top><TD class="rnum" > 1630 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1630> Search for the infrared counterpart to XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1621 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1621> Improved X-ray position for XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1618 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1618> The cooling tail of a long X-ray burst from XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1616 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1616> Swift Detects Likely X-ray Burst from XTE J1701-407  </a></TD>
+<TR  valign=top><TD class="rnum" > 1572 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1572> Swift/XRT follow-up observation of the new X-ray source XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1569 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1569> New Source Discovered by RXTE PCA Scans: XTE J1701-407 </a></TD>
+<TR  valign=top><TD class="rnum" > 1106 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1106> Increased flux of HETE J1900.1-2455 detected with both Swift/XRT and RXTE/PCA </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

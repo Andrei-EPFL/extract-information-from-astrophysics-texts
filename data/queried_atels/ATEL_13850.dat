@@ -1,0 +1,152 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #13850: Trigger 980513: Swift detection of SGR Swift J1818.0-1607 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:13 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=13849">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=13851">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel13850%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Trigger 980513: Swift detection of SGR Swift J1818.0-1607</h1></CENTER>
+<P ALIGN=CENTER>ATel #13850; <EM> <STRONG><A HREF="mailto:palmer@lanl.gov">M. G. Bernardini (INAF-OAB), P. D&#39;Avanzo (INAF-OAB), N. J. Klingler (PSU), A. Y. Lien (GSFC/UMBC), A. Melandri (INAF-OAB), K. L. Page (U Leicester), D. M. Palmer (LANL) and T. Sbarrato (INAF-OAB)</A></STRONG><BR> on <STRONG>2 Jul 2020; 08:00 UT</STRONG><BR><EM>Credential Certification: David M. Palmer (palmer@lanl.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Soft Gamma-ray Repeater, Transient, Magnetar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>This is a courtesy copy of GCN #<A href=http://gcn.nasa.gov/circulars/28055>28055</A> (the reference for citation) for the benefit of the SGR community. 
+<p> 
+The authors report on behalf of the Neil Gehrels Swift Observatory Team: 
+ 
+<p> 
+At 07:09:38 UT on 2020-07-02, the Swift Burst Alert Telescope (BAT)  
+triggered and located a burst from Soft Gamma Repeater  
+SGR Swift J1818.0-1607 (trigger=980513).  Swift slewed immediately  
+to the source.  The BAT on-board calculated location is  
+RA, Dec 274.471, -16.167 which is  
+<br/>   RA(J2000) = 18h 17m 53s 
+<br/>   Dec(J2000) = -16d 09' 59" 
+<br/>with an uncertainty of 3 arcmin (radius, 90% containment, including  
+systematic uncertainty).  The BAT light curve showed a single-peaked 
+structure with a duration of about 100 ms.  The peak count rate 
+was ~3000 counts/sec (15-350 keV), at ~0 sec after the trigger. 
+<p> 
+The XRT began observing the field at 07:11:03.2 UT, 84.4 seconds after 
+the BAT trigger. Using promptly downlinked data we find an  
+X-ray source with an enhanced position: RA, Dec 274.5017, -16.1317 
+which is equivalent to: 
+<br/>   RA(J2000)  = 18h 18m 00.40s 
+<br/>   Dec(J2000) = -16d 07' 54.2" 
+<br/>with an uncertainty of 3.0 arcseconds (radius, 90% containment). This 
+location is 165 arcseconds from the BAT onboard position, within the 
+BAT error circle, and consistent with the catalogued position of SGR  
+Swift J1818.0-1607. This position may be improved as more data are 
+received; the latest position is available at 
+https://www.swift.ac.uk/sper.  
+<p> 
+A power-law fit to a spectrum formed from promptly downlinked event 
+data does not constrain the column density. 
+<p> 
+UVOT took a finding chart exposure of 150 seconds with the White filter 
+starting 87 seconds after the BAT trigger. No credible afterglow candidate has 
+been found in the initial data products. The 2.7'x2.7' sub-image covers none of 
+the XRT error circle. The 8'x8' region for the list of sources generated 
+on-board covers 100% of the XRT error circle. The list of sources is typically 
+complete to about 18 mag. No correction has been made for the large, but 
+uncertain, extinction expected. 
+<p> 
+This is the fourth time Swift has triggered on SGR Swift J1818.0-1607; 
+with 5 additional burst detections that did not reach the level needed for 
+a burst response ('trigger').  These detections were: 
+ 
+<br>2020-02-28T22:19:32 
+<br>2020-03-12T21:16:47 GCN 27373 
+<br>2020-04-13T19:34:18 
+<br>2020-05-06T17:36:50 GCN 27696 
+<br>2020-05-16T15:03:28 GCN 27746 
+<br>2020-05-17T14:29:54 
+<br>2020-05-25T20:23:45 
+<br>2020-06-01T16:52:09 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,126 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #2022: A Chandra X-ray localization, spectrum, and IR identification for IGR J17354-3255 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:03 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=2021">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=2023">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.2022%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">A Chandra X-ray localization, spectrum, and IR identification for IGR J17354-3255</h1></CENTER>
+<P ALIGN=CENTER>ATel #2022; <EM> <STRONG><A HREF="mailto:jtomsick@ssl.berkeley.edu">John A. Tomsick (SSL/UC Berkeley)</A></STRONG><BR> on <STRONG>18 Apr 2009; 00:56 UT</STRONG><BR><EM>Credential Certification:  John A. Tomsick (jtomsick@ssl.berkeley.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Infra-Red, X-ray, Gamma Ray, Black Hole, Neutron Star, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=2596">2596</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+A recent report (ATEL#<A href=https://www.astronomerstelegram.org/?read=2017>2017</A>) of the candidate gamma-ray transient AGL J1734-3310, which may possibly be associated with the INTEGRAL source IGR J17354-3255, prompted a Swift follow-up observation of the field.  Swift detected two sources in the 0.3-10 keV band in the INTEGRAL error circle:  Source #1 is bright but transient (or at least highly variable), and Source #2 is fainter but persistent (ATEL#<A href=https://www.astronomerstelegram.org/?read=2019>2019</A>).  
+  
+</p><p>   
+We further add to the follow-up of AGL J1734-3310 and IGR J17354-3255 that we observed the field with the Chandra ACIS-I instrument on 2009 February 6 for 4,700 seconds (ObsID 9050).  We also detect two sources in the INTEGRAL error circle:  CXOU J173527.5-325554 is 7.7 arcseconds Southwest of Swift Source #1 at R.A. = 17h 35m 27s.59, Decl. = -32d 55' 54".4 (equinox 2000.0, 90% confidence uncertainty = 0".64), and CXOU J173518.7-325428 is 7.8 arcseconds Southwest of Swift Source #2 at R.A. = 17h 35m 18s.73, Decl. = -32d 54' 28".7 (equinox 2000.0, 90% confidence uncertainty = 0".64). Although these are both somewhat outside the 90% confidence Swift error circles, we suggest that they are the same two sources.  
+  
+</p><p>   
+The position of CXOU J173527.5-325554 is within 0.2 arcseconds of the IR source 2MASS J17352760-3255544, which has IR magnitudes of J=12.51+/-0.05, H=10.99+/-0.04, and Ks=10.27+/-0.03.  This source does not appear in the USNO optical catalogs, suggesting a relatively high level of extinction.  The 0.3-10 keV Chandra spectrum of CXOU J173527.5-325554 is well-described by an absorbed power-law with a column density of 7.5(+3.0)(-2.5)e22 cm^-2 (90% confidence errors) and a power-law photon index of 0.54(+0.60)(-0.55).  The flux of this source is 1.3e-11 ergs/cm^2/s  (0.3-10 keV, unabsorbed).  This flux level is similar to that seen by Swift, but our results show that the emission is not necessarily thermal as suggested by the spectral analysis in ATEL#<A href=https://www.astronomerstelegram.org/?read=2019>2019</A>. The high optical/IR extinction and the position within 5 degrees of the Galactic Center may indicate a distance near 8.5 kpc, which would imply an X-ray luminosity of 1.1e35 ergs/s.  The luminosity, the hard spectrum, and the variability reported in ATEL#<A href=https://www.astronomerstelegram.org/?read=2019>2019</A> suggest the possibility that the source is a High Mass X-ray Binary.  
+  
+</p><p>  
+Source #2, CXOU J173518.7-325428, does not appear in the 2MASS, DENIS, or USNO catalogs.  The Chandra/ACIS-I count rate is about a factor of 3.4 lower for this source than for Source #1, and a  fit with an absorbed power-law model indicates a flux of 1.4e-12 ergs/cm^2/s.  Even though this source also has a relatively hard X-ray spectrum with a column density of 2.6(+1.4)(-1.2)e22 cm^-2  
+and a photon index of 0.79(+0.56)(-0.53), we agree with Vercellone et al. (ATEL#<A href=https://www.astronomerstelegram.org/?read=2019>2019</A>) that Source #1 is more likely to be the counterpart to IGR J17354-3255.  
+
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 2596 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2596> Discovery of the orbital period in the Swift/Bat data of  the highly absorbed HMXB IGR J17354-3255. </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 2022 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=2022> A Chandra X-ray localization, spectrum, and IR identification for IGR J17354-3255 </a></TD>
+<TR  valign=top><TD class="rnum" > 2019 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2019> Swift detection of an X-ray transient possibly associated with IGR J17354-3255 </a></TD>
+<TR  valign=top><TD class="rnum" > 2017 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2017> The candidate gamma-ray transient AGL J1734-3310 in the Galactic plane. </a></TD>
+<TR  valign=top><TD class="rnum" > 1739 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1739> INTEGRAL spots renewed activity from H1743-322 </a></TD>
+<TR  valign=top><TD class="rnum" > 1385 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1385> INTEGRAL Galactic bulge monitoring observations of GRO J1750-27 (AX J1749.1-2639), H1743-322 and SLX 1746-331 </a></TD>
+<TR  valign=top><TD class="rnum" > 1266 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1266> Recent and past activity of the supergiant fast X-ray transient IGR J17544-2619 as seen by INTEGRAL  </a></TD>
+<TR  valign=top><TD class="rnum" > 1228 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1228> A new outburst of the recurrent neutron star transient SAX J1747.0-2853 </a></TD>
+<TR  valign=top><TD class="rnum" > 1005 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1005> Two active X-ray transients in the Galactic Center region as seen by INTEGRAL </a></TD>
+<TR  valign=top><TD class="rnum" > 886 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=886> Further INTEGRAL observations of IGR J17497-2821 </a></TD>
+<TR  valign=top><TD class="rnum" > 874 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=874> New INTEGRAL source, IGR J17354-3255, and continuation of the INTEGRAL Galactic Bulge monitoring program </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

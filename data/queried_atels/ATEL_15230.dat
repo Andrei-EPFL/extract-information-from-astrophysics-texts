@@ -1,0 +1,119 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15230: NuSTAR observation of AT2022cmc, and joint spectral fitting with NICER </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:57 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15229">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15231">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15230%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NuSTAR observation of AT2022cmc, and joint spectral fitting with NICER</h1></CENTER>
+<P ALIGN=CENTER>ATel #15230; <EM> <STRONG><A HREF="mailto:yyao@astro.caltech.edu">Yuhan Yao (Caltech), Dheeraj R. Pasham (MIT), Keith C. Gendreau (GSFC)</A></STRONG><BR> on <STRONG>21 Feb 2022; 02:40 UT</STRONG><BR><EM>Credential Certification: Yuhan Yao (yyao@astro.caltech.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Black Hole, Transient, Tidal Disruption Event</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15232">15232</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15349">15349</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022cmc>AT2022cmc</a>/ZTF22aaajecp is a fast and red optical transient discovered by ZTF (Andreoni et al, GCN 31590) at a redshift of 1.193 (Tanvir et al, GCN 31602; Lundquist et al. GCN 31612). Hereafter we use t to denote rest-frame time since the first ZTF detection (i.e., 2022-02-11T10:42:40).<br> 
+<br> 
+The observed 0.3--6 keV X-ray luminosity at t = 2.44 days is 2.46 +/- 0.04 E+47 erg/s (Pasham et al, GCN 31601), making this object much brighter than the brightest GRB afterglow at a similar phase (see, e.g., Figure 5 of Margutti et al. 2019, ApJ, 872, 18). Its X-ray luminosity is comparable to the jetted tidal disruption event (TDE) Swift J1644 at a similar phase. <br> 
+<br> 
+A NuSTAR ToO observation of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022cmc>AT2022cmc</a> was triggered under our Cycle-7 GO program (proposal 07112; PI Yao). The observation was conducted from 2022-02-18T18:15:14 to 2022-02-19T18:35:00 (i.e., t = 3.34--3.80 days), with an on-source time of 47.9 ks. Hour-timescale variability was observed. The 3--30 keV source net count rate (FPMA+FPMB) varied between 0.08 +/- 0.01 cnt/s and 0.43 +/- 0.05 cnt/s. The trend of flux evolution agrees with simultaneous NICER (0.3--6 keV) observations (Pasham et al., ATel, in prep).<br> 
+<br> 
+We first modeled the 3--30 keV NuSTAR spectrum using tbabs*ztbabs*zashift*powerlaw, with the column density nH in tbabs fixed at the Galactic value of 8.88 E+19 cm^-2 (HI4PI Collaboration et al. 2016). This gives a good fit with a chi-square/degrees of freedom (chi2/dof) of 179/161. The best-fit power law index Gamma = 2.06 +/- 0.07, and host galaxy nH = 11.9 +/- 5.2 E+22 cm^-2. However, we note that the best-fit Gamma is significantly greater than the photon index obtained from NICER spectral fitting (Pasham et al, ATel in prep).<br> 
+<br> 
+Next, we produced a NICER spectrum using events within the NuSTAR time window of a longer monitoring campaign (Pasham et al., ATel, in prep). We jointly fit the 3--30 keV NuSTAR and 0.3--5 keV NICER spectra with a broken power-law tbabs*ztbabs*zashift*bknpower. The best-fit model has chi2/dof = 279/230. The rest-frame energy break point is at E_bk = 11.1 +/- 1.6 keV (i.e., 5.1 +/- 0.7 keV in observer-frame). The photon index at E<E_bk is Gamma_1 = 1.53 +/- 0.03, and the photon index at E>E_bk is Gamma_2 = 1.99 +/- 0.06. The host galaxy nH = 6.4 +/- 1.7 E+20 cm^-2. The 0.3--30 keV observed flux = 1.47+/-0.02 E-11 erg/s/cm^2. <br> 
+<br> 
+If <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2022cmc>AT2022cmc</a> belongs to the class of relativistic TDEs, it will be the first such member uncovered in over a decade. Further multi-wavelength observations are strongly encouraged.<br> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15349 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15349> Late Time Swift Observations of the Relativistic TDE candidate AT2022cmc </a></TD>
+<TR  valign=top><TD class="rnum" > 15269 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15269> GBT/MUSTANG-2 90 GHz Observations of AT2022cmc </a></TD>
+<TR  valign=top><TD class="rnum" > 15239 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15239> AT2022cmc/ZTF22aaajecpc: IceCube neutrino search </a></TD>
+<TR  valign=top><TD class="rnum" > 15232 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15232> High-cadence NICER X-ray observations of AT2022cmc/ZTF22aaajecpc: flux variability and spectral evolution suggest it could be a relativistic tidal disruption event  </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15230 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15230> NuSTAR observation of AT2022cmc, and joint spectral fitting with NICER </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

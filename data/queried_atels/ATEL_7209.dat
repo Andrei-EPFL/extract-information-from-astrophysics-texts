@@ -1,0 +1,121 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #7209: PESSTO spectroscopic classification of optical transients </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 20:46 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=7208">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=7210">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.7209%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">PESSTO spectroscopic classification of optical transients</h1></CENTER>
+<P ALIGN=CENTER>ATel #7209; <EM> <STRONG><A HREF="mailto:matsmith2@gmail.com">M. Fraser (IoA), M. Smith, R. Firth, G. Dimitriadis, C. Frohmaier, R. Cartier (Southampton), J. Anderson, C. Inserra (QUB), K. Maguire (ESO), S. J. Smartt (QUB), K. W. Smith (QUB), M. Sullivan (Southampton), S. Valenti (LCOGT), O. Yaron (Weizmann), D. Young (QUB), I. Manulis (Weizmann), D. Wright (QUB), K. Chambers, H. Flewelling, M. Huber, E. Magnier, J. Tonry, C. Waters, R. J. Wainscoat (IfA, Univ. Hawaii)</A></STRONG><BR> on <STRONG>11 Mar 2015; 23:02 UT</STRONG><BR>Distributed as an Instant Email Notice Supernovae<BR><EM>Credential Certification: Mathew Smith (matsmith2@gmail.com)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Optical, Supernovae</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=7220">7220</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p> 
+PESSTO, the Public ESO Spectroscopic Survey for Transient Objects (see Smartt et al., arXiv:1411.0299<A href="http://www.pessto.org"> http://www.pessto.org </A> ) reports the following supernova classifications. Targets were supplied by the Pan-STARRS Survey for Transients (see Huber et al., ATel #<A href=https://www.astronomerstelegram.org/?read=7153>7153</A>) and the All Sky Automated Survey for SuperNovae ASAS-SN (http://www.astronomy.ohio-state.edu/~assassin/index.shtml). All observations were performed on the ESO New Technology Telescope at La Silla on 2015-03-10, using EFOSC2 and Grism 13 (3985-9315A, 18A resolution).  Classifications were done with SNID (Blondin & Tonry, 2007, ApJ, 666, 1024) and superfit (Howell et al. 2005, Ap.J. 634, 1190). Classification spectra can be obtained from<A href="http://www.pessto.org"> http://www.pessto.org </A>  (via WISeREP). 
+</p> 
+ 
+<pre> 
+Name		 	| RA (J2000)	| Dec (J2000) | Disc. Date | Disc. Source | Disc Mag  | z	| Type  | Phase | Notes 
+PSNJ07361576-6930230	| 07 36 15.76	| -69 30 23.0 | 20150309   | PSN	  | 16.8      | 0.004   | Ia    |  -11  | 
+PS15br			| 11 25 19.23	|  08 14 18.5 | 20150216   | PS1	  | 18.3      | 0.101   | SLSN  | 	| a 
+ASASSN-15ek		| 13 17 06.34	| -37 37 37.4 | 20150309   | ASASSN 	  | 15.4      | 0.0     | CV    |	| 
+MASTERJ135329.90-421622.5| 13 53 29.89	| -42 16 22.5 | 20150227   | MASTER 	  | 17.8      | 0.052   | IIn   |  +10	| b 
+PSNJ20580766-5147074	| 20 58 07.66	| -51 47 07.4 | 20150222   | PSN	  | 16.3      | 0.02    | Ib    |  +15  | c 
+ 
+a) Spectroscopically similar to PTF12dam 
+b) Blue continuum with weak absorption features. Redshift secure from narrow H-alpha and H-beta 
+detections which are probably galactic. Possibly a young IIn, and reasonable match to 1998S around maximum. 
+c) Possible match to a type IIb @ +10 days 
+</pre></P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 7220 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=7220> HST Observations of PSN J07361576-6930230 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 7209 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=7209> PESSTO spectroscopic classification of optical transients </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

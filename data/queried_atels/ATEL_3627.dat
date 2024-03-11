@@ -1,0 +1,122 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3627: Chandra localisation of IGR J17361-4441 in the globular cluster NGC 6388  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:55 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3626">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3628">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3627%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Chandra localisation of IGR J17361-4441 in the globular cluster NGC 6388 </h1></CENTER>
+<P ALIGN=CENTER>ATel #3627; <EM> <STRONG><A HREF="mailto:davepooley@me.com">D. Pooley (Sam Houston State U., Eureka Scientific), J. Homan (MIT), C. O. Heinke, G. R. Sivakoff (U. Alberta), D. Altamirano (U. Amsterdam), J. E. Maxwell, H. Cohn, and P. Lugger (Indiana U.)</A></STRONG><BR> on <STRONG>3 Sep 2011; 16:10 UT</STRONG><BR><EM>Credential Certification: dave pooley (dave@mit.edu)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Globular Cluster, Transient</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=3958">3958</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>We report on a 2.5 ks Chandra observation of IGR J17361-4441 (ATel #<A href=https://www.astronomerstelegram.org/?read=3565>3565</A>, #<A href=https://www.astronomerstelegram.org/?read=3566>3566</A>, #<A href=https://www.astronomerstelegram.org/?read=3595>3595</A>, #<A href=https://www.astronomerstelegram.org/?read=3617>3617</A>) that began on 2011-08-29 at 12:53 UT.  The observation was taken with the ACIS S3 chip in half-chip subarray imaging mode.  We use the CIAO tool wavdetect on a 0.5-6 keV image to determine the locations of the transient and several other sources in the globular cluster.</p> 
+ 
+<p>The transient is located at RA = 17h36m17.418s, Dec = -44:44:05.98 (J2000) with a wavdetect error circle of 0.04" radius.</p> 
+ 
+<p>We detect four additional four sources in the cluster that are easily matched to sources detected in a 45 ks Chandra observation in 2005 (Maxwell et al., in prep).  The agreement between the two frames is excellent, with the average offsets of these four sources being less than 0.1" in both RA and Dec.  Maxwell et al. measure the cluster center in the 2005 Chandra frame to be RA = 17h36m17.175s, Dec = -44:44:06.77.</p> 
+ 
+<p>IGR J17361-4441 is located ~2.7" away from the cluster center and is therefore unlikely to be an intermediate mass black hole, as suggested in ATel #<A href=https://www.astronomerstelegram.org/?read=3595>3595</A>.  Its location is not consistent with any detected source in the prior Chandra observation, permitting an upper limit on its quiescent luminosity of ~10^31 ergs/s.</p> 
+ 
+<p>We attempted to model the Chandra spectrum, but pileup effects prevented a reliable fit.</p> 
+ 
+<p>Initial timing analyses, including tests for secular variations and periodic signals in the 5-645 mHz range, revealed no significant intra-observation variability.</p> 
+ 
+<p>We thank Harvey Tananbaum and the entire Chandra staff for their help in executing this observation.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 3958 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3958> IGR J17361-4441: ~200 days of monitoring with Swift/XRT </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3627 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3627> Chandra localisation of IGR J17361-4441 in the globular cluster NGC 6388  </a></TD>
+<TR  valign=top><TD class="rnum" > 3617 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3617> ATCA radio non-detection of IGR J17361-4441 </a></TD>
+<TR  valign=top><TD class="rnum" > 3595 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3595> The transient IGR J17361-4441 in the globular cluster NGC 6388: an unusual very-faint transient X-ray binary or an outburst from an intermediate-mass black hole </a></TD>
+<TR  valign=top><TD class="rnum" > 3566 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3566> Swift/XRT localization of IGR J17361-4441 in the globular cluster NGC 6388 </a></TD>
+<TR  valign=top><TD class="rnum" > 3565 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3565> A new hard X-ray transient discovered by INTEGRAL: IGR J17361-4441 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

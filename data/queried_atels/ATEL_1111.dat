@@ -1,0 +1,189 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #1111: Swift/XRT and RXTE/PCA results from SWIFT J1756.9-2508 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:34 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=1110">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=1112">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.1111%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/XRT and RXTE/PCA results from SWIFT J1756.9-2508</h1></CENTER>
+<P ALIGN=CENTER>ATel #1111; <EM> <STRONG><A HREF="mailto:krimm@milkyway.gsfc.nasa.gov">H. A. Krimm (GSFC/USRA),  S. Campana (INAF-OAB) , J. Kennea (PSU), C. Markwardt (GSFC/UMD),  P. Romano (Univ Bicocca&amp;INAF-OAB), J. Swank (GSFC), J. Tueller (GSFC)</A></STRONG><BR> on <STRONG>14 Jun 2007; 23:48 UT</STRONG><BR><EM>Credential Certification:  Hans A. Krimm (krimm@milkyway.gsfc.nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=1114">1114</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1117">1117</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1128">1128</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1129">1129</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1132">1132</a>,   <A HREF="https://www.astronomerstelegram.org/?read=1133">1133</a>,   <A HREF="https://www.astronomerstelegram.org/?read=2138">2138</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+<p>   
+We report on further analysis of the newly discovered millisecond  
+pulsar SWIFT J1756.9-2508 (ATel #<A href=https://www.astronomerstelegram.org/?read=1105>1105</A>, #<A href=https://www.astronomerstelegram.org/?read=1107>1107</A>, #<A href=https://www.astronomerstelegram.org/?read=1108>1108</A>), including Swift  
+XRT and RXTE PCA observations.  
+  
+<p>  
+Based on about 5 ks of Swift XRT data, the revised position   
+for SWIFT J1756.9-2508 is:<br>  
+  RA  = 17h 56m 57.1s (269.23794)<br>  
+  Dec = -25d 06m 26.7s (-25.10743)<br>  
+with an estimated error of 3.5" radius (90% confidence).  
+  
+<p> We analyzed 1.1 ksec of XRT data from the first Swift observation  
+of the source.  After correction for pile-up and the removal of  
+scattered light from GX 5-1, we find that the data is well fit by an  
+absorbed power law with a photon index of 2.2 +/- 0.4 and an  
+absorption of nH = (6.2 +/- 1.4) X 10^{22} cm^2.  The unabsorbed /  
+absorbed flux in this model is (1.15 / 0.20) X 10^-9 erg/cm^2/s for  
+0.2-10 keV.  Fitting to an absorbed black body yields kT = 1.2 +/- 0.1  
+keV and nH = (2.9 +/- 0.8) X 10^{22} cm^2.  The unabsorbed / absorbed  
+fluxes in this model for 0.2-10 keV are (2.51 / 1.84) X 10^{-10}  
+erg/cm^2/s.  Fitting the 0.3-10 keV pile-up corrected light curve with  
+a constant yields a mean count rate of 2.1 +/- 0.1 cps.  Quoted  
+uncertainties are at the 90% confidence level.  
+  
+<p>   
+Preliminary analysis of the Swift observations from June 14 shows  
+similar results.  
+  
+<p>   
+The RXTE PCA observed the source starting at 13 June 2007 at 19:00  
+UTC for about 1700 seconds.  Because of the nearby bright source GX  
+5-1, an offset pointing was performed.  The source was detected up to  
+energies ~30 keV, and the spectrum is consistent with an absorbed  
+power law with photon index 1.9 +/- 0.1 (with absorption fixed to 5 x  
+10^{22} cm^{-2}).  Contamination from the galactic ridge was present  
+at about the 2 mCrab level (Raymond-Smith model, kT = 3 keV).  After  
+subtracting the estimated contamination, the fluxes in the 2-10, 10-20  
+and 20-40 keV bands were 3.3, 2.2 and 2.4 in units of 10^{-10}  
+erg/cm^2/s.  The PCA and XRT spectral results are in reasonable  
+agreement.  
+  
+<p>   
+PCA bulge scan monitoring observations are not possible in this region  
+of the sky for most of the month of June, due to RXTE spacecraft  
+slewing constraints.  The most recent observation was June 6.  The  
+source has not been detected in the past month, with a 95% upper limit  
+of about 1 mCrab (2-10 keV).
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 11981 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11981> Swift/BAT observations of IGR J15791-2342 </a></TD>
+<TR  valign=top><TD class="rnum" > 11505 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11505> Swift/BAT confirms the outburst of Swift J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 5332 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5332> Report on (non-)activity in the Galactic bulge region as seen by INTEGRAL  </a></TD>
+<TR  valign=top><TD class="rnum" > 5190 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5190> Swift observations of a new outburst of the SFXT IGR J08408-4503 </a></TD>
+<TR  valign=top><TD class="rnum" > 5179 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5179> Swift observations of a new outburst of the SFXT IGR J17544-2619  </a></TD>
+<TR  valign=top><TD class="rnum" > 4939 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4939> Swift detects a flare from IGR J16418-4532  </a></TD>
+<TR  valign=top><TD class="rnum" > 4366 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4366> Swift observes an outburst from the supergiant fast X-ray transient XTE J1739-30 </a></TD>
+<TR  valign=top><TD class="rnum" > 4276 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4276> Swift observes a new outburst from the SFXT AX J1841.0-0536 </a></TD>
+<TR  valign=top><TD class="rnum" > 4275 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4275> Swift observations of a new outburst of the SFXT IGR J17544-2619  </a></TD>
+<TR  valign=top><TD class="rnum" > 4176 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4176> Swift observes a new outburst from the Supergiant Fast X-ray Transient AX J1841.0-0536 </a></TD>
+<TR  valign=top><TD class="rnum" > 4095 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=4095> Swift observes a new outburst from the Supergiant Fast X-ray Transient AX J1845.0-0433  </a></TD>
+<TR  valign=top><TD class="rnum" > 3586 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3586> Swift observations of a new outburst of the SFXT IGR J08408-4503 </a></TD>
+<TR  valign=top><TD class="rnum" > 3453 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3453> Swift detected outburst of the SFXT IGR J18410-0535/AX1841.0-0536  </a></TD>
+<TR  valign=top><TD class="rnum" > 2856 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2856> INTEGRAL non-detection of enhanced Crab flux </a></TD>
+<TR  valign=top><TD class="rnum" > 2825 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2825> INTEGRAL confirms that XTE J1728-295 = IGR J17285-2922 </a></TD>
+<TR  valign=top><TD class="rnum" > 2662 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2662> Analysis of Swift data of the June 5 outburst of the SFXT IGR J18410-0535/AX1841.0-0536   </a></TD>
+<TR  valign=top><TD class="rnum" > 2520 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2520> A new outburst of the SFXT IGR J08408-4503 observed by Swift  </a></TD>
+<TR  valign=top><TD class="rnum" > 2178 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2178> Swift observations of a new outburst of the SFXT IGR J08408-4503 </a></TD>
+<TR  valign=top><TD class="rnum" > 2138 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2138> ATCA radio observations of Swift J1756.9-2508 in outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2130 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2130> RXTE PCA and Swift BAT detects the Millisecond Pulsar Swift J1756.9-2508 in Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2129 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2129> RXTE PCA and Swift BAT detects the Millisecond Pulsar Swift J1756.9-2508 in Outburst </a></TD>
+<TR  valign=top><TD class="rnum" > 2102 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2102> Swift observations of an outburst of the SFXT AX J1845.0-0433/IGR J18450-0435 </a></TD>
+<TR  valign=top><TD class="rnum" > 1557 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1557> Hard X-ray activity from Aquila X-1 </a></TD>
+<TR  valign=top><TD class="rnum" > 1133 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1133> Chandra non-detection of the newly discovered Millisecond X-ray Pulsar SWIFT J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 1132 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1132> Possible IR counterpart of the newly discovered X-ray MSP SWIFT J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 1129 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1129> WSRT Non-Detection of Radio Pulsations from the New X-ray MSP SWIFT  J1756.9-2508 During its Recent Outburst                                      </a></TD>
+<TR  valign=top><TD class="rnum" > 1128 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1128>  ATCA non-detection at 8.7 GHz of the Millisecond X-ray Pulsar SWIFT J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 1117 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1117> Swift/XRT non-detection of Millisecond X-ray Pulsar SWIFT J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 1114 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1114> Orbital Parameters of SWIFT J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 1113 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1113> 4U 1608-522 in X-ray outburst </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 1111 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=1111> Swift/XRT and RXTE/PCA results from SWIFT J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 1108 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1108> SWIFT J1756.9-2508 is a 182 Hz Millisecond X-ray Pulsar </a></TD>
+<TR  valign=top><TD class="rnum" > 1107 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1107> Swift/XRT detection of SWIFT J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 1105 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1105> Swift/BAT discovers a new galactic transient:  SWIFT J1756.9-2508 </a></TD>
+<TR  valign=top><TD class="rnum" > 1064 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1064> SAX J2103.5+4545 Continues to be observable with Swift/BAT </a></TD>
+<TR  valign=top><TD class="rnum" > 1061 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1061> Cygnus X-3 re-entering its high-soft state </a></TD>
+<TR  valign=top><TD class="rnum" > 1028 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=1028> Cygnus X-3 re-enters the low-hard state </a></TD>
+<TR  valign=top><TD class="rnum" > 904 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=904> Announcement of the Swift/BAT Hard X-ray Transient Monitor </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

@@ -1,0 +1,154 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #3174: Swift observations of a flare in IGR J16418-4532 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 18:40 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=3173">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=3175">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel.3174%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift observations of a flare in IGR J16418-4532</h1></CENTER>
+<P ALIGN=CENTER>ATel #3174; <EM> <STRONG><A HREF="mailto:romano@ifc.inaf.it">P. Romano (INAF-IASFPA), V. Mangano (INAF-IASFPA), P. Esposito (INAF-OAC), J. A. Kennea (PSU), P. A. Evans (U Leicester), S. Vercellone (INAF-IASFPA), D. N. Burrows (PSU), M. M. Chester (PSU), G. Cusumano (INAF-IASFPA), R. Farinelli (INAF-IASFPA, U. Ferrara), H. Krimm (CRESST/GSFC/USRA), V. La Parola (INAF-IASFPA)  </A></STRONG><BR> on <STRONG>18 Feb 2011; 14:07 UT</STRONG><BR>Distributed as an Instant Email Notice Transients<BR><EM>Credential Certification: Pat Romano (romano@ifc.inaf.it)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Binary, Transient</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>Following the MAXI Nova alert 5609524433 reporting a possible  
+detection of IGR J16418-4532 on 2011-02-17 15:18:12 UT, Swift has  
+performed, starting on 2011-February-18 at 01:59:43 UT, a 2ks target  
+of opportunity observation of the field that contains the candidate  
+supergiant fast X-ray transient IGR J16418-4532 (Tomsick et al. 2004,  
+Atel #<A href=https://www.astronomerstelegram.org/?read=224>224</A>; Sguera et al. 2006, ApJ, 646, 452).  
+Utilizing the 2ks Photon Counting (PC) mode data, and correcting  
+for the astrometric errors by utilizing Swift/UVOT data according  
+to the method described by Evans et al. (2009, MNRAS, 2009, 397, 1177),  
+we find IGR J16418-4532 at the following location:  
+RA,Dec (J2000) = 250.46143,-45.53997, which is equivalent to: <br> 
+ 
+RA(J2000) = 16h 41m 50.74s, <br> 
+ 
+Dec(J2000) = -45d 32m 23.9s, <br> 
+ 
+with an estimated error of 2.3 arcsec radius (90% confidence),  
+which is within 2.9 arcsec from the best position of this source  
+obtained with XMM (Walter et al. 2006 A&A, 453, 133) at  
+RA(J2000) = 16h 41m 51.0s, Dec(J2000) = -45d 32m 25s (4 arcsec error).  
+Within the XRT error circle there are two IR sources:  
+2MASS J16415078-4532253, the favored IR candidate in Chaty et al. 2008  
+(A&A, 484, 783) at 1.5 arcsec, and a second one at 1.94 arcsec.  
+ 
+<p> 
+During the Swift observations IGR J16418-4532 is bright, with a flux of 
+of 1E-10 erg/s/cm2 (0.3-10 keV, uncorrected for absorption).  
+The light curve shows the decaying portion of a flare that reached 3  
+counts/s, with a dynamic range of about 70.  
+The PC mode spectrum (starting from T+10.7h) can be fit by an absorbed  
+power-law model with a photon index of 2.0+/-0.5 and an absorbing  
+column density of NH=(8+/-2)E22 cm-2 (in excess of the Galactic value,  
+1.59E22 cm-2; Kalberla et al. 2005).  
+The average 0.3-10 keV unabsorbed flux is 3.7E-10 erg/cm2/s.  
+ 
+<p> 
+The XMM 2004 data (Walter et al. 2006) showed the  
+source peaking at 2 counts/s (and a mean count rate of 0.2count/s).  
+Assuming the above spectral model and this XMM normalization,  
+the observed 0.3-10 keV flux would be roughly 2E-11 erg/cm2/s,  
+which is a few times fainter than the present XRT observation.  
+We can therefore conclude that the source is quite bright,  
+although we may have simply caught one of the flares that  
+characterize these sources.  
+ 
+<p> 
+We thank the Swift Team for making these observations possible,  
+in particular the duty scientists and the science planners.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 5126 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5126> Superorbital Modulation in the Wind-Accretion HMXBs IGR J16418-4532 and IGR J16479-4514 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 3174 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=3174> Swift observations of a flare in IGR J16418-4532 </a></TD>
+<TR  valign=top><TD class="rnum" > 779 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=779> Swift/BAT and RXTE/ASM Discovery of the Orbital Period of IGR J16418-4532 </a></TD>
+<TR  valign=top><TD class="rnum" > 224 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=224> Two New INTEGRAL Sources:  IGR J15479-4529 and IGR J16418-4532 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

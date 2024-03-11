@@ -1,0 +1,154 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #779: Swift/BAT and RXTE/ASM Discovery of the Orbital Period of IGR J16418-4532 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 8 Mar 2024; 17:24 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=778">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=780">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel..779%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Swift/BAT and RXTE/ASM Discovery of the Orbital Period of IGR J16418-4532</h1></CENTER>
+<P ALIGN=CENTER>ATel #779; <EM> <STRONG><A HREF="mailto:corbet@bastet.gsfc.nasa.gov">R. Corbet (GSFC/USRA), L. Barbier (GSFC), S. Barthelmy (GSFC), J. Cummings (GSFC/NRC), E. Fenimore (LANL), N. Gehrels (GSFC), D. Hullinger (UMD), H. Krimm (GSFC/USRA), C. Markwardt (GSFC/UMD), D. Palmer (LANL), A. Parsons (GSFC), T. Sakamoto (GSFC/NRC), G. Sato (ISAS), J. Tueller (GSFC), on behalf of the Swift-Survey team, and R. Remillard (MIT)</A></STRONG><BR> on <STRONG>29 Mar 2006; 17:44 UT</STRONG><BR><EM>Credential Certification:  Robin Corbet (corbet@gsfc.nasa.gov)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, Gamma Ray, Binary, Neutron Star, Star, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=5126">5126</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>
+The Swift Burst Alert Telescope (BAT) light curve of IGR J16418-4532  
+(Tomsick et al. 2004 ATEL #<A href=https://www.astronomerstelegram.org/?read=224>224</A>) obtained between 2004 Dec 21 and 2005  
+Sep 17 shows modulation at a period near 3.75 days. This period is  
+confirmed and refined by observations made with the Rossi X-ray Timing  
+Explorer All-Sky Monitor (ASM) between 1996 Jan 9 and 2006 March 16.  
+<p>  
+  
+The mean BAT count rate of IGR J16418-4532 in the range 14 - 195 keV  
+is 9.5 (+/- 0.9 statistical) E-4 counts/s/cm^2 which corresponds to  
+approximately 3 mCrab. The mean count rate in the ASM in the range 1.5  
+- 12 keV is 0.39 +/- 0.01 (statistical) counts/s, equivalent to  
+approximately 5 mCrab. However, IGR J16418-4532 is located only 0.7  
+degrees from the ~380 mCrab source GX 340+0. For the ASM this may lead  
+to some contamination of the measured flux from IGR J16418-4532 by  
+emission from GX 340+0.  
+<p>  
+  
+The parameters of the modulation were quantified by fitting sine waves  
+to the BAT and ASM light curves separately. For the BAT light curve  
+the fit gives amplitude = 9.2 (+/- 1.2 ) E-4 counts/s/cm^2, period =  
+3.753 +/- 0.004 days, and epoch of maximum flux = MJD 53560.7 +/- 0.1.  
+A sine wave fit to the ASM light curve gives amplitude = 0.09 +/- 0.02  
+counts/s, period = 3.7389 +/- 0.0004 days and epoch of maximum flux =  
+MJD 53560.2 +/- 0.2. Although the period and epoch derived from the  
+two data sets are formally statistically discrepant, the error bars  
+may well be underestimates because of the presence of non-periodic  
+modulation in the light curves and because the modulation is unlikely  
+to be exactly sinusoidal. The BAT light curve when folded using the  
+parameters derived from the ASM does indeed show modulation similar to  
+that seen when the light curve is folded on the BAT-derived  
+parameters.  
+<p>  
+  
+We interpret this modulation as revealing the orbital period of a  
+binary system. We note that the mean BAT flux at phase 0.5 is  
+consistent with zero which may indicate the presence of a total  
+eclipse. If there is a total eclipse, then the ~0.25 counts/s detected  
+with the ASM at this phase implies that the background subtracted  
+luminosity in the ASM energy band is about 1.5 mCrab. IGR J16418-4532  
+lies close to the Galactic plane and a number of sources found with  
+INTEGRAL have been found to be high-mass X-ray binaries with  
+supergiant primaries.  The possible presence of an eclipse in the  
+folded light curve is consistent with a supergiant classification. 
+</P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 5131 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5131> Confirmation of the superorbital modulation of the high mass X-ray binaries 4U 1909+07, IGR J16479-4514 and IGR J16418-4532 with INTEGRAL/IBIS </a></TD>
+<TR  valign=top><TD class="rnum" > 5126 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5126> Superorbital Modulation in the Wind-Accretion HMXBs IGR J16418-4532 and IGR J16479-4514 </a></TD>
+<TR  valign=top><TD class="rnum" > 5119 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5119> Superorbital Periodicity in the Wind-Accretion HMXB 4U 1909+07 (= X 1908+075) </a></TD>
+<TR  valign=top><TD class="rnum" > 5079 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=5079> INTEGRAL Galactic Plane Scans detect enhanced activity from the HMXBs IGR J19294+1816 and 4U 1909+07 </a></TD>
+<TR  valign=top><TD class="rnum" > 3174 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=3174> Swift observations of a flare in IGR J16418-4532 </a></TD>
+<TR  valign=top><TD class="rnum" > 2599 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=2599> A 6.8 Day Period in IGR J16493-4348 from Swift/BAT and RXTE/PCA Observations </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 779 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=779> Swift/BAT and RXTE/ASM Discovery of the Orbital Period of IGR J16418-4532 </a></TD>
+<TR  valign=top><TD class="rnum" > 224 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=224> Two New INTEGRAL Sources:  IGR J15479-4529 and IGR J16418-4532 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

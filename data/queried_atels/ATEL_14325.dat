@@ -1,0 +1,143 @@
+
+
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #14325: A very stringent upper limit to the mass-loss rate of the Type Ia SN2021J from e-MERLIN radio observations  </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 9 Mar 2024; 00:28 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=14324">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=14326">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel14325%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">A very stringent upper limit to the mass-loss rate of the Type Ia SN2021J from e-MERLIN radio observations </h1></CENTER>
+<P ALIGN=CENTER>ATel #14325; <EM> <STRONG><A HREF="mailto:torres@iaa.es">M. Perez-Torres (IAA-CSIC, Granada), J. Moldon (IAA-CSIC, Granada; JBCA, Manchester), P. Lundqvist (Stockholm University), J. Bray (JBCA), D. Venkattu (Stockholm) </A></STRONG><BR> on <STRONG>18 Jan 2021; 06:38 UT</STRONG><BR><EM>Credential Certification: Miguel A. Perez-Torres (torres@iaa.es)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Supernovae</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=14595">14595</a>,   <A HREF="https://www.astronomerstelegram.org/?read=15077">15077</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>We report the non-detection at radio wavelengths of the Type Ia <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021J>SN 2021J</a> 
+discovered on 2021-01-01 11:44:04 at the position RA = 12:26:27.031 DEC = 
++31:13:20.59 in NGC 4414 (2021TNSTR...1...1E), at a distance of 16.6 Mpc 
+(Kanbur et al.  2003, A&A, 411, 361), and classified as a Type Ia SN on UT 
+2021-01-04 (ATel #<A href=https://www.astronomerstelegram.org/?read=14300>14300</A>). 
+ 
+<p> 
+We observed <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021J>SN 2021J</a> on 2021-01-05 (from 22:45 UT till 07:40 on 2021-01-06) 
+and 2021-01-08 (from 03:25 till 12:30 UT) with the electronic Multi-Element 
+Radio Linked Interferometer Network (e-MERLIN) at a central frequency of 5.1 
+GHz, and with a bandwidth of 512 MHz. We found no evidence of radio emission 
+from <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021J>SN 2021J</a> in either epoch above a 3-sigma upper limit of 45 and 60 
+microJy/beam, respectively, which correspond to upper limits of the 
+monochromatic luminosity of 1.5E25 and 2.0E25 erg/s.  Assuming that the 
+first epoch happened 4.0 days after the explosion, the upper limits to the 
+luminosity of <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2021J>SN 2021J</a> correspond to 3-sigma upper limits to the mass-loss rate 
+of the progenitor star of 7.8E-9 and 1.6E-8 solar masses per year at 4.0 days 
+and 7.3 days after the SN explosion, for a presupernova wind of 100 km/s, using  
+the same model as for previous Type Ia SNe (e.g., ATel #<A href=https://www.astronomerstelegram.org/?read=12411>12411</A> for <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2019np>SN 2019np</a>).  
+The value of 7.8E-9 Msol/yr is one of the most stringent upper limits ever, only 
+beaten by those obtained for <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2011fe>SN 2011fe</a>, <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2012cg>SN 2012cg</a> and <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2014J>SN 2014J</a>, and at the same 
+level as those for <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2011by>SN 2011by</a>, <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2011ek>SN 2011ek</a>, <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2012fr>SN 2012fr</a> and <a target="_blank" href=https://wis-tns.weizmann.ac.il/object/2012ht>SN 2012ht</a>. 
+ 
+<p> 
+e-MERLIN is a National Facility operated by the University of Manchester at 
+Jodrell Bank Observatory on behalf of STFC.</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15077 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15077> Mass-loss rate constraint on the Type Ia SN 2021aefx from ATCA radio observations  </a></TD>
+<TR  valign=top><TD class="rnum" > 14595 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14595> Stringent upper limits to the mass-loss rate of the Type Ia SN 2021hiz from e-MERLIN radio observations </a></TD>
+<TR  valign=top><TD class="rnum" > 14500 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14500> Spectroscopic Classification of AT 2021hiz with SOAR </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 14325 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=14325> A very stringent upper limit to the mass-loss rate of the Type Ia SN2021J from e-MERLIN radio observations  </a></TD>
+<TR  valign=top><TD class="rnum" > 14300 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=14300> Spectroscopic classification of SN 2021J with Faulkes Telescope North/FLOYDS </a></TD>
+<TR  valign=top><TD class="rnum" > 13105 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=13105> Mass-loss rate constraints from e-MERLIN observations of the Type Iax SN 2019muj </a></TD>
+<TR  valign=top><TD class="rnum" > 12415 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12415> erratum to ATel #12411: Radio constraints on the mass-loss rate of the Type Ia SN 2019np </a></TD>
+<TR  valign=top><TD class="rnum" > 12411 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=12411> Radio constraints on the mass-loss rate of the Type Ia SN 2019np  </a></TD>
+<TR  valign=top><TD class="rnum" > 11324 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11324> Mass-loss rate constraints on the Type Ia SN 2018pv from e-MERLIN observations </a></TD>
+<TR  valign=top><TD class="rnum" > 11211 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11211> Radio constraints on the mass-loss rate of the Type Ia SN 2018gv </a></TD>
+<TR  valign=top><TD class="rnum" > 11177 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11177> ePESSTO spectroscopic classification of optical transients: SN2018gv a very young SN Ia </a></TD>
+<TR  valign=top><TD class="rnum" > 11175 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=11175> Spectroscopic Classification of SN 2018gv with Keck I/LRIS </a></TD>
+<TR  valign=top><TD class="rnum" > 10168 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=10168> Tight constraints on the mass-loss rate of the Type Ia SN 2016coj with e-MERLIN </a></TD>
+<TR  valign=top><TD class="rnum" > 9193 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9193> AMI 15 GHz upper limits for the nearby Type Ia supernova SN 2016coj  </a></TD>
+<TR  valign=top><TD class="rnum" > 9095 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=9095> KAIT Discovery and Classification of a Young Type Ia Supernova in NGC 4125: SN2016coj=KAIT-16X </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>
