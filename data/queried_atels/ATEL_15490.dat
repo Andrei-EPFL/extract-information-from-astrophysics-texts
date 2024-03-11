@@ -1,3 +1,107 @@
 
 
-  We are experiencing high server loads.  Could you come back in, like, 5 minutes? Thanks. You're awesome.  -- The Astronomer's Telegram
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15490: TELAMON Radio Observations of Compact Radio Sources in the Field of IceCube-220625A </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 11 Mar 2024; 17:02 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15489">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15491">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15490%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">TELAMON Radio Observations of Compact Radio Sources in the Field of IceCube-220625A</h1></CENTER>
+<P ALIGN=CENTER>ATel #15490; <EM> <STRONG><A HREF="mailto:matthias.kadler@astro.uni-wuerzburg.de">Matthias Kadler (JMU Wuerzburg), Florian Eppel (JMU Wuerzburg), Jonas Hessdoerfer (JMU Wuerzburg), Florian Roesch (JMU Wuerzburg), Philip Weber (JMU Wuerzburg) for the TELAMON Team and Yuri A. Kovalev (ASC Lebedev)</A></STRONG><BR> on <STRONG>1 Jul 2022; 10:55 UT</STRONG><BR><EM>Credential Certification: Matthias Kadler (matthias.kadler@astro.uni-wuerzburg.de)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Neutrinos, AGN, Blazar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>The <a href="http://telamon.astro.uni-wuerzburg.de" target="blank">TELAMON program</a> is using the Effelsberg 100-m telescope of the MPIfR (Max-Planck-Institut fuer Radioastronomie) to monitor the radio spectra of active galactic nuclei (AGN) under scrutiny in astroparticle physics, namely TeV blazars and candidate neutrino-associated AGN.</p> 
+<p>On June 26, 2022, and June 29, 2022, we have observed eleven compact radio sources listed in the <a href="http://astrogeo.org/sol/rfc/rfc_2021d/" target="blank">rfc_2021d_catalog</a> that are within a 360 arcmin radius around the best-localization position of the recently detected high-energy neutrino IceCube-220625A (ATel #<A href=https://www.astronomerstelegram.org/?read=15472>15472</A>). These are all RFC sources in this field that are associated with known gamma-ray emitting AGN listed in the 4FGL catalog (4FGL-DR3; arXiv:2201.11184; The Fermi-LAT collaboration 2020, ApJS, 247, 33). All but one source are detected at flux densities near their historical (low-frequency) RFC levels. Only one source exceeds its historical maximum: <a href="http://telamon.astro.uni-wuerzburg.de/sources/1207-0106">J1207-0106</a> (Gaia15abj, 4FGL J1207.7-0106) was found on June 29, 2022, with a strongly inverted radio spectrum, raising from 567+-22mJy at 2cm to 614+-34mJy at 1.4cm and 930+-120mJy at 7mm. For comparison, historical flux densities of this source listed in the RFC catalog and in the NED data base between 15GHz and 40GHz range from 100mJy to 350mJy. Also, historic measurements of this source within the RATAN-600 program find only flat spectra up to 0.3Jy.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15490 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15490> TELAMON Radio Observations of Compact Radio Sources in the Field of IceCube-220625A </a></TD>
+<TR  valign=top><TD class="rnum" > 15472 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15472> IceCube-220625A - IceCube observation of a high-energy astrophysical neutrino candidate event </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

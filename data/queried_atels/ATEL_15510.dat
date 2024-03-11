@@ -1,3 +1,122 @@
 
 
-  We are experiencing high server loads.  Could you come back in, like, 5 minutes? Thanks. You're awesome.  -- The Astronomer's Telegram
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15510: NuSTAR and Swift observations of SMSS J114447.770-430859.3 </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 11 Mar 2024; 17:03 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15509">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15511">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15510%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">NuSTAR and Swift observations of SMSS J114447.770-430859.3</h1></CENTER>
+<P ALIGN=CENTER>ATel #15510; <EM> <STRONG><A HREF="mailto:kammoun@irap.omp.eu">E. Kammoun (IRAP, Toulouse), J. M. Miller (Univ. of Michigan), A. C. Fabian (Univ. of Cambridge)</A></STRONG><BR> on <STRONG>11 Jul 2022; 09:10 UT</STRONG><BR><EM>Credential Certification: Elias Kammoun (ekammoun@irap.omp.eu )</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: X-ray, AGN, Black Hole, Quasar</P></div id="subjects"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P>SMSS J114447.77-430859.3 (J1144) has been identified as the most luminous known non-jetted quasar in the last 9 Gyr of cosmic history (Onken et al. 2022), thanks to observations with the SkyMapper Southern Survey (SMSS). For a spectroscopic redshift of z = 0.83, optical data give a mass estimate of log (M_BH/M_sun) = 9.4 +/- 0.5 and a bolometric luminosity of L_bol = 4.7 +/- 1.0 E+47 erg/s. This suggests an Eddington ratio of 1.4 (mildly super-Eddington). 
+ 
+J1144 was not detected with the ROSAT All-Sky Survey, and was not targeted by any of the modern X-ray observatories. A recent observation (ATel#<A href=https://www.astronomerstelegram.org/?read=15450>15450</A>, ATel#<A href=https://www.astronomerstelegram.org/?read=15452>15452</A>) with the Neil Gehrels Swift Observatory (Swift),  allowed us to detect the source with an observed flux of F_obs = 1.5 +/- 0.5 E-12 erg/s/cm^2.  
+ 
+We have recently observed the source with NuSTAR for a total of 60 ks starting 2022-06-28 20:35:13 UTC. The source is detected up to 30 keV in the observed frame (~55 keV, rest frame), with a net count rate of 0.023 count/s. No variability has been detected during the observation. We extracted the source spectrum using a 50 arc second (radius) region, and a separate background region of double this size. The spectra were re-binned to require a minimum signal-to-noise (S/N) ratio of 4. 
+ 
+We fitted simultaneously the spectra obtained from each of the NuSTAR FPM detectors and the Swift XRT spectrum using an absorbed cutoff power law. In the XSPEC parlance the model can be written as follows: TBabs[1] * zTBabs[2] * zcutoffpl[3]. The first absorption component accounts for the Galactic absorption in our line of sight. The second component accounts for neutral absorption at the rest frame of the source. This results in a statistically acceptable fit of C-stat/dof = 126/125. The best fit equivalent hydrogen column density is 1.04_{-0.8}^{+1.1} E+22 cm^-2. The best-fit photon index, high-energy cutoff, and normalization are 1.6+/-0.3, 25_{-8}^{+24} keV, and 1.2_{-0.3}^{+0.6}E-3 photons/keV/cm^2/s, respectively. This is equivalent to an un-absorbed 2-10 keV luminosity of 4.9+/-0.6 E+45 erg/s. All uncertainties are reported at the 90% confidence range. We tested a model where we added a reflection component. However, this component was not required by the data. The NuSTAR observation confirmed the flux level of the source during the Swift observation that took place ~1 week earlier. 
+ 
+A new Swift observation took place on 2022-07-04 05:36:00 (UTC), in which the source increased in flux by 50% which can be attributed to an increase in the intrinsic luminosity, reaching an F_obs = 2.36 +/- 0.76E-12 erg/s/cm^2. This is equivalent to an unabsorbed luminosity L = 8.5 +/- 2.1 erg/s in the 2-10 keV range. 
+ 
+The soft X-ray spectra obtained by Swift show hints of absorption features, albeit with a low significance. Accounting for these features may alter the best-fit values of photon index and high-energy cutoff. However, a higher S/N spectrum in the soft X-rays is required in order to confirm the existence of such features and better constrain the spectral shape. 
+ 
+We thank Fiona Harrison and the NuSTAR planning team for executing this observation.  We also thank Swift for executing the ToO observations. 
+ 
+References: 
+Onken, C., et al., 2022, PASA, submitted, arxiv:2206.04204 
+</P>
+<P ALIGN=CENTER><EM><A HREF="http://"></A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum"  bgcolor=pink > 15510 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15510> NuSTAR and Swift observations of SMSS J114447.770-430859.3 </a></TD>
+<TR  valign=top><TD class="rnum" > 15452 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15452> Initial X-ray Spectroscopy of SMSS J114447.77-430859.3 </a></TD>
+<TR  valign=top><TD class="rnum" > 15450 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15450> Swift Observations of the Extremely Luminous Quasar SMSS J114447.77-430859.3  </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>

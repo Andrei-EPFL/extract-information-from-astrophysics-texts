@@ -1,3 +1,129 @@
 
 
-  We are experiencing high server loads.  Could you come back in, like, 5 minutes? Thanks. You're awesome.  -- The Astronomer's Telegram
+<!DOCTYPE HTML PUBLIC "-//W3C//DTD HTML 3.2 Final//EN">
+<HTML><HEAD> <!-- Google tag (gtag.js) -->
+
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-SPWWVBX0TM"><script>
+ <script>
+ window.dataLayer = window.dataLayer || []; 
+ function gtag(){dataLayer.push(arguments);}
+ gtag('js', new Data()); 
+
+  gtag('config', 'G-SPWWVBX0TM'); 
+ </script> <TITLE> ATel #15484: Further radio detections of the AMXP MAXI J1816-195 from MeerKAT and ATCA </TITLE> <meta property="og:type" content="website" /><meta property="og:image" content="http://www.astronomerstelegram.org/favicon.ico" /><meta property="og:site_name" content="The Astronomer's Telegram" /> <meta http-equiv="content-type" content="text/html;charset=utf-8" /><meta name="robots" content="all" /><link rel="shortcut icon" href="favicon.ico" />  
+ <script> function enableBtn(){
+   document.getElementById("submitbutton").disabled = false;
+ }</script> 
+ <script src="https://www.google.com/recaptcha/api.js" async defer></script> </HEAD>
+
+<link rel=alternate type="application/rss+xml"  href=https://www.astronomerstelegram.org/?rss title="RSS">
+<link rel="stylesheet" href="b.css" type="text/css" >
+ 
+</HEAD>
+
+
+<BODY>
+<div id="header"><TABLE><TR valign=top><TD> <div id="lheader"><p class="header">
+
+
+<br>
+<p class="boxtitle"> ATel On
+<p class="header"> <a href="https://patreon.com/astronomerstel">Patreon </a> 
+<p class="header"> <a rel="me" href="https://mastodon.coffee/@astronomerstel">Mastodon </a> 
+<p class="header"> <a href="https://twitter.com/astronomerstel/">Twitter </a> 
+
+
+
+
+
+
+
+
+
+
+</div id="lheader"> </TD> <TD> <div id="centerheader"><a style="color:#FFFFFF;"    href=http://www.astronomerstelegram.org>
+ <IMG height=70 width=350 src="./IMG/ATelBanner.png" ALIGN=TOP
+ALT="The Astronomer's Telegram"> </a>
+<p class="header"> <A HREF="http://www.astronomerstelegram.org/?printform">
+Post  </A>|
+<A HREF="http://www.astronomerstelegram.org/?reconfigure">
+Search </A> |
+<A HREF="http://www.astronomerstelegram.org/?inform">
+Policies </A>  
+
+
+
+<p class="header">
+<A
+href="http://www.astronomerstelegram.org/?getcredentialform"> Credential 
+</A> |
+<A href="http://www.astronomerstelegram.org/?listxml">Feeds</a> 
+|
+<A href="http://www.astronomerstelegram.org/?emailsubupdate">Email </a> 
+
+</P>
+
+<p class="time"> <div id="time"> 11 Mar 2024; 17:02 UT </div> </p>
+
+</div id="centerheader"> </TD><TD> <div id="rheader"><p class="header"> <A href=conf.html> This space for free </a> for your conference.</p>
+
+<hr>
+
+</div id="rheader">  </TD></TR></TABLE></div id="header"><hr>  <hr><a href=https://www.patreon.com/astronomerstel> <IMG height=50 width=800 src="./IMG/100B.png" ALT="Support ATel At Patreon" ></a><hr><TABLE><TR VALIGN=TOP><TD><div id="middle"><TABLE> <TR VALIGN=TOP><TD VALIGN=TOP><div id="telegram"><div id="tnav"><P ALIGN=CENTER>[ <A HREF="https://www.astronomerstelegram.org/?read=15483">Previous</A> | <A HREF="https://www.astronomerstelegram.org/?read=15485">Next</A> | <a class="ADS" href=https://ui.adsabs.harvard.edu/search/q=bibstem%3A%22ATel15484%22>ADS</a> ]</P></div id="tnav">
+<CENTER><h1 class="title">Further radio detections of the AMXP MAXI J1816-195 from MeerKAT and ATCA</h1></CENTER>
+<P ALIGN=CENTER>ATel #15484; <EM> <STRONG><A HREF="mailto:joe.bright@physics.ox.ac.uk">Joe Bright (Oxford), Tom Russell (INAF/IASF Palermo), Evangelia Tremou (NRAO), Rob Fender (Oxford, UCT), Patrick Woudt (UCT), James Miller-Jones (Curtin), Melania Del Santo (INAF/IASF Palermo), Alessio Marino (ICE-CISC)</A></STRONG><BR> on <STRONG>29 Jun 2022; 11:40 UT</STRONG><BR><EM>Credential Certification: Joe Bright (joe.bright@physics.ox.ac.uk)</EM></EM></P>
+<div id="subjects"><p class="subjects">Subjects: Radio, Binary, Neutron Star, Transient, Pulsar</P></div id="subjects"><div id="references"><p>Referred to by ATel #:  <A HREF="https://www.astronomerstelegram.org/?read=15769">15769</a></p></div id="references"><p> <a href="https://twitter.com/share?ref_src=twsrc%5Etfw" class="twitter-share-button" data-show-count="false">Tweet</a><script async src="https://platform.twitter.com/widgets.js" charset="utf-8"></script>   </p><P><p>On 2022 June 07 MAXI/GCS detected an uncatalogued X-ray transient source with no known counterpart within the error region (ATel #<A href=https://www.astronomerstelegram.org/?read=15418>15418</A>). The source was labelled MAXI J1816-195, with observations by Swift/XRT improving the localisation and confirming that the source was a new X-ray transient (ATel #<A href=https://www.astronomerstelegram.org/?read=15467>15467</A>). On 2022 June 08 MAXI J1816-195 was classified as an accreting millisecond pulsar based on observations of coherent pulsations observed with the NICER instrument aboard the ISS (ATel #<A href=https://www.astronomerstelegram.org/?read=15425>15425</A>).</p> 
+ 
+<p>We observed the field of MAXI J1816-195 with the MeerKAT radio telescope as part of the ThunderKAT programme on 2022 June 09 (UTC 23:16:28 - UTC 23:31:16) and 2022 June 11 (UTC 23:33:58 - UTC 23:48:46), and with the Australia Telescope Compact Array (ATCA) on 2022 June 12 (UTC 09:52:10 - UTC 20:26.30). MeerKAT observations were taken at 1.28 GHz and were calibrated using the OxKAT pipeline (Heywood 2020) with PKS 1934-638 as the flux and bandpass calibrator and J1833-2103 as the complex gain calibrator. We detected a source with MeerKAT at the updated Swift position (ATel #<A href=https://www.astronomerstelegram.org/?read=15467>15467</A>) during our first observation, and measure a flux density of 4.2 mJy +/- 0.4 mJy where we include a 10% flux scale uncertainty. The source is not detected in our second MeerKAT epoch, and we place a 3-sigma upper limit of 70 uJy/beam at the target location. ATCA observations were taken with the array in the compact H214 configuration with data recorded simultaneously at 5.5 and 9 GHz. We used PKS 1934-638 as the primary flux and bandpass calibrator, and PKS 1830-210 as the complex gain calibrator. Data were reduced using standard techniques within CASA v5.1.0 (McMullin et al. 2007) using robust weighting with a Briggs parameter of 0. We detect a source at the updated SWIFT position at 5.5 GHz with flux density 135 uJy +/- 35 uJy and place a 3-sigma upper limit of 75 uJy/beam at 9 GHz. Our MeerKAT observations, and a comparison between our ATCA 5.5 GHz detection and the 6 GHz detection reported by the VLA (ATel #<A href=https://www.astronomerstelegram.org/?read=15481>15481</A>), demonstrate significant source evolution. See also upper limits placed by the Yamaguchi Interferometer (ATel #<A href=https://www.astronomerstelegram.org/?read=15437>15437</A>). Further observations are planned.</p> 
+ 
+<p>ThunderKAT will run for 5 years and targets X-ray binaries, Cataclysmic Variables, Supernovae and Gamma-Ray Bursts. As part of this programme, we perform weekly monitoring observations of all bright, active, southern hemisphere X-ray binaries in the radio band. For further information on this programme please contact Rob Fender and/or Patrick Woudt.</p> 
+ 
+<p>We thank the staff at the South African Radio Astronomy Observatory (SARAO) for scheduling and carrying out these observations. The MeerKAT telescope is operated by the South African Radio Astronomy Observatory, which is a facility of the National Research Foundation, an agency of the Department of Science and Innovation. We thank Jamie Stevens for rapid scheduling of the ATCA observations. We also acknowledge the Gomeroi people as the traditional owners of the ATCA observatory site.</p> 
+</P>
+<P ALIGN=CENTER><EM><A HREF="https://github.com/IanHeywood/oxkat">oxkat</A></EM></P>
+
+
+</div>
+
+
+</TD><TD>
+<div id="right">
+<div id="related">
+<p class="boxtitle"> <a href=#recently> Related </a> <TABLE><TR  valign=top><TD class="rnum" > 15769 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15769> Radio and X-ray observations of the AMXP MAXI J1816-195 in quiescence </a></TD>
+<TR  valign=top><TD class="rnum" > 15506 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15506> MAXI J1816-195: Swift/XRT detection of a dust scattered halo </a></TD>
+<TR  valign=top><TD class="rnum" > 15501 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15501> Near-IR observations of the accreting millisecond X-ray pulsar MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum"  bgcolor=pink > 15484 </TD><TD class="rtitle"  bgcolor=pink > <a href=https://www.astronomerstelegram.org/?read=15484> Further radio detections of the AMXP MAXI J1816-195 from MeerKAT and ATCA </a></TD>
+<TR  valign=top><TD class="rnum" > 15481 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15481> VLA Radio Detection of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15479 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15479> New optical and IR counterpart of MAXIJ1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15471 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15471> Insight-HXMT detects hard X-ray pulsation from MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15470 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15470> Detection of X-ray reflection in MAXI J1816-195 with the NuSTAR </a></TD>
+<TR  valign=top><TD class="rnum" > 15468 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15468> Optical observations of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15467 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15467> MAXI J1816-195: Corrected Swift/XRT localization and IR counterpart </a></TD>
+<TR  valign=top><TD class="rnum" > 15458 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15458> Search for near-infrared counterpart of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15445 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15445> Search for an optical and NIR counterpart of the newly discovered Accreting Millisecond X-ray Pulsar MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15437 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15437> Search for a radio counterpart of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15431 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15431> NICER measures the binary orbit of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15427 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15427> Search for an optical counterpart of MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15426 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15426> Swift follow-up of the newly discovered accreting millisecond X-ray pulsar MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15425 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15425> NICER detects 528 Hz pulsations and a thermonuclear X-ray burst from MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" > 15421 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15421> MAXI J1816-195: Swift Localization of this new transient  </a></TD>
+<TR  valign=top><TD class="rnum" > 15418 </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=15418> MAXI/GSC discovered a new X-ray transient MAXI J1816-195 </a></TD>
+<TR  valign=top><TD class="rnum" >  </TD><TD class="rtitle" > <a href=https://www.astronomerstelegram.org/?read=>  </a></TD>
+</TABLE></div></div></TD></TR></TABLE>
+
+<div class="footer"> <HR>
+<CENTER>  </CENTER><HR>
+<CENTER>[ <STRONG><A HREF="https://www.astronomerstelegram.org">Telegram Index</A></STRONG> ]</CENTER><BR>
+<TABLE Width=100%><TR><TD> R. E. Rutledge, Editor-in-Chief</TD><TD ALIGN=RIGHT><img src=./IMG/rrutledgeatel.gif></TD></TR> 
+<TR><TD> Derek Fox, Editor</TD><TD ALIGN=RIGHT><img src=./IMG/dfoxatel.gif></TD></TR>
+</TABLE>
+<script>
+  (function(i,s,o,g,r,a,m){i['GoogleAnalyticsObject']=r;i[r]=i[r]||function(){
+  (i[r].q=i[r].q||[]).push(arguments)},i[r].l=1*new Date();a=s.createElement(o),
+  m=s.getElementsByTagName(o)[0];a.async=1;a.src=g;m.parentNode.insertBefore(a,m)
+  })(window,document,'script','//www.google-analytics.com/analytics.js','ga');
+
+  ga('create', 'UA-16007453-1', 'astronomerstelegram.org');
+  ga('send', 'pageview');
+
+</script></BODY></HTML>
