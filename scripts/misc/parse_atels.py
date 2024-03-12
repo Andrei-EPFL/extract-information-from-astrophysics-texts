@@ -68,17 +68,17 @@ if __name__ == "__main__":
 
     
     cols = ['atelno', 'title', 'date', 'authors', 'credential_certification', 'subjects', 'body', 'related_ids']
+    counter = 0
+    df = pd.DataFrame([], columns=cols)
+    
     for i, atelno in enumerate(range(1, 16001)):
-        if not os.path.isfile(f"../../data/processed_atels/ATEL_{atelno}.csv"):
+        # if not os.path.isfile(f"../../data/processed_atels/ATEL_{atelno}.csv"):
+        if os.path.isfile(f"../../data/queried_atels/ATEL_{atelno}.dat"):
             with open(path + f"ATEL_{atelno}.dat", "r") as f:
                 try:
-                    df = pd.DataFrame([], columns=cols)
 
                     text = f.read()
-                    text.replace("&#56319", "")
-                    text.replace("&#57013", "")
-                    text.replace("&#56992", "")
-                    
+
                     # parse
                     soup = BeautifulSoup(text, "html.parser")
                     # extract id and title
@@ -95,16 +95,16 @@ if __name__ == "__main__":
                     subjects = extract_subjects(soup)
                     # body
                     body = extract_body(soup)
-                    
 
-                    df.loc[0] = [f"ATEL #{atelno}", title, date, authors, credential_certification, subjects, body, related_ids]
-                    df.to_csv(f"../../data/processed_atels/ATEL_{atelno}.csv")
-                
+
+                    df.loc[counter] = [f"ATEL #{atelno}", title, date, authors, credential_certification, subjects, body, related_ids]
+                    # df.to_csv(f"../../data/Processed_Atels_15999.csv")
+                    counter += 1
                 except Exception as e:
                     print(f'An error occurred while querying for telegram #{atelno}', e)
 
     print("Done")
-    # df.to_csv("../../data/Processed_Atels_16000.csv")
+    df.to_csv("../../data/Processed_Atels_15999.csv")
     # df.to_pickle("../../data/Processed_Atels.pkl")
     print("Saved")
 
