@@ -129,17 +129,16 @@ oda:anglo-australian-telescope a oda:telescope ;
     skos:altLabel "AAT" ;
     skos:hiddenLabel "anglo-australian" .
 
-oda:arecibo a oda:telescope ;
-    rdfs:label "Arecibo" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q102326958" ;
-    dcterms:isRequiredBy oda:arecibo-legacy-fast-alfa,
-        oda:galex-arecibo-sdss-survey,
-        oda:palfa-survey .
 
 oda:arecibo-12m-radio-telescope a oda:telescope ;
     rdfs:label "Arecibo 12m radio telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q102326958" ;
-    dcterms:isPartOf oda:arecibo-observatory .
+    dcterms:isPartOf oda:arecibo-observatory ;
+    dcterms:isRequiredBy oda:arecibo-legacy-fast-alfa,
+        oda:galex-arecibo-sdss-survey,
+        oda:palfa-survey ;
+    skos:hiddenLabel "arecibo" .
+
 
 oda:aristarchos-2.3-m-telescope a oda:telescope ;
     rdfs:label "Aristarchos 2.3 m Telescope" ;
@@ -186,16 +185,14 @@ oda:atacama-cosmology-telescope a oda:telescope ;
 
 oda:atacama-large-millimeter-array a oda:telescope ;
     rdfs:label "Atacama Large Millimeter Array" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q725364",
-        "https://www.wikidata.org/wiki/Q725364" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q725364" ;
     dcterms:isPartOf oda:event-horizon-telescope ;
     skos:altLabel "ALMA" ;
     skos:hiddenLabel "atacama" .
 
 oda:atacama-pathfinder-experiment a oda:telescope ;
     rdfs:label "Atacama Pathfinder Experiment" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q753076",
-        "https://www.wikidata.org/wiki/Q753076" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q753076" ;
     dcterms:isPartOf oda:event-horizon-telescope ;
     skos:altLabel "APEX" .
 
@@ -284,15 +281,12 @@ oda:calar-alto-2.2m-telescope a oda:telescope ;
     dcterms:identifier "http://www.wikidata.org/entity/Q123915625" ;
     dcterms:isPartOf oda:calar-alto-observatory .
 
-oda:calar-alto-3.5m-telescope a oda:telescope ;
-    rdfs:label "Calar Alto 3.5m Telescope" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q123915746" ;
-    dcterms:isPartOf oda:calar-alto-observatory .
 
 oda:calar-alto-telescope a oda:telescope ;
     rdfs:label "Calar Alto telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q123915746" ;
-    dcterms:isRequiredBy oda:calar-alto-legacy-integral-field-area-survey .
+    dcterms:isRequiredBy oda:calar-alto-legacy-integral-field-area-survey ;
+    dcterms:isPartOf oda:calar-alto-observatory .
 
 oda:cambridge-merlin-telescope a oda:telescope ;
     rdfs:label "Cambridge MERLIN telescope" ;
@@ -741,8 +735,7 @@ oda:javalambre-auxiliary-survey-telescope a oda:telescope ;
 
 oda:javalambre-survey-telescope a oda:telescope ;
     rdfs:label "Javalambre Survey Telescope" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q112568996",
-        "https://www.wikidata.org/wiki/Q112568996" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q112568996" ;
     dcterms:isPartOf oda:astrophysical-observatory-of-javalambre ;
     dcterms:isRequiredBy oda:javalambre-physics-of-the-accelerating-universe-astrophysical-survey ;
     skos:altLabel "JST" .
@@ -829,8 +822,7 @@ oda:leavitt-telescope a oda:telescope ;
 
 oda:leonhard-euler-telescope a oda:telescope ;
     rdfs:label "Leonhard Euler Telescope" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q3830598",
-        "https://www.wikidata.org/wiki/Q3830598" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q3830598" ;
     dcterms:isPartOf oda:la-silla-observatory ;
     skos:hiddenLabel "Euler" .
 
@@ -949,8 +941,7 @@ oda:neutron-star-interior-composition-explorer a oda:telescope ;
     skos:altLabel "NICER" .
 
 oda:new-technology-telescope a oda:telescope ;
-    rdfs:label "New Technology Telescope",
-        "new-technology-telescope" ;
+    rdfs:label "New Technology Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1982969" ;
     dcterms:isPartOf oda:la-silla-observatory ;
     dcterms:isRequiredBy oda:public-eso-spectroscopic-survey-of-transient-objects ;
@@ -1100,8 +1091,7 @@ oda:r.w.-forrest-telescope a oda:telescope ;
 
 oda:rapid-eye-mount-telescope a oda:telescope ;
     rdfs:label "Rapid Eye Mount telescope" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q7276355",
-        "https://www.wikidata.org/wiki/Q7276355" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q7276355" ;
     dcterms:isPartOf oda:la-silla-observatory ;
     skos:altLabel "REM" .
 
@@ -1124,18 +1114,14 @@ oda:rossi-x-ray-timing-explorer a oda:telescope ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q766426" ;
     skos:altLabel "RXTE" .
 
-oda:samuel-oschin a oda:telescope ;
-    rdfs:label "Samuel Oschin" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q2428910" ;
-    dcterms:isRequiredBy oda:zwicky-transient-facility ;
-    skos:altLabel "P48" .
-
 oda:samuel-oschin-telescope a oda:telescope ;
     rdfs:label "Samuel Oschin telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q2428910" ;
     dcterms:isPartOf oda:palomar-mountain-observatory ;
-    dcterms:isRequiredBy oda:palomar-transient-factory ;
-    skos:hiddenLabel "oschin" .
+    dcterms:isRequiredBy oda:palomar-transient-factory,
+        oda:zwicky-transient-facility ;
+    skos:hiddenLabel "oschin" ;
+    skos:altLabel "P48" .
 
 oda:sardinia-radio-telescope a oda:telescope ;
     rdfs:label "Sardinia Radio Telescope" ;
@@ -1238,8 +1224,7 @@ oda:stratospheric-observatory-for-infrared-astronomy a oda:telescope ;
     skos:altLabel "SOFIA" .
 
 oda:subaru-telescope a oda:telescope ;
-    rdfs:label "Subaru Telescope",
-        "Subaru telescope" ;
+    rdfs:label "Subaru Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q841079" ;
     dcterms:isPartOf oda:national-astronomical-observatory-of-japan ;
     dcterms:isRequiredBy oda:sages-legacy-unifying-globulars-and-galaxies-survey ;
