@@ -13,11 +13,11 @@ def create_pattern_list():
 
 def rule_based_source_detector(pattern_list, file_atels, file_atel_sources, file_allunique_sources):
     df_atels   = pd.read_csv(file_atels)
-    atels_ = df_atels["number"].values
+    atels_ = df_atels["atelno"].values
     all_sources = []
     counter = 0
     for i, atel_ in enumerate(atels_):
-        atel_text = df_atels["Text processed"][df_atels["number"]==atel_].values[0].lower()
+        atel_text = df_atels["body"][df_atels["atelno"]==atel_].values[0].lower()
 
         atel_sources = []
         dict_data = {}
@@ -57,11 +57,11 @@ def rule_based_source_detector(pattern_list, file_atels, file_atel_sources, file
 if __name__ == "__main__":
     pattern_list = create_pattern_list()
     
-    file_atels   = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels.csv"
+    file_atels   = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels_15999.csv"
     # file_atels             = sys.argv[1]
-    file_atel_sources      = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_REFERENCES.csv"
+    file_atel_sources      = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_REFERENCES_15999.csv"
     # file_atel_sources      = sys.argv[2]
-    file_allunique_sources = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/list_all_unique_references.csv"
+    file_allunique_sources = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/list_all_unique_references_15999.csv"
     # file_allunique_sources = sys.argv[3]
     rule_based_source_detector(pattern_list, file_atels, file_atel_sources, file_allunique_sources)
 
