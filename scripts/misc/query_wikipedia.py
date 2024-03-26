@@ -31,35 +31,23 @@ def open_ontology():
 
     G.parse("/home/jovyan/work/rule-based-source-and-telescope-detector/data/public_ontologies/object-type.ttl", format="ttl")
     
-#     list_ = []
-#     dict_  = {"wikidata_qID": [], "wikidata_qName": [], "wikipedia_PageTitle":[], "wikipedia_PageID": []}
-    
-#     df_ = pd.read_csv("/home/jovyan/work/rule-based-source-and-telescope-detector/data/wikidataq_wikipediapageid.csv")
-    
+    dict_  = {"IVOA": [], "wikipedia_PageTitle":[], "wikipedia_PageID": []}
+        
     for i, [s, p, o] in enumerate(G.triples((None, RDFS.comment, None))):
         # print(i, s, p, o)
         o = o.replace("http://www.w3.org/2000/01/rdf-schema#comment", "")
-        print(i, o)
-        print(get_results(o))
-        if i == 10:
-            break
+        page_title = get_results(o)[0]["title"]
+        page_id    = get_results(o)[0]["pageid"]
+        
+        dict_["IVOA"].append(o)
+        dict_["wikipedia_PageTitle"].append(page_title)
+        dict_["wikipedia_PageID"].append(page_id)
         
 #     G.serialize(destination="/home/jovyan/work/rule-based-source-and-telescope-detector/data/public_ontologies/telescope_observatory_survey_wikipedia_PageID.json", format="json-ld")
 
-#     # df_ = pd.DataFrame(dict_)
-#     # df_.to_csv("/home/jovyan/work/rule-based-source-and-telescope-detector/data/wikidataq_wikipediapageid.csv", index=False)
+    df_ = pd.DataFrame(dict_)
+    df_.to_csv("/home/jovyan/work/rule-based-source-and-telescope-detector/data/sources_wikipediapageid.csv", index=False)
 
 if __name__ == "__main__":
 
     open_ontology()
-#     # dict_  = {"wikidataQ": [], "name":[], "wikipedia_PageID": []}
-
-# #     qID = "Q2632045"
-# #     data = get_wikipedia_page_id(qID)
-    
-# #     dict_["wikidataQ"].append(qID)
-# #     dict_["name"].append(data[0]["name"]["value"])
-# #     dict_["wikipedia_PageID"].append(data[0]["pageid"]["value"])
-
-# #     df_ = pd.DataFrame(dict_)
-# #     df_.to_csv("/home/jovyan/work/rule-based-source-and-telescope-detector/data/wikidataq_wikipediapageid.csv", index=False)
