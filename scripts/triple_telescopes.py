@@ -58,7 +58,8 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
     exists_df_save = 0
     for i, atel_ in enumerate(atels_):
         print(f"{i}/{len(atels_)}")
-        atel_text_upper = df_atels["Text processed"][df_atels["number"]==atel_].values[0]
+        # atel_text_upper = df_atels["Text processed"][df_atels["number"]==atel_].values[0]
+        atel_text_upper = df_atels["body"][df_atels["atelno"]==atel_].values[0]
         atel_text = atel_text_upper.lower()
         
         dict_telescope   = find_entity(g, EX.telescope, atel_text, atel_text_upper)
