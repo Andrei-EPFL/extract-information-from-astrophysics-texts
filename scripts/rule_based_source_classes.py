@@ -9,6 +9,7 @@ def rule_based_class_detector(pattern_list, file_atels, file_atel_sources):
     df_atels   = pd.read_csv(file_atels)
     atels_ = df_atels["atelno"].values
     all_sources = []
+    counter = 0
     
     for i, atel_ in enumerate(atels_):
         # atel_text = df_atels["Text processed"][df_atels["number"]==atel_].values[0].lower()
@@ -32,10 +33,13 @@ def rule_based_class_detector(pattern_list, file_atels, file_atel_sources):
                 dict_data = {"ATELNO": [atel_] * len(atel_sources), "Sources": atel_sources}
                 df_data = pd.DataFrame(dict_data)
                 
-                if i == 0:
+                if counter == 0:
                     df_save = df_data
+                    counter += 1
                 else:
                     df_save = pd.concat([df_save, df_data], ignore_index=True)
+                    counter += 1
+                    
     
     if len(all_sources) != 0:
         df_save.to_csv(file_atel_sources)
