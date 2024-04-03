@@ -43,10 +43,12 @@ def create_patter_list():
 
 def rule_based_source_detector(pattern_list, file_atels, file_atel_sources, file_allunique_sources):
     df_atels   = pd.read_csv(file_atels)
-    atels_ = df_atels["number"].values
+    # atels_ = df_atels["number"].values
+    atels_ = df_atels["atelno"].values
     all_sources = []
     for i, atel_ in enumerate(atels_):
-        atel_text = df_atels["Text processed"][df_atels["number"]==atel_].values[0].lower()
+        # atel_text = df_atels["Text processed"][df_atels["number"]==atel_].values[0].lower()
+        atel_text = df_atels["body"][df_atels["atelno"]==atel_].values[0].lower()
 
         atel_sources = []
         dict_data = {}
