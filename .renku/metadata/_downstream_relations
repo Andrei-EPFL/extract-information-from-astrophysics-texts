@@ -2494,6 +2494,23 @@
                       }
                     }
                   },
+                  "/activities/3028df15c605456b92af0b810f1eddac:/activities/67a8097ee4e546139c446c3a44b2c5eb",
+                  {
+                    "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
+                    "@renku_data_value": {
+                      "downstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "2e1f5a0c136fc2e31613664012ff455d9a5c54f7f5234b01c1b2cd81c7e88c08",
+                        "@renku_reference": true
+                      },
+                      "id": "/activities/3028df15c605456b92af0b810f1eddac:/activities/67a8097ee4e546139c446c3a44b2c5eb",
+                      "upstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "fce028cc7f6c09aa52be39b6bfb332098d0845703db0b44efc76661fc35a6a17",
+                        "@renku_reference": true
+                      }
+                    }
+                  },
                   "/activities/3028df15c605456b92af0b810f1eddac:/activities/f62e9daacb524648bed28ce2cc494fa2",
                   {
                     "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
@@ -2827,6 +2844,23 @@
                         "@renku_reference": true
                       },
                       "id": "/activities/3e630af6c42442719240715977b842dd:/activities/2b186e9464104f6f94e4635adf190975",
+                      "upstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "9cbd42c1a8eb9d0625994b45e1f2c9d812dd2584f2cce06790a43236422463f9",
+                        "@renku_reference": true
+                      }
+                    }
+                  },
+                  "/activities/3e630af6c42442719240715977b842dd:/activities/67a8097ee4e546139c446c3a44b2c5eb",
+                  {
+                    "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
+                    "@renku_data_value": {
+                      "downstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "2e1f5a0c136fc2e31613664012ff455d9a5c54f7f5234b01c1b2cd81c7e88c08",
+                        "@renku_reference": true
+                      },
+                      "id": "/activities/3e630af6c42442719240715977b842dd:/activities/67a8097ee4e546139c446c3a44b2c5eb",
                       "upstream": {
                         "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
                         "@renku_oid": "9cbd42c1a8eb9d0625994b45e1f2c9d812dd2584f2cce06790a43236422463f9",
@@ -5095,6 +5129,108 @@
                       }
                     }
                   },
+                  "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/17a9695188fb45478e5bbf27e799227f",
+                  {
+                    "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
+                    "@renku_data_value": {
+                      "downstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "a6a584cbb6d3cbf3cb1e7f4e894281777d5eecd2090282c31497b343ab8e1ac8",
+                        "@renku_reference": true
+                      },
+                      "id": "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/17a9695188fb45478e5bbf27e799227f",
+                      "upstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "2e1f5a0c136fc2e31613664012ff455d9a5c54f7f5234b01c1b2cd81c7e88c08",
+                        "@renku_reference": true
+                      }
+                    }
+                  },
+                  "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/636645ab3c774756b66cbda79b9cbbee",
+                  {
+                    "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
+                    "@renku_data_value": {
+                      "downstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "6c909ab15d1e14f338dfb01157ce83914853830688b51e2be4a92bcf7172d925",
+                        "@renku_reference": true
+                      },
+                      "id": "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/636645ab3c774756b66cbda79b9cbbee",
+                      "upstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "2e1f5a0c136fc2e31613664012ff455d9a5c54f7f5234b01c1b2cd81c7e88c08",
+                        "@renku_reference": true
+                      }
+                    }
+                  },
+                  "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/8d57181aea194862b1864bbee559b0a1",
+                  {
+                    "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
+                    "@renku_data_value": {
+                      "downstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "42eb47eca1ea133f2cb7e3e239ad94d125710c9e8e3b6d33a182044c9e17a9dc",
+                        "@renku_reference": true
+                      },
+                      "id": "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/8d57181aea194862b1864bbee559b0a1",
+                      "upstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "2e1f5a0c136fc2e31613664012ff455d9a5c54f7f5234b01c1b2cd81c7e88c08",
+                        "@renku_reference": true
+                      }
+                    }
+                  },
+                  "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/b714b19b57fd4412bf277a08dfce059e",
+                  {
+                    "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
+                    "@renku_data_value": {
+                      "downstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "d72c6dd0f02a6be519c15d73717fe9c032186a0eb7f9d020df8d95162d318835",
+                        "@renku_reference": true
+                      },
+                      "id": "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/b714b19b57fd4412bf277a08dfce059e",
+                      "upstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "2e1f5a0c136fc2e31613664012ff455d9a5c54f7f5234b01c1b2cd81c7e88c08",
+                        "@renku_reference": true
+                      }
+                    }
+                  },
+                  "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/cf4604dedeef40feb8664ff199d9a9f0",
+                  {
+                    "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
+                    "@renku_data_value": {
+                      "downstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "3280d3001b27ff1408341a302b12731a02b364081e0643689292a13d5166f25a",
+                        "@renku_reference": true
+                      },
+                      "id": "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/cf4604dedeef40feb8664ff199d9a9f0",
+                      "upstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "2e1f5a0c136fc2e31613664012ff455d9a5c54f7f5234b01c1b2cd81c7e88c08",
+                        "@renku_reference": true
+                      }
+                    }
+                  },
+                  "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/efdac1e7088443df8fc7b9f77a13afba",
+                  {
+                    "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
+                    "@renku_data_value": {
+                      "downstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "d4e6a74a7f2c99444239b512cfc5938931b250a6ae5ce20c848c5878b0c2a18f",
+                        "@renku_reference": true
+                      },
+                      "id": "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/efdac1e7088443df8fc7b9f77a13afba",
+                      "upstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "2e1f5a0c136fc2e31613664012ff455d9a5c54f7f5234b01c1b2cd81c7e88c08",
+                        "@renku_reference": true
+                      }
+                    }
+                  },
                   "/activities/6ba17c576e2043e6aec09c63ff8597b7:/activities/1ccdbb05b62c4850bdbeb31e4e93790a",
                   {
                     "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
@@ -5411,6 +5547,23 @@
                         "@renku_reference": true
                       },
                       "id": "/activities/7797264e7a3f455381f32a8a882ac8f2:/activities/2b186e9464104f6f94e4635adf190975",
+                      "upstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "4a99c1e63d5d960099168c467b64c15d666a434feaa8b2a01312ca04cc2f55ab",
+                        "@renku_reference": true
+                      }
+                    }
+                  },
+                  "/activities/7797264e7a3f455381f32a8a882ac8f2:/activities/67a8097ee4e546139c446c3a44b2c5eb",
+                  {
+                    "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
+                    "@renku_data_value": {
+                      "downstream": {
+                        "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                        "@renku_oid": "2e1f5a0c136fc2e31613664012ff455d9a5c54f7f5234b01c1b2cd81c7e88c08",
+                        "@renku_reference": true
+                      },
+                      "id": "/activities/7797264e7a3f455381f32a8a882ac8f2:/activities/67a8097ee4e546139c446c3a44b2c5eb",
                       "upstream": {
                         "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
                         "@renku_oid": "4a99c1e63d5d960099168c467b64c15d666a434feaa8b2a01312ca04cc2f55ab",
