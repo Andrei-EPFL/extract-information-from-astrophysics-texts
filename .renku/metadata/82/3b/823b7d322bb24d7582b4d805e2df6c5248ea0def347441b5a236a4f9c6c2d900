@@ -248,6 +248,42 @@
               }
             ]
           },
+          "/activities/bf55e460dd284296ba1bb9312c3e79c6",
+          {
+            "@renku_data_type": "builtins.tuple",
+            "@renku_data_value": [
+              {
+                "@renku_data_type": "BTrees.Length.Length",
+                "@renku_data_value": 3
+              },
+              {
+                "@renku_data_type": "BTrees.OOBTree.OOTreeSet",
+                "@renku_data_value": {
+                  "@renku_data_type": "builtins.tuple",
+                  "@renku_data_value": [
+                    {
+                      "@renku_data_type": "builtins.tuple",
+                      "@renku_data_value": [
+                        {
+                          "@renku_data_type": "builtins.tuple",
+                          "@renku_data_value": [
+                            {
+                              "@renku_data_type": "builtins.tuple",
+                              "@renku_data_value": [
+                                "/activities/2b186e9464104f6f94e4635adf190975:/activities/bf55e460dd284296ba1bb9312c3e79c6",
+                                "/activities/67a8097ee4e546139c446c3a44b2c5eb:/activities/bf55e460dd284296ba1bb9312c3e79c6",
+                                "/activities/f62e9daacb524648bed28ce2cc494fa2:/activities/bf55e460dd284296ba1bb9312c3e79c6"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
           "/activities/c0fe9b99494f4372b2ae1597908d3a2b",
           {
             "@renku_data_type": "builtins.tuple",
@@ -566,7 +602,7 @@
             "@renku_data_value": [
               {
                 "@renku_data_type": "BTrees.Length.Length",
-                "@renku_data_value": 5
+                "@renku_data_value": 6
               },
               {
                 "@renku_data_type": "BTrees.OOBTree.OOTreeSet",
@@ -585,6 +621,7 @@
                                 "/activities/17a9695188fb45478e5bbf27e799227f:/activities/efdac1e7088443df8fc7b9f77a13afba",
                                 "/activities/2b186e9464104f6f94e4635adf190975:/activities/efdac1e7088443df8fc7b9f77a13afba",
                                 "/activities/b714b19b57fd4412bf277a08dfce059e:/activities/efdac1e7088443df8fc7b9f77a13afba",
+                                "/activities/bf55e460dd284296ba1bb9312c3e79c6:/activities/efdac1e7088443df8fc7b9f77a13afba",
                                 "/activities/cf4604dedeef40feb8664ff199d9a9f0:/activities/efdac1e7088443df8fc7b9f77a13afba",
                                 "/activities/f62e9daacb524648bed28ce2cc494fa2:/activities/efdac1e7088443df8fc7b9f77a13afba"
                               ]
