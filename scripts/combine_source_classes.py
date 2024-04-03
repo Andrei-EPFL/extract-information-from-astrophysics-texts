@@ -25,7 +25,8 @@ def get_index(df_dict, list_new_reg, list_classes_source):
 
 def combine_classes(file_atels, file_atel_regex_classes, file_atel_source_classes, simbad_node_file, outfile):
     df_atels   = pd.read_csv(file_atels)
-    atels_ = df_atels["number"].values
+    # atels_ = df_atels["number"].values
+    atels_ = df_atels["atelno"].values
     
     df_class_regex = pd.read_csv(file_atel_regex_classes)
     df_class_source_classes = pd.read_csv(file_atel_source_classes)
