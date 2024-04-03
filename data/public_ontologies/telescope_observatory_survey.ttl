@@ -1252,7 +1252,8 @@ oda:swedish-solar-telescope a oda:telescope ;
 oda:swift-space-observatory a oda:telescope ;
     rdfs:label "Swift Space Observatory" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q58914106" ;
-    skos:altLabel "SSO" .
+    skos:altLabel "SSO" ;
+    skos:hiddenLabel "swift" .
 
 oda:swope-telescope a oda:telescope ;
     rdfs:label "Swope Telescope" ;
@@ -2012,3 +2013,7 @@ oda:jodrell-bank-observatory a oda:observatory ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1569783" ;
     skos:hiddenLabel "jodrell" .
 
+oda:guillermo-haro-observatory  a oda:observatory ;
+    rdfs:label "Guillermo Haro Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q752125" ;
+    skos:hiddenLabel "guillermo" .
