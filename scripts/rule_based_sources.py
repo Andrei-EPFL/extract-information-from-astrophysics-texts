@@ -5,8 +5,7 @@ import re
 import sys
 
 ## To add:
-## [hb89]0234+285 also known as BZQJ0237+2848, cross-correlated with the radio source 4C+28.07 and the Gamma-ray source 3FGLJ0237.9+2848. (ATEL12321)
-## LEDA 499631 (2MASS J06092523-4732490) ATEL 12343
+## [hb89]0234+285 also known as BZQJ0237+2848, (ATEL12321)
 #DES17E1ckd
 
 def create_patter_list():
@@ -25,6 +24,21 @@ def create_patter_list():
     pattern_list += ["\\b(maxi) *?(j[0-9]{4}\\+[0-9]{3})\\b"]
     pattern_list += ["\\b(asas)([ -]?)(sn)([ -]?)([0-9]{2}[a-z]{2,3})\\b"]
 
+    pattern_list += ["\\b(tcp) *?(j[0-9]{8}\\+[0-9]{7})\\b"]
+    pattern_list += ["\\b(m31n) *?([0-9]{4})-([0-9]{2}[a-z]{1})\\b"]
+    pattern_list += ["\\b(ptf) *?([0-9]{2}[a-z]{1,4})\\b"]
+
+    pattern_list += ["\\b(rx) *?(j[0-9]{4}\\.[0-9]{1}\\+[0-9]{4})\\b"]
+    pattern_list += ["\\b(rx) *?(j[0-9]{6}\\+[0-9]{5})\\b"]
+    pattern_list += ["\\b(rx) *?(j[0-9]{6}\\.[0-9]{1}\\+[0-9]{6})\\b"]
+    
+    pattern_list += ["\\b(4c) *?(\\+[0-9]{2}\\.[0-9]{2}\\.[0-9]{1})\\b", "\\b(4c) *?(\\+[0-9]{2}\\.[0-9]{2})\\b"]
+    pattern_list += ["\\b([0-4]{1}fgl) *?(j[0-9]{4}\\.[0-9]{1}\\+[0-9]{4})\\b"]
+    pattern_list += ["\\b([0-4]{1}fgl) *?(j[0-9]{4}\\.[0-9]{1}\\+[0-9]{4})[a-z]{1}\\b"]
+    pattern_list += ["\\b(2mass) *?(j[0-9]{6}\\.[0-9]{2}\\+[0-9]{6}\\.[0-9])\\b", "\\b(2mass) *?(j[0-9]{8}\\+[0-9]{7})\\b"]
+    pattern_list += ["\\b(2mass) *?(j[0-9]{6}\\.[0-9]{2}\\-[0-9]{6}\\.[0-9])\\b", "\\b(2mass) *?(j[0-9]{8}\\-[0-9]{7})\\b"]
+    pattern_list += ["\\b(leda) *?([0-9]{6})\\b"]
+    
     return pattern_list
 
 def rule_based_source_detector(pattern_list, file_atels, file_atel_sources, file_allunique_sources):
