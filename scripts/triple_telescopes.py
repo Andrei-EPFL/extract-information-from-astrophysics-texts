@@ -53,7 +53,8 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
     g.parse("/home/jovyan/work/rule-based-source-and-telescope-detector/data/telescopes/telescope_observatory_survey.ttl", format="n3")
     
     df_atels   = pd.read_csv(file_atels)
-    atels_ = df_atels["number"].values
+    # atels_ = df_atels["number"].values
+    atels_ = df_atels["atelno"].values
     
     exists_df_save = 0
     for i, atel_ in enumerate(atels_):
