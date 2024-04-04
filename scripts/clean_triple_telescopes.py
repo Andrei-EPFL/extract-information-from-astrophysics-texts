@@ -6,7 +6,7 @@ import sys
 
 from rdflib import Graph, Literal, URIRef, Namespace
 from rdflib.namespace import SKOS, DCTERMS, RDF, RDFS
-EX = Namespace("http://example.org/")
+EX = Namespace("https://odahub.io/ontology#")
 g_label_site = len("http://www.w3.org/2000/01/rdf-schema#label")
 
 
