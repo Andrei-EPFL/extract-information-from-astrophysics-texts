@@ -29,7 +29,7 @@ def return_uri(g, label_type, telescope):
     
 def clean_telescope_detector(file_atel_telescopes, output_):
     g = Graph()
-    g.parse("/home/jovyan/work/rule-based-source-and-telescope-detector/data/telescopes/telescope_observatory_survey.ttl", format="n3")
+    g.parse("/home/jovyan/work/rule-based-source-and-telescope-detector/data/public_ontologies/telescope_observatory_survey.ttl", format="n3")
     
     df_tel = pd.read_csv(file_atel_telescopes)
     

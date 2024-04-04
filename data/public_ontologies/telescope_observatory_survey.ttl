@@ -737,8 +737,7 @@ oda:javalambre-survey-telescope a oda:telescope ;
     rdfs:label "Javalambre Survey Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q112568996" ;
     dcterms:isPartOf oda:astrophysical-observatory-of-javalambre ;
-    dcterms:isRequiredBy oda:javalambre-physics-of-the-accelerating-universe-astrophysical-survey ;
-    skos:altLabel "JST" .
+    dcterms:isRequiredBy oda:javalambre-physics-of-the-accelerating-universe-astrophysical-survey .
 
 oda:jorge-sahade-telescope a oda:telescope ;
     rdfs:label "Jorge Sahade Telescope" ;
@@ -848,8 +847,7 @@ oda:lowell-discovery-telescope a oda:telescope ;
     rdfs:label "Lowell Discovery Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1383460" ;
     dcterms:isPartOf oda:lowell-observatory ;
-    skos:altLabel "LDT" ;
-    skos:hiddenLabel "lowell" .
+    skos:altLabel "LDT" .
 
 oda:major-atmospheric-gamma-imaging-cherenkov-telescopes a oda:telescope ;
     rdfs:label "Major Atmospheric Gamma Imaging Cherenkov Telescopes" ;
@@ -876,11 +874,6 @@ oda:master-net a oda:survey ;
     rdfs:label "MASTER-NET" ;
     dcterms:identifier "http://observ.pereplet.ru" ;
     skos:altLabel "MASTER" .
-
-oda:mayall-telescope a oda:telescope ;
-    rdfs:label "Mayall telescope" ;
-    dcterms:isRequiredBy oda:deep-ecliptic-survey ;
-    skos:hiddenLabel "mayall" .
 
 oda:mcgraw-hill-telescope a oda:telescope ;
     rdfs:label "McGraw-Hill Telescope" ;
@@ -962,6 +955,7 @@ oda:nicholas-u.-mayall-telescope a oda:telescope ;
     rdfs:label "Nicholas U. Mayall Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q3546489" ;
     dcterms:isPartOf oda:kitt-peak-national-observatory ;
+    dcterms:isRequiredBy oda:deep-ecliptic-survey ;
     skos:hiddenLabel "mayall" .
 
 oda:nobeyama-45m-radio-telescope a oda:telescope ;
@@ -1177,8 +1171,7 @@ oda:solar-observatory-tower-meudon a oda:telescope ;
 oda:solar-submillimeter-telescope a oda:telescope ;
     rdfs:label "Solar Submillimeter Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q18379108" ;
-    dcterms:isPartOf oda:leoncito-astronomical-complex ;
-    skos:altLabel "SST" .
+    dcterms:isPartOf oda:leoncito-astronomical-complex .
 
 oda:solaris-4 a oda:telescope ;
     rdfs:label "Solaris-4" ;
