@@ -11,6 +11,31 @@ oda:telescope a rdfs:Class .
 
 oda:spacetelescope a rdfs:Class .
 
+oda:magellan-telescopes a oda:telescope ;
+    rdfs:label "Magellan" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Magellan_Telescopes" .
+
+oda:haute-provence-observatory a oda:observatory ;
+    rdfs:label "Haute-Provence Observatory" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Haute-Provence_Observatory" ;
+    skos:altLabel "OHP" .
+
+oda:loiano-observatory a oda:observatory ;
+    rdfs:label "Loiano Observatory" ;
+    dcterms:identifier "https://www.oas.inaf.it/en/about-us/loiano-telescopes/" ;
+    skos:hiddenLabel "loiano" .
+
+oda:australia-telescope-compact-array a oda:telescope ;
+    rdfs:label "Australia Telescope Compact Array" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Australia_Telescope_Compact_Array" ;
+    skos:altLabel "ATCA" .
+
+oda:russian-turkish-1.5-m-optical-telescope a oda:telescope ;
+    rdfs:label "Russian-Turkish 1.5-m" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/RTT-150" ;
+    skos:altLabel "RTT-150" ;
+    skos:hiddenLabel "russian-turkish" .
+
 oda:0.6m-boller-chivens a oda:telescope ;
     rdfs:label "0.6m Boller & Chivens" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q62539660" ;
@@ -2284,3 +2309,38 @@ oda:dark-matter-particle-explorer a oda:spacetelescope ;
     rdfs:label "Dark Matter Particle Explorer" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Dark_Matter_Particle_Explorer" ;
     skos:altLabel "DAMPE" .
+
+oda:lynx-x-ray-observatory a oda:spacetelescope ;
+    rdfs:label "Lynx X-ray Observatory" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Lynx_X-ray_Observatory" ;
+    skos:altLabel "Lynx" .
+
+oda:max-valier a oda:spacetelescope ;
+    rdfs:label "Max Valier" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Max_Valier_(satellite)" ;
+    skos:altLabel "valier" .
+
+oda:normal-incidence-x-ray-telescope a oda:spacetelescope ;
+    rdfs:label "Normal Incidence X-ray Telescope" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/NIXT" ;
+    skos:altLabel "NIXT" .
+
+oda:polarised-gamma-ray-observer a oda:spacetelescope ;
+    rdfs:label "Polarised Gamma-ray Observer" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/PoGOLite" ;
+    skos:altLabel "PoGOLite" .
+
+oda:reuven-ramaty-high-energy-solar-spectroscopic-imager a oda:spacetelescope ;
+    rdfs:label "Reuven Ramaty High Energy Solar Spectroscopic Imager" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Reuven_Ramaty_High_Energy_Solar_Spectroscopic_Imager" ;
+    skos:altLabel "RHESSI" .
+
+oda:earth-polychromatic-imaging-camera a oda:spacetelescope ;
+    rdfs:label "Earth Polychromatic Imaging Camera" ;
+    dcterms:identifier "https://epic.gsfc.nasa.gov/about/epic" ;
+    skos:altLabel "EPIC" .
+
+oda:geostationary-operational-environmental-satellite a oda:spacetelescope ;
+    rdfs:label "Geostationary Operational Environmental Satellite" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Geostationary_Operational_Environmental_Satellite" ;
+    skos:altLabel "GOES" .
