@@ -1408,8 +1408,7 @@ oda:vlt-survey-telescope a oda:telescope ;
     skos:altLabel "VST" .
 
 oda:warsaw-telescope a oda:telescope ;
-    rdfs:label "Warsaw Telescope",
-        "Warsaw telescope" ;
+    rdfs:label "Warsaw Telescope";
     dcterms:identifier "http://www.wikidata.org/entity/Q42127852" ;
     dcterms:isPartOf oda:las-campanas-observatory ;
     dcterms:isRequiredBy oda:optical-gravitational-lensing-experiment .
@@ -1933,9 +1932,8 @@ oda:steward-observatory a oda:observatory ;
     skos:hiddenLabel "steward" .
 
 oda:w.-m.-keck-observatory a oda:observatory ;
-    rdfs:label "W. M. Keck Observatory" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q210997" ;
-    skos:hiddenLabel "keck" .
+    rdfs:label "Keck Observatory" ;
+    dcterms:identifier "http://www.wikidata.org/entity/Q210997" .
 
 oda:las-campanas-observatory a oda:observatory ;
     rdfs:label "Las Campanas Observatory" ;
