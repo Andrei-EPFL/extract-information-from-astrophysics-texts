@@ -109,7 +109,7 @@ def clean_ontology():
         "Underdense Region of the Universe"]
     
     look_for_second_ranked_wikipage_id = ["Type II Cepheid Variable", "gamma Dor Variable"]
-    
+
     maybe = ["Asymptotic Giant Branch Star", "Blue Compact Galaxy", "Cataclysmic Binary", 
         "Compact Group of Galaxies",
         "Dark Cloud (nebula)", 
@@ -117,6 +117,10 @@ def clean_ontology():
         "Ellipsoidal Variable", 
         "Interstellar Filament",
         "Red Giant Branch star",
+        "HI (21cm) Source",
+        "Hot Subdwarf",
+        "Main Sequence Star",
+        "Evolved Supergiant"
         ]
     
     print(wrong_associations, len(wrong_associations))

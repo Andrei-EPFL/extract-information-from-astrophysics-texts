@@ -2236,11 +2236,6 @@ oda:hisaki a oda:spacetelescope ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Hisaki_(satellite)" ;
     skos:altLabel "SPRINT-A" .
 
-oda:lunar-based-ultraviolet-telescope a oda:spacetelescope ;
-    rdfs:label "Lunar-based ultraviolet telescope" ;
-    dcterms:identifier "https://en.wikipedia.org/wiki/Chang%27e_3#Lunar-based_ultraviolet_telescope_(LUT)" ;
-    skos:altLabel "LUT" .
-
 oda:venus-spectral-rocket-experiment a oda:spacetelescope ;
     rdfs:label "Venus Spectral Rocket Experiment" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Venus_Spectral_Rocket_Experiment" ;
@@ -2268,8 +2263,8 @@ oda:near-earth-object-surveillance-satellite a oda:spacetelescope ;
 
 oda:international-lunar-observatory a oda:spacetelescope ;
     rdfs:label "International Lunar Observatory" ;
-    dcterms:identifier "https://en.wikipedia.org/wiki/International_Lunar_Observatory#ILO-X_precursor" ;
-    skos:altLabel "ILO-X" .
+    dcterms:identifier "https://en.wikipedia.org/wiki/International_Lunar_Observatory" ;
+    skos:altLabel "ILO" .
 
 oda:infrared-astronomical-satellite a oda:spacetelescope ;
     rdfs:label "Infrared Astronomical Satellite" ;
