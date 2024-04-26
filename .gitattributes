@@ -211,3 +211,11 @@ data/query_tns/sn2016aie.txt filter=lfs diff=lfs merge=lfs -text
 data/query_tns/at2016yy.txt filter=lfs diff=lfs merge=lfs -text
 data/query_tns/m213.txt filter=lfs diff=lfs merge=lfs -text
 data/ATEL_CLASSES.csv filter=lfs diff=lfs merge=lfs -text
+data/frequency_first_follow_up_pair_telescope.dat filter=lfs diff=lfs merge=lfs -text
+scripts/misc/ACRONYM_3.dat.npy filter=lfs diff=lfs merge=lfs -text
+scripts/misc/ACRONYM_2.dat.npy filter=lfs diff=lfs merge=lfs -text
+scripts/misc/ACRONYM_4.dat.npy filter=lfs diff=lfs merge=lfs -text
+data/frequency_first_follow_up_pair_telescope_max_2_size_subgraph.dat filter=lfs diff=lfs merge=lfs -text
+data/frequency_first_follow_up_pair_telescope_max_2_size_subgraph.dat.npy filter=lfs diff=lfs merge=lfs -text
+data/frequency_first_follow_up_pair_telescope.dat.npy filter=lfs diff=lfs merge=lfs -text
+data/public_ontologies/telescope_observatory_survey_sensitivity.ttl filter=lfs diff=lfs merge=lfs -text
