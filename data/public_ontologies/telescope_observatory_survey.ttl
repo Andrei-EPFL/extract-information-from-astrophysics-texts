@@ -11,11 +11,25 @@ oda:telescope a rdfs:Class .
 
 oda:spacetelescope a rdfs:Class .
 
+oda:instrument a rdfs:Class .
+
+oda:institution a rdfs:Class .
+
 oda:magellan-telescopes a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Magellan" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Magellan_Telescopes" .
 
+oda:uk-schmidt-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
+    rdfs:label "UK Schmidt Telescope" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/UK_Schmidt_Telescope" ;
+    dcterms:isRequiredBy oda:digitized-sky-survey ;
+    skos:altLabel "UKST" .
+
 oda:haute-provence-observatory a oda:observatory ;
+    oda:sensitivity "optical" ;
     rdfs:label "Haute-Provence Observatory" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Haute-Provence_Observatory" ;
     skos:altLabel "OHP" .
@@ -26,103 +40,122 @@ oda:loiano-observatory a oda:observatory ;
     skos:hiddenLabel "loiano" .
 
 oda:australia-telescope-compact-array a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Australia Telescope Compact Array" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Australia_Telescope_Compact_Array" ;
     skos:altLabel "ATCA" .
 
 oda:russian-turkish-1.5-m-optical-telescope a oda:telescope ;
     rdfs:label "Russian-Turkish 1.5-m" ;
+    oda:sensitivity "optical" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/RTT-150" ;
     skos:altLabel "RTT-150" ;
     skos:hiddenLabel "russian-turkish" .
 
 oda:0.6m-boller-chivens a oda:telescope ;
     rdfs:label "0.6m Boller & Chivens" ;
+    oda:sensitivity "optical" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q62539660" ;
     dcterms:isPartOf oda:pico-dos-dias-observatory ;
     skos:hiddenLabel "boller" .
 
 oda:0.6m-zeiss-jena a oda:telescope ;
     rdfs:label "0.6m Zeiss Jena" ;
+    oda:sensitivity "optical" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q62540954" ;
     dcterms:isPartOf oda:pico-dos-dias-observatory .
 
 oda:1.2-m-millimeter-wave-telescope a oda:telescope ;
     rdfs:label "1.2 m Millimeter-Wave Telescope" ;
+    oda:sensitivity "radio" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q5065853" ;
     dcterms:isPartOf oda:harvard-smithsonian-center-for-astrophysics ;
     skos:altLabel "MWT" .
 
 oda:1.3m-devasthal-optical-telescope a oda:telescope ;
     rdfs:label "1.3m Devasthal Optical Telescope" ;
+    oda:sensitivity "optical" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q42296971" ;
     dcterms:isPartOf oda:devasthal-observatory .
 
 oda:1.5-meter-tillinghast-60-inch-telescope a oda:telescope ;
     rdfs:label "1.5-meter Tillinghast (60-inch) Telescope" ;
+    oda:sensitivity "optical" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q123914718" ;
     dcterms:isPartOf oda:whipple-observatory ;
     skos:hiddenLabel "tillinghast" .
 
 oda:1.6m-perkin-elmer a oda:telescope ;
     rdfs:label "1.6m Perkin-Elmer" ;
+    oda:sensitivity "optical" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q62538116" ;
     dcterms:isPartOf oda:pico-dos-dias-observatory ;
     skos:hiddenLabel "perkin-elmer" .
 
 oda:10m-mizusawa-radio-telescope a oda:telescope ;
     rdfs:label "10m Mizusawa radio telescope" ;
+    oda:sensitivity "radio" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q40703841" ;
     dcterms:isPartOf oda:mizusawa-vera-observatory .
 
 oda:12-inch-alvan-clark-sons-telescope a oda:telescope ;
     rdfs:label "12-inch Alvan Clark & Sons telescope" ;
+    oda:sensitivity "optical" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q32179189" ;
     dcterms:isPartOf oda:jewett-observatory .
 
 oda:15.6-inch-clark-refractor a oda:telescope ;
     rdfs:label "15.6-inch Clark refractor" ;
+    oda:sensitivity "optical" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q50819710" ;
     dcterms:isPartOf oda:washburn-observatory .
 
 oda:150-cm-reflector-telescope a oda:telescope ;
     rdfs:label "150-cm Reflector Telescope" ;
+    oda:sensitivity "optical" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124219159" ;
     dcterms:isPartOf oda:gunma-astronomical-observatory .
 
 oda:18-inch-schmidt-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "18-inch Schmidt telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q30322707" ;
     dcterms:isPartOf oda:palomar-mountain-observatory .
 
 oda:20m-vera-antenna a oda:telescope ;
     rdfs:label "20m VERA antenna" ;
+    oda:sensitivity "radio" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q40703455" ;
     dcterms:isPartOf oda:mizusawa-vera-observatory .
 
 oda:3.6m-devasthal-optical-telescope a oda:telescope ;
     rdfs:label "3.6m Devasthal Optical Telescope" ;
+    oda:sensitivity "optical" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q24949537" ;
     dcterms:isPartOf oda:devasthal-observatory .
 
 oda:42ft-radio-telescope-of-jodrell-bank-observatory a oda:telescope ;
     rdfs:label "42ft radio telescope of Jodrell Bank Observatory" ;
+    oda:sensitivity "radio" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q22639246" ;
     dcterms:isPartOf oda:jodrell-bank-observatory .
 
 oda:60-inch-telescope a oda:telescope ;
     rdfs:label "60-inch telescope" ;
+    oda:sensitivity "optical" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q123182716",
         "http://www.wikidata.org/entity/Q26965824" ;
     dcterms:isPartOf oda:mount-wilson-observatory,
         oda:palomar-mountain-observatory .
 
 oda:74-inch-reflector-at-mount-stromlo-observatory a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "74-inch Reflector at Mount Stromlo Observatory" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124247902" ;
     dcterms:isPartOf oda:mount-stromlo-observatory .
 
 oda:7m-radio-telescope-of-jodrell-bank-observatory a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "7m radio telescope of Jodrell Bank Observatory" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q22639237" ;
     dcterms:isPartOf oda:jodrell-bank-observatory .
@@ -131,12 +164,14 @@ oda:a-vla-survey-for-compact-radio-sources-in-the-galactic-center a oda:survey ;
     rdfs:label "A VLA Survey for Compact Radio Sources in the Galactic Center" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q68920042" .
 
-oda:advanced-satellite-for-cosmology-and-astrophysics a oda:telescope ;
+oda:advanced-satellite-for-cosmology-and-astrophysics a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Advanced Satellite for Cosmology and Astrophysics" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q15018" ;
     skos:altLabel "ASCA" .
 
 oda:akari a oda:telescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "AKARI" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q298047" ;
     dcterms:isRequiredBy oda:the-akari-irc-mid-infrared-all-sky-survey .
@@ -147,6 +182,7 @@ oda:all-wavelength-extended-groth-strip-international-survey a oda:survey ;
     skos:altLabel "AEGIS" .
 
 oda:anglo-australian-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Anglo-Australian Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q2632045" ;
     dcterms:isPartOf oda:australian-astronomical-observatory ;
@@ -158,6 +194,7 @@ oda:anglo-australian-telescope a oda:telescope ;
 
 
 oda:arecibo-12m-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Arecibo 12m radio telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q102326958" ;
     dcterms:isPartOf oda:arecibo-observatory ;
@@ -168,32 +205,38 @@ oda:arecibo-12m-radio-telescope a oda:telescope ;
 
 
 oda:aristarchos-2.3-m-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Aristarchos 2.3 m Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q16833663" ;
     dcterms:isPartOf oda:chelmos-observatory ;
     skos:hiddenLabel "aristarchos" .
 
 oda:aro-12m-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "ARO 12m Radio Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q2819381" ;
     dcterms:isPartOf oda:kitt-peak-national-observatory .
 
 oda:askap-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "ASKAP Radio telescope" ;
     dcterms:isRequiredBy oda:askap-variables-and-slow-transients ;
     skos:altLabel "ASKAP" .
 
 oda:asteroid-terrestrial-impact-last-alert-system a oda:survey ;
+    oda:sensitivity "optical" ;
     rdfs:label "Asteroid Terrestrial-impact Last Alert System" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q17002475" ;
     skos:altLabel "ATLAS" .
 
 oda:astro-rivelatore-gamma-a-immagini-leggero a oda:telescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "Astro Rivelatore Gamma a Immagini Leggero" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q14951" ;
     skos:altLabel "AGILE" .
 
 oda:astrograph-for-the-southern-hemisphere a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Astrograph for the Southern Hemisphere" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q120236283" ;
     dcterms:isPartOf oda:leoncito-astronomical-complex ;
@@ -205,19 +248,23 @@ oda:astrophysics-stratospheric-telescope-for-high-spectral-resolution-observatio
     skos:altLabel "ASTHROS" .
 
 oda:atacama-cosmology-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Atacama Cosmology Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q753067" ;
     dcterms:isPartOf oda:llano-de-chajnantor-observatory ;
     skos:altLabel "ACT" .
 
 oda:atacama-large-millimeter-array a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Atacama Large Millimeter Array" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q725364" ;
-    dcterms:isPartOf oda:event-horizon-telescope ;
+    dcterms:isPartOf oda:event-horizon-telescope,
+        oda:national-radio-astronomy-observatory ;
     skos:altLabel "ALMA" ;
     skos:hiddenLabel "atacama" .
 
 oda:atacama-pathfinder-experiment a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Atacama Pathfinder Experiment" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q753076" ;
     dcterms:isPartOf oda:event-horizon-telescope ;
@@ -227,12 +274,15 @@ oda:atlas-3d-survey a oda:survey ;
     rdfs:label "Atlas 3d survey" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q17004725" .
 
-oda:atmospheric-remote-sensing-infrared-exoplanet-large-survey a oda:telescope ;
+oda:atmospheric-remote-sensing-infrared-exoplanet-large-survey a oda:spacetelescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Atmospheric Remote-sensing Infrared Exoplanet Large-survey" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q50825481" ;
     skos:altLabel "ARIEL" .
 
 oda:avn-ghana-32m-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "AVN-Ghana 32m telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q41513441" ;
     dcterms:isPartOf oda:ghana-satellite-earth-station .
@@ -252,11 +302,13 @@ oda:bleien-5m-radio-telescope a oda:telescope ;
     dcterms:isPartOf oda:bleien-radio-observatory .
 
 oda:bleien-7m-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Bleien 7m radio telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q26307429" ;
     dcterms:isPartOf oda:bleien-radio-observatory .
 
 oda:bochum-monitoring-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Bochum Monitoring Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q120317142" ;
     dcterms:isPartOf oda:cerro-murphy-observatory ;
@@ -264,11 +316,14 @@ oda:bochum-monitoring-telescope a oda:telescope ;
 
 oda:bok-telescope a oda:telescope ;
     rdfs:label "Bok Telescope" ;
+    oda:sensitivity "optical",
+        "infrared" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q4938704" ;
     dcterms:isPartOf oda:steward-observatory ;
     skos:hiddenLabel "bok" .
 
 oda:boyden-refractor a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Boyden refractor" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124247966" ;
     dcterms:isPartOf oda:boyden-observatory .
@@ -277,45 +332,53 @@ oda:brightest-of-reionizing-galaxies-survey a oda:survey ;
     rdfs:label "Brightest of Reionizing Galaxies Survey" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q90427774" .
 
-oda:broad-band-x-ray-telescope a oda:telescope ;
+oda:broad-band-x-ray-telescope a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "ultraviolet" ;
     rdfs:label "Broad Band X-ray Telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q921888" ;
     skos:altLabel "BBXRT" .
 
 oda:broome-county-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Broome County Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q40797693" ;
     dcterms:isPartOf oda:kopernik-space-center ;
     skos:hiddenLabel "broome" .
 
 oda:brutus-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Brutus telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124247995" ;
     dcterms:isRequiredBy oda:all-sky-automated-survey-for-supernovae ;
     skos:hiddenLabel "brutus" .
 
-oda:burstcube a oda:telescope ;
+oda:burstcube a oda:spacetelescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "BurstCube" ;
     dcterms:identifier "https://asd.gsfc.nasa.gov/burstcube/" .
 
 oda:c-band-all-sky-survey a oda:survey ;
+    oda:sensitivity "radio" ;
     rdfs:label "C-Band All Sky Survey" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q16956185" ;
     skos:altLabel "C-BASS" .
 
 oda:calar-alto-2.2m-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Calar Alto 2.2m Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q123915625" ;
     dcterms:isPartOf oda:calar-alto-observatory .
 
-
 oda:calar-alto-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Calar Alto telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q123915746" ;
     dcterms:isRequiredBy oda:calar-alto-legacy-integral-field-area-survey ;
     dcterms:isPartOf oda:calar-alto-observatory .
 
 oda:cambridge-merlin-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Cambridge MERLIN telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q26700510" ;
     dcterms:isPartOf oda:jodrell-bank-observatory ;
@@ -327,6 +390,7 @@ oda:cambridge-survey a oda:survey ;
     skos:hiddenLabel "cambridge" .
 
 oda:canada-france-hawaii-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Canada-France-Hawaii Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1031946" ;
     dcterms:isPartOf oda:mauna-kea-observatories ;
@@ -336,66 +400,82 @@ oda:canada-france-hawaii-telescope a oda:telescope ;
     skos:altLabel "CFHT" .
 
 oda:cassius-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Cassius telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124248013" ;
     dcterms:isRequiredBy oda:all-sky-automated-survey-for-supernovae ;
     skos:hiddenLabel "cassius" .
 
 oda:catalina-real-time-transient-survey a oda:survey ;
+    oda:sensitivity "optical" ;
     rdfs:label "Catalina Real-time Transient Survey" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q16918903" ;
     skos:altLabel "CRTS" ;
     skos:hiddenLabel "catalina" .
 
 oda:catalina-sky-survey a oda:survey ;
+    oda:sensitivity "optical" ;
     rdfs:label "Catalina Sky Survey" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q515838" ;
     skos:altLabel "CSS" ;
     skos:hiddenLabel "catalina sky" .
 
-oda:chandra a oda:telescope ;
-    rdfs:label "Chandra" ;
-    dcterms:isPartOf oda:chandra-x-ray-observatory .
-
-oda:characterising-exoplanet-satellite a oda:telescope ;
+oda:characterising-exoplanet-satellite a oda:spacetelescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "CHaracterising ExOPlanet Satellite" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q376628" ;
     skos:altLabel "CHEOPS" .
 
 oda:cherenkov-telescope-array-observatory a oda:observatory ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "Cherenkov Telescope Array Observatory" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q1070229" ;
     skos:altLabel "CTAO" .
 
+oda:cherenkov-telescope-array a oda:telescope ;
+    oda:sensitivity "gamma-ray" ;
+    rdfs:label "Cherenkov Telescope Array" ;
+    dcterms:isPartOf oda:cherenkov-telescope-array-observatory ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Cherenkov_Telescope_Array" ;
+    skos:altLabel "CTA" .
+
 oda:chime-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "CHIME telescope" ;
     dcterms:isRequiredBy oda:canadian-hydrogen-intensity-mapping-experiment .
 
-oda:compton-gamma-ray-observatory a oda:telescope ;
+oda:compton-gamma-ray-observatory a oda:spacetelescope ;
+    oda:sensitivity "gamma-ray",
+        "x-ray" ;
     rdfs:label "Compton Gamma-Ray Observatory" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q41519" ;
     skos:altLabel "CGRO" .
 
-oda:compton-spectrometer-and-imager a oda:telescope ;
+oda:compton-spectrometer-and-imager a oda:spacetelescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "Compton Spectrometer and Imager" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q109231979" ;
     skos:altLabel "COSI" .
 
 oda:copernico-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Copernico telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124247484" ;
     dcterms:isPartOf oda:astronomical-observatory-of-padova ;
     skos:hiddenLabel "copernico" .
 
-oda:corot a oda:telescope ;
+oda:corot a oda:spacetelescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "COROT" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q48633" .
 
-oda:cos-b a oda:telescope ;
+oda:cos-b a oda:spacetelescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "Cos-B" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q48711" .
 
-oda:cosmic-background-explorer a oda:telescope ;
+oda:cosmic-background-explorer a oda:spacetelescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Cosmic Background Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q49445" ;
     skos:altLabel "COBE" .
@@ -405,17 +485,20 @@ oda:cosmic-evolution-survey a oda:survey ;
     dcterms:identifier "http://www.wikidata.org/entity/Q5174067" ;
     skos:altLabel "COSMOS" .
 
-oda:cosmic-hot-interstellar-plasma-spectrometer a oda:telescope ;
+oda:cosmic-hot-interstellar-plasma-spectrometer a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet" ;
     rdfs:label "Cosmic Hot Interstellar Plasma Spectrometer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q48611" ;
     skos:altLabel "CHIPS" .
 
 oda:danish-1.5-meter-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Danish 1.5 meter Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q115675399" ;
     dcterms:isPartOf oda:la-silla-observatory .
 
 oda:darnhall-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Darnhall telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q30191851" ;
     dcterms:isPartOf oda:jodrell-bank-observatory ;
@@ -427,17 +510,20 @@ oda:deep-lens-survey a oda:survey ;
     skos:altLabel "DLS" .
 
 oda:deep-synoptic-array a oda:survey ;
+    oda:sensitivity "radio" ;
     rdfs:label "Deep Synoptic Array" ;
     dcterms:identifier "https://www.deepsynoptic.org/" ;
     skos:altLabel "DSA" .
 
 oda:defford-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Defford telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q30190935" ;
     dcterms:isPartOf oda:jodrell-bank-observatory ;
     skos:hiddenLabel "defford" .
 
 oda:diffuse-x-ray-spectrometer a oda:telescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Diffuse X-ray Spectrometer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q112917787" ;
     skos:altLabel "DXS" .
@@ -448,22 +534,26 @@ oda:digitized-sky-survey a oda:survey ;
     skos:altLabel "DSS" .
 
 oda:du-pont-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Du Pont Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q42127464" ;
     dcterms:isPartOf oda:las-campanas-observatory ;
     skos:hiddenLabel "du pont" .
 
 oda:e.-jay-sarton-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "E. Jay Sarton Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q40797475" ;
     dcterms:isPartOf oda:kopernik-space-center ;
     skos:hiddenLabel "sarton" .
 
-oda:einstein-probe a oda:telescope ;
+oda:einstein-probe a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Einstein Probe" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q30765887" .
 
 oda:eso-1-m-schmidt-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "ESO 1-m Schmidt telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124248046" ;
     dcterms:isPartOf oda:la-silla-observatory ;
@@ -471,73 +561,91 @@ oda:eso-1-m-schmidt-telescope a oda:telescope ;
     skos:hiddenLabel "eso 1" .
 
 oda:eso-3.6-m-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "ESO 3.6 m Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q74784" ;
     dcterms:isPartOf oda:la-silla-observatory ;
     skos:hiddenLabel "eso 3.6" .
 
-oda:euclid a oda:telescope ;
+oda:euclid a oda:spacetelescope ;
     rdfs:label "EUCLID" ;
+    oda:sensitivity "optical",
+        "infrared" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q578497" .
 
-oda:european-x-ray-observatory-satellite a oda:telescope ;
+oda:european-x-ray-observatory-satellite a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "European X-ray Observatory SATellite" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q49694" ;
     skos:altLabel "EXOSAT" .
 
 oda:extended-roentgen-survey-with-an-imaging-telescope-array a oda:survey ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "extended ROentgen Survey with an Imaging Telescope Array" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q1275802" ;
     skos:altLabel "eROSITA" .
 
-oda:extreme-ultraviolet-explorer a oda:telescope ;
+oda:extreme-ultraviolet-explorer a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet" ;
     rdfs:label "Extreme Ultraviolet Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q49904" ;
     skos:altLabel "EUVE" .
 
 oda:extremely-large-telescope a oda:telescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Extremely Large Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q635105" ;
     dcterms:isPartOf oda:european-southern-observatory ;
     skos:altLabel "ELT" .
 
-oda:far-ultraviolet-spectroscopic-explorer a oda:telescope ;
+oda:far-ultraviolet-spectroscopic-explorer a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet" ;
     rdfs:label "Far Ultraviolet Spectroscopic Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q49909" ;
     skos:altLabel "FUSE" .
 
 oda:faulkes-telescope-south a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Faulkes Telescope South" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q5438110" ;
     dcterms:isPartOf oda:las-cumbres-observatory-global-telescope-network ;
     skos:hiddenLabel "faulkes" .
 
-oda:fermi-gamma-ray-space-telescope a oda:telescope ;
+oda:fermi-gamma-ray-space-telescope a oda:spacetelescope ;
+    oda:sensitivity "gamma-ray",
+        "x-ray" ;
     rdfs:label "Fermi Gamma-ray Space Telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q726648" ;
     skos:hiddenLabel "Fermi" .
 
 oda:full-disk-h-alpha-patrol-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Full Disk H-alpha Patrol Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q33273017" ;
     dcterms:isPartOf oda:big-bear-solar-observatory ;
     skos:altLabel "FDHA" .
 
-oda:gaia a oda:survey ;
+oda:gaia a oda:spacetelescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Gaia" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q767805" .
+    dcterms:identifier "http://www.wikidata.org/entity/Q767805" ;
+    skos:altLabel "GAIA" .
 
 oda:galactic-emission-mapping a oda:survey ;
     rdfs:label "Galactic Emission Mapping" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q5513164" ;
     skos:altLabel "GEM" .
 
-oda:galaxy-evolution-explorer a oda:telescope ;
+oda:galaxy-evolution-explorer a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet" ;
     rdfs:label "Galaxy Evolution Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q49944" ;
     skos:altLabel "GALEX" .
 
 oda:galileo-national-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Galileo National Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q16269" ;
     dcterms:isPartOf oda:roque-de-los-muchachos-observatory ;
@@ -545,27 +653,33 @@ oda:galileo-national-telescope a oda:telescope ;
     skos:hiddenLabel "galileo" .
 
 oda:gemini-north a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Gemini North" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q6140627" ;
     dcterms:isPartOf oda:gemini-observatory .
 
 oda:gemini-south a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Gemini South" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q19673584" ;
     dcterms:isPartOf oda:gemini-observatory .
 
 oda:goode-solar-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Goode Solar Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q33272727" ;
     dcterms:isPartOf oda:big-bear-solar-observatory ;
     skos:hiddenLabel "goode" .
 
-oda:gravity-probe-b a oda:telescope ;
+oda:gravity-probe-b a oda:spacetelescope ;
     rdfs:label "Gravity Probe B" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q836799" ;
     skos:altLabel "GP-B" .
 
 oda:great-melbourne-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Great Melbourne Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q5599558" ;
     dcterms:isPartOf oda:melbourne-observatory,
@@ -577,6 +691,8 @@ oda:great-observatories-origins-deep-survey a oda:survey ;
     skos:altLabel "GOODS" .
 
 oda:hale-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Hale Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q2471197" ;
     dcterms:isPartOf oda:palomar-mountain-observatory ;
@@ -587,101 +703,124 @@ oda:halosat a oda:telescope ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q60847684" .
 
 oda:harlan-j.-smith-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Harlan J. Smith Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q5658357" ;
     dcterms:isPartOf oda:mcdonald-observatory ;
     skos:hiddenLabel "harlan" .
 
 oda:hartrao-26m-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "HartRAO 26m Radio Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q33093080" ;
     dcterms:isPartOf oda:hartebeesthoek-radio-astronomy-observatory ;
     skos:altLabel "HartRAO" .
 
 oda:harvard-great-refractor a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Harvard Great Refractor" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q41033467" ;
     dcterms:isPartOf oda:harvard-college-observatory .
 
 oda:heinrich-hertz-submillimeter-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Heinrich Hertz Submillimeter Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1596453" ;
     dcterms:isPartOf oda:mount-graham-international-observatory .
 
 oda:helen-sawyer-hogg-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Helen Sawyer Hogg Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q120233919" ;
     dcterms:isPartOf oda:leoncito-astronomical-complex ;
     skos:altLabel "HSH" .
 
-oda:herschel-space-observatory a oda:telescope ;
+oda:herschel-space-observatory a oda:spacetelescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Herschel Space Observatory" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q209630" ;
-    skos:hiddenLabel "Herschel" .
+    skos:altLabel "HSO" .
 
 oda:hexapod-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Hexapod-Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1616676" ;
     dcterms:isPartOf oda:cerro-murphy-observatory .
 
 oda:high-altitude-water-cherenkov-experiment a oda:telescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "High Altitude Water Cherenkov Experiment" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q17029447" ;
     skos:altLabel "HAWC" .
 
 oda:high-energy-gamma-ray-astronomy a oda:telescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "High Energy Gamma Ray Astronomy" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q845962" ;
     skos:altLabel "HEGRA" .
 
 oda:high-energy-stereoscopic-system a oda:telescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "High Energy Stereoscopic System" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q1617774" ;
     skos:altLabel "HESS" .
 
 oda:high-energy-transient-explorer a oda:telescope ;
+    oda:sensitivity "gamma-ray",
+        "x-ray" ;
     rdfs:label "High Energy Transient Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q967483" ;
     skos:altLabel "HETE" .
 
-oda:highly-advanced-laboratory-for-communications-and-astronomy a oda:telescope ;
+oda:highly-advanced-laboratory-for-communications-and-astronomy a oda:spacetelescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Highly Advanced Laboratory for Communications and Astronomy" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q1617995" ;
     skos:altLabel "HALCA" .
 
 oda:hiltner-2.4m-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Hiltner 2.4m Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q41796381" ;
     dcterms:isPartOf oda:michigan-dartmouth-mit-observatory ;
     skos:hiddenLabel "hiltner" .
 
-oda:hipparcos a oda:telescope ;
+oda:hipparcos a oda:spacetelescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Hipparcos" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q555846" .
 
 oda:hitomi a oda:telescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Hitomi" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q298048" .
 
 oda:hobby-eberly-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Hobby-Eberly Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q139605" ;
     dcterms:isPartOf oda:mcdonald-observatory ;
+    skos:altLabel "HET" ;
     skos:hiddenLabel "eberly" .
 
 oda:hooker-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Hooker telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q24686777" ;
     dcterms:isPartOf oda:mount-wilson-observatory ;
     skos:hiddenLabel "hooker" .
 
 oda:horacio-ghielmetti-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Horacio Ghielmetti Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q120237668" ;
     dcterms:isPartOf oda:leoncito-astronomical-complex ;
     skos:altLabel "HGT" .
 
-oda:hubble-space-telescope a oda:telescope ;
+oda:hubble-space-telescope a oda:spacetelescope ;
+    oda:sensitivity "optical",
+        "ultraviolet",
+        "infrared" ;
     rdfs:label "Hubble Space Telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q2513" ;
     dcterms:isRequiredBy oda:cluster-lensing-and-supernova-survey-with-hubble,
@@ -692,18 +831,21 @@ oda:hubble-space-telescope a oda:telescope ;
         oda:hubble-ultra-deep-field ;
     skos:altLabel "HST" .
 
-oda:imaging-x-ray-polarimetry-explorer a oda:telescope ;
+oda:imaging-x-ray-polarimetry-explorer a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Imaging X-ray Polarimetry Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q30750693" ;
     skos:altLabel "IXPE" .
 
 oda:infra-red-imaging-survey-telescope a oda:telescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Infra Red Imaging Survey Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q120316723" ;
     dcterms:isPartOf oda:cerro-murphy-observatory ;
     skos:altLabel "IRIS" .
 
-oda:infrared-space-observatory a oda:telescope ;
+oda:infrared-space-observatory a oda:spacetelescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Infrared Space Observatory" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q779547" ;
     skos:altLabel "ISO" .
@@ -713,41 +855,48 @@ oda:intense-monitoring-survey-of-nearby-galaxies a oda:survey ;
     dcterms:identifier "http://imsng.snu.ac.kr/" ;
     skos:altLabel "IMSNG" .
 
-oda:international-gamma-ray-astrophysics-laboratory a oda:survey ;
+oda:international-gamma-ray-astrophysics-laboratory a oda:spacetelescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "INTErnational Gamma-Ray Astrophysics Laboratory" ;
     dcterms:identifier "https://www.isdc.unige.ch/integral/" ;
     skos:altLabel "INTEGRAL" .
 
-oda:international-ultraviolet-explorer a oda:telescope ;
+oda:international-ultraviolet-explorer a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet" ;
     rdfs:label "International Ultraviolet Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q51509" ;
     skos:altLabel "IUE" .
 
 oda:iram-30-meter-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "IRAM 30-meter telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q139994" ;
     dcterms:isPartOf oda:event-horizon-telescope ;
     skos:altLabel "IRAM" .
 
 oda:isaac-newton-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Isaac Newton Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q3129922" ;
     dcterms:isPartOf oda:roque-de-los-muchachos-observatory ;
     skos:altLabel "INT" .
 
 oda:itapetinga-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Itapetinga Radio Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q41273317" ;
     dcterms:isPartOf oda:pierre-kauffman-radio-observatory ;
     skos:hiddenLabel "itapetinga" .
 
 oda:james-clerk-maxwell-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "James Clerk Maxwell Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q155466" ;
     dcterms:isPartOf oda:event-horizon-telescope ;
     skos:altLabel "JCMT" .
 
-oda:james-webb-space-telescope a oda:telescope ;
+oda:james-webb-space-telescope a oda:spacetelescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "James Webb Space Telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q186447" ;
     skos:altLabel "JWST" .
@@ -757,75 +906,94 @@ oda:james-webb-space-telescope-advanced-deep-extragalactic-survey a oda:survey ;
     dcterms:identifier "http://www.wikidata.org/entity/Q117545216" .
 
 oda:javalambre-auxiliary-survey-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Javalambre Auxiliary Survey Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q112569001" ;
     dcterms:isPartOf oda:astrophysical-observatory-of-javalambre ;
     skos:altLabel "JAST" .
 
 oda:javalambre-survey-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Javalambre Survey Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q112568996" ;
     dcterms:isPartOf oda:astrophysical-observatory-of-javalambre ;
     dcterms:isRequiredBy oda:javalambre-physics-of-the-accelerating-universe-astrophysical-survey .
 
 oda:jorge-sahade-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Jorge Sahade Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q119573020" ;
     dcterms:isPartOf oda:leoncito-astronomical-complex ;
     skos:altLabel "JST" .
 
 oda:kanata-1.5-m-optical-and-near-infrared-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "KANATA 1.5-m Optical and Near-Infrared telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124247944" ;
     dcterms:isPartOf oda:higashi-hiroshima-observatory ;
     skos:altLabel "KANATA" .
 
 oda:katzman-automatic-imaging-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Katzman Automatic Imaging Telescope" ;
     dcterms:isRequiredBy oda:lick-observatory-supernova-search ;
     skos:altLabel "KAIT" .
 
 oda:keck-i a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Keck I" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q123182796" ;
     dcterms:isPartOf oda:w.-m.-keck-observatory .
 
 oda:keck-ii a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Keck II" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q123182833" ;
     dcterms:isPartOf oda:w.-m.-keck-observatory .
 
-oda:kepler-space-telescope a oda:telescope ;
+oda:kepler-space-telescope a oda:spacetelescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Kepler Space Telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q47272" ;
     skos:altLabel "KST" ;
     skos:hiddenLabel "kepler" .
 
 oda:kilodegree-extremely-little-telescope a oda:survey ;
+    oda:sensitivity "optical" ;
     rdfs:label "Kilodegree Extremely Little Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q17088615" ;
     skos:altLabel "KELT" .
 
 oda:klet-observatory-near-earth-and-other-unusual-objects-observations-team a oda:survey ;
+    oda:sensitivity "optical" ;
     rdfs:label "KLEt' Observatory Near Earth and Other unusual objects observations Team" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q122583799" ;
     skos:altLabel "KLENOT" .
 
 oda:knockin-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Knockin telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q30191476" ;
     dcterms:isPartOf oda:jodrell-bank-observatory ;
     skos:hiddenLabel "knockin" .
 
 oda:kuiper-airborne-observatory a oda:telescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Kuiper Airborne Observatory" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q1501126" ;
     skos:altLabel "KAO" .
 
 oda:large-binocular-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared",
+        "ultraviolet" ;
     rdfs:label "Large Binocular Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q845304" ;
-    dcterms:isPartOf oda:steward-observatory .
+    dcterms:isPartOf oda:steward-observatory ;
+    skos:altLabel "LBT" .
 
 oda:large-binocular-telescope-interferometer a oda:telescope ;
     rdfs:label "Large Binocular Telescope Interferometer" ;
@@ -833,22 +1001,33 @@ oda:large-binocular-telescope-interferometer a oda:telescope ;
     skos:altLabel "LBTI" .
 
 oda:large-millimeter-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Large Millimeter Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1805920" ;
-    dcterms:isPartOf oda:event-horizon-telescope .
+    dcterms:isPartOf oda:event-horizon-telescope ;
+    skos:altLabel "LMT" .
 
 oda:laser-interferometer-space-antenna a oda:telescope ;
+    oda:sensitivity "gravitational-wave" ;
     rdfs:label "Laser Interferometer Space Antenna" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q841982" ;
     skos:altLabel "LISA" .
 
+oda:laser-interferometer-gravitational-wave-observatory a oda:telescope ;
+    oda:sensitivity "gravitational-wave" ;
+    rdfs:label "Laser Interferometer Gravitational-Wave Observatory" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/LIGO" ;
+    skos:altLabel "LIGO" .
+
 oda:leavitt-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Leavitt telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124248026" ;
     dcterms:isRequiredBy oda:all-sky-automated-survey-for-supernovae ;
     skos:hiddenLabel "leavitt" .
 
 oda:leonhard-euler-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Leonhard Euler Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q3830598" ;
     dcterms:isPartOf oda:la-silla-observatory ;
@@ -861,40 +1040,47 @@ oda:lijiang-2.4m-telescope a oda:telescope ;
     skos:hiddenLabel "lijiang" .
 
 oda:liverpool-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Liverpool Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q6658589" ;
     dcterms:isPartOf oda:roque-de-los-muchachos-observatory ;
     skos:hiddenLabel "liverpool" .
 
 oda:lovell-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Lovell Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q555130" ;
     dcterms:isPartOf oda:jodrell-bank-observatory ;
     skos:hiddenLabel "lovell" .
 
 oda:lowell-discovery-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Lowell Discovery Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1383460" ;
     dcterms:isPartOf oda:lowell-observatory ;
     skos:altLabel "LDT" .
 
 oda:major-atmospheric-gamma-imaging-cherenkov-telescopes a oda:telescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "Major Atmospheric Gamma Imaging Cherenkov Telescopes" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q45732" ;
     skos:altLabel "MAGIC" .
 
 oda:mark-ii a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Mark II" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q3417035" ;
     dcterms:isPartOf oda:jodrell-bank-observatory ;
     skos:hiddenLabel "mark" .
 
 oda:mark-iii a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Mark III" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q15248045" ;
     dcterms:isPartOf oda:jodrell-bank-observatory .
 
 oda:massive-cluster-survey a oda:survey ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "MAssive Cluster Survey" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q6714647" ;
     skos:altLabel "MACS" .
@@ -905,28 +1091,33 @@ oda:master-net a oda:survey ;
     skos:altLabel "MASTER" .
 
 oda:mcgraw-hill-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "McGraw-Hill Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q41796402" ;
     dcterms:isPartOf oda:michigan-dartmouth-mit-observatory ;
     skos:hiddenLabel "mcgraw-hill" .
 
 oda:mcmath-pierce-solar-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "McMath-Pierce Solar Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q56901" ;
     dcterms:isPartOf oda:kitt-peak-national-observatory .
 
 oda:mercator-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Mercator Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q2386049" ;
     dcterms:isPartOf oda:roque-de-los-muchachos-observatory ;
     skos:hiddenLabel "mercator" .
 
 oda:metsahovi-14m-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Metsahovi 14m radio telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q30303476" ;
     dcterms:isPartOf oda:mets-hovi-radio-observatory .
 
 oda:meudon-great-refractor a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Meudon Great Refractor" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q85785096" ;
     dcterms:isPartOf oda:meudon-observatory .
@@ -937,32 +1128,40 @@ oda:monte-agliale-supernovae-and-asteroid-survey a oda:survey ;
     skos:altLabel "MASAS" .
 
 oda:mpg-eso-2.2-metre-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "MPG/ESO 2.2-metre telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q1090935" ;
     dcterms:isPartOf oda:la-silla-observatory ;
     skos:altLabel "MPG" .
 
 oda:nasa-infrared-telescope-facility a oda:telescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "NASA Infrared Telescope Facility" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1662664" ;
     dcterms:isPartOf oda:mauna-kea-observatories ;
     skos:altLabel "IRTF" .
 
 oda:near-earth-object-survey-telescope a oda:survey ;
+    oda:sensitivity "optical" ;
     rdfs:label "Near Earth Object Survey TELescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q59632060" ;
     skos:altLabel "NEOSTEL" .
 
-oda:near-earth-object-wide-field-infrared-survey-explorer a oda:telescope ;
+oda:near-earth-object-wide-field-infrared-survey-explorer a oda:spacetelescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Near-Earth Object Wide Field Infrared Survey Explorer" ;
     skos:altLabel "NEOWISE" .
 
 oda:neutron-star-interior-composition-explorer a oda:telescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Neutron star Interior Composition Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q13582654" ;
     skos:altLabel "NICER" .
 
 oda:new-technology-telescope a oda:telescope ;
+    oda:sensitivity "infrared",
+        "optical" ;
     rdfs:label "New Technology Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1982969" ;
     dcterms:isPartOf oda:la-silla-observatory ;
@@ -970,6 +1169,7 @@ oda:new-technology-telescope a oda:telescope ;
     skos:altLabel "NTT" .
 
 oda:new-vacuum-solar-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "New Vacuum Solar Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q57642103" ;
     dcterms:isPartOf oda:yunnan-astronomical-observatory .
@@ -981,103 +1181,132 @@ oda:next-generation-transit-survey a oda:telescope ;
     skos:altLabel "NGTS" .
 
 oda:nicholas-u.-mayall-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Nicholas U. Mayall Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q3546489" ;
     dcterms:isPartOf oda:kitt-peak-national-observatory ;
-    dcterms:isRequiredBy oda:deep-ecliptic-survey ;
+    dcterms:isRequiredBy oda:deep-ecliptic-survey,
+        oda:deep-lens-survey,
+        oda:dark-energy-spectroscopic-instrument ;
     skos:hiddenLabel "mayall" .
 
 oda:nobeyama-45m-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Nobeyama 45m Radio Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q3342522" ;
     dcterms:isPartOf oda:nobeyama-radio-observatory .
 
 oda:nordic-optical-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Nordic Optical Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q980966" ;
     dcterms:isPartOf oda:roque-de-los-muchachos-observatory ;
     skos:altLabel "NOT" .
 
 oda:noto-32-m-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Noto 32-m radio telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q30303412" ;
     dcterms:isPartOf oda:noto-radio-observatory .
 
 oda:nuclear-spectroscopic-telescope-array a oda:telescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Nuclear Spectroscopic Telescope Array" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q163922" ;
     skos:altLabel "NuSTAR" .
 
 oda:ond-ejov-0.65-m-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Ondřejov 0.65-m telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q61892399" ;
+    skos:hiddenLabel "0.65-m telescope at ondrejov",
+        "ondrejov 0.65-m telescope" ;
     dcterms:isPartOf oda:ond-ejov-observatory .
+    
 
 oda:ond-ejov-2-m-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Ondřejov 2-m telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q11836847" ;
+    skos:hiddenLabel "2-m telescope at ondrejov",
+        "ondrejov 2-m telescope" ;
     dcterms:isPartOf oda:ond-ejov-observatory .
 
 oda:ond-ejov-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Ondřejov radio telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q30334246" ;
     dcterms:isPartOf oda:ond-ejov-observatory ;
-    skos:hiddenLabel "ondrejov" .
+    skos:hiddenLabel "ondrejov radio telescope" .
 
 oda:onsala-space-observatory-20-m-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Onsala Space Observatory 20 m telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q26308509" ;
     dcterms:isPartOf oda:onsala-space-observatory .
 
 oda:onsala-space-observatory-25-m-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Onsala Space Observatory 25 m telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q26308553" ;
     dcterms:isPartOf oda:onsala-space-observatory .
 
 oda:onsala-space-observatory-lofar-station a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Onsala Space Observatory LOFAR station" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q26308607" ;
     dcterms:isPartOf oda:onsala-space-observatory .
 
-oda:orbiting-and-retrievable-far-and-extreme-ultraviolet-spectrometer a oda:telescope ;
+oda:orbiting-and-retrievable-far-and-extreme-ultraviolet-spectrometer a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet" ;
     rdfs:label "Orbiting and Retrievable Far and Extreme Ultraviolet Spectrometer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q115751557" ;
     skos:altLabel "ORFEUS" .
 
-oda:orbiting-astronomical-observatory a oda:observatory ;
+oda:orbiting-astronomical-observatory a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet",
+        "x-ray",
+        "gamma-ray" ;
     rdfs:label "Orbiting Astronomical Observatory" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q1086325" ;
     skos:altLabel "OAO" .
 
 oda:otto-struve-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Otto Struve Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q2091147" ;
     dcterms:isPartOf oda:mcdonald-observatory ;
     skos:hiddenLabel "struve" .
 
 oda:paczynski-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Paczynski telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124248023" ;
     dcterms:isRequiredBy oda:all-sky-automated-survey-for-supernovae ;
     skos:hiddenLabel "paczynski" .
 
 oda:pan-starrs a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Pan-STARRS" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1075600" ;
     dcterms:isRequiredBy oda:young-supernova-experiment .
 
 oda:panchromatic-robotic-optical-monitoring-and-polarimetry-telescopes a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Panchromatic Robotic Optical Monitoring and Polarimetry Telescopes" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q7120401" ;
     dcterms:isRequiredBy oda:dlt40 ;
     skos:altLabel "PROMPT" .
 
 oda:pari-26m-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "PARI 26m radio telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q50323868" ;
     dcterms:isPartOf oda:pisgah-astronomical-research-institute .
 
 oda:parkes-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Parkes Radio Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q41804148" ;
     dcterms:isPartOf oda:australia-telescope-national-facility ;
@@ -1087,107 +1316,130 @@ oda:parkes-radio-telescope a oda:telescope ;
     skos:hiddenLabel "parkes" .
 
 oda:payne-gaposchkin-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Payne Gaposchkin telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124248036" ;
     dcterms:isRequiredBy oda:all-sky-automated-survey-for-supernovae ;
     skos:hiddenLabel "gaposchkin" .
 
 oda:pickmere-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Pickmere telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q30190314" ;
     dcterms:isPartOf oda:jodrell-bank-observatory ;
     skos:hiddenLabel "pickmere" .
 
-oda:planck a oda:telescope ;
+oda:planck a oda:spacetelescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Planck" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q725309" .
 
 oda:primordial-inflation-polarization-explorer a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Primordial Inflation Polarization Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q39048337" ;
     skos:altLabel "PIPER" .
 
 oda:r.w.-forrest-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "R.W. Forrest telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q41803446" ;
     dcterms:isPartOf oda:bayfordbury-observatory .
 
 oda:rapid-eye-mount-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Rapid Eye Mount telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q7276355" ;
     dcterms:isPartOf oda:la-silla-observatory ;
     skos:altLabel "REM" .
 
 oda:robotic-bochum-twin-telescopes a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Robotic Bochum Twin Telescopes" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q120318013" ;
     dcterms:isPartOf oda:cerro-murphy-observatory .
 
-oda:roentgen-satellite a oda:telescope ;
+oda:roentgen-satellite a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "ultraviolet" ;
     rdfs:label "ROentgen SATellite" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q54284" ;
     skos:altLabel "ROSAT" .
 
-oda:roman a oda:telescope ;
+oda:roman a oda:spacetelescope ;
     rdfs:label "Roman" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q7998593" .
 
-oda:rossi-x-ray-timing-explorer a oda:telescope ;
+oda:rossi-x-ray-timing-explorer a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Rossi X-ray Timing Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q766426" ;
     skos:altLabel "RXTE" .
 
 oda:samuel-oschin-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Samuel Oschin telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q2428910" ;
     dcterms:isPartOf oda:palomar-mountain-observatory ;
     dcterms:isRequiredBy oda:palomar-transient-factory,
+        oda:digitized-sky-survey,
         oda:zwicky-transient-facility ;
     skos:hiddenLabel "oschin" ;
     skos:altLabel "P48" .
 
 oda:sardinia-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Sardinia Radio Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1161670" ;
     dcterms:isPartOf oda:cagliari-observatory .
 
-oda:satelite-de-aplicaciones-cient-ficas a oda:telescope ;
+oda:satelite-de-aplicaciones-cient-ficas a oda:spacetelescope ;
     rdfs:label "Satelite de Aplicaciones Científicas" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q5556788" ;
     skos:altLabel "SAC" .
 
 oda:search-for-habitable-planets-eclipsing-ultra-cool-stars a oda:survey ;
+    oda:sensitivity "optical" ;
     rdfs:label "Search for habitable Planets EClipsing ULtra-cOOl Stars" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q25248071" ;
     skos:altLabel "SPECULOOS" .
 
 oda:searchlight-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Searchlight Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q58824438" ;
     dcterms:isPartOf oda:jodrell-bank-observatory ;
     skos:hiddenLabel "searchlight" .
 
 oda:simeiz-rt-22 a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Simeiz RT-22" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q42290993" ;
     dcterms:isPartOf oda:simeiz-observatory .
 
 oda:sloan-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Sloan telescope" ;
-    dcterms:isRequiredBy oda:sloan-digital-sky-survey ;
+    dcterms:isRequiredBy oda:sloan-digital-sky-survey,
+        oda:extended-boss,
+        oda:baryon-oscillation-spectroscopic-survey ;
     skos:hiddenLabel "sloan" .
 
 oda:smarts-1.3-meter-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "SMARTS 1.3-meter Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q115536729" ;
     dcterms:isPartOf oda:cerro-tololo-inter-american-observatory .
 
 oda:smarts-consortium-0.9-meter-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "SMARTS Consortium 0.9 meter telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124247289" ;
     dcterms:isPartOf oda:cerro-tololo-inter-american-observatory .
 
 oda:smarts-consortium-1.5-meter-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "SMARTS Consortium 1.5-meter Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124247281" ;
     dcterms:isPartOf oda:cerro-tololo-inter-american-observatory .
@@ -1198,6 +1450,7 @@ oda:solar-observatory-tower-meudon a oda:telescope ;
     dcterms:isPartOf oda:meudon-observatory .
 
 oda:solar-submillimeter-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Solar Submillimeter Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q18379108" ;
     dcterms:isPartOf oda:leoncito-astronomical-complex .
@@ -1208,44 +1461,56 @@ oda:solaris-4 a oda:telescope ;
     dcterms:isPartOf oda:leoncito-astronomical-complex .
 
 oda:south-pole-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "South Pole Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1513315" ;
-    dcterms:isPartOf oda:amundsen-scott-south-pole-station .
+    dcterms:isPartOf oda:amundsen-scott-south-pole-station ;
+    skos:altLabel "SPT" .
 
 oda:southern-african-large-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Southern African Large telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q833639" ;
     dcterms:isPartOf oda:south-african-astronomical-observatory ;
     skos:altLabel "SALT" .
 
 oda:southern-astrophysical-research-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared",
+        "ultraviolet" ;
     rdfs:label "Southern Astrophysical Research Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q787525" ;
     dcterms:isPartOf oda:cerro-tololo-inter-american-observatory ;
     skos:altLabel "SOAR" .
 
-oda:spectro-photometer-for-the-history-of-the-universe-epoch-of-reionization-and-ices-explorer a oda:telescope ;
+oda:spectro-photometer-for-the-history-of-the-universe-epoch-of-reionization-and-ices-explorer a oda:spacetelescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Spectro-Photometer for the History of the Universe, Epoch of Reionization and Ices Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q55316514" ;
     skos:altLabel "SPHEREx" .
 
-oda:spitzer-space-telescope a oda:telescope ;
+oda:spitzer-space-telescope a oda:spacetelescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Spitzer Space Telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q201953" ;
     skos:altLabel "SST" .
 
 oda:spm-1.5-meter-johnson-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "SPM 1.5-meter Johnson telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q124247874" ;
     dcterms:isPartOf oda:national-astronomical-observatory-of-san-pedro-m-rtir ;
     skos:altLabel "SPM" .
 
 oda:stratospheric-observatory-for-infrared-astronomy a oda:telescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Stratospheric Observatory for Infrared Astronomy" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q261229" ;
     skos:altLabel "SOFIA" .
 
 oda:subaru-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Subaru Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q841079" ;
     dcterms:isPartOf oda:national-astronomical-observatory-of-japan ;
@@ -1253,49 +1518,58 @@ oda:subaru-telescope a oda:telescope ;
     skos:hiddenLabel "subaru" .
 
 oda:submillimeter-array a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Submillimeter Array" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1205241" ;
     dcterms:isPartOf oda:mauna-kea-observatories .
 
-oda:submillimeter-wave-astronomy-satellite a oda:telescope ;
+oda:submillimeter-wave-astronomy-satellite a oda:spacetelescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Submillimeter Wave Astronomy Satellite" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q54374" ;
     skos:altLabel "SWAS" .
 
-oda:suzaku a oda:telescope ;
+oda:suzaku a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Suzaku" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q54375" .
 
 oda:swedish-solar-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Swedish Solar Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q925534" ;
     dcterms:isPartOf oda:roque-de-los-muchachos-observatory .
 
-oda:swift-space-observatory a oda:telescope ;
+oda:swift-space-observatory a oda:spacetelescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "Swift Space Observatory" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q58914106" ;
     skos:altLabel "SSO" ;
     skos:hiddenLabel "swift" .
 
 oda:swope-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Swope Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q42128239" ;
     dcterms:isPartOf oda:las-campanas-observatory ;
     skos:hiddenLabel "swope" .
 
 oda:t-lescope-action-rapide-pour-les-objets-transitoires a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Télescope à Action Rapide pour les Objets Transitoires" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q17090293" ;
     dcterms:isPartOf oda:la-silla-observatory ;
     skos:altLabel "TAROT" .
 
 oda:taeduk-14m-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Taeduk 14m radio telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q30828506" ;
     dcterms:isPartOf oda:taeduk-radio-astronomy-observatory ;
     skos:hiddenLabel "taeduk" .
 
 oda:test-bed-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Test-Bed Telescope" ;
     dcterms:identifier "https://www.eso.org/public/teles-instr/lasilla/test-bed/" ;
     dcterms:isPartOf oda:la-silla-observatory ;
@@ -1316,6 +1590,7 @@ oda:the-center-for-astrophysics-redshift-survey a oda:survey ;
     skos:altLabel "CFA" .
 
 oda:the-evryscope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "The Evryscope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q51748020" ;
     dcterms:isPartOf oda:cerro-tololo-inter-american-observatory .
@@ -1330,131 +1605,165 @@ oda:transit-telescope a oda:telescope ;
     dcterms:isPartOf oda:jodrell-bank-observatory .
 
 oda:transiting-exoplanet-survey-satellite a oda:survey,
-        oda:telescope ;
+        oda:spacetelescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Transiting Exoplanet Survey Satellite" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q1323537" ;
     skos:altLabel "TESS" .
 
 oda:transiting-planets-and-planetesimals-small-telescope-south a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "TRAnsiting Planets and PlanetesImals Small Telescope-South" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q10852903" ;
     dcterms:isPartOf oda:la-silla-observatory ;
     skos:altLabel "TRAPPIST" .
 
 oda:trubeck-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Trubeck Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q32183684" ;
     dcterms:isPartOf oda:adolphson-observatory ;
     skos:hiddenLabel "trubeck" .
 
 oda:two-micron-all-sky-survey a oda:survey ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Two Micron All Sky Survey" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1454942" ;
     skos:altLabel "2MASS" .
 
 oda:uk-infrared-telescope a oda:telescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "UK Infrared Telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q848021" ;
     dcterms:isRequiredBy oda:ukirt-infrared-deep-sky-survey ;
     skos:altLabel "UKIRT" .
 
 oda:university-of-hawaii-88-inch a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "University of Hawaii 88-inch" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q4052125" ;
     dcterms:isPartOf oda:mauna-kea-observatories ;
-    skos:altLabel "UH88" .
+    skos:altLabel "UH88" ;
+    skos:hiddenLabel "hawaii" .
 
 oda:v-ctor-m.-blanco-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Víctor M. Blanco Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q7944666" ;
     dcterms:isPartOf oda:cerro-tololo-inter-american-observatory ;
-    dcterms:isRequiredBy oda:dark-energy-survey ;
+    dcterms:isRequiredBy oda:dark-energy-survey,
+        oda:deep-lens-survey ;
     skos:hiddenLabel "blanco" .
 
 oda:vatican-advanced-technology-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Vatican Advanced Technology Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1818791" ;
     dcterms:isPartOf oda:mount-graham-international-observatory .
 
 oda:very-energetic-radiation-imaging-telescope-array-system a oda:telescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "Very Energetic Radiation Imaging Telescope Array System" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q3556305" ;
     skos:altLabel "VERITAS" .
 
 oda:very-large-array a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Very Large Array" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q461382" ;
     dcterms:isRequiredBy oda:faint-images-of-the-radio-sky-at-twenty-centimeters,
         oda:nrao-vla-sky-survey,
         oda:vla-low-frequency-sky-survey ;
+    dcterms:isPartOf oda:national-radio-astronomy-observatory ;
     skos:altLabel "VLA" .
 
 oda:very-large-telescope a oda:telescope ;
+    oda:sensitivity "infrared",
+        "ultraviolet",
+        "optical" ;
     rdfs:label "Very Large Telescope" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q265628" ;
     dcterms:isPartOf oda:cerro-paranal-observatory ;
     skos:altLabel "VLT" .
 
 oda:visible-and-infrared-survey-telescope-for-astronomy a oda:telescope ;
+    oda:sensitivity "infrared",
+        "optical" ;
     rdfs:label "Visible and Infrared Survey Telescope for Astronomy" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q612291" ;
     dcterms:isPartOf oda:cerro-paranal-observatory ;
+    dcterms:isRequiredBy oda:vista-variables-in-the-via-lactea ;
     skos:altLabel "VISTA" .
 
 oda:vlt-survey-telescope a oda:telescope ;
     rdfs:label "VLT Survey Telescope" ;
+    oda:sensitivity "infrared",
+        "ultraviolet",
+        "optical" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q900375" ;
     dcterms:isPartOf oda:cerro-paranal-observatory ;
     skos:altLabel "VST" .
 
 oda:warsaw-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Warsaw Telescope";
     dcterms:identifier "http://www.wikidata.org/entity/Q42127852" ;
     dcterms:isPartOf oda:las-campanas-observatory ;
     dcterms:isRequiredBy oda:optical-gravitational-lensing-experiment .
 
-oda:wide-field-infrared-explorer a oda:telescope ;
+oda:wide-field-infrared-explorer a oda:spacetelescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Wide-field InfraRed Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q1891259" ;
     skos:altLabel "WIRE" .
 
-oda:wide-field-infrared-survey-explorer a oda:telescope ;
+oda:wide-field-infrared-survey-explorer a oda:spacetelescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Wide Field Infrared Survey Explorer" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q693552" ;
     skos:altLabel "WISE" .
 
-oda:wilkinson-microwave-anisotropy-probe a oda:telescope ;
+oda:wilkinson-microwave-anisotropy-probe a oda:spacetelescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Wilkinson Microwave Anisotropy Probe" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q274106" ;
     skos:altLabel "WMAP" .
 
 oda:william-herschel-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "William Herschel Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q541505" ;
     dcterms:isPartOf oda:roque-de-los-muchachos-observatory ;
     skos:altLabel "WHT" ;
-    skos:hiddenLabel "herschel" .
+    skos:hiddenLabel "william herschel" .
 
 oda:wisconsin-h-alpha-mapper a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Wisconsin H-Alpha Mapper" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q30622109" ;
     dcterms:isPartOf oda:cerro-tololo-inter-american-observatory .
 
 oda:wiyn-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "WIYN Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q7951025" ;
     dcterms:isPartOf oda:kitt-peak-national-observatory ;
     skos:altLabel "WIYN" .
 
-oda:x-ray-imaging-and-spectroscopy-mission a oda:telescope ;
+oda:x-ray-imaging-and-spectroscopy-mission a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "X-ray Imaging and Spectroscopy Mission" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q39053896" ;
     skos:altLabel "XRISM" .
 
-oda:x-ray-multi-mirror-mission-newton a oda:telescope ;
+oda:x-ray-multi-mirror-mission-newton a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "X-ray Multi-Mirror Mission Newton" ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q693861" ;
-    skos:altLabel "XMM-Newton" .
+    skos:altLabel "XMM" ;
+    skos:hiddenLabel "XMM-Newton" .
 
 oda:xinglong-1-m-telescope a oda:telescope ;
     rdfs:label "Xinglong 1-m Telescope" ;
@@ -1462,11 +1771,13 @@ oda:xinglong-1-m-telescope a oda:telescope ;
     dcterms:isPartOf oda:xinglong-station .
 
 oda:xinglong-1.26-m-telescope a oda:telescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Xinglong 1.26-m Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q57625817" ;
     dcterms:isPartOf oda:xinglong-station .
 
 oda:xinglong-2.16-m-telescope a oda:telescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Xinglong 2.16-m Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q57625624" ;
     dcterms:isPartOf oda:xinglong-station .
@@ -1497,6 +1808,7 @@ oda:yunnan-1m-telescope a oda:telescope ;
     dcterms:isPartOf oda:yunnan-astronomical-observatory .
 
 oda:yunnan-40m-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
     rdfs:label "Yunnan 40m Radio Telescope" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q57642210" ;
     dcterms:isPartOf oda:yunnan-astronomical-observatory .
@@ -1571,9 +1883,13 @@ oda:canadian-hydrogen-intensity-mapping-experiment a oda:survey ;
     dcterms:identifier "https://www.wikidata.org/wiki/Q21070676" ;
     skos:altLabel "CHIME" .
 
-oda:chandra-x-ray-observatory a oda:observatory ;
+oda:chandra-x-ray-observatory a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Chandra X-ray Observatory" ;
-    dcterms:identifier "https://www.wikidata.org/wiki/Q49002" .
+    dcterms:identifier "https://www.wikidata.org/wiki/Q49002" ;
+    skos:altLabel "AXAF",
+        "CXO" ;
+    skos:hiddenLabel "chandra" .
 
 oda:chelmos-observatory a oda:observatory ;
     rdfs:label "Chelmos Observatory" ;
@@ -1932,6 +2248,8 @@ oda:steward-observatory a oda:observatory ;
     skos:hiddenLabel "steward" .
 
 oda:w.-m.-keck-observatory a oda:observatory ;
+    oda:sensitivity "optical",
+        "infrared" ;
     rdfs:label "Keck Observatory" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q210997" .
 
@@ -1947,7 +2265,8 @@ oda:mcdonald-observatory a oda:observatory ;
 
 oda:ond-ejov-observatory a oda:observatory ;
     rdfs:label "Ondřejov Observatory" ;
-    dcterms:identifier "http://www.wikidata.org/entity/Q123153" .
+    dcterms:identifier "http://www.wikidata.org/entity/Q123153" ;
+    skos:hiddenLabel "ondrejov" .
 
 oda:onsala-space-observatory a oda:observatory ;
     rdfs:label "Onsala Space Observatory" ;
@@ -1983,7 +2302,7 @@ oda:palomar-mountain-observatory a oda:observatory ;
 oda:yunnan-astronomical-observatory a oda:observatory ;
     rdfs:label "Yunnan Astronomical Observatory" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q752042" ;
-    skos:altLabel "YAO" ;
+    skos:altLabel "YNAO" ;
     skos:hiddenLabel "yunnan" .
 
 oda:all-sky-automated-survey-for-supernovae a oda:survey ;
@@ -2029,252 +2348,318 @@ oda:la-silla-observatory a oda:observatory ;
     dcterms:identifier "http://www.wikidata.org/entity/Q459352" ;
     skos:hiddenLabel "la silla" .
 
-
 oda:jodrell-bank-observatory a oda:observatory ;
     rdfs:label "Jodrell Bank Observatory" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q1569783" ;
     skos:hiddenLabel "jodrell" .
 
-oda:guillermo-haro-observatory  a oda:observatory ;
+oda:guillermo-haro-observatory a oda:observatory ;
     rdfs:label "Guillermo Haro Observatory" ;
     dcterms:identifier "http://www.wikidata.org/entity/Q752125" ;
     skos:hiddenLabel "guillermo" .
 
 oda:proton a oda:spacetelescope ;
+    oda:sensitivity "cosmic-ray" ;
     rdfs:label "Proton" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Proton_(satellite_program)" .
 
 oda:small-astronomy-satellite-1 a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Small Astronomy Satellite 1" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Uhuru_(satellite)" ;
     skos:altLabel "SAS-1" ;
     skos:hiddenLabel "uhuru" .
 
 oda:small-astronomy-satellite-2 a oda:spacetelescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "Small Astronomy Satellite 2" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Small_Astronomy_Satellite_2" ;
     skos:altLabel "SAS-2" ;
     skos:hiddenLabel "sas b" .
 
 oda:small-astronomy-satellite-3 a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Small Astronomy Satellite 3" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Small_Astronomy_Satellite_3" ;
     skos:altLabel "SAS-3" ;
     skos:hiddenLabel "sas-c" .
 
 oda:high-energy-astronomy-observatory a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "gamma-ray",
+        "cosmic-ray" ;
     rdfs:label "High Energy Astronomy Observatory" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/High_Energy_Astronomy_Observatory_3" ;
     skos:altLabel "HEAO" .
 
 oda:international-astrophysical-observatory-granat a oda:spacetelescope ;
+    oda:sensitivity "gamma-ray",
+        "x-ray" ;
     rdfs:label "GRANAT" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Granat" .
 
 oda:low-energy-gamma-ray-imager a oda:spacetelescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "Low Energy Gamma Ray Imager" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/LEGRI" ;
     skos:altLabel "LEGRI" .
 
 oda:aryabhata a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Aryabhata" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Aryabhata_(satellite)" .
 
 oda:astronomical-netherlands-satellite a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "ultraviolet" ;
     rdfs:label "Astronomical Netherlands Satellite" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Astronomical_Netherlands_Satellite" ;
     skos:altLabel "ANS" .
 
 oda:interplanetary-kite-craft-accelerated-by-radiation-of-the-sun a oda:spacetelescope ;
+    oda:sensitivity "gamma-ray" ;
     rdfs:label "Interplanetary Kite-craft Accelerated by Radiation Of the Sun" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/IKAROS" ;
     skos:altLabel "IKAROS" ;
     skos:hiddenLabel "gap" .
 
 oda:cosmic-radiation-satellite a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Cosmic Radiation Satellite" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Cosmic_Radiation_Satellite" ;
     skos:altLabel "CORSA" .
 
 oda:hakucho a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Hakucho" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Hakucho" .
 
 oda:hinotori a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "gamma-ray" ;
     rdfs:label "Hinotori" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Hinotori_(satellite)" ;
     skos:altLabel "Astro-A" .
 
 oda:tenma a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Tenma" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Tenma" ;
     skos:altLabel "Astro-B" .
 
 oda:ginga a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Ginga" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Ginga_(satellite)" ;
     skos:altLabel "Astro-C" .
 
 oda:advanced-satellite-for-cosmology-and-astrophysics a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Advanced Satellite for Cosmology and Astrophysics" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Advanced_Satellite_for_Cosmology_and_Astrophysics" ;
     skos:altLabel "ASCA" ;
     skos:hiddenLabel "Astro-D" .
 
 oda:array-of-low-energy-x-ray-imaging-sensors a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Array of Low Energy X-ray Imaging Sensors" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Array_of_Low_Energy_X-ray_Imaging_Sensors" ;
     skos:altLabel "ALEXIS" .
 
 oda:bepposax a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "gamma-ray" ;
     rdfs:label "BeppoSAX" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/BeppoSAX" .
 
 oda:broadband-imaging-x-ray-all-sky-survey a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "A Broadband Imaging X-ray All-sky Survey" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/A_Broadband_Imaging_X-ray_All-sky_Survey" ;
     skos:altLabel "ABRIXAS" .
 
 oda:mikhailo-lomonosov a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "cosmic-ray",
+        "gamma-ray",
+        "ultraviolet" ;
     rdfs:label "Mikhailo Lomonosov" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Mikhailo_Lomonosov_(satellite)" ;
     skos:altLabel "MVL-300" ;
     skos:hiddenLabel "mikhailo" .
 
 oda:hard-x-ray-modulation-telescope a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "gamma-ray" ;
     rdfs:label "Hard X-ray Modulation Telescope" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Hard_X-ray_Modulation_Telescope" ;
     skos:altLabel "HXMT" .
 
 oda:spectrum-x-gamma a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "gamma-ray" ;
     rdfs:label "Spektr-RG" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Spektr-RG" ;
     skos:altLabel "SRG" .
 
 oda:lobster-eye-imager-for-astronomy a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Lobster Eye Imager for Astronomy" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Lobster_Eye_Imager_for_Astronomy" ;
     skos:altLabel "LEIA" .
 
 oda:x-ray-polarimeter-satellite a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "X-ray Polarimeter Satellite" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/X-ray_Polarimeter_Satellite" ;
     skos:altLabel "XPoSat" .
 
 oda:advanced-telescope-for-high-energy-astrophysics a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Advanced Telescope for High-ENergy Astrophysics" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Advanced_Telescope_for_High_Energy_Astrophysics" ;
     skos:altLabel "ATHENA" .
 
 oda:advanced-x-ray-imaging-satellite a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Advanced X-ray Imaging Satellite" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Advanced_X-Ray_Imaging_Satellite" ;
     skos:altLabel "AXIS" .
 
 oda:apollo-telescope-mount a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "ultraviolet",
+        "optical" ;
     rdfs:label "Apollo Telescope Mount" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Apollo_Telescope_Mount" ;
     skos:altLabel "ATM" .
 
 oda:astronomical-roentgen-telescope-x-ray-concentrator a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Astronomical Roentgen Telescope X-ray Concentrator" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/ART-XC" ;
     skos:altLabel "ART-XC" .
 
 oda:constellation-x-observatory a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Constellation-X Observatory" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Constellation-X_Observatory" ;
     skos:altLabel "Con-X" ;
     skos:hiddenLabel "htxs" .
 
 oda:gravity-and-extreme-magnetism-small-explorer a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Gravity and Extreme Magnetism Small Explorer" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Gravity_and_Extreme_Magnetism_Small_Explorer" ;
     skos:altLabel "GEMS" ;
     skos:hiddenLabel "smex-13" .
 
 oda:high-energy-replicated-optics a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "High-energy replicated optics" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/High-energy_replicated_optics" ;
     skos:altLabel "HERO" .
 
 oda:international-x-ray-observatory a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "International X-ray Observatory" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/International_X-ray_Observatory" ;
     skos:altLabel "IXO" .
 
 oda:yohkoh a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "gamma-ray" ;
     rdfs:label "Yohkoh" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Yohkoh" ;
     skos:altLabel "Solar-A" .
 
 oda:hinode a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "ultraviolet",
+        "optical" ;
     rdfs:label "Hinode" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Hinode_(satellite)" ;
     skos:altLabel "Solar-B" .
 
 oda:joint-european-telescope-for-x-ray-astronomy a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Joint European Telescope for X-ray astronomy" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Joint_European_Telescope_for_X-ray_astronomy" ;
     skos:altLabel "JET-X" .
 
 oda:korea-advanced-institute-of-science-and-technology-satellite a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet" ;
     rdfs:label "Korea Advanced Institute of Science and Technology Satellite 4" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/STSat-1" ;
     skos:altLabel "Kaistsat" ;
     skos:hiddenLabel "stsat-1" .
 
 oda:interface-region-imaging-spectrograph a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet" ;
     rdfs:label "Interface Region Imaging Spectrograph" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Interface_Region_Imaging_Spectrograph" ;
     skos:altLabel "IRIS" .
 
 oda:hisaki a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet" ;
     rdfs:label "Hisaki" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Hisaki_(satellite)" ;
     skos:altLabel "SPRINT-A" .
 
 oda:venus-spectral-rocket-experiment a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet" ;
     rdfs:label "Venus Spectral Rocket Experiment" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Venus_Spectral_Rocket_Experiment" ;
     skos:altLabel "VeSpR" .
 
 oda:spatial-heterodyne-interferometric-emission-line-dynamics-spectrometer a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet" ;
     rdfs:label "Spatial Heterodyne Interferometric Emission Line Dynamics Spectrometer" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/SHIELDS" ;
     skos:altLabel "SHIELDS" .
 
 oda:microvariability-and-oscillations-of-stars a oda:spacetelescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Microvariability and Oscillations of Stars" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/MOST_(spacecraft)" ;
     skos:altLabel "MOST" .
 
 oda:bright-target-explorer a oda:spacetelescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "BRIght Target Explorer" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/BRITE" ;
     skos:altLabel "BRITE" .
 
 oda:near-earth-object-surveillance-satellite a oda:spacetelescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "Near Earth Object Surveillance Satellite" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Near_Earth_Object_Surveillance_Satellite" ;
     skos:altLabel "NEOSSat" .
 
 oda:international-lunar-observatory a oda:spacetelescope ;
+    oda:sensitivity "optical" ;
     rdfs:label "International Lunar Observatory" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/International_Lunar_Observatory" ;
     skos:altLabel "ILO" .
 
 oda:infrared-astronomical-satellite a oda:spacetelescope ;
+    oda:sensitivity "infrared" ;
     rdfs:label "Infrared Astronomical Satellite" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/IRAS" ;
     skos:altLabel "IRAS" .
 
 oda:midcourse-space-experiment a oda:spacetelescope ;
+    oda:sensitivity "infrared",
+        "optical",
+        "ultraviolet" ;
     rdfs:label "Midcourse Space Experiment" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Midcourse_Space_Experiment" ;
     skos:altLabel "MSX" .
 
 oda:odin a oda:spacetelescope ;
+    oda:sensitivity "infrared",
+        "optical",
+        "radio" ;
     rdfs:label "Odin" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Odin_(satellite)" .
 
@@ -2284,11 +2669,13 @@ oda:solar-anomalous-and-magnetospheric-particle-explorer a oda:spacetelescope ;
     skos:altLabel "SAMPEX" .
 
 oda:alpha-magnetic-spectrometer a oda:spacetelescope ;
+    oda:sensitivity "cosmic-ray" ;
     rdfs:label "Alpha Magnetic Spectrometer" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/AMS-01" ;
     skos:altLabel "AMS" .
 
 oda:payload-for-antimatter-matter-exploration-and-light-nuclei-astrophysics a oda:spacetelescope ;
+    oda:sensitivity "cosmic-ray" ;
     rdfs:label "Payload for Antimatter Matter Exploration and Light-nuclei Astrophysics" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/PAMELA_detector" ;
     skos:altLabel "PAMELA" .
@@ -2299,41 +2686,335 @@ oda:interstellar-boundary-explorer a oda:spacetelescope ;
     skos:altLabel "IBEX" .
 
 oda:dark-matter-particle-explorer a oda:spacetelescope ;
+    oda:sensitivity "cosmic-ray",
+        "gamma-ray" ;
     rdfs:label "Dark Matter Particle Explorer" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Dark_Matter_Particle_Explorer" ;
     skos:altLabel "DAMPE" .
 
 oda:lynx-x-ray-observatory a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Lynx X-ray Observatory" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Lynx_X-ray_Observatory" ;
     skos:altLabel "Lynx" .
 
 oda:max-valier a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
     rdfs:label "Max Valier" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Max_Valier_(satellite)" ;
     skos:altLabel "valier" .
 
 oda:normal-incidence-x-ray-telescope a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "ultraviolet" ;
     rdfs:label "Normal Incidence X-ray Telescope" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/NIXT" ;
     skos:altLabel "NIXT" .
 
 oda:polarised-gamma-ray-observer a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "gamma-ray" ;
     rdfs:label "Polarised Gamma-ray Observer" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/PoGOLite" ;
     skos:altLabel "PoGOLite" .
 
 oda:reuven-ramaty-high-energy-solar-spectroscopic-imager a oda:spacetelescope ;
+    oda:sensitivity "x-ray",
+        "gamma-ray" ;
     rdfs:label "Reuven Ramaty High Energy Solar Spectroscopic Imager" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Reuven_Ramaty_High_Energy_Solar_Spectroscopic_Imager" ;
     skos:altLabel "RHESSI" .
 
 oda:earth-polychromatic-imaging-camera a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet",
+        "optical",
+        "infrared" ;
     rdfs:label "Earth Polychromatic Imaging Camera" ;
     dcterms:identifier "https://epic.gsfc.nasa.gov/about/epic" ;
     skos:altLabel "EPIC" .
 
 oda:geostationary-operational-environmental-satellite a oda:spacetelescope ;
+    oda:sensitivity "ultraviolet",
+        "optical",
+        "infrared" ;
     rdfs:label "Geostationary Operational Environmental Satellite" ;
     dcterms:identifier "https://en.wikipedia.org/wiki/Geostationary_Operational_Environmental_Satellite" ;
     skos:altLabel "GOES" .
+
+oda:monitor-of-all-sky-x-ray-image a oda:spacetelescope ;
+    oda:sensitivity "x-ray" ;
+    rdfs:label "Monitor of All-sky X-ray Image" ;
+    dcterms:identifier "https://heasarc.gsfc.nasa.gov/docs/maxi/" ;
+    skos:altLabel "MAXI" .
+
+oda:united-states-naval-observatory a oda:institution ;
+    oda:sensitivity "optical" ;
+    rdfs:label "United States Naval Observatory" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/United_States_Naval_Observatory" ;
+    skos:altLabel "USNO" .
+
+oda:national-radio-astronomy-observatory a oda:institution ;
+    oda:sensitivity "radio" ;
+    rdfs:label "National Radio Astronomy Observatory" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/National_Radio_Astronomy_Observatory" ;
+    skos:altLabel "NRAO" .
+
+oda:very-long-baseline-array a oda:telescope ;
+    oda:sensitivity "radio" ;
+    rdfs:label "Very Long Baseline Array" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Very_Long_Baseline_Array" ;
+    dcterms:isPartOf oda:national-radio-astronomy-observatory ;
+    skos:altLabel "VLBA" .
+
+oda:giant-metrewave-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
+    rdfs:label "Giant Metrewave Radio Telescope" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Giant_Metrewave_Radio_Telescope" ;
+    dcterms:isPartOf oda:national-centre-for-radio-astrophysics ;
+    skos:altLabel "GMRT" .
+
+oda:ooty-radio-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
+    rdfs:label "Ooty Radio Telescope" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Ooty_Radio_Telescope" ;
+    dcterms:isPartOf oda:national-centre-for-radio-astrophysics ;
+    skos:altLabel "ORT" .
+
+oda:five-hundred-meter-aperture-spherical-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
+    rdfs:label "Five-hundred-meter Aperture Spherical Telescope" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Five-hundred-meter_Aperture_Spherical_Telescope" ;
+    dcterms:isPartOf oda:national-astronomical-observatories-of-the-chinese-academy-of-sciences ;
+    skos:altLabel "FAST" .
+
+oda:large-sky-area-multi-object-fibre-spectroscopic-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
+    rdfs:label "Large Sky Area Multi-Object Fibre Spectroscopic Telescope" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/LAMOST" ;
+    dcterms:isPartOf oda:national-astronomical-observatories-of-the-chinese-academy-of-sciences ;
+    skos:altLabel "LAMOST" .
+
+oda:extended-boss a oda:survey ;
+    rdfs:label "Extended BOSS" ;
+    dcterms:identifier "https://www.sdss4.org/surveys/eboss/" ;
+    dcterms:isPartOf oda:sloan-digital-sky-survey ;
+    skos:altLabel "eBOSS" .
+
+oda:baryon-oscillation-spectroscopic-survey a oda:survey ;
+    rdfs:label "Baryon Oscillation Spectroscopic Survey" ;
+    dcterms:identifier "https://www.sdss4.org/surveys/boss/" ;
+    dcterms:isPartOf oda:sloan-digital-sky-survey ;
+    skos:altLabel "BOSS" .
+
+oda:dark-energy-spectroscopic-instrument a oda:survey ;
+    rdfs:label "Dark Energy Spectroscopic Instrument" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Dark_Energy_Spectroscopic_Instrument" ;
+    skos:altLabel "DESI" .
+
+oda:national-astronomical-observatories-of-the-chinese-academy-of-sciences a oda:institution ;
+    rdfs:label "National Astronomical Observatories of the Chinese Academy of Sciences" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/National_Astronomical_Observatories_of_China" ;
+    skos:altLabel "NAOC" .
+
+oda:national-centre-for-radio-astrophysics a oda:institution ;
+    rdfs:label "National Centre for Radio Astrophysics" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/National_Centre_for_Radio_Astrophysics" ;
+    skos:altLabel "NCRA" .
+
+oda:national-optical-astronomy-observatory a oda:institution ;
+    rdfs:label "National Optical Astronomy Observatory" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/National_Optical_Astronomy_Observatory" ;
+    skos:altLabel "NOAO" .
+
+oda:green-bank-telescope a oda:telescope ;
+    oda:sensitivity "radio" ;
+    rdfs:label "Green Bank Telescope" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Green_Bank_Telescope" ;
+    dcterms:isPartOf oda:national-radio-astronomy-observatory ;
+    skos:altLabel "GBT" .
+
+oda:green-bank-interferometer a oda:telescope ;
+    oda:sensitivity "radio" ;
+    rdfs:label "Green Bank Interferometer" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Green_Bank_Interferometer" ;
+    dcterms:isPartOf oda:national-radio-astronomy-observatory ;
+    skos:altLabel "GBI" .
+
+oda:kanata-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
+    rdfs:label "Kanata telescope" ;
+    dcterms:identifier "https://core-u.hiroshima-u.ac.jp/en/research-groups-en/infrared-astrophysics-kanata-observatory-en.html" ;
+    dcterms:isPartOf oda:higashi-hiroshima-observatory ;
+    skos:hiddenLabel "kanata" .
+
+oda:higashi-hiroshima-observatory a oda:institution ;
+    rdfs:label "Higashi-Hiroshima Observatory" ;
+    dcterms:identifier "https://www.hiroshima-u.ac.jp/en/laboratory-updates/research-facilities/Observatory" ;
+    skos:altLabel "HHO" .
+
+oda:mount-laguna-observatory a oda:observatory ;
+    oda:sensitivity "optical" ;
+    rdfs:label "Mount Laguna sObservatory" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Mount_Laguna_Observatory" ;
+    skos:altLabel "MLO" .
+
+oda:hyper-suprime-cam a oda:instrument ;
+    rdfs:label "Hyper Suprime-Cam" ;
+    dcterms:identifier "https://subarutelescope.org/en/about/instrument/hsc/index.html" ;
+    dcterms:isPartOf oda:subaru-telescope ;
+    skos:altLabel "HSC" .
+
+oda:robotic-optical-transient-search-experiment a oda:observatory ;
+    oda:sensitivity "optical" ;
+    rdfs:label "Robotic Optical Transient Search Experiment" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Robotic_Optical_Transient_Search_Experiment" ;
+    skos:altLabel "ROTSE" .
+
+oda:himalayan-chandra-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
+    rdfs:label "Himalayan Chandra Telescope" ;
+    dcterms:identifier "https://www.iiap.res.in/IIA50/hct" ;
+    skos:altLabel "HCT" ;
+    dcterms:isPartOf oda:indian-astronomical-observatory .
+
+oda:indian-astronomical-observatory a oda:observatory ;
+    rdfs:label "Indian Astronomical Observatory" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Robotic_Optical_Transient_Search_Experiment" ;
+    skos:altLabel "IAO" .
+
+oda:lijiang-2.4-meter-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
+    rdfs:label "Lijiang 2.4-meter Telescope" ;
+    dcterms:identifier "https://iopscience.iop.org/article/10.1088/1674-4527/19/10/149" ;
+    skos:altLabel "LJT" ;
+    dcterms:isPartOf oda:lijiang-observatory .
+
+oda:lijiang-observatory a oda:observatory ;
+    rdfs:label "Lijiang Observatory" ;
+    dcterms:identifier "http://english.ynao.cas.cn/au/about_observatory/" ;
+    skos:hiddenLabel "li-jiang" ;
+    skos:altLabel "LJO" .
+
+oda:multiple-mirror-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
+    rdfs:label "Multiple Mirror Telescope" ;
+    dcterms:identifier "https://www.mmto.org/" ;
+    skos:altLabel "MMT" ;
+    dcterms:isPartOf oda:multiple-mirror-telescope-observatory .
+
+oda:multiple-mirror-telescope-observatory a oda:observatory ;
+    rdfs:label "MMT Observatory" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/MMT_Observatory" ;
+    skos:altLabel "MMTO" .
+
+oda:vatican-advanced-technology-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
+    rdfs:label "Vatican Advanced Technology Telescope" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Vatican_Advanced_Technology_Telescope" ;
+    skos:altLabel "VATT" ;
+    dcterms:isPartOf oda:vatican-observatory .
+
+oda:vatican-observatory a oda:observatory ;
+    rdfs:label "Vatican Observatory" ;
+    dcterms:identifier "https://www.vaticanobservatory.va/en/research/facilities/vatt" .
+
+oda:livermore-optical-transient-imaging-system a oda:telescope ;
+    oda:sensitivity "optical" ;
+    rdfs:label "Livermore Optical Transient Imaging System" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Livermore_Optical_Transient_Imaging_System" ;
+    skos:altLabel "LOTIS" .
+
+oda:vista-variables-in-the-via-lactea a oda:survey ;
+    oda:sensitivity "optical" ;
+    rdfs:label "VISTA Variables in The Via Lactea" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/VVV_Survey" ;
+    skos:altLabel "VVV" .
+
+oda:arc-3.5m-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
+    rdfs:label "ARC 3.5m telescope" ;
+    dcterms:identifier "https://www.apo.nmsu.edu/arc35m/" ;
+    skos:altLabel "ARC" ;
+    dcterms:isPartOf oda:apache-point-observatory .
+
+oda:apache-point-observatory a oda:observatory ;
+    rdfs:label "Apache Point Observatory" ;
+    dcterms:identifier "https://www.apo.nmsu.edu/" .
+
+oda:peters-automated-infrared-imaging-telescope a oda:telescope ;
+    oda:sensitivity "infrared" ;
+    rdfs:label "Peters Automated Infrared Imaging Telescope" ;
+    dcterms:identifier "https://www.cfa.harvard.edu/facilities-technology/telescopes-instruments/13-meter-telescope" ;
+    skos:altLabel "PAIRITEL" .
+
+oda:siding-spring-observatory a oda:observatory ;
+    rdfs:label "Siding Spring Observatory" ;
+    dcterms:identifier "https://www.sidingspringobservatory.com.au/" .
+
+oda:anu-2.3m-telescope a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
+    rdfs:label "ANU 2.3m Telescope" ;
+    dcterms:identifier "https://rsaa.anu.edu.au/observatories/telescopes/anu-23m-telescope" ;
+    skos:hiddenLabel "anu 2.3" ;
+    dcterms:isPartOf oda:siding-spring-observatory .
+
+oda:algonquin-radio-observatory a oda:observatory ;
+    oda:sensitivity "radio" ;
+    rdfs:label "Algonquin Radio Observatory" ;
+    skos:hiddenLabel "algonquin" ;
+    dcterms:identifier "https://www.sidingspringobservatory.com.au/" .
+
+oda:aavso-photometric-all-sky-survey a oda:survey ;
+    oda:sensitivity "optical" ;
+    rdfs:label "AAVSO Photometric All-Sky Survey" ;
+    dcterms:identifier "https://www.aavso.org/apass" ;
+    skos:altLabel "APASS" .
+
+oda:rozhen-national-astronomical-observatory a oda:observatory ;
+    oda:sensitivity "optical" ;
+    rdfs:label "Rozhen National Astronomical Observatory" ;
+    skos:hiddenLabel "rozhen" ;
+    dcterms:identifier "https://nao-rozhen.org/telescopes/fr_en.html#t2" .
+
+oda:col-druscie-observatory a oda:observatory ;
+    oda:sensitivity "optical" ;
+    rdfs:label "Col Druscie Astronomical Observatory" ;
+    skos:hiddenLabel "col drusci" ;
+    dcterms:identifier "https://www.cortinastelle.it/joomla30/index.php/en/observatory/observatory" .
+
+oda:gran-telescopio-canarias a oda:telescope ;
+    oda:sensitivity "optical",
+        "infrared" ;
+    rdfs:label "Gran Telescopio Canarias" ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Gran_Telescopio_Canarias" ;
+    skos:altLabel "GTC" ;
+    skos:hiddenLabel "GranTeCan" ;
+    dcterms:isPartOf oda:roque-de-los-muchachos-observatory .
+
+oda:growth-india-telescope a oda:telescope ;
+    oda:sensitivity "optical";
+    rdfs:label "GROWTH-India Telescope" ;
+    dcterms:identifier "https://iopscience.iop.org/article/10.3847/1538-3881/ac7bea" ;
+    skos:altLabel "GIT" ;
+    dcterms:isPartOf oda:indian-astronomical-observatory .
+
+oda:high-altitude-gamma-ray-telescope a oda:telescope ;
+    oda:sensitivity "gamma-ray";
+    rdfs:label "High Altitude Gamma Ray Telescope" ;
+    dcterms:identifier "https://cds.cern.ch/record/963478/files/15235-ind-chitnis-V-abs1-og27-oral.pdf" ;
+    skos:altLabel "HAGAR" ;
+    dcterms:isPartOf oda:indian-astronomical-observatory .
+
+oda:bradford-robotic-telescope  a oda:telescope ;
+    oda:sensitivity "optical";
+    rdfs:label "Bradford Robotic Telescope " ;
+    dcterms:identifier "https://en.wikipedia.org/wiki/Bradford_Robotic_Telescope" ;
+    skos:altLabel "BRT" .

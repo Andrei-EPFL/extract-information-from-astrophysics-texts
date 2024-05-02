@@ -95,48 +95,67 @@ def rule_based_telescope_detector(file_atels, file_atel_sources):
     
     
     atel_tso = []
-    for i, atel_ in enumerate(atels_):
-        # atel_text = df_atels["Text processed"][df_atels["number"]==atel_].values[0].lower()
-        atel_text = df_atels["body"][df_atels["atelno"]==atel_].values[0]
-
     
-        if i%2000 == 0:
-            print(i)
+    for acr in ['AGL', 'ANU', 'APO', 'ART', 'ASM', 'AXP', 'AZT', 'BTS', 'BVR', \
+       'BZB', 'BZQ', 'CDS', 'COO', 'CSM', 'CTA', 'DIS', 'EEV', 'EXO',\
+       'FLI', 'FTP', 'GIT', 'GPS', 'GPU', 'GRS', 'GTC', 'HBL', 'HCT',\
+       'HET', 'HHO', 'HII', 'HJD', 'HLX', 'HRS', 'HSC', 'IFU', 'IGR',\
+       'IIA', 'IIP', 'ING', 'ISM', 'JEM', 'JSI', 'KAF', 'KUG', 'LJT',\
+       'LPV', 'MCG', 'MLO', 'MLS', 'MMT', 'MPC', 'MSU', 'MWC', 'NAO',\
+       'NED', 'NEO', 'NET', 'NII', 'NOV', 'NRC', 'NSF', 'NSW', 'NUV',\
+       'NYU', 'OAB', 'OII', 'OKC', 'OMC', 'OND', 'OSU', 'PCA', 'PCU',\
+       'PDS', 'PGC', 'PHA', 'PSF', 'PSN', 'PSR', 'QPO', 'RAS', 'RCC',\
+       'REU', 'RGB', 'RGS', 'RSS', 'SAI', 'SAO', 'SAX', 'SED', 'SGR',\
+       'SII', 'SLX', 'SMA', 'SMC', 'SNR', 'SPI', 'SPT', 'SRT', 'SSC',\
+       'SSS', 'STL', 'SXP', 'SXT', 'TCP', 'TDB', 'TDE', 'TJO', 'TMO',\
+       'TNG', 'TOO', 'TXS', 'UBV', 'UGC', 'ULX', 'USA', 'VHE', 'VII',\
+       'VSX', 'VVV', 'WFC', 'WIS', 'WIT', 'XRB', 'YSO']:
+        for i, atel_ in enumerate(atels_):
+            # atel_text = df_atels["Text processed"][df_atels["number"]==atel_].values[0].lower()
+            atel_text = df_atels["body"][df_atels["atelno"]==atel_].values[0]
 
-        m = re.findall("\\b[A-Z]{4}\\b", atel_text)
-        # m = re.findall("\\b(DFB)\\b", atel_text)
-        atel_tso += list(m)
-        # if(len(list(m))):
-        #     print(atel_)
-#             if dict_t[key]["name"] and exists_full == 0:
-#                 for m in re.finditer("\\b" + dict_t[key]["name"].lower() + "\\b", atel_text):
-#                     source_ = m.group(0)#.replace(" ","")
-#                     atel_tso.append(source_)
-#                     exists_name = 1
 
-#             if exists_full == 0 and exists_name == 0:
-#                 for m in re.finditer("\\b" + key.lower() + "\\b", atel_text):
-#                     source_ = m.group(0)#.replace(" ","")
-#                     atel_tso.append(source_)
+            if i%2000 == 0:
+                print(i)
 
-            
-                
-#         if len(atel_tso) != 0:
-#             atel_tso = list(set(atel_tso))
-            
-#             dict_data = {"ATELNO": [atel_] * len(atel_tso), "Telescopes": atel_tso}
-#             df_data = pd.DataFrame(dict_data)
-                
-#             if exists_df_save == 0:
-#                 df_save = df_data
-#                 exists_df_save = 1
-#             else:
-#                 df_save = pd.concat([df_save, df_data], ignore_index=True)
-    
-#     df_save.to_csv(file_atel_sources)
-    print(len(list(set(atel_tso))), list(set(atel_tso)))
-    print(np.unique(np.array(atel_tso), return_counts=True))
-    np.save("ACRONYM_4.dat", np.array(atel_tso))
+            # m = re.findall("\\b[A-Z]{5, 10}\\b", atel_text)
+            m = re.findall(f"\\b{acr}\\b", atel_text)
+            # m = re.findall("\\b(DFB)\\b", atel_text)
+            # atel_tso += list(m)
+            if len(list(m)) != 0:
+                print(atel_, m)
+                break
+            # if(len(list(m))):
+            #     print(atel_)
+    #             if dict_t[key]["name"] and exists_full == 0:
+    #                 for m in re.finditer("\\b" + dict_t[key]["name"].lower() + "\\b", atel_text):
+    #                     source_ = m.group(0)#.replace(" ","")
+    #                     atel_tso.append(source_)
+    #                     exists_name = 1
+
+    #             if exists_full == 0 and exists_name == 0:
+    #                 for m in re.finditer("\\b" + key.lower() + "\\b", atel_text):
+    #                     source_ = m.group(0)#.replace(" ","")
+    #                     atel_tso.append(source_)
+
+
+
+    #         if len(atel_tso) != 0:
+    #             atel_tso = list(set(atel_tso))
+
+    #             dict_data = {"ATELNO": [atel_] * len(atel_tso), "Telescopes": atel_tso}
+    #             df_data = pd.DataFrame(dict_data)
+
+    #             if exists_df_save == 0:
+    #                 df_save = df_data
+    #                 exists_df_save = 1
+    #             else:
+    #                 df_save = pd.concat([df_save, df_data], ignore_index=True)
+
+    #     df_save.to_csv(file_atel_sources)
+    # print(len(list(set(atel_tso))), list(set(atel_tso)))
+    # print(np.unique(np.array(atel_tso), return_counts=True))
+    # np.save("ACRONYM_5-10.dat", np.array(atel_tso))
     
 if __name__ == "__main__":
     
