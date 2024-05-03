@@ -63,15 +63,17 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
         atel_text_upper = df_atels["body"][df_atels["atelno"]==atel_].values[0]
         atel_text = atel_text_upper.lower()
         
-        dict_telescope   = find_entity(g, EX.telescope, atel_text, atel_text_upper)
-        dict_survey      = find_entity(g, EX.survey, atel_text, atel_text_upper)
-        dict_observatory = find_entity(g, EX.observatory, atel_text, atel_text_upper)
+        dict_observatory    = find_entity(g, EX.observatory,    atel_text, atel_text_upper)
+        dict_survey         = find_entity(g, EX.survey,         atel_text, atel_text_upper)
+        dict_telescope      = find_entity(g, EX.telescope,      atel_text, atel_text_upper)
+        dict_spacetelescope = find_entity(g, EX.spacetelescope, atel_text, atel_text_upper)
+        dict_institution    = find_entity(g, EX.institution,    atel_text, atel_text_upper)
         # print(dict_telescope, dict_survey, dict_observatory)
 
         atel_tso = []
         type_key = []
         for key in dict_telescope.keys():
-            list_key = dict_telescope[key] + dict_survey[key] + dict_observatory[key]
+            list_key = dict_institution[key] + dict_spacetelescope[key] + dict_telescope[key] + dict_survey[key] + dict_observatory[key]
             atel_tso += list_key
             type_key += [key]*len(list_key)
 
