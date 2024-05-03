@@ -193,7 +193,7 @@
             "@renku_data_value": [
               {
                 "@renku_data_type": "BTrees.Length.Length",
-                "@renku_data_value": 8
+                "@renku_data_value": 9
               },
               {
                 "@renku_data_type": "BTrees.OOBTree.OOTreeSet",
@@ -213,6 +213,7 @@
                                 "/activities/3028df15c605456b92af0b810f1eddac:/activities/10a2b2ffaaba4dc98c8662bdef3a7e4b",
                                 "/activities/3e630af6c42442719240715977b842dd:/activities/10a2b2ffaaba4dc98c8662bdef3a7e4b",
                                 "/activities/49b78a225a3f411ebedf3758bb81c821:/activities/10a2b2ffaaba4dc98c8662bdef3a7e4b",
+                                "/activities/734a99dff0c4423e887fc400cc80d549:/activities/10a2b2ffaaba4dc98c8662bdef3a7e4b",
                                 "/activities/7797264e7a3f455381f32a8a882ac8f2:/activities/10a2b2ffaaba4dc98c8662bdef3a7e4b",
                                 "/activities/8f4c267a8304471ab77a8d8c44cdc24a:/activities/10a2b2ffaaba4dc98c8662bdef3a7e4b",
                                 "/activities/d69437e350804d069545bd1dc4ff4fc8:/activities/10a2b2ffaaba4dc98c8662bdef3a7e4b",
@@ -234,7 +235,7 @@
             "@renku_data_value": [
               {
                 "@renku_data_type": "BTrees.Length.Length",
-                "@renku_data_value": 4
+                "@renku_data_value": 5
               },
               {
                 "@renku_data_type": "BTrees.OOBTree.OOTreeSet",
@@ -251,9 +252,52 @@
                               "@renku_data_type": "builtins.tuple",
                               "@renku_data_value": [
                                 "/activities/10a2b2ffaaba4dc98c8662bdef3a7e4b:/activities/17a9695188fb45478e5bbf27e799227f",
+                                "/activities/189a0b3ac8494c568364b0764ceb08b9:/activities/17a9695188fb45478e5bbf27e799227f",
                                 "/activities/2b186e9464104f6f94e4635adf190975:/activities/17a9695188fb45478e5bbf27e799227f",
                                 "/activities/3020f6ed716e4f6f9da77e0f13dc83f0:/activities/17a9695188fb45478e5bbf27e799227f",
                                 "/activities/dc224f872f3543db8cee0fa4e1ced089:/activities/17a9695188fb45478e5bbf27e799227f"
+                              ]
+                            }
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              }
+            ]
+          },
+          "/activities/189a0b3ac8494c568364b0764ceb08b9",
+          {
+            "@renku_data_type": "builtins.tuple",
+            "@renku_data_value": [
+              {
+                "@renku_data_type": "BTrees.Length.Length",
+                "@renku_data_value": 9
+              },
+              {
+                "@renku_data_type": "BTrees.OOBTree.OOTreeSet",
+                "@renku_data_value": {
+                  "@renku_data_type": "builtins.tuple",
+                  "@renku_data_value": [
+                    {
+                      "@renku_data_type": "builtins.tuple",
+                      "@renku_data_value": [
+                        {
+                          "@renku_data_type": "builtins.tuple",
+                          "@renku_data_value": [
+                            {
+                              "@renku_data_type": "builtins.tuple",
+                              "@renku_data_value": [
+                                "/activities/28e774c650cf4ec2b9ef97f7ebcf9e84:/activities/189a0b3ac8494c568364b0764ceb08b9",
+                                "/activities/3028df15c605456b92af0b810f1eddac:/activities/189a0b3ac8494c568364b0764ceb08b9",
+                                "/activities/3e630af6c42442719240715977b842dd:/activities/189a0b3ac8494c568364b0764ceb08b9",
+                                "/activities/49b78a225a3f411ebedf3758bb81c821:/activities/189a0b3ac8494c568364b0764ceb08b9",
+                                "/activities/734a99dff0c4423e887fc400cc80d549:/activities/189a0b3ac8494c568364b0764ceb08b9",
+                                "/activities/7797264e7a3f455381f32a8a882ac8f2:/activities/189a0b3ac8494c568364b0764ceb08b9",
+                                "/activities/8f4c267a8304471ab77a8d8c44cdc24a:/activities/189a0b3ac8494c568364b0764ceb08b9",
+                                "/activities/d69437e350804d069545bd1dc4ff4fc8:/activities/189a0b3ac8494c568364b0764ceb08b9",
+                                "/activities/eb1a41a606ee42778bda0f81f9800db4:/activities/189a0b3ac8494c568364b0764ceb08b9"
                               ]
                             }
                           ]
@@ -358,7 +402,7 @@
             "@renku_data_value": [
               {
                 "@renku_data_type": "BTrees.Length.Length",
-                "@renku_data_value": 17
+                "@renku_data_value": 19
               },
               {
                 "@renku_data_type": "BTrees.OOBTree.OOTreeSet",
@@ -376,6 +420,7 @@
                               "@renku_data_value": [
                                 "/activities/10a2b2ffaaba4dc98c8662bdef3a7e4b:/activities/1e7a11fd77a74116bc3086799da57567",
                                 "/activities/17a9695188fb45478e5bbf27e799227f:/activities/1e7a11fd77a74116bc3086799da57567",
+                                "/activities/189a0b3ac8494c568364b0764ceb08b9:/activities/1e7a11fd77a74116bc3086799da57567",
                                 "/activities/2b186e9464104f6f94e4635adf190975:/activities/1e7a11fd77a74116bc3086799da57567",
                                 "/activities/3020f6ed716e4f6f9da77e0f13dc83f0:/activities/1e7a11fd77a74116bc3086799da57567",
                                 "/activities/463e665b685f4bc89710830733a25027:/activities/1e7a11fd77a74116bc3086799da57567",
@@ -387,6 +432,7 @@
                                 "/activities/bc52e43414e14e11ae685ea5d0dd41ac:/activities/1e7a11fd77a74116bc3086799da57567",
                                 "/activities/bf55e460dd284296ba1bb9312c3e79c6:/activities/1e7a11fd77a74116bc3086799da57567",
                                 "/activities/c2c0bd58874941eb92c37e85088b8ca4:/activities/1e7a11fd77a74116bc3086799da57567",
+                                "/activities/c802f9823554422d8cfab95494b2065c:/activities/1e7a11fd77a74116bc3086799da57567",
                                 "/activities/cf4604dedeef40feb8664ff199d9a9f0:/activities/1e7a11fd77a74116bc3086799da57567",
                                 "/activities/dc224f872f3543db8cee0fa4e1ced089:/activities/1e7a11fd77a74116bc3086799da57567",
                                 "/activities/f53e4d5e47e14b51a3570e7afa5da394:/activities/1e7a11fd77a74116bc3086799da57567",
@@ -634,7 +680,7 @@
             "@renku_data_value": [
               {
                 "@renku_data_type": "BTrees.Length.Length",
-                "@renku_data_value": 4
+                "@renku_data_value": 5
               },
               {
                 "@renku_data_type": "BTrees.OOBTree.OOTreeSet",
@@ -651,6 +697,7 @@
                               "@renku_data_type": "builtins.tuple",
                               "@renku_data_value": [
                                 "/activities/3028df15c605456b92af0b810f1eddac:/activities/2b186e9464104f6f94e4635adf190975",
+                                "/activities/734a99dff0c4423e887fc400cc80d549:/activities/2b186e9464104f6f94e4635adf190975",
                                 "/activities/8f4c267a8304471ab77a8d8c44cdc24a:/activities/2b186e9464104f6f94e4635adf190975",
                                 "/activities/d69437e350804d069545bd1dc4ff4fc8:/activities/2b186e9464104f6f94e4635adf190975",
                                 "/activities/eb1a41a606ee42778bda0f81f9800db4:/activities/2b186e9464104f6f94e4635adf190975"
