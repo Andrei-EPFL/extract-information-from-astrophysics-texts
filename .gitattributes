@@ -222,3 +222,10 @@ data/public_ontologies/telescope_observatory_survey_sensitivity.ttl filter=lfs d
 data/public_ontologies/telescope_observatory_survey.ttl filter=lfs diff=lfs merge=lfs -text
 data/frequency_first_follow_up_pair_telescope_15999.dat.npy filter=lfs diff=lfs merge=lfs -text
 data/ATEL_TELESCOPES_TRIPLE_SENSITIVITY.csv filter=lfs diff=lfs merge=lfs -text
+data/probabilistic_models/first_all_second_all.dat.npy filter=lfs diff=lfs merge=lfs -text
+data/probabilistic_models/first_single_second_single.dat.npy filter=lfs diff=lfs merge=lfs -text
+data/probabilistic_models/first_pairoftwo_second_single.dat.npy filter=lfs diff=lfs merge=lfs -text
+data/probabilistic_models/first_all_second_single.dat.npy.png filter=lfs diff=lfs merge=lfs -text
+data/probabilistic_models/first_all_second_single.dat.npy filter=lfs diff=lfs merge=lfs -text
+data/probabilistic_models/first_pairoftwo_second_single.dat.npy.png filter=lfs diff=lfs merge=lfs -text
+data/probabilistic_models/first_all_second_all.dat.npy.png filter=lfs diff=lfs merge=lfs -text
