@@ -28,7 +28,7 @@ def list_tel(key, G):
     
     return list(set(cols))
 
-def provide_telescope_sensitivities(dict_):
+def provide_telescope_sensitivities(dict_, G):
     colors = []
     N_TEL = len(dict_.keys())
     for key in dict_.keys():
