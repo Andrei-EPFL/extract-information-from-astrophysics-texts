@@ -58,21 +58,33 @@ def compute_sensitivity(colors):
         
     return final_
 
+def compute_sensitivity_int(colors_int):
+    final_ = 0
+    for color in colors_int:
+        final_ = np.bitwise_or(color, final_)
+        
+    return final_
+
 def find_sensitivity(bit_integer):
     list_o    = []
     list_b    = []
     list_b_12 = []
     
-    for sens in ['gravitational-wave', 'radio', 'ultraviolet', 'optical', 'gamma-ray', 'infrared', 'x-ray', 'cosmic-ray']:
+    colors = ['gravitational-wave', 'radio', 'ultraviolet', 'optical', 'gamma-ray', 'infrared', 'x-ray', 'cosmic-ray']
+
+    for sens in colors:
         bit_ = bits(ask=sens)
         if np.bitwise_and(bit_, bit_integer) == bit_:
             list_o.append(sens)
             list_b.append(bit_)
-            
-    for i_1, s_1 in enumerate(['gravitational-wave', 'radio', 'ultraviolet', 'optical', 'gamma-ray', 'infrared', 'x-ray', 'cosmic-ray']):
+
+    for i_1 in range(len(colors)):
+        s_1 = colors[i_1]
         b_1 = bits(ask=s_1)
-        for i_2, s_2 in enumerate(['gravitational-wave', 'radio', 'ultraviolet', 'optical', 'gamma-ray', 'infrared', 'x-ray', 'cosmic-ray']):
+        for i_2 in range(i_1, len(colors), 1):
+            s_2 = colors[i_2]
             b_2 = bits(ask=s_2)
+
             if i_1 != i_2:
                 b_12 = np.bitwise_or(b_1, b_2)
 

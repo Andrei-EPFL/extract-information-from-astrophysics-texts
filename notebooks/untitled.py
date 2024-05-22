@@ -1,0 +1,32 @@
+
+
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/pks1510r.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/ztf18abjrdzt.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/1fglj2000.2+6508.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/asassn-17xx.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/asassn-18pv.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/at2016ae.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/at2016af.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/at2016f.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/at2016x.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/at2018erp.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/at2018eue.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/at2020ntu.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/atlas18svp.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/atlas18tgi.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/gaia16bjz.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/gaia18brv.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/gaia18btu.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/gaia18bvb.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/ic0.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/icecube220225a.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/icecube50.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/m343.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/pks0735r.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/pks1424-.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/pks1510.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/sn2008bkks.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/sn2017gay.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/sn2018cqg.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/sn2018ecf.txt
+rm /home/jovyan/work/rule-based-source-and-telescope-detector/data/query_tns/ztf18abhqaxd.txt
