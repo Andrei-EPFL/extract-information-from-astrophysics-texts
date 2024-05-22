@@ -3,9 +3,73 @@ import numpy as np
 import json
 import re
 import sys
+import os
+import time
+from astroquery.simbad import Simbad
+from query_tns_aux import query_tns_survey_name, parse_data, query_tns_main_name
 
+data_path = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/"
 
-def create_patter_list():
+def query_simbad(name):
+    Simbad.remove_votable_fields("coordinates")
+    Simbad.add_votable_fields("otypes")
+        
+    table_ids = Simbad.query_objectids(name)
+    table_obj = Simbad.query_object(name)
+
+    dict_data = {}
+    path = f"{data_path}/query_simbad/"
+
+    list_ids = None
+    main_id  = None
+    otype_   = None
+    if table_ids:
+        df_ids = table_ids.to_pandas()            
+        list_ids = list(df_ids["ID"].str.decode("utf-8").values)
+    if table_obj:
+        df_obj  = table_obj.to_pandas()
+        main_id = df_obj["MAIN_ID"].values[0]
+        otype_  = df_obj["OTYPES"].values[0]
+
+    dict_data[name] = {"IDs": list_ids, "MAIN_ID": main_id, "OTYPES": otype_}
+    
+    if not os.path.isfile(path + f"/{name}.json"):
+        with open(path + f"/{name}.json", "w") as f:
+            print("Simbad", name)
+            json.dump(dict_data , f, indent=4)
+
+    return dict_data
+        
+
+def query_tns(name):
+    dict_data = {}
+    path = f"{data_path}/query_tns/"
+    
+    if ((name[0:3] == "at2") or (name[0:2] == "sn")):
+        my_text = query_tns_main_name(name[2:])
+    else:
+        my_text = query_tns_survey_name(name)
+
+    if not os.path.isfile(path + f"/{name}.txt"):
+        with open(path + f"/{name}.txt", "w") as f:
+            print("TNS", name)
+            f.write(my_text)
+
+    time.sleep(5)
+
+    main_id, list_ids, list_otypes = parse_data(my_text)
+
+    if list_otypes == None:
+        otype_ = None
+    elif len(list_otypes) == 1:
+        otype_ = list_otypes[0]
+    else:
+        otype_ = '|'.join(list_otypes)
+    dict_data[name] = {"IDs": list_ids, "MAIN_ID": main_id, "OTYPES": otype_}
+    
+    return dict_data
+    
+def create_pattern_list():
     pattern_list = []
     pattern_list += ["\\b(ngc) *?([0-9]{1,4})\\b", "\\b(m) *?([0-9]{1,3})\\b"]
     pattern_list += ["\\b(icecube|grb|frb|pks|mrk|hawc|maxi|gw)([ -]?)([0-9\\.\\-\\+]{2,}[a-z]?)\\b"]
@@ -38,10 +102,13 @@ def create_patter_list():
     
     return pattern_list
 
-def rule_based_source_detector(pattern_list, atel_, atel_text, file_atel_sources):
-    counter = 0
+def rule_based_source_detector(atel_, atel_text, file_atel_sources, dict_path):
+    pattern_list = create_pattern_list()
+    
     scores_ = ["SearchScore", "LevenshteinScore", "GraphScore", "OntologyLocalScore", "OntologyGlobalScore", "KeywordsScore", "MixedScore"]
-
+    with open(dict_path, "r") as fp:
+        dict_names_types = json.load(fp)
+    
     atel_sources = []
     dict_data = {}
 
@@ -63,12 +130,27 @@ def rule_based_source_detector(pattern_list, atel_, atel_text, file_atel_sources
             atel_sources.remove("asassn18xx")
 
         if len(atel_sources) != 0:
-            # check for the sources in the simbad or tns dictionary
-            # if the source is not in any of the dictionary, update the simbad or tns dictionary
-            # 
             
+            otype_list = []
+            mainid_list = []
+            for source_name in atel_sources:
+                if source_name in dict_names_types.keys():
+                    mainid_list.append(dict_names_types[source_name]["MAIN_ID"])
+                    otype_list.append(dict_names_types[source_name]["OTYPES"])
+                    
+                else:
+                    dict_simbad = query_simbad(source_name)
+                    print("Simbad", dict_simbad)
+                    mainid_list.append(dict_simbad[source_name]["MAIN_ID"])
+                    otype_list.append(dict_simbad[source_name]["OTYPES"])
+                    
+                    if dict_simbad[source_name]["MAIN_ID"] == None:
+                        dict_tns = query_tns(source_name)
+                        print("TNS", dict_tns)
+                        mainid_list.append(dict_tns[source_name]["MAIN_ID"])
+                        otype_list.append(dict_tns[source_name]["OTYPES"])
             
-            dict_data = {"ATELNO": [atel_] * len(atel_sources), "PageTitle": atel_sources}
+            dict_data = {"ATELNO": [atel_] * len(atel_sources), "Raw Source Name": atel_sources, "PageTitle": mainid_list, "OTYPE": otype_list}
             for score_ in scores_:
                 dict_data[score_] = [1] * len(dict_data["ATELNO"])
 
@@ -76,19 +158,3 @@ def rule_based_source_detector(pattern_list, atel_, atel_text, file_atel_sources
 
             df_save = pd.DataFrame(dict_data)
             df_save.to_csv(file_atel_sources)
-
-
-if __name__ == "__main__":
-    pattern_list = create_patter_list()
-    
-    # atel_text = "Przemyslaw R. Wozniak reports for OGLE team: An attempt to observe optical transient of GRB981226 was made in BeppoSAX 6' radius region reported by Di Ciolo et al. (IAUCirc 7074). On three nights following the announcement, Dec 27-29, approximately between 1:15 and 2:30 UT I collected 10 and 15-minute frames in I band, with the 1.3 m Warsaw University Observatory Telescope on Las Campanas. This amounted to 70,70,80 minutes of integration each night at 1.4, 1.3 and 1.2 seeing respectively. On the first night a faint object at R.A. = 23h29m27s.3, Decl. = -23d56'54 (J2000) with approximate magnitude I = 20.3 showed some evidence for decline of the flux. Two following nights did not confirm variability. It is most likely a faint galaxy close to detection limit on single exposures. I also looked at object reported by Castro-Tirado et al. (GCN 173) at R.A. = 23 29 35.0, Dec = -23 55 42 (J2000). On averages of frames from each night I can barely discern the object at estimated I = 21.4, close to detection limit, however I don't see evidence for variability in my data."
-    # atel_ = "ATEL #38"
-    
-    atel_text = "Avishay Gal-Yam reports the following spectroscopic observations of supernovae by the CCCP, all obtained with the DBSP spectrograph mounted on the 200 Hale telescope at Palomar Observatory: A spectrum of SN 2005E (Graham & Li, IAUC  8465 ) indicates a type Ib, consistent with the identification by Foley & Filippenko (same IAUC). A spectrum of SN 2004gz (Puckett & Cox, IAUC  8460 ) indicates it is probably of type Ia, a few weeks after maximum light. A spectrum of SN 2005B (Lane, Gray  Boles, IAUC  8462 ) indicates it is a young type II SN, with blue continuum and lines of Halpha and Hbeta. A spectrum of the SN candidate in IC983 circulated by Li confirms it is indeed a SN of type II, with red continuum and well evolved lines of Halpha and IR Ca triplet, suggesting it is probably quite old. Finally, we wish to clarify that the observations reported in our previous telegram (ATEL 391) were of SN 2004gw, and not SN 1994gw, and thank H. Yamaoka for alerting us to our error. "
-    atel_ = "ATEL #392"
-    
-    file_atel_sources = "test_sources.csv"
-
-    
-    rule_based_source_detector(pattern_list, atel_, atel_text.lower(), file_atel_sources)
-

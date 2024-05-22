@@ -9,9 +9,8 @@ from rdflib.namespace import SKOS, DCTERMS, RDF, RDFS
 
 from aux_functions import list_tel, compute_sensitivity, compute_sensitivity_int
 
-EX = Namespace("https://odahub.io/ontology#")
+ODA = Namespace("https://odahub.io/ontology#")
 g_label_site = len("http://www.w3.org/2000/01/rdf-schema#label")
-
 
 
 def find_entity(g, class_, atel_text, atel_text_upper):
@@ -65,11 +64,11 @@ def rule_based_telescope_detector(atel_, atel_text, file_atel_telescopes):
     
     atel_text_lower = atel_text.lower()
 
-    dict_observatory    = find_entity(g, EX.observatory,    atel_text_lower, atel_text)
-    dict_survey         = find_entity(g, EX.survey,         atel_text_lower, atel_text)
-    dict_telescope      = find_entity(g, EX.telescope,      atel_text_lower, atel_text)
-    dict_spacetelescope = find_entity(g, EX.spacetelescope, atel_text_lower, atel_text)
-    dict_institution    = find_entity(g, EX.institution,    atel_text_lower, atel_text)
+    dict_observatory    = find_entity(g, ODA.observatory,    atel_text_lower, atel_text)
+    dict_survey         = find_entity(g, ODA.survey,         atel_text_lower, atel_text)
+    dict_telescope      = find_entity(g, ODA.telescope,      atel_text_lower, atel_text)
+    dict_spacetelescope = find_entity(g, ODA.spacetelescope, atel_text_lower, atel_text)
+    dict_institution    = find_entity(g, ODA.institution,    atel_text_lower, atel_text)
 
     atel_tso = []
     type_key = []
@@ -100,12 +99,3 @@ def rule_based_telescope_detector(atel_, atel_text, file_atel_telescopes):
     df_data.drop_duplicates(subset=['PageTitle'], inplace=True)
 
     df_data.to_csv(file_atel_telescopes, index=False)
-
-
-if __name__ == "__main__":
-
-    atel_text = "Przemyslaw R. Wozniak reports for OGLE team: An attempt to observe optical transient of GRB981226 was made in BeppoSAX 6' radius region reported by Di Ciolo et al. (IAUCirc 7074). On three nights following the announcement, Dec 27-29, approximately between 1:15 and 2:30 UT I collected 10 and 15-minute frames in I band, with the 1.3 m Warsaw University Observatory Telescope on Las Campanas. This amounted to 70,70,80 minutes of integration each night at 1.4, 1.3 and 1.2 seeing respectively. On the first night a faint object at R.A. = 23h29m27s.3, Decl. = -23d56'54 (J2000) with approximate magnitude I = 20.3 showed some evidence for decline of the flux. Two following nights did not confirm variability. It is most likely a faint galaxy close to detection limit on single exposures. I also looked at object reported by Castro-Tirado et al. (GCN 173) at R.A. = 23 29 35.0, Dec = -23 55 42 (J2000). On averages of frames from each night I can barely discern the object at estimated I = 21.4, close to detection limit, however I don't see evidence for variability in my data."
-    atel_ = "ATEL #38"
-    file_atel_telescopes = "test.csv"
-
-    rule_based_telescope_detector(atel_, atel_text, file_atel_telescopes)
