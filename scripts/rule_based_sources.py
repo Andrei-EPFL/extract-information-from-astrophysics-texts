@@ -39,6 +39,11 @@ def create_patter_list():
     pattern_list += ["\\b(2mass) *?(j[0-9]{6}\\.[0-9]{2}\\-[0-9]{6}\\.[0-9])\\b", "\\b(2mass) *?(j[0-9]{8}\\-[0-9]{7})\\b"]
     pattern_list += ["\\b(leda) *?([0-9]{6})\\b"]
     
+    #new from lm-astronomy
+    pattern_list += ["\\b(lsq12) *?([a-z]{3})\\b"]
+    pattern_list += ["\\b(des14) *?([a-z]{1}[0-9]{1})\\b"]
+    
+    
     return pattern_list
 
 def rule_based_source_detector(pattern_list, file_atels, file_atel_sources, file_allunique_sources):
