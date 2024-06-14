@@ -96,35 +96,47 @@ def rule_based_telescope_detector(file_atels, file_atel_sources):
     
     atel_tso = []
     
-    for acr in ['AGL', 'ANU', 'APO', 'ART', 'ASM', 'AXP', 'AZT', 'BTS', 'BVR', \
-       'BZB', 'BZQ', 'CDS', 'COO', 'CSM', 'CTA', 'DIS', 'EEV', 'EXO',\
-       'FLI', 'FTP', 'GIT', 'GPS', 'GPU', 'GRS', 'GTC', 'HBL', 'HCT',\
-       'HET', 'HHO', 'HII', 'HJD', 'HLX', 'HRS', 'HSC', 'IFU', 'IGR',\
-       'IIA', 'IIP', 'ING', 'ISM', 'JEM', 'JSI', 'KAF', 'KUG', 'LJT',\
-       'LPV', 'MCG', 'MLO', 'MLS', 'MMT', 'MPC', 'MSU', 'MWC', 'NAO',\
-       'NED', 'NEO', 'NET', 'NII', 'NOV', 'NRC', 'NSF', 'NSW', 'NUV',\
-       'NYU', 'OAB', 'OII', 'OKC', 'OMC', 'OND', 'OSU', 'PCA', 'PCU',\
-       'PDS', 'PGC', 'PHA', 'PSF', 'PSN', 'PSR', 'QPO', 'RAS', 'RCC',\
-       'REU', 'RGB', 'RGS', 'RSS', 'SAI', 'SAO', 'SAX', 'SED', 'SGR',\
-       'SII', 'SLX', 'SMA', 'SMC', 'SNR', 'SPI', 'SPT', 'SRT', 'SSC',\
-       'SSS', 'STL', 'SXP', 'SXT', 'TCP', 'TDB', 'TDE', 'TJO', 'TMO',\
-       'TNG', 'TOO', 'TXS', 'UBV', 'UGC', 'ULX', 'USA', 'VHE', 'VII',\
-       'VSX', 'VVV', 'WFC', 'WIS', 'WIT', 'XRB', 'YSO']:
-        for i, atel_ in enumerate(atels_):
-            # atel_text = df_atels["Text processed"][df_atels["number"]==atel_].values[0].lower()
-            atel_text = df_atels["body"][df_atels["atelno"]==atel_].values[0]
-
-
-            if i%2000 == 0:
-                print(i)
-
-            # m = re.findall("\\b[A-Z]{5, 10}\\b", atel_text)
-            m = re.findall(f"\\b{acr}\\b", atel_text)
-            # m = re.findall("\\b(DFB)\\b", atel_text)
-            # atel_tso += list(m)
-            if len(list(m)) != 0:
-                print(atel_, m)
-                break
+    # for acr in ['AGL', 'ANU', 'APO', 'ART', 'ASM', 'AXP', 'AZT', 'BTS', 'BVR', \
+    #    'BZB', 'BZQ', 'CDS', 'COO', 'CSM', 'CTA', 'DIS', 'EEV', 'EXO',\
+    #    'FLI', 'FTP', 'GIT', 'GPS', 'GPU', 'GRS', 'GTC', 'HBL', 'HCT',\
+    #    'HET', 'HHO', 'HII', 'HJD', 'HLX', 'HRS', 'HSC', 'IFU', 'IGR',\
+    #    'IIA', 'IIP', 'ING', 'ISM', 'JEM', 'JSI', 'KAF', 'KUG', 'LJT',\
+    #    'LPV', 'MCG', 'MLO', 'MLS', 'MMT', 'MPC', 'MSU', 'MWC', 'NAO',\
+    #    'NED', 'NEO', 'NET', 'NII', 'NOV', 'NRC', 'NSF', 'NSW', 'NUV',\
+    #    'NYU', 'OAB', 'OII', 'OKC', 'OMC', 'OND', 'OSU', 'PCA', 'PCU',\
+    #    'PDS', 'PGC', 'PHA', 'PSF', 'PSN', 'PSR', 'QPO', 'RAS', 'RCC',\
+    #    'REU', 'RGB', 'RGS', 'RSS', 'SAI', 'SAO', 'SAX', 'SED', 'SGR',\
+    #    'SII', 'SLX', 'SMA', 'SMC', 'SNR', 'SPI', 'SPT', 'SRT', 'SSC',\
+    #    'SSS', 'STL', 'SXP', 'SXT', 'TCP', 'TDB', 'TDE', 'TJO', 'TMO',\
+    #    'TNG', 'TOO', 'TXS', 'UBV', 'UGC', 'ULX', 'USA', 'VHE', 'VII',\
+    #    'VSX', 'VVV', 'WFC', 'WIS', 'WIT', 'XRB', 'YSO']:
+    telescopes_ = []
+    for i, atel_ in enumerate(atels_):
+        # atel_text = df_atels["Text processed"][df_atels["number"]==atel_].values[0].lower()
+        atel_text = np.array(df_atels["body"][df_atels["atelno"]==atel_].values[0].split(" "))
+        
+        tel_pos = np.argwhere(atel_text == "telescope")
+        
+        if len(tel_pos) > 1:
+            # print(atel_text)
+            # print(tel_pos, len(tel_pos))
+            for p_ in tel_pos:
+                tt_ = " ".join(list(atel_text[p_[0]-3: p_[0]+ 4]))
+                telescopes_.append(tt_)
+        
+    
+        if i%2000 == 0:
+            print(i)
+        
+        # m = re.findall("\\b[A-Z]{5, 10}\\b", atel_text)
+        # m = re.findall(f"\\b{acr}\\b", atel_text)
+        # m = re.findall(f"\\b([a-z]{1,7})([ -]?)([a-z]{1,7})([ -]?)(telescope)\\b", atel_text)
+   
+        # m = re.findall("\\b(DFB)\\b", atel_text)
+        # atel_tso += list(m)
+        # if len(list(m)) != 0:
+            # print(atel_, m)
+            # break
             # if(len(list(m))):
             #     print(atel_)
     #             if dict_t[key]["name"] and exists_full == 0:
@@ -156,6 +168,7 @@ def rule_based_telescope_detector(file_atels, file_atel_sources):
     # print(len(list(set(atel_tso))), list(set(atel_tso)))
     # print(np.unique(np.array(atel_tso), return_counts=True))
     # np.save("ACRONYM_5-10.dat", np.array(atel_tso))
+    np.save("Telescopes_test.dat", np.array(telescopes_))
     
 if __name__ == "__main__":
     
