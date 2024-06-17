@@ -116,14 +116,22 @@ def rule_based_telescope_detector(file_atels, file_atel_sources):
         atel_text = np.array(df_atels["body"][df_atels["atelno"]==atel_].values[0].split(" "))
         
         tel_pos = np.argwhere(atel_text == "telescope")
+        tel_pos1 = np.argwhere(atel_text == "Telescope")
         
         if len(tel_pos) > 1:
             # print(atel_text)
             # print(tel_pos, len(tel_pos))
             for p_ in tel_pos:
-                tt_ = " ".join(list(atel_text[p_[0]-3: p_[0]+ 4]))
-                telescopes_.append(tt_)
+                if atel_text[p_[0]-1] == "radio" or atel_text[p_[0]-1] == "Radio":
+                    tt_ = " ".join(list(atel_text[p_[0]-5: p_[0]+ 1]))
+                    telescopes_.append(tt_)
         
+        if len(tel_pos1) > 1:
+            for p_ in tel_pos1:
+                if atel_text[p_[0]-1] == "radio" or atel_text[p_[0]-1] == "Radio":
+                    tt_ = " ".join(list(atel_text[p_[0]-3: p_[0]+ 4]))
+                    telescopes_.append(tt_)
+
     
         if i%2000 == 0:
             print(i)

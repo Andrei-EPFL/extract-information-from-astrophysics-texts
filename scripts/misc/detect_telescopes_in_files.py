@@ -90,16 +90,17 @@ def detect_telescopes_not_in_ontology(list_):
         dict_observatory    = find_entity(g, EX.observatory,    tel_.lower(), tel_)
         dict_survey         = find_entity(g, EX.survey,         tel_.lower(), tel_)
         dict_telescope      = find_entity(g, EX.telescope,      tel_.lower(), tel_)
+        dict_telescopetype      = find_entity(g, EX.telescopetype,      tel_.lower(), tel_)
         dict_spacetelescope = find_entity(g, EX.spacetelescope, tel_.lower(), tel_)
         dict_refractingtelescope = find_entity(g, EX.refractingtelescope, tel_.lower(), tel_)
         dict_radiotelescope = find_entity(g, EX.radiotelescope, tel_.lower(), tel_)
         dict_institution    = find_entity(g, EX.institution,    tel_.lower(), tel_)
-#         # print(dict_telescope, dict_survey, dict_observatory)
+        dict_instrument     = find_entity(g, EX.instrument,    tel_.lower(), tel_)
 
         atel_tso = []
         type_key = []
         for key in dict_telescope.keys():
-            list_key = dict_institution[key] + dict_spacetelescope[key] + dict_telescope[key] + dict_survey[key] + dict_observatory[key] + dict_radiotelescope[key] + dict_refractingtelescope[key]
+            list_key = dict_institution[key] + dict_spacetelescope[key] + dict_telescope[key] + dict_survey[key] + dict_observatory[key] + dict_radiotelescope[key] + dict_refractingtelescope[key] + dict_instrument[key] + dict_telescopetype[key]
             atel_tso += list_key
             type_key += [key]*len(list_key)
 
