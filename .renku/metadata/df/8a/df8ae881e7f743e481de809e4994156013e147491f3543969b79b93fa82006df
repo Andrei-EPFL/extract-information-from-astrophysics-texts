@@ -749,6 +749,68 @@
                 }
               ]
             }
+          },
+          {
+            "@renku_data_type": "builtins.tuple",
+            "@renku_data_value": [
+              "/activities/7797264e7a3f455381f32a8a882ac8f2:/activities/9ac8d7a1de6e423ebd81d44e8774c903",
+              "downstream"
+            ]
+          },
+          {
+            "@renku_data_type": "BTrees.OOBTree.OOTreeSet",
+            "@renku_data_value": {
+              "@renku_data_type": "builtins.tuple",
+              "@renku_data_value": [
+                {
+                  "@renku_data_type": "builtins.tuple",
+                  "@renku_data_value": [
+                    {
+                      "@renku_data_type": "builtins.tuple",
+                      "@renku_data_value": [
+                        {
+                          "@renku_data_type": "builtins.tuple",
+                          "@renku_data_value": [
+                            "/activities/9ac8d7a1de6e423ebd81d44e8774c903"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "@renku_data_type": "builtins.tuple",
+            "@renku_data_value": [
+              "/activities/7797264e7a3f455381f32a8a882ac8f2:/activities/9ac8d7a1de6e423ebd81d44e8774c903",
+              "upstream"
+            ]
+          },
+          {
+            "@renku_data_type": "BTrees.OOBTree.OOTreeSet",
+            "@renku_data_value": {
+              "@renku_data_type": "builtins.tuple",
+              "@renku_data_value": [
+                {
+                  "@renku_data_type": "builtins.tuple",
+                  "@renku_data_value": [
+                    {
+                      "@renku_data_type": "builtins.tuple",
+                      "@renku_data_value": [
+                        {
+                          "@renku_data_type": "builtins.tuple",
+                          "@renku_data_value": [
+                            "/activities/7797264e7a3f455381f32a8a882ac8f2"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
           }
         ]
       },
