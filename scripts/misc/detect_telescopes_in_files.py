@@ -47,38 +47,7 @@ def find_entity(g, class_, atel_text, atel_text_upper):
                         dict_["hiddenLabel"].append(hiddenlabel_telescope)
 
     return dict_
-                
-    
-def detect_telescopes(list_):
-    exists_df_save = 0
-    for tel_ in set(list_):
-        dict_observatory    = find_entity(g, EX.observatory,    tel_, tel_.upper())
-        dict_survey         = find_entity(g, EX.survey,         tel_, tel_.upper())
-        dict_telescope      = find_entity(g, EX.telescope,      tel_, tel_.upper())
-        dict_spacetelescope = find_entity(g, EX.spacetelescope, tel_, tel_.upper())
-        dict_institution    = find_entity(g, EX.institution,    tel_, tel_.upper())
-#         # print(dict_telescope, dict_survey, dict_observatory)
-
-        atel_tso = []
-        type_key = []
-        for key in dict_telescope.keys():
-            list_key = dict_institution[key] + dict_spacetelescope[key] + dict_telescope[key] + dict_survey[key] + dict_observatory[key]
-            atel_tso += list_key
-            type_key += [key]*len(list_key)
-
-        dict_data = {"ATELNO": [tel_] * len(atel_tso), "Telescopes": atel_tso, "LabelType": type_key}
-        df_data = pd.DataFrame(dict_data)
-        df_data.drop_duplicates(subset=['Telescopes'], inplace=True)
-        
-        if exists_df_save == 0:
-            df_save = df_data
-            exists_df_save = 1
-        else:
-            df_save = pd.concat([df_save, df_data], ignore_index=True)
-            
-    return df_save
-    
-    
+                    
 def detect_telescopes_not_in_ontology(list_):
     g = Graph()
     g.parse("/home/jovyan/work/rule-based-source-and-telescope-detector/data/public_ontologies/telescope_observatory_survey.ttl", format="n3")
@@ -89,6 +58,7 @@ def detect_telescopes_not_in_ontology(list_):
     for tel_ in set(list_):
         dict_observatory         = find_entity(g, EX.observatory,         tel_.lower(), tel_)
         dict_survey              = find_entity(g, EX.survey,              tel_.lower(), tel_)
+        dict_misctelescope           = find_entity(g, EX.misctelescope,           tel_.lower(), tel_)
         dict_telescope           = find_entity(g, EX.telescope,           tel_.lower(), tel_)
         dict_telescopetype       = find_entity(g, EX.telescopetype,       tel_.lower(), tel_)
         dict_spacetelescope      = find_entity(g, EX.spacetelescope,      tel_.lower(), tel_)
@@ -100,7 +70,7 @@ def detect_telescopes_not_in_ontology(list_):
         atel_tso = []
         type_key = []
         for key in dict_telescope.keys():
-            list_key = dict_institution[key] + dict_spacetelescope[key] + dict_telescope[key] + dict_survey[key] + dict_observatory[key] + dict_radiotelescope[key] + dict_refractingtelescope[key] + dict_instrument[key] + dict_telescopetype[key]
+            list_key = dict_institution[key] + dict_spacetelescope[key] + dict_telescope[key] + dict_survey[key] + dict_observatory[key] + dict_radiotelescope[key] + dict_refractingtelescope[key] + dict_instrument[key] + dict_telescopetype[key] + dict_misctelescope[key]
             atel_tso += list_key
             type_key += [key]*len(list_key)
 
