@@ -46,7 +46,7 @@ def clean_telescope_detector(file_atel_telescopes, output_):
         # print(i, len(df_tel))
         
         if len(uri_list1)!=1:
-            print(i, len(df_tel), uri_list1)
+            print(i, len(df_tel), uri_list1, label_type, telescope, df_i["ATELNO"].values[0])
 
     print(len(df_tel), len(uri_list))
 

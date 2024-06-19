@@ -87,15 +87,15 @@ def detect_telescopes_not_in_ontology(list_):
 
     exists_df_save = 0
     for tel_ in set(list_):
-        dict_observatory    = find_entity(g, EX.observatory,    tel_.lower(), tel_)
-        dict_survey         = find_entity(g, EX.survey,         tel_.lower(), tel_)
-        dict_telescope      = find_entity(g, EX.telescope,      tel_.lower(), tel_)
-        dict_telescopetype      = find_entity(g, EX.telescopetype,      tel_.lower(), tel_)
-        dict_spacetelescope = find_entity(g, EX.spacetelescope, tel_.lower(), tel_)
+        dict_observatory         = find_entity(g, EX.observatory,         tel_.lower(), tel_)
+        dict_survey              = find_entity(g, EX.survey,              tel_.lower(), tel_)
+        dict_telescope           = find_entity(g, EX.telescope,           tel_.lower(), tel_)
+        dict_telescopetype       = find_entity(g, EX.telescopetype,       tel_.lower(), tel_)
+        dict_spacetelescope      = find_entity(g, EX.spacetelescope,      tel_.lower(), tel_)
         dict_refractingtelescope = find_entity(g, EX.refractingtelescope, tel_.lower(), tel_)
-        dict_radiotelescope = find_entity(g, EX.radiotelescope, tel_.lower(), tel_)
-        dict_institution    = find_entity(g, EX.institution,    tel_.lower(), tel_)
-        dict_instrument     = find_entity(g, EX.instrument,    tel_.lower(), tel_)
+        dict_radiotelescope      = find_entity(g, EX.radiotelescope,      tel_.lower(), tel_)
+        dict_institution         = find_entity(g, EX.institution,         tel_.lower(), tel_)
+        dict_instrument          = find_entity(g, EX.instrument,          tel_.lower(), tel_)
 
         atel_tso = []
         type_key = []

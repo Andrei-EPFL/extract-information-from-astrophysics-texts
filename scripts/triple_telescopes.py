@@ -21,7 +21,7 @@ def find_entity(g, class_, atel_text, atel_text_upper):
         exists_label_telescope = 0
         for s, p, label_telescope in g.triples((u_telescope, RDFS.label, None)):
 
-            result = re.search("\\b(" + label_telescope.lower() + ")([1-2]{0,1})\\b", atel_text)
+            result = re.search("\\b(" + label_telescope.lower() + ")\\b", atel_text)
             if result:
                 exists_label_telescope = 1
                 val_ = result.group(0)
@@ -36,7 +36,7 @@ def find_entity(g, class_, atel_text, atel_text_upper):
                 if result:
                     exists_altlabel_telescope = 1
                     val_ = result.group(0)
-                    dict_["altLabel"].append(val_)
+                    dict_["altLabel"].append(altlabel_telescope)
 
             if exists_altlabel_telescope == 0:
                 for s, p, hiddenlabel_telescope in g.triples((u_telescope, SKOS.hiddenLabel, None)):
@@ -58,22 +58,29 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
     
     exists_df_save = 0
     for i, atel_ in enumerate(atels_):
-        print(f"{i}/{len(atels_)}")
+        # print(f"{i}/{len(atels_)}")
         # atel_text_upper = df_atels["Text processed"][df_atels["number"]==atel_].values[0]
         atel_text_upper = df_atels["body"][df_atels["atelno"]==atel_].values[0]
         atel_text = atel_text_upper.lower()
         
-        dict_observatory    = find_entity(g, EX.observatory,    atel_text, atel_text_upper)
-        dict_survey         = find_entity(g, EX.survey,         atel_text, atel_text_upper)
-        dict_telescope      = find_entity(g, EX.telescope,      atel_text, atel_text_upper)
-        dict_spacetelescope = find_entity(g, EX.spacetelescope, atel_text, atel_text_upper)
-        dict_institution    = find_entity(g, EX.institution,    atel_text, atel_text_upper)
+        dict_observatory         = find_entity(g, EX.observatory,         atel_text, atel_text_upper)
+        dict_survey              = find_entity(g, EX.survey,              atel_text, atel_text_upper)
+        dict_telescope           = find_entity(g, EX.telescope,           atel_text, atel_text_upper)
+        dict_telescopetype       = find_entity(g, EX.telescopetype,       atel_text, atel_text_upper)
+        
+        dict_spacetelescope      = find_entity(g, EX.spacetelescope,      atel_text, atel_text_upper)
+        dict_refractingtelescope = find_entity(g, EX.refractingtelescope, atel_text, atel_text_upper)
+        dict_radiotelescope      = find_entity(g, EX.radiotelescope,      atel_text, atel_text_upper)
+        
+        dict_institution         = find_entity(g, EX.institution,         atel_text, atel_text_upper)
+        dict_instrument          = find_entity(g, EX.instrument,          atel_text, atel_text_upper)
+        
         # print(dict_telescope, dict_survey, dict_observatory)
 
         atel_tso = []
         type_key = []
         for key in dict_telescope.keys():
-            list_key = dict_institution[key] + dict_spacetelescope[key] + dict_telescope[key] + dict_survey[key] + dict_observatory[key]
+            list_key = dict_institution[key] + dict_spacetelescope[key] + dict_telescope[key] + dict_survey[key] + dict_observatory[key] + dict_radiotelescope[key] + dict_refractingtelescope[key] + dict_instrument[key] + dict_telescopetype[key]
             atel_tso += list_key
             type_key += [key]*len(list_key)
 
