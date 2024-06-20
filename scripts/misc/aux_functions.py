@@ -39,15 +39,16 @@ def provide_telescope_sensitivities(dict_, G):
 
 
 def bits(ask="try"):
-    if ask == "None":               return 0   #(0 0 0 0 0 0 0 0)
-    if ask == "gamma-ray":          return 1   #(0 0 0 0 0 0 0 1)
-    if ask == "x-ray":              return 2   #(0 0 0 0 0 0 1 0)
-    if ask == "ultraviolet":        return 4   #(0 0 0 0 0 1 0 0)
-    if ask == "optical":            return 8   #(0 0 0 0 1 0 0 0)
-    if ask == "infrared":           return 16  #(0 0 0 1 0 0 0 0)
-    if ask == "radio":              return 32  #(0 0 1 0 0 0 0 0)
-    if ask == "cosmic-ray":         return 64  #(0 1 0 0 0 0 0 0)
-    if ask == "gravitational-wave": return 128 #(1 0 0 0 0 0 0 0)
+    if ask == "None":               return 0   #(0 0 0 0 0 0 0 0 0)
+    if ask == "gamma-ray":          return 1   #(0 0 0 0 0 0 0 0 1)
+    if ask == "x-ray":              return 2   #(0 0 0 0 0 0 0 1 0)
+    if ask == "ultraviolet":        return 4   #(0 0 0 0 0 0 1 0 0)
+    if ask == "optical":            return 8   #(0 0 0 0 0 1 0 0 0)
+    if ask == "infrared":           return 16  #(0 0 0 0 1 0 0 0 0)
+    if ask == "radio":              return 32  #(0 0 0 1 0 0 0 0 0)
+    if ask == "cosmic-ray":         return 64  #(0 0 1 0 0 0 0 0 0)
+    if ask == "gravitational-wave": return 128 #(0 1 0 0 0 0 0 0 0)
+    if ask == "neutrino":           return 256 #(1 0 0 0 0 0 0 0 0)
     print(f"You have asked for {ask}. Which does not exist. Please check bits() function.")
     os._exit(1)
     
