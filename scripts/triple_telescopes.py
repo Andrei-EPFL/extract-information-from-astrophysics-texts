@@ -66,6 +66,7 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
         dict_observatory         = find_entity(g, EX.observatory,         atel_text, atel_text_upper)
         dict_survey              = find_entity(g, EX.survey,              atel_text, atel_text_upper)
         dict_telescope           = find_entity(g, EX.telescope,           atel_text, atel_text_upper)
+        dict_misctelescope       = find_entity(g, EX.misctelescope,       atel_text, atel_text_upper)
         dict_telescopetype       = find_entity(g, EX.telescopetype,       atel_text, atel_text_upper)
         
         dict_spacetelescope      = find_entity(g, EX.spacetelescope,      atel_text, atel_text_upper)
@@ -80,7 +81,7 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
         atel_tso = []
         type_key = []
         for key in dict_telescope.keys():
-            list_key = dict_institution[key] + dict_spacetelescope[key] + dict_telescope[key] + dict_survey[key] + dict_observatory[key] + dict_radiotelescope[key] + dict_refractingtelescope[key] + dict_instrument[key] + dict_telescopetype[key]
+            list_key = dict_institution[key] + dict_spacetelescope[key] + dict_telescope[key] + dict_survey[key] + dict_observatory[key] + dict_radiotelescope[key] + dict_refractingtelescope[key] + dict_instrument[key] + dict_telescopetype[key] + dict_misctelescope[key]
             atel_tso += list_key
             type_key += [key]*len(list_key)
 

@@ -58,7 +58,7 @@ def detect_telescopes_not_in_ontology(list_):
     for tel_ in set(list_):
         dict_observatory         = find_entity(g, EX.observatory,         tel_.lower(), tel_)
         dict_survey              = find_entity(g, EX.survey,              tel_.lower(), tel_)
-        dict_misctelescope           = find_entity(g, EX.misctelescope,           tel_.lower(), tel_)
+        dict_misctelescope       = find_entity(g, EX.misctelescope,       tel_.lower(), tel_)
         dict_telescope           = find_entity(g, EX.telescope,           tel_.lower(), tel_)
         dict_telescopetype       = find_entity(g, EX.telescopetype,       tel_.lower(), tel_)
         dict_spacetelescope      = find_entity(g, EX.spacetelescope,      tel_.lower(), tel_)
