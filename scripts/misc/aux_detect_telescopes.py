@@ -10,9 +10,38 @@ EX = Namespace("https://odahub.io/ontology#")
 g_label_site = len("http://www.w3.org/2000/01/rdf-schema#label")
 
 
-#ADD: Kepler space telescope
-#ADD: Kepler Campaign 16 field as part of the K2  
-# Extragalactic Survey (KEGS) for Transients (see http://www.mso.anu.edu.au/kegs/)
+def telescope_word_detector(file_atels, outfile):
+
+    df_atels   = pd.read_csv(file_atels)
+    atels_ = df_atels["atelno"].values
+    
+    telescopes_ = []
+    for i, atel_ in enumerate(atels_):
+        atel_text_u = np.array(df_atels["body"][df_atels["atelno"]==atel_].values[0].split(" "))
+        atel_text = np.array(df_atels["body"][df_atels["atelno"]==atel_].values[0].lower().split(" "))
+        
+        tel_pos = np.argwhere(atel_text == "telescope")
+        
+        if len(tel_pos) > 1:
+            # print(atel_text)
+            # print(tel_pos, len(tel_pos))
+            for p_ in tel_pos:
+                # if atel_text[p_[0]-1] == "radio":
+                tt_ = " ".join(list(atel_text_u[p_[0]-5: p_[0]+ 5]))
+                telescopes_.append(tt_)
+
+    
+        if i%2000 == 0:
+            print(i)
+
+        ### ACRONYM FINDER
+        # m = re.findall("\\b[A-Z]{5, 10}\\b", atel_text)
+        # m = re.findall(f"\\b{acr}\\b", atel_text)
+        # m = re.findall(f"\\b([a-z]{1,7})([ -]?)([a-z]{1,7})([ -]?)(telescope)\\b", atel_text)
+   
+
+    np.save(outfile, np.array(telescopes_))
+
 
 def find_entity(g, class_, atel_text, atel_text_upper):
     dict_ = {"label":[], "altLabel":[], "hiddenLabel":[]}
@@ -99,6 +128,8 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
     df_save.to_csv(file_atel_telescopes)
 
 if __name__ == "__main__":
+
+    telescope_word_detector(file_atels):
     
     file_atels           = "../../data/astro_nlp_ner_name_entities.csv"
     file_atel_telescopes = "./test.csv"
