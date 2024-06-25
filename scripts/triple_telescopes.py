@@ -6,13 +6,9 @@ import sys
 
 from rdflib import Graph, Literal, URIRef, Namespace
 from rdflib.namespace import SKOS, DCTERMS, RDF, RDFS
-EX = Namespace("https://odahub.io/ontology#")
+ODA = Namespace("https://odahub.io/ontology#")
 g_label_site = len("http://www.w3.org/2000/01/rdf-schema#label")
 
-
-#ADD: Kepler space telescope
-#ADD: Kepler Campaign 16 field as part of the K2  
-# Extragalactic Survey (KEGS) for Transients (see http://www.mso.anu.edu.au/kegs/)
 
 def find_entity(g, class_, atel_text, atel_text_upper):
     dict_ = {"label":[], "altLabel":[], "hiddenLabel":[]}
@@ -24,8 +20,8 @@ def find_entity(g, class_, atel_text, atel_text_upper):
             result = re.search("\\b(" + label_telescope.lower() + ")\\b", atel_text)
             if result:
                 exists_label_telescope = 1
-                val_ = result.group(0)
-                add_ = val_[len(label_telescope):]
+                # val_ = result.group(0)
+                # add_ = val_[len(label_telescope):]
                 dict_["label"].append(label_telescope)
 
         exists_altlabel_telescope = 0
@@ -35,7 +31,7 @@ def find_entity(g, class_, atel_text, atel_text_upper):
                 result = re.search("\\b(" + altlabel_telescope + ")\\b", atel_text_upper)
                 if result:
                     exists_altlabel_telescope = 1
-                    val_ = result.group(0)
+                    # val_ = result.group(0)
                     dict_["altLabel"].append(altlabel_telescope)
 
             if exists_altlabel_telescope == 0:
@@ -43,7 +39,7 @@ def find_entity(g, class_, atel_text, atel_text_upper):
 
                     result = re.search("\\b" + hiddenlabel_telescope.lower() + "\\b", atel_text)
                     if result:
-                        val_ = result.group(0)
+                        # val_ = result.group(0)
                         dict_["hiddenLabel"].append(hiddenlabel_telescope)
 
     return dict_
@@ -53,30 +49,32 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
     g.parse("/home/jovyan/work/rule-based-source-and-telescope-detector/data/public_ontologies/telescope_observatory_survey.ttl", format="n3")
     
     df_atels   = pd.read_csv(file_atels)
-    # atels_ = df_atels["number"].values
     atels_ = df_atels["atelno"].values
     
     exists_df_save = 0
     for i, atel_ in enumerate(atels_):
-        # print(f"{i}/{len(atels_)}")
-        # atel_text_upper = df_atels["Text processed"][df_atels["number"]==atel_].values[0]
         atel_text_upper = df_atels["body"][df_atels["atelno"]==atel_].values[0]
         atel_text = atel_text_upper.lower()
         
-        dict_observatory         = find_entity(g, EX.observatory,         atel_text, atel_text_upper)
-        dict_survey              = find_entity(g, EX.survey,              atel_text, atel_text_upper)
-        dict_telescope           = find_entity(g, EX.telescope,           atel_text, atel_text_upper)
-        dict_misctelescope       = find_entity(g, EX.misctelescope,       atel_text, atel_text_upper)
-        dict_telescopetype       = find_entity(g, EX.telescopetype,       atel_text, atel_text_upper)
+        dict_observatory         = find_entity(g, ODA.observatory,         atel_text, atel_text_upper)
+        dict_survey              = find_entity(g, ODA.survey,              atel_text, atel_text_upper)
+        dict_telescope           = find_entity(g, ODA.telescope,           atel_text, atel_text_upper)
+        dict_misctelescope       = find_entity(g, ODA.misctelescope,       atel_text, atel_text_upper)
+        dict_telescopetype       = find_entity(g, ODA.telescopetype,       atel_text, atel_text_upper)
         
-        dict_spacetelescope      = find_entity(g, EX.spacetelescope,      atel_text, atel_text_upper)
-        dict_refractingtelescope = find_entity(g, EX.refractingtelescope, atel_text, atel_text_upper)
-        dict_radiotelescope      = find_entity(g, EX.radiotelescope,      atel_text, atel_text_upper)
+        dict_spacetelescope      = find_entity(g, ODA.spacetelescope,      atel_text, atel_text_upper)
+        dict_instrument          = find_entity(g, ODA.instrument,          atel_text, atel_text_upper)
+        dict_institution         = find_entity(g, ODA.institution,         atel_text, atel_text_upper)
+        dict_radiotelescope      = find_entity(g, ODA.radiotelescope,      atel_text, atel_text_upper)
+        dict_refractingtelescope = find_entity(g, ODA.refractingtelescope, atel_text, atel_text_upper)
         
-        dict_institution         = find_entity(g, EX.institution,         atel_text, atel_text_upper)
-        dict_instrument          = find_entity(g, EX.instrument,          atel_text, atel_text_upper)
-        
-        # print(dict_telescope, dict_survey, dict_observatory)
+        result = re.search("\\bradio telescope\\b",   atel_text)
+        if result:
+            dict_radiotelescope["label"].append("radio telescope")
+        else:
+            result = re.search("\\bradio observatory\\b", atel_text)
+            if result:
+                dict_radiotelescope["label"].append("radio observatory")
 
         atel_tso = []
         type_key = []
