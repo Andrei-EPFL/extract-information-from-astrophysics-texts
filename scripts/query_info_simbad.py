@@ -18,7 +18,7 @@ def correct_names_simbad(infile, outfile):
         dict_complete = {}
         
     for i, name in enumerate(df_raw_names["Sources"]):
-        if os.path.isfile(outfile) and name in dict_complete.keys():
+        if os.path.isfile(outfile) and name in dict_complete.keys() and dict_complete[name]["MAIN_ID"] == None:
             continue
 
         print(i)
