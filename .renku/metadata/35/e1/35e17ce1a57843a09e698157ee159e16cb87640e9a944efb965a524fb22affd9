@@ -257,6 +257,68 @@
           {
             "@renku_data_type": "builtins.tuple",
             "@renku_data_value": [
+              "/activities/2fdcbf9532f140768a723653037ea02c:/activities/08dbc75b069243f48536dbd39da0a4bf",
+              "downstream"
+            ]
+          },
+          {
+            "@renku_data_type": "BTrees.OOBTree.OOTreeSet",
+            "@renku_data_value": {
+              "@renku_data_type": "builtins.tuple",
+              "@renku_data_value": [
+                {
+                  "@renku_data_type": "builtins.tuple",
+                  "@renku_data_value": [
+                    {
+                      "@renku_data_type": "builtins.tuple",
+                      "@renku_data_value": [
+                        {
+                          "@renku_data_type": "builtins.tuple",
+                          "@renku_data_value": [
+                            "/activities/08dbc75b069243f48536dbd39da0a4bf"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "@renku_data_type": "builtins.tuple",
+            "@renku_data_value": [
+              "/activities/2fdcbf9532f140768a723653037ea02c:/activities/08dbc75b069243f48536dbd39da0a4bf",
+              "upstream"
+            ]
+          },
+          {
+            "@renku_data_type": "BTrees.OOBTree.OOTreeSet",
+            "@renku_data_value": {
+              "@renku_data_type": "builtins.tuple",
+              "@renku_data_value": [
+                {
+                  "@renku_data_type": "builtins.tuple",
+                  "@renku_data_value": [
+                    {
+                      "@renku_data_type": "builtins.tuple",
+                      "@renku_data_value": [
+                        {
+                          "@renku_data_type": "builtins.tuple",
+                          "@renku_data_value": [
+                            "/activities/2fdcbf9532f140768a723653037ea02c"
+                          ]
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          },
+          {
+            "@renku_data_type": "builtins.tuple",
+            "@renku_data_value": [
               "/activities/2fdcbf9532f140768a723653037ea02c:/activities/1ccdbb05b62c4850bdbeb31e4e93790a",
               "downstream"
             ]
