@@ -71,7 +71,7 @@ def find_sensitivity(bit_integer):
     list_b    = []
     list_b_12 = []
     
-    colors = ['gravitational-wave', 'radio', 'ultraviolet', 'optical', 'gamma-ray', 'infrared', 'x-ray', 'cosmic-ray']
+    colors = ['gravitational-wave', 'radio', 'ultraviolet', 'optical', 'gamma-ray', 'infrared', 'x-ray', 'cosmic-ray', 'neutrino']
 
     for sens in colors:
         bit_ = bits(ask=sens)
