@@ -1,0 +1,182 @@
+import pandas as pd
+import numpy as np
+import json
+import re
+import sys
+
+## To add:
+## [hb89]0234+285 also known as BZQJ0237+2848, (ATEL12321)
+#DES17E1ckd
+
+def create_pattern_list():
+    pattern_list_ra     = []
+    pattern_list_dec    = []
+    pattern_list_ra_dec = []
+    pattern_list_table  = []
+    ra_text  = "r(\\.|)a(\\.|\\:|)"
+    dec_text = "dec(l|)(\\.|)"
+    
+    # pattern_list += [f"\({ra_text}\\b"]
+    # pattern_list += [f"\({dec_}\\b"]
+    # pattern_list += [f"\\b{ra_text}\\b"]
+    # pattern_list += [f"\\b{dec_}\\b"]
+    units_minutes = "(\\'|m)"
+    units_seconds = '(\\"|s)'
+    
+    units_dec_min = "\\'m"
+    units_dec_sec = '\\"s'
+    units_dec_deg = "do"
+    degree_ = "((deg)|d|)"
+    assignment_char = "(( |)(=|\\:)( |))"
+    ra_value = "([0-9\\.\\:\\shms]{2,})"
+    dec_value = f"(\\+|-|)([0-9\\.\\:\\s{units_dec_min}{units_dec_sec}{units_dec_deg}]{{2,}})"
+    
+    
+    pattern_list_ra_dec += [f"\\b({ra_text} {ra_value}(, | |; |,|;){dec_text} {dec_value})\\b"]
+    pattern_list_ra  += [f"\\b({ra_text}{assignment_char}{ra_value} *?{degree_})\\b"]
+    pattern_list_dec += [f"\\b({dec_text}{assignment_char}{dec_value} *?{degree_})|({dec_text}{assignment_char}(\\+|-|)([0-9]{{1,2}}(d|(deg))[0-9]{{1,2}}{units_minutes}[0-9]{{1,2}}(\\.|)[0-9]{{0,}}{units_seconds}))\\b"]
+
+    pattern_list_ra_dec  += [f"\\b({ra_text}{assignment_char}{ra_value} *?{degree_})( )({dec_text}{assignment_char}{dec_value} *?{degree_})\\b"]
+
+    pattern_list_ra  += [f"({ra_text}( |)\((((j|)2000(.0|))|(deg))\){assignment_char}{ra_value} *?{degree_})"]
+    pattern_list_dec += [f"({dec_text}( |)\((((j|)2000(.0|))|(deg))\){assignment_char}{dec_value} *?{degree_})"]
+            
+    ra_n    = "(\\d{1,3}(\\.|)\\d{0,})"
+    dec_n   = "(\\+|-|)(\\d{1,2}(\\.|)\\d{0,})"
+    ra_dec = f"({ra_text},( |){dec_text})"
+
+    
+    pattern_list_ra_dec += [f"\\b{ra_dec}{assignment_char}({ra_n}( |){degree_}( |)(,|)( |){dec_n}( |){degree_})\\b"]    
+    pattern_list_ra_dec += [f"\({ra_dec}\){assignment_char}\({ra_n}( |){degree_}( |)(,|)( |){dec_n}( |){degree_}\)"]
+
+    pattern_list_ra_dec += [f"\\b{ra_dec}{assignment_char}{ra_value}( |)(,|)( |){dec_value}\\b"]
+    pattern_list_ra_dec += [f"\({ra_dec}\){assignment_char}(\(|){ra_value}( |)(,|)( |){dec_value}(\)|)"]
+    
+    # ((( |)(,|\\|)( |))|( |))
+    
+    pattern_list_table += [f"([0-9]{{1,2}}(\\:)[0-9]{{1,2}}(\\:)[0-9]{{1,2}}(\\.|)[0-9]{{0,}})((( |)(,|\\|)( |))|( ))(\\+|-|)([0-9]{{1,2}}(\\:)[0-9]{{1,2}}(\\:)[0-9]{{1,2}}(\\.|)[0-9]{{0,}})"]
+    pattern_list_table += [f"([0-9]{{1,2}}( )[0-9]{{1,2}}( )[0-9]{{1,2}}(\\.|)[0-9]{{0,}})((( |)(,|\\|)( |))|( ))(\\+|-|)([0-9]{{1,2}}( )[0-9]{{1,2}}( )[0-9]{{1,2}}(\\.|)[0-9]{{0,}})"]
+    pattern_list_table += [f"([0-9]{{1,2}}(h)[0-9]{{1,2}}{units_minutes}[0-9]{{1,2}}(\\.|)[0-9]{{0,}}{units_seconds})((( |)(,|\\|)( |))|( ))(\\+|-|)([0-9]{{1,2}}(d|(deg))[0-9]{{1,2}}{units_minutes}[0-9]{{1,2}}(\\.|)[0-9]{{0,}}{units_seconds})"]
+
+    ###less common
+    pattern_list_ra_dec += [f"\(j2000 {ra_dec}\){assignment_char}\({ra_n}( |)(,|)( |){dec_n}\)( |){degree_}"]
+    pattern_list_ra_dec += [f"\({ra_dec}( |)2000\){assignment_char}(\(|){ra_value}( |)(,|)( |){dec_value}(\)|)"]
+    pattern_list_ra_dec += [f"\({ra_dec} {ra_value}( |)(,)( |){dec_value}\)"]
+    
+    pattern_list_ra  += [f"\\b({ra_text}-2000{assignment_char}{ra_value})\\b"]
+    pattern_list_dec += [f"\\b({dec_text}-2000{assignment_char}{dec_value})\\b"]
+#     #Dec-2000: +20deg 00' 24.7''
+    # pattern_list += [f"({ra_text}( |)\(2000\){assignment_char}{ra_value})"]
+    # pattern_list += [f"({dec_text}( |)\(2000\){assignment_char}{dec_value})"]
+
+    pattern_list_ra_dec += [f"({ra_text}( |)\(j2000\) {ra_value}), ({dec_text}( |)\(j2000\) {dec_value})"]
+
+    pattern_list_ra_dec += [f"({ra_text}(\\/|,|, ){dec_text}( |)(\((j|)2000\)|){assignment_char}{ra_value}( |,|, ){dec_value})"]
+    
+    pattern_list_ra_dec += [f"({ra_text}( and ){dec_text} {ra_value}( and ){dec_value})"]
+    
+    ###too general
+    # pattern_list += ["\\b((\\d{1,3}(\\.)\\d{2,})( )(\\+|-)(\\d{1,2}(\\.)\\d{2,}))\\b"]    
+    
+    
+    # l, b
+    # pattern_list += ["\\b(l,[ ]{0,}b[ ]{0,}=[ ]{0,}(\\d{1,3}\\.\\d{1,})[ ]{0,}(deg)(,|)[ ]{0,}(\\+|-|)(\\d{1,2}\\.\\d{1,})[ ]{0,}(deg))\\b"]
+    # pattern_list += ["\((l,[ ]{0,}b\)[ ]{0,}=[ ]{0,}\((\\d{1,3}\\.\\d{1,})[ ]{0,}(deg)(,|)[ ]{0,}(\\+|-|)(\\d{1,2}\\.\\d{1,})[ ]{0,}(deg))\)"]
+    
+    #RA, Dec = 267.410 deg, -28.358 deg, J2000
+    #RA,Dec = 03:33:18.8 +37:18:11 (J2000) 
+    # R.A., Dec. = 274.605, -24.542 deg (J2000
+    #ra, dec = 01 36 18 +66 10 36 (J2000)
+    
+    #RA,Dec(2000): 114.52 (+2.82d -2.50d); +15.56(+1.81 -1.39)  ATel #15098
+    return pattern_list_ra_dec, pattern_list_ra, pattern_list_dec, pattern_list_table
+
+
+#CFHT-COVET (Coma and Virgo Exploration for Transients)  COVET-090218A|
+
+def rule_based_ra_dec_detector(file_atels, file_atel_sources):
+    pattern_list_ra_dec, pattern_list_ra, pattern_list_dec, pattern_list_table = create_pattern_list()
+
+    df_atels   = pd.read_csv(file_atels)
+    atels_ = df_atels["atelno"].values
+    all_ra_dec = []
+    counter = 0
+    for i, atel_ in enumerate(atels_):
+        atel_text = df_atels["body"][df_atels["atelno"]==atel_].values[0]
+        atel_text = " ".join(atel_text.split()).replace("Â°", "o").replace("Âº", "o").replace("−","-")
+        
+        dict_data = {}
+
+        start_list = []
+        end_list = []
+        span_list = []
+        atel_ra_dec = []
+        for pattern_ in pattern_list_ra_dec + pattern_list_table: # 
+            for m in re.finditer(pattern_, atel_text.lower()):
+                pos_ = m.group(0)#.replace(" ",":").replace(":=:", "=").replace(":=", "=").replace("=:", "=")
+                all_ra_dec.append(pos_)
+                atel_ra_dec.append(pos_)
+                start, end = m.span()
+                span = atel_text[start: end]
+                start_list.append(start)
+                end_list.append(end)
+                span_list.append(span)
+                
+        atel_ra = []
+        atel_dec = []
+
+        if len(atel_ra_dec) == 0:
+            for pattern_ in pattern_list_ra:
+                for m in re.finditer(pattern_, atel_text.lower()):
+                    pos_ = m.group(0)#.replace(" ",":").replace(":=:", "=").replace(":=", "=").replace("=:", "=")
+                    atel_ra.append(pos_)
+                    all_ra_dec.append(pos_)
+                    start, end = m.span()
+                    span = atel_text[start: end]
+                    start_list.append(start)
+                    end_list.append(end)
+                    span_list.append(span)
+
+            for pattern_ in pattern_list_dec:
+                for m in re.finditer(pattern_, atel_text.lower()):
+                    pos_ = m.group(0)#.replace(" ",":").replace(":=:", "=").replace(":=", "=").replace("=:", "=")
+                    atel_dec.append(pos_)
+                    all_ra_dec.append(pos_)
+                    start, end = m.span()
+                    span = atel_text[start: end]
+                    start_list.append(start)
+                    end_list.append(end)
+                    span_list.append(span)
+                    
+        if len(atel_ra) != len(atel_dec):
+            print(atel_, len(atel_ra_dec), len(atel_ra), len(atel_dec))
+        
+        ra_dec_data = atel_ra_dec + atel_ra + atel_dec
+        dict_data = {"ATELNO": [atel_] * len(ra_dec_data), "Sources": ra_dec_data, "Start": start_list, "End": end_list, "Value": span_list}
+        
+                
+    
+        if len(ra_dec_data) != 0:
+            df_data = pd.DataFrame(dict_data)
+
+            if counter == 0:
+                df_save = df_data
+                counter += 1
+            else:
+                df_save = pd.concat([df_save, df_data], ignore_index=True)
+                counter += 1
+
+    if len(all_ra_dec) != 0:
+        df_save.to_csv(file_atel_sources)
+
+    print(len(all_ra_dec))
+
+
+
+if __name__ == "__main__":
+    
+    file_atels   = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels.csv"
+    # file_atels             = sys.argv[1]
+    file_atel_sources      = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_RA_DEC_POSITIONS.csv"
+    # file_atel_sources      = sys.argv[2]
+    rule_based_ra_dec_detector(file_atels, file_atel_sources)
