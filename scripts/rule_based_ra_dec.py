@@ -131,7 +131,7 @@ def rule_based_ra_dec_detector(file_atels, file_atel_sources):
     counter = 0
     for i, atel_ in enumerate(atels_):
         atel_text = df_atels["body"][df_atels["atelno"]==atel_].values[0]
-        atel_text = " ".join(atel_text.split()).replace("Â°", "o").replace("Âº", "o").replace("−","-")
+        atel_text = " ".join(atel_text.split()).replace("Â°", "o").replace("Âº", "o").replace("−","-").replace('°', "o")
         
         dict_data = {}
 
@@ -199,11 +199,63 @@ def rule_based_ra_dec_detector(file_atels, file_atel_sources):
 
     print(len(all_ra_dec))
 
+def clean_catalogue(file_atels, file_atel_sources, clean_output):
+    df = pd.read_csv(file_atel_sources)
+    df_atels = pd.read_csv(file_atels)
+    atels, c = np.unique(df["ATELNO"].values, return_counts=True)
+    df.drop_duplicates(inplace=True)
 
+    for a_n, atel_ in enumerate(atels):
+        dict_data = {"Value": [], "ATELNO": [], "Start": [], "End": []}
+        text_ = df_atels["body"][df_atels["atelno"]==atel_].values[0]
+        text_ = " ".join(text_.split()).replace("Â°", "o").replace("Âº", "o").replace("−","-").replace('°', "o")
+        df_tmp1 = df[df["ATELNO"] == atel_]
+        df_tmp0 = df_tmp1.drop(["Sources"], axis=1)
+        if len(df_tmp0) > 1:
+            df_tmp = df_tmp0.sort_values("Start")
+            start_ = df_tmp["Start"].values
+            end_ = df_tmp["End"].values
+            # print(df_tmp)
+            for i in range(1, len(start_)):
+                if start_[i] <= end_[i-1]:
+                    # print(atel_)
+                    start_[i] = start_[i-1]
+                    max_ = max(end_[i-1], end_[i])
+                    end_[i-1], end_[i] = max_, max_
+                    end_[i-1] = -1
+                    start_[i-1] = -1
+
+            for s_i, e_i in zip(start_, end_):
+                if s_i != -1:
+                    dict_data["ATELNO"]   += [atel_]
+                    dict_data["Start"]    += [s_i]
+                    dict_data["End"]      += [e_i]
+                    dict_data["Value"] += [text_[s_i: e_i]]
+                    # print(dict_data)
+            df_data = pd.DataFrame(dict_data)
+            df_data.drop_duplicates(inplace=True)
+            # df_data.dropna(inplace=True)        
+        else:
+            df_data = df_tmp0
+
+
+
+        if a_n == 0:
+            df_save = df_data
+        else:
+            df_save = pd.concat([df_save, df_data], ignore_index=True)
+
+    # df_save = df_save[df_save.Start != -1]
+
+    df_save.to_csv(clean_output, index=False)
+    
 if __name__ == "__main__":
     
     file_atels   = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels.csv"
-    # file_atels             = sys.argv[1]
     file_atel_sources      = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_RA_DEC_POSITIONS.csv"
-    # file_atel_sources      = sys.argv[2]
+    
+    clean_output = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_RA_DEC_POSITIONS_CLEAN.csv"
+    
     rule_based_ra_dec_detector(file_atels, file_atel_sources)
+
+    clean_catalogue(file_atels, file_atel_sources, clean_output)
