@@ -40,10 +40,9 @@ def create_spacy_training_validation_datasets(file_atels, file_atel_ra_dec):
     df_atels   = pd.read_csv(file_atels)
     df         = pd.read_csv(file_atel_sources)
     
-    atels_ = set(np.unique(df_atels["atelno"]))
+    atels_ = set(np.unique(df["ATELNO"]))
     print(f"There are {len(atels_)} atels")
-    
-    atels_train = set(random.sample(atels_, 9000))
+    atels_train = set(random.sample(atels_, 5000))
     atels_val   = atels_ - atels_train
     with open("/home/jovyan/work/rule-based-source-and-telescope-detector/data/spacy/validation_atels.dat", "wb") as fp:
         pickle.dump(atels_val, fp)
@@ -59,6 +58,6 @@ if __name__ == "__main__":
     
     file_atels   = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/Processed_Atels.csv"
     # file_atels             = sys.argv[1]
-    file_atel_sources      = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_RA_DEC_POSITIONS.csv"
+    file_atel_sources      = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/ATEL_RA_DEC_POSITIONS_CLEAN.csv"
     # file_atel_sources      = sys.argv[2]
     create_spacy_training_validation_datasets(file_atels, file_atel_sources)
