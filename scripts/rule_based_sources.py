@@ -127,7 +127,7 @@ def rule_based_source_detector(file_atels, file_atel_sources, file_allunique_sou
             atel_sources = list(set(atel_sources))
             if "at2018xyz" in atel_sources:
                 atel_sources.remove("at2018xyz")
-            if "asassn18xx" in atel_sources:
+            if "asassn-18xx" in atel_sources:
                 atel_sources.remove("asassn18xx")
             
             if len(atel_sources) != 0:
@@ -150,7 +150,7 @@ def rule_based_source_detector(file_atels, file_atel_sources, file_allunique_sou
 
         if "at2018xyz" in all_sources:
             all_sources.remove("at2018xyz")
-        if "asassn18xx" in all_sources:
+        if "asassn-18xx" in all_sources:
             all_sources.remove("asassn18xx")
 
         print(len(all_sources))
