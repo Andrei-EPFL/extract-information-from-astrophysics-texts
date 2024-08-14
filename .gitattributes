@@ -332,3 +332,8 @@ data/ATEL_RA_DEC_PHRASE_POSITIONS_CLEAN.csv filter=lfs diff=lfs merge=lfs -text
 data/huggingface_dataset_atels_ra_dec_TRAIN_5500_BERT.json filter=lfs diff=lfs merge=lfs -text
 data/huggingface_dataset_atels_ra_dec_VALIDATION_1544_BERT.json filter=lfs diff=lfs merge=lfs -text
 data/huggingface_dataset_atels_ra_dec_phrase_TRAIN_5500_astroBERT.json filter=lfs diff=lfs merge=lfs -text
+data/spacy/spacy_ra_dec_source_names_phrase_TRAIN_30000.spacy filter=lfs diff=lfs merge=lfs -text
+data/spacy/spacy_ra_dec_source_names_phrase_VALIDATION_13176.spacy filter=lfs diff=lfs merge=lfs -text
+data/ATEL_TELESCOPES_TRIPLE_NEW.csv filter=lfs diff=lfs merge=lfs -text
+data/gcn.csv filter=lfs diff=lfs merge=lfs -text
+data/GCN_TELESCOPES_TRIPLE.csv filter=lfs diff=lfs merge=lfs -text
