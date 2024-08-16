@@ -34,13 +34,14 @@ def clean_telescope_detector(file_atel_telescopes, output_):
     df_tel = pd.read_csv(file_atel_telescopes)
     
     uri_list = []
-
+    atels_ = []
     for i in range(0, len(df_tel)):
         df_i = df_tel.iloc[[i]]
 
         label_type = df_i["LabelType"].values[0]
         telescope  = df_i["Telescopes"].values[0]
-        
+        val_ = int(df_i["ATELNO"].values[0])
+        atels_.append(f"GCN #{val_}")
         uri_list1 = return_uri(g, label_type, telescope)
         uri_list += uri_list1
         # print(i, len(df_tel))
@@ -50,7 +51,7 @@ def clean_telescope_detector(file_atel_telescopes, output_):
 
     print(len(df_tel), len(uri_list))
 
-    dict_data = {"ATELNO": list(df_tel["ATELNO"].values), "Telescopes": list(df_tel["Telescopes"].values), "LabelType": list(df_tel["LabelType"].values), "URI": uri_list}
+    dict_data = {"ATELNO": atels_, "Telescopes": list(df_tel["Telescopes"].values), "LabelType": list(df_tel["LabelType"].values), "URI": uri_list}
     df_data = pd.DataFrame(dict_data)
     df_data.to_csv(output_)
     
