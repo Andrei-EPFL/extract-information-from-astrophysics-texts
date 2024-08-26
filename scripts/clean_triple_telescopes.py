@@ -40,8 +40,14 @@ def clean_telescope_detector(file_atel_telescopes, output_):
 
         label_type = df_i["LabelType"].values[0]
         telescope  = df_i["Telescopes"].values[0]
-        val_ = int(df_i["ATELNO"].values[0])
-        atels_.append(f"GCN #{val_}")
+        try:
+            val_ = int(df_i["ATELNO"].values[0])
+            atels_.append(f"GCN #{val_}")
+        except ValueError:
+            atels_.append(df_i["ATELNO"].values[0])
+            pass  # it was a string, not an int.
+
+        
         uri_list1 = return_uri(g, label_type, telescope)
         uri_list += uri_list1
         # print(i, len(df_tel))

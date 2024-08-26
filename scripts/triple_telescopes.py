@@ -49,7 +49,9 @@ def rule_based_telescope_detector(file_atels, file_atel_telescopes):
     g.parse("/home/jovyan/work/rule-based-source-and-telescope-detector/data/public_ontologies/telescope_observatory_survey.ttl", format="n3")
     
     df_atels   = pd.read_csv(file_atels)
-    # df_atels.rename(columns={"number":"atelno"}, inplace=True)
+    
+    if "number" in df_atels.columns:
+        df_atels.rename(columns={"number":"atelno"}, inplace=True)
     atels_ = df_atels["atelno"].values
     
     exists_df_save = 0
