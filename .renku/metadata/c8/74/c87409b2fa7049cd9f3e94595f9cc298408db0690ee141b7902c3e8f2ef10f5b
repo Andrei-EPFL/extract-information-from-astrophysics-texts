@@ -6500,6 +6500,23 @@
               }
             }
           },
+          "/activities/ad691937d59444bd823aada2eb4fc9d6:/activities/e6a4c2ccc9e84ff2a134e0ca6bcebe8d",
+          {
+            "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",
+            "@renku_data_value": {
+              "downstream": {
+                "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                "@renku_oid": "11317f1852215b3c4dfcb6ff1fd89242f8d6b542efae0f4e865f53a290290b6c",
+                "@renku_reference": true
+              },
+              "id": "/activities/ad691937d59444bd823aada2eb4fc9d6:/activities/e6a4c2ccc9e84ff2a134e0ca6bcebe8d",
+              "upstream": {
+                "@renku_data_type": "renku.domain_model.provenance.activity.Activity",
+                "@renku_oid": "d5ff4012b59f5a241cc301ba505fed9f529d32294b474ec1f238725fce5861a6",
+                "@renku_reference": true
+              }
+            }
+          },
           "/activities/b6ebf1de908343799dceabd5c72c2efd:/activities/1c9cace991cc43bb9e20117331121273",
           {
             "@renku_data_type": "renku.infrastructure.gateway.database_gateway.ActivityDownstreamRelation",

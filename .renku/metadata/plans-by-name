@@ -108,6 +108,24 @@
                     "@renku_oid": "aaf552cf2f24397c558be19061812a6698dfadadbd1a2b85f360c5a4aaed2b01",
                     "@renku_reference": true
                   },
+                  "select-telescopes-gcn",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFileCompositePlan",
+                    "@renku_oid": "9c101c7aee282f917cb20e31af8f55d90490f8caabcc855f633ce2674a191a61",
+                    "@renku_reference": true
+                  },
+                  "select-telescopes-gcn.step-one",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "e0e99bc04349caf94771b709563ca946ee06c6b2648d66b0ce418c13c26b1f53",
+                    "@renku_reference": true
+                  },
+                  "select-telescopes-gcn.step-two",
+                  {
+                    "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
+                    "@renku_oid": "5192a32f8dd48c5872b66ac77bcde7fdc7dcac95f410109351f3040de084c622",
+                    "@renku_reference": true
+                  },
                   "select-telescopes.step-four",
                   {
                     "@renku_data_type": "renku.domain_model.workflow.workflow_file.WorkflowFilePlan",
