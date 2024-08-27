@@ -126,10 +126,10 @@ def rule_based_source_detector(file_atels, file_atel_sources, file_allunique_sou
         
         if len(atel_sources) != 0:
             atel_sources = list(set(atel_sources))
-            if "at2018xyz" in atel_sources:
-                atel_sources.remove("at2018xyz")
-            if "asassn-18xx" in atel_sources:
-                atel_sources.remove("asassn18xx")
+            # if "at2018xyz" in atel_sources:
+            #     atel_sources.remove("at2018xyz")
+            # if "asassn-18xx" in atel_sources:
+            #     atel_sources.remove("asassn18xx")
             
             if len(atel_sources) != 0:
                 dict_data = {"ATELNO": [atel_] * len(atel_sources), "Sources": atel_sources}
@@ -149,10 +149,10 @@ def rule_based_source_detector(file_atels, file_atel_sources, file_allunique_sou
         all_sources_low = list(set(all_sources_low))
         print(len(all_sources), len(all_sources_low))
 
-        if "at2018xyz" in all_sources:
-            all_sources.remove("at2018xyz")
-        if "asassn-18xx" in all_sources:
-            all_sources.remove("asassn18xx")
+        # if "at2018xyz" in all_sources:
+        #     all_sources.remove("at2018xyz")
+        # if "asassn-18xx" in all_sources:
+        #     all_sources.remove("asassn18xx")
 
         print(len(all_sources))
 
@@ -170,4 +170,3 @@ if __name__ == "__main__":
     # file_allunique_sources = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/list_all_unique_sources.csv"
     file_allunique_sources = sys.argv[3]
     rule_based_source_detector(file_atels, file_atel_sources, file_allunique_sources)
-
