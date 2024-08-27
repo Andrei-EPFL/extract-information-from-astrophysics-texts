@@ -53,14 +53,14 @@ steps:
       - my-script:
           path: scripts/add_info_sources.py
       - atel-sources:
-          path: data/ATEL_SOURCES.csv
+          path: data/GCN_SOURCES.csv
       - dictionary-sources:
           path: data/dictionary_names_otypes.json
     outputs:
       - atel-sources-complete:
-          path: data/ATEL_SOURCES_MAIN_ID_OTYPE.csv
+          path: data/GCN_SOURCES_MAIN_ID_OTYPE.csv
       - atel-sources-null:
-          path: data/ATEL_SOURCES_MAIN_ID_NULL_OTYPE.csv
+          path: data/GCN_SOURCES_MAIN_ID_NULL_OTYPE.csv
             
   # === Adding more steps ===
   # You can add as many steps as you want to your workflow by copy and pasting the step template above
