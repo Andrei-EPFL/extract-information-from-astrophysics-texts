@@ -90,7 +90,8 @@ def rule_based_source_detector(file_atels, file_atel_sources, file_allunique_sou
     pattern_list, pattern_list_low = create_pattern_list()
     
     df_atels   = pd.read_csv(file_atels)
-    # atels_ = df_atels["number"].values
+    if "number" in df_atels.columns:
+        df_atels.rename(columns={"number":"atelno"}, inplace=True)
     atels_ = df_atels["atelno"].values
     all_sources = []
     all_sources_low = []
