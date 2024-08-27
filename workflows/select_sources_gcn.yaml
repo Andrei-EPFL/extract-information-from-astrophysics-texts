@@ -11,7 +11,7 @@
 # To learn much more about what you can do with the Renku Workflow File, see our docs:
 # https://renku.readthedocs.io/en/stable/topic-guides/workflows/workflow-file.html
 
-name: select-sources
+name: select-sources-gcn
 steps:
   step-one:
     command: python $my-script $input-data $atel-sources $unique-sources
@@ -25,42 +25,7 @@ steps:
           path: data/GCN_SOURCES.csv
       - unique-sources:
           path: data/list_all_unique_sources_gcn.csv
-  step-two:
-    command: python $my-script $unique-sources $dictionary-sources
-    inputs:
-      - my-script:
-          path: scripts/query_info_simbad.py
-      - unique-sources:
-          path: data/list_all_unique_sources_gcn.csv
-    outputs:
-      - dictionary-sources:
-          path: data/dictionary_query_sources_simbad.json
-  step-three:
-    command: python $my-script $dictionary-simbad $dictionary-tns $dictionary-sources
-    inputs:
-      - my-script:
-          path: scripts/combine_simbad_tns_dictionaries.py
-      - dictionary-simbad:
-          path: data/dictionary_query_sources_simbad.json
-      - dictionary-tns:
-          path: data/dictionary_query_sources_tns.json
-    outputs:
-      - dictionary-sources:
-          path: data/dictionary_names_otypes.json
-  step-four:
-    command: python $my-script $atel-sources $dictionary-sources $atel-sources-complete $atel-sources-null
-    inputs:
-      - my-script:
-          path: scripts/add_info_sources.py
-      - atel-sources:
-          path: data/GCN_SOURCES.csv
-      - dictionary-sources:
-          path: data/dictionary_names_otypes.json
-    outputs:
-      - atel-sources-complete:
-          path: data/GCN_SOURCES_MAIN_ID_OTYPE.csv
-      - atel-sources-null:
-          path: data/GCN_SOURCES_MAIN_ID_NULL_OTYPE.csv
+
             
   # === Adding more steps ===
   # You can add as many steps as you want to your workflow by copy and pasting the step template above
