@@ -13,6 +13,18 @@
 
 name: select-sources
 steps:
+  step-zero:
+    command: python $my-script $input-data $atel-sources $unique-sources
+    inputs:
+      - my-script:
+          path: scripts/rule_based_sources.py
+      - input-data:
+          path: data/gcn.csv
+    outputs:
+      - atel-sources:
+          path: data/GCN_SOURCES.csv
+      - unique-sources:
+          path: data/list_all_unique_sources_gcn.csv
   step-one:
     command: python $my-script $input-data $atel-sources $unique-sources
     inputs:
