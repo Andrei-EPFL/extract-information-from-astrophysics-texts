@@ -38,12 +38,14 @@ steps:
       - unique-sources:
           path: data/list_all_unique_sources.csv
   step-two:
-    command: python $my-script $unique-sources $dictionary-sources
+    command: python $my-script $unique-sources $unique-sources-gcn $dictionary-sources
     inputs:
       - my-script:
           path: scripts/query_info_simbad.py
       - unique-sources:
           path: data/list_all_unique_sources.csv
+      - unique-sources-gcn:
+          path: data/list_all_unique_sources_gcn.csv
     outputs:
       - dictionary-sources:
           path: data/dictionary_query_sources_simbad.json
