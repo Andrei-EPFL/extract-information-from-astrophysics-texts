@@ -7,8 +7,9 @@ import os
 from astroquery.simbad import Simbad
 
 
-def correct_names_simbad(infile, outfile, reffile):
-    df_raw_names = pd.read_csv(infile)
+def correct_names_simbad(infile, infile_gcn, outfile, reffile):
+    df_raw_names     = pd.read_csv(infile)
+    df_raw_names_gcn = pd.read_csv(infile_gcn)
     Simbad.remove_votable_fields("coordinates")
     Simbad.add_votable_fields("otypes")
     
@@ -18,10 +19,17 @@ def correct_names_simbad(infile, outfile, reffile):
     else:
         dict_complete = {}
     
-    dict_new = {}
+    print(df_raw_names)
+    print(df_raw_names_gcn)
+    raw_atel = df_raw_names["Sources"].apply(str).apply(lambda x: x.encode('ascii','replace')).apply(lambda x: x.decode('ascii'))
+    raw_gcn  = df_raw_names_gcn["Sources"].apply(str).apply(lambda x: x.encode('ascii','replace')).apply(lambda x: x.decode('ascii'))
+    
+    raw_names = set(list(raw_atel.values) + list(raw_gcn.values))
+    print(len(raw_names))
+    
     check_sources = []
     counter = 0
-    for i, name in enumerate(df_raw_names["Sources"]):
+    for i, name in enumerate(raw_names):
         if os.path.isfile(reffile) and name in dict_complete.keys():
             if dict_complete[name]["MAIN_ID"] == None:
                 counter += 1
@@ -31,7 +39,10 @@ def correct_names_simbad(infile, outfile, reffile):
             check_sources.append(name)
 
     N_sources = len(check_sources)
-    if N_sources <= 100:
+    print(N_sources)
+    exit()
+    
+    if N_sources <= 1000:
         result = Simbad.query_objects(check_sources)
 
         if result:
@@ -41,18 +52,18 @@ def correct_names_simbad(infile, outfile, reffile):
             indx_raw_source_ = df_result["SCRIPT_NUMBER_ID"].values
 
             for jj, idx in enumerate(indx_raw_source_):
-                dict_new[check_sources[idx - 1]] = {"MAIN_ID": main_ids[jj], "OTYPES": otypes_[jj]}
+                dict_complete[check_sources[idx - 1]] = {"MAIN_ID": main_ids[jj], "OTYPES": otypes_[jj]}
 
             with open(outfile, "w") as fp:
-                json.dump(dict_new , fp, indent=4)
+                json.dump(dict_complete , fp, indent=4)
     else:
-        for mult_ in range(0, int(N_sources / 100) + 1):
+        for mult_ in range(0, int(N_sources / 1000) + 1):
             max_ = N_sources
             
-            if (mult_ + 1) * 100 < max_:
-                max_ = (mult_ + 1) * 100
+            if (mult_ + 1) * 1000 < max_:
+                max_ = (mult_ + 1) * 1000
                 
-            sources_tmp = check_sources[mult_ * 100: max_]
+            sources_tmp = check_sources[mult_ * 1000: max_]
             result = Simbad.query_objects(sources_tmp)
 
             if result:
@@ -62,10 +73,25 @@ def correct_names_simbad(infile, outfile, reffile):
                 indx_raw_source_ = df_result["SCRIPT_NUMBER_ID"].values
 
                 for jj, idx in enumerate(indx_raw_source_):
-                    dict_new[check_sources[idx - 1]] = {"MAIN_ID": main_ids[jj], "OTYPES": otypes_[jj]}
+                    dict_complete[check_sources[idx - 1]] = {"MAIN_ID": main_ids[jj], "OTYPES": otypes_[jj]}
             time.sleep(5)
         with open(outfile, "w") as fp:
-            json.dump(dict_new , fp, indent=4)
+            json.dump(dict_complete , fp, indent=4)
+
+    print(len(check_sources), counter)
+
+        
+if __name__ == "__main__":
+    infile     = sys.argv[1]
+    infile_gcn = sys.argv[2]
+    outfile    = sys.argv[3]
+    reffile    = "/home/jovyan/work/rule-based-source-and-telescope-detector/data/dictionary_names_otypes.json"
+
+    correct_names_simbad(infile, infile_gcn, outfile, reffile)
+
+
+    
+    
 #         print(i)
 #         table_ids = Simbad.query_objectids(name)
 #         table_obj = Simbad.query_object(name)
@@ -86,12 +112,3 @@ def correct_names_simbad(infile, outfile, reffile):
 
 #     with open(outfile, "w") as fp:
 #         json.dump(dict_complete , fp, indent=4)
-    print(len(check_sources), counter)
-        
-if __name__ == "__main__":
-    infile  = sys.argv[1]
-    outfile = sys.argv[2]
-    reffile = "../data/dictionary_names_otypes.json"
-
-    correct_names_simbad(infile, outfile, reffile)
-
