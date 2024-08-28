@@ -5,13 +5,14 @@ import sys
 import time
 import os
 from astroquery.simbad import Simbad
+from astropy.table import Table
 
 
 def correct_names_simbad(infile, infile_gcn, outfile, reffile):
     df_raw_names     = pd.read_csv(infile)
     df_raw_names_gcn = pd.read_csv(infile_gcn)
-    Simbad.remove_votable_fields("coordinates")
-    Simbad.add_votable_fields("otypes")
+    # Simbad.remove_votable_fields("coordinates")
+    # Simbad.add_votable_fields("otypes")
     
     if os.path.isfile(reffile):
         with open(reffile, "r") as fi:
@@ -26,12 +27,12 @@ def correct_names_simbad(infile, infile_gcn, outfile, reffile):
     
     raw_names = set(list(raw_atel.values) + list(raw_gcn.values))
     print(len(raw_names))
-    
+
     check_sources = []
     counter = 0
     for i, name in enumerate(raw_names):
         if os.path.isfile(reffile) and name in dict_complete.keys():
-            if dict_complete[name]["MAIN_ID"] == None:
+            if dict_complete[name]["MAIN_ID"] == None or dict_complete[name]["MAIN_ID"] == "":
                 counter += 1
                 # check_sources.append(name)
                 
@@ -40,45 +41,32 @@ def correct_names_simbad(infile, infile_gcn, outfile, reffile):
 
     N_sources = len(check_sources)
     print(N_sources)
-    exit()
+#     list_of_objects = Table([check_sources], names=["regex_objects"])
     
-    if N_sources <= 1000:
-        result = Simbad.query_objects(check_sources)
+#     query = """SELECT basic."main_id", ident."id", alltypes."otypes", TAP_UPLOAD.mydata.regex_objects
+#     FROM TAP_UPLOAD.mydata
 
-        if result:
-            df_result = result.to_pandas()
-            main_ids = df_result["MAIN_ID"].values
-            otypes_  = df_result["OTYPES"].values
-            indx_raw_source_ = df_result["SCRIPT_NUMBER_ID"].values
+#     LEFT JOIN ident
+#     ON TAP_UPLOAD.mydata.regex_objects = ident."id"
 
-            for jj, idx in enumerate(indx_raw_source_):
-                dict_complete[check_sources[idx - 1]] = {"MAIN_ID": main_ids[jj], "OTYPES": otypes_[jj]}
+#     LEFT JOIN basic
+#     ON basic."oid" = ident."oidref"
 
-            with open(outfile, "w") as fp:
-                json.dump(dict_complete , fp, indent=4)
-    else:
-        for mult_ in range(0, int(N_sources / 1000) + 1):
-            max_ = N_sources
-            
-            if (mult_ + 1) * 1000 < max_:
-                max_ = (mult_ + 1) * 1000
-                
-            sources_tmp = check_sources[mult_ * 1000: max_]
-            result = Simbad.query_objects(sources_tmp)
+#     LEFT JOIN alltypes
+#     ON basic."oid" = alltypes."oidref"
+#     """
+#     result = Simbad.query_tap(query, mydata=list_of_objects)
+#     df_result = result.to_pandas()
+#     print(result)
+    
+    
+#     for o_id, main_id, otype in zip(df_result["regex_objects"], df_result["main_id"], df_result["otypes"]):
+#         dict_complete[o_id] = {"MAIN_ID": main_id, "OTYPES": otype}
+    
+#     with open(outfile, "w") as fp:
+#         json.dump(dict_complete , fp, indent=4)    
 
-            if result:
-                df_result = result.to_pandas()
-                main_ids = df_result["MAIN_ID"].values
-                otypes_  = df_result["OTYPES"].values
-                indx_raw_source_ = df_result["SCRIPT_NUMBER_ID"].values
-
-                for jj, idx in enumerate(indx_raw_source_):
-                    dict_complete[check_sources[idx - 1]] = {"MAIN_ID": main_ids[jj], "OTYPES": otypes_[jj]}
-            time.sleep(5)
-        with open(outfile, "w") as fp:
-            json.dump(dict_complete , fp, indent=4)
-
-    print(len(check_sources), counter)
+    print(N_sources, counter)
 
         
 if __name__ == "__main__":
@@ -112,3 +100,40 @@ if __name__ == "__main__":
 
 #     with open(outfile, "w") as fp:
 #         json.dump(dict_complete , fp, indent=4)
+
+
+#     if N_sources <= 1000:
+#         result = Simbad.query_objects(check_sources)
+
+#         if result:
+#             df_result = result.to_pandas()
+#             main_ids = df_result["MAIN_ID"].values
+#             otypes_  = df_result["OTYPES"].values
+#             indx_raw_source_ = df_result["SCRIPT_NUMBER_ID"].values
+
+#             for jj, idx in enumerate(indx_raw_source_):
+#                 dict_complete[check_sources[idx - 1]] = {"MAIN_ID": main_ids[jj], "OTYPES": otypes_[jj]}
+
+#             with open(outfile, "w") as fp:
+#                 json.dump(dict_complete , fp, indent=4)
+#     else:
+#         for mult_ in range(0, int(N_sources / 1000) + 1):
+#             max_ = N_sources
+            
+#             if (mult_ + 1) * 1000 < max_:
+#                 max_ = (mult_ + 1) * 1000
+                
+#             sources_tmp = check_sources[mult_ * 1000: max_]
+#             result = Simbad.query_objects(sources_tmp)
+
+#             if result:
+#                 df_result = result.to_pandas()
+#                 main_ids = df_result["MAIN_ID"].values
+#                 otypes_  = df_result["OTYPES"].values
+#                 indx_raw_source_ = df_result["SCRIPT_NUMBER_ID"].values
+
+#                 for jj, idx in enumerate(indx_raw_source_):
+#                     dict_complete[check_sources[idx - 1]] = {"MAIN_ID": main_ids[jj], "OTYPES": otypes_[jj]}
+#             time.sleep(5)
+#         with open(outfile, "w") as fp:
+#             json.dump(dict_complete , fp, indent=4)
