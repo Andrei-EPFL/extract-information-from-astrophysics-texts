@@ -97,3 +97,15 @@ def find_sensitivity(bit_integer):
                 
     
     return list_o, list_b, list_b_12
+
+
+def find_name_workflow():
+    "INTEGRAL" 51
+    "ISGRI"    52
+    "JEM-X"    53
+    "SPI-ACS", "ACS" 54
+    "ANTARES"  55
+    "LIGO" "VIRGO" 56
+    "IceCube" 57
+    "HESS" 58
+    
