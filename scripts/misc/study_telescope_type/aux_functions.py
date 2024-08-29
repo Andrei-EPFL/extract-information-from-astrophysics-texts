@@ -102,25 +102,25 @@ def find_sensitivity(bit_integer):
 def find_name_workflow(list_telescopes):
     indices = []
     if "https://odahub.io/ontology#international-gamma-ray-astrophysics-laboratory" in list_telescopes:
-        indices.append(51)
+        indices.append(50)
     if "https://odahub.io/ontology#imager-on-board-the-integral-satellite" in list_telescopes:
-        indices.append(52)
+        indices.append(51)
     if "https://odahub.io/ontology#joint-european-x-ray-monitor" in list_telescopes:
-        indices.append(53)
+        indices.append(52)
     if "https://odahub.io/ontology#spectrometer-on-integral" in list_telescopes:
-        indices.append(54)
+        indices.append(53)
     if "https://odahub.io/ontology#astronomy-with-a-neutrino-telescope-and-abyss-environmental-research-project" in list_telescopes:
-        indices.append(55)
+        indices.append(54)
     if "https://odahub.io/ontology#laser-interferometer-gravitational-wave-observatory" in list_telescopes:
-        indices.append(56)
+        indices.append(55)
     if "https://odahub.io/ontology#virgo" in list_telescopes:
-        indices.append(56)
+        indices.append(55)
     if "https://odahub.io/ontology#iceCube-neutrino-observatory" in list_telescopes:
-        indices.append(57)
+        indices.append(56)
     if "https://odahub.io/ontology#high-energy-stereoscopic-system" in list_telescopes:
-        indices.append(58)
+        indices.append(57)
     if "https://odahub.io/ontology#cherenkov-telescope-array" in list_telescopes:
-        indices.append(59)
+        indices.append(58)
     if "https://odahub.io/ontology#cherenkov-telescope-array-observatory" in list_telescopes:
-        indices.append(59)
+        indices.append(58)
     return indices
