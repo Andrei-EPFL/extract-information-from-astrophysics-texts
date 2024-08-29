@@ -99,13 +99,28 @@ def find_sensitivity(bit_integer):
     return list_o, list_b, list_b_12
 
 
-def find_name_workflow():
-    "INTEGRAL" 51
-    "ISGRI"    52
-    "JEM-X"    53
-    "SPI-ACS", "ACS" 54
-    "ANTARES"  55
-    "LIGO" "VIRGO" 56
-    "IceCube" 57
-    "HESS" 58
-    
+def find_name_workflow(list_telescopes):
+    indices = []
+    if "https://odahub.io/ontology#international-gamma-ray-astrophysics-laboratory" in list_telescopes:
+        indices.append(51)
+    if "https://odahub.io/ontology#imager-on-board-the-integral-satellite" in list_telescopes:
+        indices.append(52)
+    if "https://odahub.io/ontology#joint-european-x-ray-monitor" in list_telescopes:
+        indices.append(53)
+    if "https://odahub.io/ontology#spectrometer-on-integral" in list_telescopes:
+        indices.append(54)
+    if "https://odahub.io/ontology#astronomy-with-a-neutrino-telescope-and-abyss-environmental-research-project" in list_telescopes:
+        indices.append(55)
+    if "https://odahub.io/ontology#laser-interferometer-gravitational-wave-observatory" in list_telescopes:
+        indices.append(56)
+    if "https://odahub.io/ontology#virgo" in list_telescopes:
+        indices.append(56)
+    if "https://odahub.io/ontology#iceCube-neutrino-observatory" in list_telescopes:
+        indices.append(57)
+    if "https://odahub.io/ontology#high-energy-stereoscopic-system" in list_telescopes:
+        indices.append(58)
+    if "https://odahub.io/ontology#cherenkov-telescope-array" in list_telescopes:
+        indices.append(59)
+    if "https://odahub.io/ontology#cherenkov-telescope-array-observatory" in list_telescopes:
+        indices.append(59)
+    return indices
