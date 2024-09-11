@@ -1,0 +1,1054 @@
+[1mdiff --git a/scripts/misc/study_telescope_type/atel_text_vectorisation.csv b/scripts/misc/study_telescope_type/atel_text_vectorisation.csv[m
+[1mdeleted file mode 100644[m
+[1mindex 0e924223..00000000[m
+[1m--- a/scripts/misc/study_telescope_type/atel_text_vectorisation.csv[m
+[1m+++ /dev/null[m
+[36m@@ -1,3 +0,0 @@[m
+[31m-version https://git-lfs.github.com/spec/v1[m
+[31m-oid sha256:11cbd1681b59da7f6c5513fbc1005202eb4e7ab459137c235ce04f535aef73ac[m
+[31m-size 2069298[m
+[1mdiff --git a/scripts/misc/study_telescope_type/frequency_map.npy b/scripts/misc/study_telescope_type/frequency_map.npy[m
+[1mdeleted file mode 100644[m
+[1mindex e1fd8a6e..00000000[m
+Binary files a/scripts/misc/study_telescope_type/frequency_map.npy and /dev/null differ
+[1mdiff --git a/scripts/misc/study_telescope_type/frequency_map_first.npy b/scripts/misc/study_telescope_type/frequency_map_first.npy[m
+[1mdeleted file mode 100644[m
+[1mindex 7757e90b..00000000[m
+Binary files a/scripts/misc/study_telescope_type/frequency_map_first.npy and /dev/null differ
+[1mdiff --git a/scripts/misc/study_telescope_type/matrix_wavelength_source_type_f.npy b/scripts/misc/study_telescope_type/matrix_wavelength_source_type_f.npy[m
+[1mdeleted file mode 100644[m
+[1mindex 03335640..00000000[m
+[1m--- a/scripts/misc/study_telescope_type/matrix_wavelength_source_type_f.npy[m
+[1m+++ /dev/null[m
+[36m@@ -1,3 +0,0 @@[m
+[31m-version https://git-lfs.github.com/spec/v1[m
+[31m-oid sha256:9662f7a50da2548261c3ccbdb67cafb7e720384ee74e04202b1b72f0b511f6aa[m
+[31m-size 60319856[m
+[1mdiff --git a/scripts/misc/study_telescope_type/matrix_wavelength_source_type_f_flat.npy b/scripts/misc/study_telescope_type/matrix_wavelength_source_type_f_flat.npy[m
+[1mdeleted file mode 100644[m
+[1mindex 3fbafa56..00000000[m
+[1m--- a/scripts/misc/study_telescope_type/matrix_wavelength_source_type_f_flat.npy[m
+[1m+++ /dev/null[m
+[36m@@ -1,3 +0,0 @@[m
+[31m-version https://git-lfs.github.com/spec/v1[m
+[31m-oid sha256:889c02c036ff598114465e358defdc52d894372179bc5539e6605827c8bf509e[m
+[31m-size 7978928[m
+[1mdiff --git a/scripts/misc/study_telescope_type/matrix_wavelength_source_type_s.npy b/scripts/misc/study_telescope_type/matrix_wavelength_source_type_s.npy[m
+[1mdeleted file mode 100644[m
+[1mindex 485a5c82..00000000[m
+[1m--- a/scripts/misc/study_telescope_type/matrix_wavelength_source_type_s.npy[m
+[1m+++ /dev/null[m
+[36m@@ -1,3 +0,0 @@[m
+[31m-version https://git-lfs.github.com/spec/v1[m
+[31m-oid sha256:80c6d65fa9ba02a985833878a502778b380c03e63a357fa464d1c43feab7808e[m
+[31m-size 60319856[m
+[1mdiff --git a/scripts/misc/study_telescope_type/matrix_wavelength_source_type_s_flat.npy b/scripts/misc/study_telescope_type/matrix_wavelength_source_type_s_flat.npy[m
+[1mdeleted file mode 100644[m
+[1mindex 26ceeab0..00000000[m
+[1m--- a/scripts/misc/study_telescope_type/matrix_wavelength_source_type_s_flat.npy[m
+[1m+++ /dev/null[m
+[36m@@ -1,3 +0,0 @@[m
+[31m-version https://git-lfs.github.com/spec/v1[m
+[31m-oid sha256:5bcd32d60343acd034eeeacb2928314e7729665e21f5c58e645caba56569d37f[m
+[31m-size 7978928[m
+[1mdiff --git a/scripts/misc/study_telescope_type/test.png b/scripts/misc/study_telescope_type/test.png[m
+[1mdeleted file mode 100644[m
+[1mindex 01f408aa..00000000[m
+Binary files a/scripts/misc/study_telescope_type/test.png and /dev/null differ
+[1mdiff --git a/scripts/misc/study_telescope_type/test1.png b/scripts/misc/study_telescope_type/test1.png[m
+[1mdeleted file mode 100644[m
+[1mindex 38eb1570..00000000[m
+Binary files a/scripts/misc/study_telescope_type/test1.png and /dev/null differ
+[1mdiff --git a/scripts/misc/study_telescope_type/test_weighted_model.ipynb b/scripts/misc/study_telescope_type/test_weighted_model.ipynb[m
+[1mindex 05ab12aa..5234b7d9 100644[m
+[1m--- a/scripts/misc/study_telescope_type/test_weighted_model.ipynb[m
+[1m+++ b/scripts/misc/study_telescope_type/test_weighted_model.ipynb[m
+[36m@@ -30,8 +30,10 @@[m
+    "source": [[m
+     "data_path = \"/home/jovyan/work/rule-based-source-and-telescope-detector/data/\"\n",[m
+     "df_ref = pd.read_csv(f\"{data_path}/ATEL_REFERENCES_15999.csv\")\n",[m
+[31m-    "df_atels = pd.read_csv(f\"{data_path}/Processed_Atels.csv\")\n",[m
+[31m-    "atels = np.unique(df_atels[\"atelno\"])\n",[m
+[32m+[m[32m    "# df_atels = pd.read_csv(f\"{data_path}/Processed_Atels.csv\")\n",[m
+[32m+[m[32m    "# atels = np.unique(df_atels[\"atelno\"])\n",[m
+[32m+[m[32m    "df_atels = pd.read_csv(f\"{data_path}/gcn.csv\")\n",[m
+[32m+[m[32m    "atels = np.unique(df_atels[\"number\"])\n",[m
+     "\n",[m
+     "\n",[m
+     "df_w_1 = pd.read_csv(f\"{data_path}/ATEL_TELESCOPES_TRIPLE_SENSITIVITY.csv\")\n",[m
+[36m@@ -248,975 +250,6 @@[m
+     "frequency_map.max()\n",[m
+     "fig.savefig(\"test.png\")"[m
+    ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "markdown",[m
+[31m-   "id": "5b1cabe5-e941-434d-963a-ba386013a2f1",[m
+[31m-   "metadata": {},[m
+[31m-   "source": [[m
+[31m-    "# Compute Covariance\n",[m
+[31m-    "## Create data vectors\n",[m
+[31m-    "From 0  to 40 (41 indicies) represent the source types\n",[m
+[31m-    "\n",[m
+[31m-    "From 41 (41 + log2(bit)) to 49 represent the telescope type\n",[m
+[31m-    "\n",[m
+[31m-    "From 50 to 58 represent the workflow (telescope/instrument)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": 4,[m
+[31m-   "id": "542808bf-5781-4619-b231-bced74861baf",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [[m
+[31m-    {[m
+[31m-     "name": "stdout",[m
+[31m-     "output_type": "stream",[m
+[31m-     "text": [[m
+[31m-      "0\n",[m
+[31m-      "0.06496310234069824\n",[m
+[31m-      "C?*\n",[m
+[31m-      "C?*\n",[m
+[31m-      "1000\n",[m
+[31m-      "67.16256642341614\n",[m
+[31m-      "C?*\n",[m
+[31m-      "C?*\n",[m
+[31m-      "C?*\n",[m
+[31m-      "2000\n",[m
+[31m-      "133.7626655101776\n",[m
+[31m-      "SN Ibn\n",[m
+[31m-      "3000\n",[m
+[31m-      "200.57814645767212\n",[m
+[31m-      "C?*\n",[m
+[31m-      "4000\n",[m
+[31m-      "263.480464220047\n",[m
+[31m-      "5000\n",[m
+[31m-      "325.2193148136139\n",[m
+[31m-      "6000\n",[m
+[31m-      "387.45328307151794\n",[m
+[31m-      "C?*\n",[m
+[31m-      "7000\n",[m
+[31m-      "447.8183128833771\n",[m
+[31m-      "8000\n",[m
+[31m-      "509.8124270439148\n",[m
+[31m-      "C?*\n",[m
+[31m-      "C?*\n",[m
+[31m-      "C?*\n",[m
+[31m-      "C?*\n",[m
+[31m-      "9000\n",[m
+[31m-      "571.3945293426514\n",[m
+[31m-      "10000\n",[m
+[31m-      "633.9036393165588\n",[m
+[31m-      "11000\n",[m
+[31m-      "697.6775193214417\n",[m
+[31m-      "12000\n",[m
+[31m-      "763.2062993049622\n",[m
+[31m-      "C?*\n",[m
+[31m-      "13000\n",[m
+[31m-      "826.644152879715\n",[m
+[31m-      "14000\n",[m
+[31m-      "888.6870217323303\n",[m
+[31m-      "C?*\n",[m
+[31m-      "C?*\n",[m
+[31m-      "C?*\n",[m
+[31m-      "C?*\n",[m
+[31m-      "C?*\n",[m
+[31m-      "15000\n",[m
+[31m-      "954.1143441200256\n",[m
+[31m-      "C?*\n"[m
+[31m-     ][m
+[31m-    }[m
+[31m-   ],[m
+[31m-   "source": [[m
+[31m-    "import warnings\n",[m
+[31m-    "warnings.filterwarnings(\"ignore\", 'This pattern is interpreted as a regular expression, and has match groups')\n",[m
+[31m-    "\n",[m
+[31m-    "start_time = time.time()\n",[m
+[31m-    "\n",[m
+[31m-    "otype_label = \"dict_source_otypes_considered_for_prediction.csv\"\n",[m
+[31m-    "df_dict = pd.read_csv(otype_label)\n",[m
+[31m-    "# df_out = pd.DataFrame()\n",[m
+[31m-    " # find_name_workflow\n",[m
+[31m-    "dict_out = {}\n",[m
+[31m-    "\n",[m
+[31m-    "\n",[m
+[31m-    "dict_out[\"Legend\"] = list(df_dict[[\"Representatives\", \"Index in vector\"]].drop_duplicates().sort_values('Index in vector').Representatives.values) + [\"gamma-ray\", \"x-ray\", \"ultraviolet\", \"optical\", \"infrared\", \"radio\", \"cosmic-ray\", \"gravitational-wave\", \"neutrino\"] + [\"INTEGRAL\", \"ISGRI\", \"JEM-X\", \"SPI-ACS\", \"ANTARES\", \"LIGO/VIRGO\", \"IceCube\", \"HESS\", \"CTA/CTAO\"]\n",[m
+[31m-    "for i, atel_ in enumerate(atels):\n",[m
+[31m-    "    data_vector = np.zeros(59, dtype='int32')\n",[m
+[31m-    "    \n",[m
+[31m-    "    ##### REGEX\n",[m
+[31m-    "    ## Telescope Type\n",[m
+[31m-    "    _, list_bits_, _ = find_sensitivity(df_regex_wavelengths[df_regex_wavelengths[\"ATELNO\"]==atel_].Sensitivity.values)\n",[m
+[31m-    "    for bit_ in list_bits_:\n",[m
+[31m-    "        indx_2 = int(np.log2(bit_)) + 41\n",[m
+[31m-    "        data_vector[indx_2] += 1\n",[m
+[31m-    "\n",[m
+[31m-    "    ## Source Type\n",[m
+[31m-    "    out_indices_ = get_source_indices(atel_, df_regex_celestialobj, df_dict)\n",[m
+[31m-    "    for indx_1 in out_indices_:\n",[m
+[31m-    "        data_vector[indx_1] += 1\n",[m
+[31m-    "\n",[m
+[31m-    "    ## Workflow\n",[m
+[31m-    "    for indx_3 in find_name_workflow(df_regex_telescopes[df_regex_telescopes[\"ATELNO\"] == atel_].URI.values):\n",[m
+[31m-    "        data_vector[indx_3] += 1\n",[m
+[31m-    "\n",[m
+[31m-    "        \n",[m
+[31m-    "    ##### astroBERT\n",[m
+[31m-    "    ## Telescop Type\n",[m
+[31m-    "    df_tmp = df_bert_wavelengths[df_bert_wavelengths[\"TEXT_ID\"] == atel_].dropna()    \n",[m
+[31m-    "    patterns = [\"(x(-| )ray)\", \"(gamma(-| )ray)\", \"(optical)\", \"(radio)\", \"(ultra(-|)violet)\", \"(infra(-|)red)\"]\n",[m
+[31m-    "    names    = [\"x-ray\",       \"gamma-ray\",       \"optical\",   \"radio\",   \"ultraviolet\",       \"infrared\"]\n",[m
+[31m-    "    for pattern_, name_ in zip(patterns, names):\n",[m
+[31m-    "        indx_2 = int(np.log2(bits(ask=name_))) + 41\n",[m
+[31m-    "        data_vector[indx_2] += len(df_tmp[df_tmp.word.str.contains(pattern_, case=False, regex=True)])\n",[m
+[31m-    "\n",[m
+[31m-    "    patterns = [\"IR\",       \"UV\"]\n",[m
+[31m-    "    names    = [\"infrared\", \"ultraviolet\"]\n",[m
+[31m-    "    for pattern_, name_ in zip(patterns, names):\n",[m
+[31m-    "        indx_2 = int(np.log2(bits(ask=name_))) + 41\n",[m
+[31m-    "        data_vector[indx_2] += len(df_tmp[df_tmp.word.str.contains(pattern_, case=True, regex=True)])\n",[m
+[31m-    "        \n",[m
+[31m-    "    ## Source Type\n",[m
+[31m-    "    output_otype = []\n",[m
+[31m-    "    for bert_obj in df_bert_celestialobj[\"word\"][df_bert_celestialobj[\"TEXT_ID\"] == atel_]:\n",[m
+[31m-    "        for input_otypes in df_bert_celestialobj_type[\"otypes\"][df_bert_celestialobj_type[\"astroBERT_objects\"] == bert_obj].values:\n",[m
+[31m-    "            if not pd.isnull(input_otypes):                \n",[m
+[31m-    "                for input_otype in set(input_otypes.split(\"|\")):\n",[m
+[31m-    "                    output_otype.append(input_otype)\n",[m
+[31m-    "\n",[m
+[31m-    "    output_otype = set(output_otype)\n",[m
+[31m-    "    out_bert_indices_ = otype_to_index(output_otype, df_dict)\n",[m
+[31m-    "    for indx_1 in out_bert_indices_:\n",[m
+[31m-    "        data_vector[indx_1] += 1\n",[m
+[31m-    "\n",[m
+[31m-    "    dict_out[atel_] = data_vector\n",[m
+[31m-    "\n",[m
+[31m-    "    # df_out.insert(0, atel_, data_vector, True)\n",[m
+[31m-    "    \n",[m
+[31m-    "    \n",[m
+[31m-    "    if i %1000 == 0:\n",[m
+[31m-    "        print(i)\n",[m
+[31m-    "        print(time.time()-start_time)\n",[m
+[31m-    "\n",[m
+[31m-    "pd.DataFrame(dict_out).to_csv(\"atel_text_vectorisation.csv\", index=False)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "0d86ac4a-9275-4356-a1f5-42fbd14f6af1",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "counter = 0\n",[m
+[31m-    "otype_label = \"dict_source_otypes_considered_for_prediction.csv\"\n",[m
+[31m-    "df_dict = pd.read_csv(otype_label)\n",[m
+[31m-    "# print(df_dict)\n",[m
+[31m-    "matrix_wavelength_source_type_f = np.zeros((19947, 50))#, 9))\n",[m
+[31m-    "matrix_wavelength_source_type_s = np.zeros((19947, 50))#, 9))\n",[m
+[31m-    "\n",[m
+[31m-    "\n",[m
+[31m-    "\n",[m
+[31m-    "for i, (atel_f, atel_s) in enumerate(zip(df_ref[\"Cited\"], df_ref[\"ATELNO\"])):\n",[m
+[31m-    "    if \"ATEL\" in atel_f and \"ATEL\" in atel_s:\n",[m
+[31m-    "        ### ATEL ### F\n",[m
+[31m-    "        _, list_bits_f, _ = find_sensitivity(df_regex_wavelengths[df_regex_wavelengths[\"ATELNO\"]==atel_f].Sensitivity.values)\n",[m
+[31m-    "        \n",[m
+[31m-    "        \n",[m
+[31m-    "\n",[m
+[31m-    "        for bit_ in list_bits_f:\n",[m
+[31m-    "            indx_2 = int(np.log2(bit_)) + 41\n",[m
+[31m-    "            matrix_wavelength_source_type_f[counter][indx_2] += 1\n",[m
+[31m-    "\n",[m
+[31m-    "        out_indices_f = get_source_indices(atel_f, df_regex_celestialobj, df_dict)\n",[m
+[31m-    "        \n",[m
+[31m-    "        for indx_1_f in out_indices_f:\n",[m
+[31m-    "            matrix_wavelength_source_type_f[counter][indx_1_f] += 1\n",[m
+[31m-    "\n",[m
+[31m-    "        \n",[m
+[31m-    "\n",[m
+[31m-    "        ### ATEL ### S\n",[m
+[31m-    "        _, list_bits_s, _ = find_sensitivity(df_regex_wavelengths[df_regex_wavelengths[\"ATELNO\"]==atel_s].Sensitivity.values)\n",[m
+[31m-    "\n",[m
+[31m-    "        \n",[m
+[31m-    "        for bit_ in list_bits_s:\n",[m
+[31m-    "            indx_2 = int(np.log2(bit_)) + 41\n",[m
+[31m-    "            matrix_wavelength_source_type_s[counter][indx_2] += 1\n",[m
+[31m-    "        \n",[m
+[31m-    "        out_indices_s = get_source_indices(atel_s, df_regex_celestialobj, df_dict)\n",[m
+[31m-    "        \n",[m
+[31m-    "        for indx_1_s in out_indices_s:\n",[m
+[31m-    "            matrix_wavelength_source_type_s[counter][indx_1_s] += 1\n",[m
+[31m-    "\n",[m
+[31m-    "\n",[m
+[31m-    "\n",[m
+[31m-    "\n",[m
+[31m-    "        counter += 1\n",[m
+[31m-    "        if counter %1000 == 0:\n",[m
+[31m-    "            print(counter)\n",[m
+[31m-    "\n",[m
+[31m-    "np.save(\"./matrix_wavelength_source_type_s_flat_tmp\", matrix_wavelength_source_type_s) \n",[m
+[31m-    "np.save(\"./matrix_wavelength_source_type_f_flat_tmp\", matrix_wavelength_source_type_f) \n",[m
+[31m-    "# print(matrix_wavelength_source_type_s)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "8fb96fbf-24a6-4c01-a636-8746397add26",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "m_f = np.load(\"matrix_wavelength_source_type_f_flat.npy\")\n",[m
+[31m-    "m_s = np.load(\"matrix_wavelength_source_type_s_flat.npy\")"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "982fa556-3a30-4906-944d-c8d0c07d77e8",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "print(m_f.shape)\n",[m
+[31m-    "m_n_f = m_f#.reshape(m_f.shape[0], -1)\n",[m
+[31m-    "m_n_s = m_s#.reshape(m_s.shape[0], -1)\n",[m
+[31m-    "# print(m_n_f.shape)\n",[m
+[31m-    "\n",[m
+[31m-    "# m_n_f[(m_n_f != 0) & (m_n_f != 1)] = 1\n",[m
+[31m-    "# m_n_s[(m_n_s != 0) & (m_n_s != 1)] = 1\n",[m
+[31m-    "\n",[m
+[31m-    "mu_f = np.mean(m_n_f, 0)\n",[m
+[31m-    "mu_s = np.mean(m_n_s, 0)\n",[m
+[31m-    "X = m_n_f - mu_f\n",[m
+[31m-    "Y = m_n_s - mu_s\n",[m
+[31m-    "print(X.shape)\n",[m
+[31m-    "print(Y.shape)\n",[m
+[31m-    "\n",[m
+[31m-    "mm_1 = np.matmul(X.T, Y) / (m_f.shape[0]-1)\n",[m
+[31m-    "print(mm_1.shape)\n",[m
+[31m-    "\n",[m
+[31m-    "# test_ = np.corrcoef(m_n_f.T, m_n_s.T)\n",[m
+[31m-    "\n",[m
+[31m-    "mm_2 = np.cov(np.hstack((m_n_f, m_n_s)).T)\n",[m
+[31m-    "print(mm_2.shape)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "3e23c206-e81c-4841-946c-709a7c6f7de8",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "mm_3 = np.matmul(m_n_f.T,m_n_s)\n",[m
+[31m-    "print(mm_3.shape)\n",[m
+[31m-    "print(np.max(mm_3))"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "cfd49405-9236-435f-b933-3e8a25abb0bd",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "print(np.sum(np.abs(mm_1 - mm_2[0:50, 50:])))\n",[m
+[31m-    "print(np.sum(np.abs(mm_1 - mm_1.T)))\n",[m
+[31m-    "\n",[m
+[31m-    "print(np.hstack((m_n_f, m_n_s)).shape)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "c7a1cf14-ee3b-45be-abda-2a08b336567b",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "pt.imshow(mm_1, cmap=\"seismic\", vmin=-0.1, vmax=0.1)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "d3542838-8075-41fa-a59f-2d05db72c75e",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "mm_cov = np.cov(np.hstack((m_n_f[10:,], m_n_s[10:,])).T)\n",[m
+[31m-    "pt.imshow(mm_cov, cmap=\"seismic\", vmin=-1, vmax=1)\n",[m
+[31m-    "\n",[m
+[31m-    "print(m_n_f[10:,].shape)\n",[m
+[31m-    "print(m_n_f.shape)\n",[m
+[31m-    "v = np.concatenate((m_n_f[1],m_n_s[1])).reshape(1, 100)\n",[m
+[31m-    "print(\"chisq\", np.matmul(np.matmul(v, mm_cov), v.T))\n",[m
+[31m-    "\n",[m
+[31m-    "sd = np.sum(m_n_f, axis=1)\n",[m
+[31m-    "np.unique(sd, return_counts=True)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "4e7d0287-be90-4650-9f10-322a5b20324e",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "otype_label = \"dict_source_otypes_considered_for_prediction.csv\"\n",[m
+[31m-    "df_dict = pd.read_csv(otype_label)\n",[m
+[31m-    "\n",[m
+[31m-    "df_0 = df_dict.sort_values(\"Index in vector\")\n",[m
+[31m-    "df_1 = df_0.drop_duplicates(\"Index in vector\")\n",[m
+[31m-    "label_names = list(df_1.Representatives.values) + ['gamma-ray', 'x-ray', 'ultraviolet', 'optical', 'infrared', 'radio', 'cosmic-ray', 'gravitational-wave', 'neutrino']\n",[m
+[31m-    "# print(df_1)\n",[m
+[31m-    "label_names"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "9d0a3e61-1ce2-43c3-8ff2-4639a0e9df5a",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "# tmp = mm_2[0:378, 378:]\n",[m
+[31m-    "tmp = mm_2\n",[m
+[31m-    "# sss = tmp[6:378:9,6:378:9]\n",[m
+[31m-    "sss = tmp#[7:378:9, 120:150]\n",[m
+[31m-    "print(sss.shape)\n",[m
+[31m-    "fig, ax = pt.subplots(figsize=(20, 15))\n",[m
+[31m-    "\n",[m
+[31m-    "ax.imshow(sss, cmap=\"seismic\", vmin=-1, vmax=1)\n",[m
+[31m-    "ax.set_xticks(range(0,100))\n",[m
+[31m-    "ax.set_xticklabels(label_names+label_names, rotation=90)\n",[m
+[31m-    "ax.set_yticks(range(0,100))\n",[m
+[31m-    "ax.set_yticklabels(label_names+label_names)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "f47e8b3e-d2a1-4225-b703-3b25a2cb76a5",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "fig, ax = pt.subplots(figsize=(20, 15))\n",[m
+[31m-    "\n",[m
+[31m-    "ax.imshow(mm_1.T, cmap=\"seismic\", vmin=-1, vmax=1, origin=\"lower\")\n",[m
+[31m-    "# ax.set_xticks(range(0,50))\n",[m
+[31m-    "# ax.set_xticklabels(label_names, rotation=90)\n",[m
+[31m-    "# ax.set_yticks(range(0,50))\n",[m
+[31m-    "# ax.set_yticklabels(label_names)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "7deafc3d-4fad-40cf-bf82-2f62845a8575",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "tmp = mm_2[0:50, 50:]\n",[m
+[31m-    "# sss = tmp[6:378:9,6:378:9]\n",[m
+[31m-    "sss = tmp#[7:378:9, 120:150]\n",[m
+[31m-    "print(sss.shape)\n",[m
+[31m-    "fig, ax = pt.subplots(figsize=(20, 15))\n",[m
+[31m-    "\n",[m
+[31m-    "ax.imshow(sss.T, cmap=\"seismic\", vmin=-1, vmax=1, origin=\"lower\")\n",[m
+[31m-    "ax.set_xticks(range(0,50))\n",[m
+[31m-    "ax.set_xticklabels(label_names, rotation=90)\n",[m
+[31m-    "ax.set_yticks(range(0,50))\n",[m
+[31m-    "ax.set_yticklabels(label_names)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "928d9b8e-86e9-4462-897c-88459fa584c7",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "print(mu_f.shape)\n",[m
+[31m-    "print(mu_s.shape)\n",[m
+[31m-    "test_ = np.matmul(mu_f.reshape(378, 1), mu_s.reshape(1, 378))\n",[m
+[31m-    "print(test_.shape)\n",[m
+[31m-    "pt.imshow(test_, cmap=\"seismic\", vmin=-0.05, vmax=0.05)\n",[m
+[31m-    "print(np.max(m_n_s))\n",[m
+[31m-    "print(np.max(mu_s))\n",[m
+[31m-    "     "[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "3f955fb8-b9e5-4c4c-82d0-991d53692a74",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "test_ = np.matmul(m_n_f.T, m_n_s)\n",[m
+[31m-    "print(test_.shape)\n",[m
+[31m-    "pt.imshow(test_, cmap=\"seismic\", vmin=-10000, vmax=10000)\n",[m
+[31m-    "print(np.max(test_))\n",[m
+[31m-    "print(np.min(test_))"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "ff864607-19cb-4188-a24b-cfe5ba1477cd",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "labels = np.zeros((42, 9), dtype=np.int32)\n",[m
+[31m-    "otype_label = \"dict_source_otypes_considered_for_prediction.csv\"\n",[m
+[31m-    "df_dict = pd.read_csv(otype_label)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "a03e284c-a29c-4f11-8915-c30299f2447a",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "for i in range(42):\n",[m
+[31m-    "    for j in range(9):\n",[m
+[31m-    "        labels[i][j] = (i - 1) * 10 + j "[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "43f098d2-a1de-45e8-8acb-faff2ea92620",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "f_l = labels.reshape(-1)\n",[m
+[31m-    "\n",[m
+[31m-    "labels_name = []\n",[m
+[31m-    "\n",[m
+[31m-    "for ii, l_ in enumerate(f_l):\n",[m
+[31m-    "    source_i = (l_ // 10)\n",[m
+[31m-    "    sens_j   = l_ % 10\n",[m
+[31m-    "    if l_ != (source_i) * 10 + sens_j:\n",[m
+[31m-    "        print(\"CA\")\n",[m
+[31m-    "    sens, _ ,_ = find_sensitivity(2**sens_j)\n",[m
+[31m-    "    if len(sens) != 1:\n",[m
+[31m-    "        print(sens, sens_j)\n",[m
+[31m-    "        break\n",[m
+[31m-    "    \n",[m
+[31m-    "    if source_i == -1:\n",[m
+[31m-    "        source_t = [\"NOTHING\"]\n",[m
+[31m-    "    else:\n",[m
+[31m-    "        source_t_l = df_dict[\"Representatives\"][df_dict[\"Index in vector\"] == source_i].values\n",[m
+[31m-    "        if len(source_t_l) == 0:\n",[m
+[31m-    "            print(source_i)\n",[m
+[31m-    "            break\n",[m
+[31m-    "        else:\n",[m
+[31m-    "            source_t = [source_t_l[0]]\n",[m
+[31m-    "    name_ = \"|\".join(sens + list(source_t))\n",[m
+[31m-    "    labels_name.append(name_)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "68a6f523-4328-4263-815f-90b2b3103f60",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "print(np.array(labels_name)[7:378:9])\n",[m
+[31m-    "print(np.array(labels_name)[120:150])\n",[m
+[31m-    " "[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "markdown",[m
+[31m-   "id": "61744a05-c57f-4fb2-a523-938c1dfdeb0c",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "source": [[m
+[31m-    "# Creating the dictionary of source types for prediction"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "ec3a6a26-62d3-4467-9526-535d7a5abf44",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "df_links = pd.read_csv(\"../../../data/simbad_otypes_links.csv\")"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "05ae8571-588e-4d9f-bb90-323d63e40ad4",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "df_links"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "bc99baab-f1cb-424a-a547-5b1a4096abba",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "\n",[m
+[31m-    "type_ = []\n",[m
+[31m-    "list_t = df_regex_celestialobj[\"OTYPE (Simbad/TNS)\"].apply(str).values\n",[m
+[31m-    "for otypes in list_t[1000:]:\n",[m
+[31m-    "    # print(otypes)\n",[m
+[31m-    "    for otype in set(otypes.split(\"|\")):\n",[m
+[31m-    "        # type_.append(otype)\n",[m
+[31m-    "        \n",[m
+[31m-    "        if \"?\" in otype and otype != \"?\":\n",[m
+[31m-    "            if otype in ['AG?', 'BL?', 'Bz?', 'CV?', 'Q?', 'SN?']:\n",[m
+[31m-    "                type_.append(otype)\n",[m
+[31m-    "            else:\n",[m
+[31m-    "                if len(df_dict[\"Id\"][df_dict[\"Candidate\"] == otype].values) == 0:\n",[m
+[31m-    "                    print(otype)\n",[m
+[31m-    "                id_0 = df_dict[\"Id\"][df_dict[\"Candidate\"] == otype].values[0]\n",[m
+[31m-    "                \n",[m
+[31m-    "                if len(df_links[\"Source\"][df_links[\"Target\"]==id_0].values) != 0:\n",[m
+[31m-    "                    otype_b = df_links[\"Source\"][df_links[\"Target\"]==id_0].values[0]\n",[m
+[31m-    "                    type_.append(otype_b)\n",[m
+[31m-    "                    while len(df_links[\"Source\"][df_links[\"Target\"]==otype_b].values) != 0:\n",[m
+[31m-    "                        otype_b = df_links[\"Source\"][df_links[\"Target\"]==otype_b].values[0]\n",[m
+[31m-    "                        type_.append(otype_b) \n",[m
+[31m-    "                else:\n",[m
+[31m-    "                    type_.append(id_0)\n",[m
+[31m-    "        else:\n",[m
+[31m-    "                \n",[m
+[31m-    "            otype_b = otype\n",[m
+[31m-    "            type_.append(otype)\n",[m
+[31m-    "            while len(df_links[\"Source\"][df_links[\"Target\"]==otype_b].values) != 0:\n",[m
+[31m-    "                otype_b = df_links[\"Source\"][df_links[\"Target\"]==otype_b].values[0]\n",[m
+[31m-    "                type_.append(otype_b)\n",[m
+[31m-    "                \n",[m
+[31m-    "        \n"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "f28b37a8-978c-444b-b9b3-ad34239a453c",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "len(type_)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "90f91b8a-4ea0-47cb-b3fb-fd9e99d708e8",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "v,c = np.unique(np.array(type_), return_counts=True)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "f704c9c0-5f24-4022-9643-b512c9aab044",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "len(v)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "703fa055-0470-4496-bb0c-707afb2a22ee",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "v\n"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "4415aec5-796f-4fbf-bac5-a7409e9d7197",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "c"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "202c2ed4-f7f3-498f-bb14-e5b45c60ce8d",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "print(len(v[c>200]))\n",[m
+[31m-    "print(v[c>200])\n",[m
+[31m-    "print(c[c>200])"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "006e29ca-ed6b-4c6a-a177-ed82202a6f76",[m
+[31m-   "metadata": {},[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "## ABove 200 frequency from all\n",[m
+[31m-    "['*' '**' 'AG?' 'AGN' 'BL?' 'BLL' 'Bla' 'Bz?' 'CV*' 'CV?' 'Cl*' 'EmG' 'G'\n",[m
+[31m-    " 'GiC' 'GiG' 'GiP' 'GlC' 'HI' 'IR' 'LIN' 'MIR' 'NIR' 'No*' 'Opt' 'Q?'\n",[m
+[31m-    " 'QSO' 'Rad' 'SN*' 'SN?' 'Sy1' 'Sy2' 'SyG' 'UV' 'V*' 'X' 'XB*' 'cm' 'ev'\n",[m
+[31m-    " 'gB' 'gam' 'nan' 'smm']\n",[m
+[31m-    "[19890  2750  2658  7084   437   404  1587   736  2419   244   539   210\n",[m
+[31m-    " 13486   941  1655   400   235   430  5211   231  1651  1444  1643  1539\n",[m
+[31m-    "   924  3687  3878 11160  3789   372   329   747   465  1587  3008   262\n",[m
+[31m-    "   454 12393   240  2335   806   228]"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "0c44a3ef-324e-4006-a852-461fe0900878",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "print(v[c<10])\n",[m
+[31m-    "print(c[c<10])"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "e204ecb6-aabf-4ac3-82d5-ce50a01fc97c",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "len(v)\n",[m
+[31m-    "c[v==\"ISM\"]"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "46a8d47e-0ff6-4534-857d-32313bbe6ace",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "weird_list= [\"mul\", \"err\", \"PoC\", \"PoG\", \"?\", \"reg\"]\n",[m
+[31m-    "set_ofgalaxies = [\"IG\", \"PaG\", \"GrG\", \"ClG\", \"PCG\", \"SCG\", \"vid\"]\n",[m
+[31m-    "\n",[m
+[31m-    "zeroth_layer = [\"Weird\", \"SetGalaxies\"] \n",[m
+[31m-    "\n",[m
+[31m-    "first_layer  = [\"*\"] + [\"Cl*\", \"As*\"] + [\"ISM\"] + [\"G\"] + [\"grv\"] + [\"ev\", \"var\", \"Rad\", \"IR\", \"Opt\", \"UV\", \"X\", \"gam\"]\n",[m
+[31m-    "second_layer = [\"**\", \"SN*\", \"V*\", \"AGN\", \"GWE\", \"cm\", \"HI\", \"rB\", \"MIR\", \"NIR\", \"gB\"]\n",[m
+[31m-    "third_layer  = [\"XB*\", \"CV*\", \"SyG\", \"rG\", \"LIN\", \"QSO\"]\n",[m
+[31m-    "forth_layer  = [\"Bla\"]\n",[m
+[31m-    "fifth_layer  = [\"BLL\"]\n",[m
+[31m-    "\n",[m
+[31m-    "cand         = ['AG?', 'BL?', 'Bz?', 'CV?', 'Q?', 'SN?']\n",[m
+[31m-    "repr_ = zeroth_layer + first_layer + second_layer + third_layer + forth_layer + fifth_layer + cand\n",[m
+[31m-    "print(len(repr_))\n",[m
+[31m-    "\n",[m
+[31m-    "for type_0 in repr_: #[\"IG\", \"PaG\", \"GrG\", \"ClG\", \"PCG\", \"SCG\", \"vid\"]:\n",[m
+[31m-    "    # if  c[v==type_0][0] < 200:\n",[m
+[31m-    "    print(type_0, c[v==type_0])"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "69cfb322-a36f-4bf4-9d46-7df6fa17545e",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "dict_out = {\"All types\":[], \"Representatives\": []}"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "87c23a4c-0d54-4717-951f-c2a0072b18ec",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "all_types = list(df_dict[\"Id\"][df_dict[\"Status\"]!=\"old\"].values) + list(df_dict[\"Candidate\"][df_dict[\"Status\"]!=\"old\"].dropna().values)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "102f87b9-b0af-4ab7-ab9e-288a1fa20ffc",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "def check_where(otype_, repr_, weird_list, set_ofgalaxies):\n",[m
+[31m-    "    if otype_ in repr_:\n",[m
+[31m-    "        return otype_\n",[m
+[31m-    "    if otype_ in weird_list:\n",[m
+[31m-    "        return \"Weird\"\n",[m
+[31m-    "    if otype_ in set_ofgalaxies:\n",[m
+[31m-    "        return \"SetGalaxies\"\n",[m
+[31m-    "    \n",[m
+[31m-    "    return None"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "2cd1ae9d-5b77-42aa-905b-0f5839ed8d3d",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "for otype_ in all_types:\n",[m
+[31m-    "    dict_out[\"All types\"].append(otype_)\n",[m
+[31m-    "        \n",[m
+[31m-    "    where_ = check_where(otype_, repr_, weird_list, set_ofgalaxies)\n",[m
+[31m-    "    if where_:\n",[m
+[31m-    "        dict_out[\"Representatives\"].append(where_)\n",[m
+[31m-    "\n",[m
+[31m-    "    else:\n",[m
+[31m-    "        if \"?\" in otype_:\n",[m
+[31m-    "            if len(df_dict[\"Id\"][df_dict[\"Candidate\"] == otype_].values) == 0:\n",[m
+[31m-    "                print(otype)\n",[m
+[31m-    "            id_0 = df_dict[\"Id\"][df_dict[\"Candidate\"] == otype_].values[0]\n",[m
+[31m-    "            \n",[m
+[31m-    "            where_0 = check_where(id_0, repr_, weird_list, set_ofgalaxies)\n",[m
+[31m-    "            if where_0:                \n",[m
+[31m-    "                dict_out[\"Representatives\"].append(where_0)\n",[m
+[31m-    "            else:\n",[m
+[31m-    "                if len(df_links[\"Source\"][df_links[\"Target\"]==id_0].values) == 0:\n",[m
+[31m-    "                    print(id_0)\n",[m
+[31m-    "                else:\n",[m
+[31m-    "                    otype_b = id_0 \n",[m
+[31m-    "                    while len(df_links[\"Source\"][df_links[\"Target\"]==otype_b].values) != 0:\n",[m
+[31m-    "                        otype_b = df_links[\"Source\"][df_links[\"Target\"]==otype_b].values[0]\n",[m
+[31m-    "\n",[m
+[31m-    "                        where_b = check_where(otype_b, repr_, weird_list, set_ofgalaxies)\n",[m
+[31m-    "                        if where_b:\n",[m
+[31m-    "                            dict_out[\"Representatives\"].append(where_b)\n",[m
+[31m-    "                            break\n",[m
+[31m-    "        else:\n",[m
+[31m-    "                \n",[m
+[31m-    "            otype_b = otype_\n",[m
+[31m-    "            while len(df_links[\"Source\"][df_links[\"Target\"]==otype_b].values) != 0:\n",[m
+[31m-    "                otype_b = df_links[\"Source\"][df_links[\"Target\"]==otype_b].values[0]\n",[m
+[31m-    "                where_b = check_where(otype_b, repr_, weird_list, set_ofgalaxies)\n",[m
+[31m-    "                \n",[m
+[31m-    "                if where_b:\n",[m
+[31m-    "                    dict_out[\"Representatives\"].append(where_b)\n",[m
+[31m-    "                    break"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "91215ba5-3575-43e0-9cbb-fa4cd3f9fdca",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "df_out = pd.DataFrame(dict_out)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "ea5ace07-0d2e-438b-9bca-81c20f5c8135",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "df_out.to_csv(\"dict_out.csv\", index=False)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "f96a6db9-a98b-4c17-bd02-c59d37c76ae3",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "df_out = pd.read_csv(\"dict_source_otypes_considered_for_prediction.csv\")"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "2cb9ccde-88d9-4004-97b9-974d0cd65a08",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "repr_ = np.array(list(set(df_out.Representatives)))\n",[m
+[31m-    "print(repr_)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "45cf0cd9-2de8-40c9-98c4-5e469294af0e",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "dict_out = {\"All types\":[], \"Representatives\": [], \"Index in vector\": []}\n",[m
+[31m-    "\n",[m
+[31m-    "for a_, r_ in zip(df_out[\"All types\"], df_out[\"Representatives\"]):\n",[m
+[31m-    "    dict_out[\"All types\"].append(a_)\n",[m
+[31m-    "    dict_out[\"Representatives\"].append(r_)\n",[m
+[31m-    "    dict_out[\"Index in vector\"].append(np.where(repr_ == r_)[0][0])\n",[m
+[31m-    "    "[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "c2c6f9e8-e69c-4ce5-870e-d09ec00ac8e0",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "df = pd.DataFrame(dict_out)\n",[m
+[31m-    "df.to_csv(\"dict_source_otypes_considered_for_prediction_2.csv\", index=False)"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "markdown",[m
+[31m-   "id": "24fc8a09-8285-4a33-9c55-e84bdfeabaac",[m
+[31m-   "metadata": {},[m
+[31m-   "source": [[m
+[31m-    "# Add in this dictionary the names of the telescopes as in https://www.astro.unige.ch/mmoda/"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "b7cf88a7-d4c4-42b7-9801-af977153a1c4",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "df_dict = pd.read_csv(\"dict_source_otypes_considered_for_prediction.csv\")"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "9435e986-392e-4333-8ead-5bc26a0e6061",[m
+[31m-   "metadata": {[m
+[31m-    "tags": [][m
+[31m-   },[m
+[31m-   "outputs": [],[m
+[31m-   "source": [[m
+[31m-    "df_dict"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "markdown",[m
+[31m-   "id": "cc82c6fa-9c40-4714-9156-a19460f8e594",[m
+[31m-   "metadata": {},[m
+[31m-   "source": [[m
+[31m-    "# Check\n",[m
+[31m-    "1) whether adding AGN as G in the vector helps or not\n",[m
+[31m-    "2) Whether I can predict how likely an atel is going to be followed or not by giving vectors of atels with follow up and not\n",[m
+[31m-    "3) try to see whether adding a point in the vector that signifies that the source was presesnt in both atels makes a difference.\n",[m
+[31m-    "4) predict the workflow\n",[m
+[31m-    "5) add ISGRI and SPI-ACS in the vector"[m
+[31m-   ][m
+[31m-  },[m
+[31m-  {[m
+[31m-   "cell_type": "code",[m
+[31m-   "execution_count": null,[m
+[31m-   "id": "c87c397d-f506-40e3-8bdf-787cd02decaf",[m
+[31m-   "metadata": {},[m
+[31m-   "outputs": [],[m
+[31m-   "source": [][m
+   }[m
+  ],[m
+  "metadata": {[m
