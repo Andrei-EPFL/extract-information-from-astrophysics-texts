@@ -8,6 +8,8 @@ The ontology of telescopes/observatories and surveys is stored:
 3) with predicates from:
     a) https://www.dublincore.org/specifications/dublin-core/dcmi-terms/
     b) https://www.w3.org/TR/skos-reference/
+4) with sensitivities (telescope-types) from [IVOA-Messenger](https://www.ivoa.net/rdf/messenger/2020-08-26/messenger.html)
+5) with additional concepts from [IVOA-UAT](https://www.ivoa.net/rdf/uat/2024-06-25/uat.html)
 
 Most telescopes/observatories/surveys have been added queried from https://www.wikidata.org/wiki/. There are some that I have added by hand searching on the websites of:
 1) ESA - https://sci.esa.int/web/home/-/51459-missions

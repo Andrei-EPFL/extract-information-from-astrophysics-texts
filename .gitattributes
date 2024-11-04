@@ -1043,3 +1043,5 @@ data/GCN_toGCN_REFERENCES_clean.csv filter=lfs diff=lfs merge=lfs -text
 data/astroBERT_output/astroBERT-phrases_Wavelength_clean_CORRECT.csv filter=lfs diff=lfs merge=lfs -text
 data/GCN_toGCN_REFERENCES_raw.csv filter=lfs diff=lfs merge=lfs -text
 data/vectorised_data/atel_text_vectorisation.csv filter=lfs diff=lfs merge=lfs -text
+data/public_ontologies/telescope_observatory_survey-attempt_IVOA.ttl filter=lfs diff=lfs merge=lfs -text
+data/public_ontologies/uat.ttl filter=lfs diff=lfs merge=lfs -text
