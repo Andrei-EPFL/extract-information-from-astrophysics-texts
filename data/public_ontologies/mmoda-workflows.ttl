@@ -9,44 +9,52 @@
 oda:spi-acs a oda:Workflow ;
     rdfs:label "spi_acs" ;
     dcterms:identifier "https://www.astro.unige.ch/mmoda/?instrument=spi_acs" ;
-    skos:related oda:spectrometer-on-integral .
+    skos:related oda:spectrometer-on-integral,
+        ivoam:Gamma-ray .
 
 oda:cta a oda:Workflow ;
     rdfs:label "cta" ;
     dcterms:identifier "https://www.astro.unige.ch/mmoda/?instrument=cta" ;
     skos:related oda:cherenkov-telescope-array,
-        oda:cherenkov-telescope-array-observatory .
+        oda:cherenkov-telescope-array-observatory,
+        ivoam:Gamma-ray .
 
 oda:hess a oda:Workflow ;
     rdfs:label "hess" ;
     dcterms:identifier "https://www.astro.unige.ch/mmoda/?instrument=hess" ;
-    skos:related oda:high-energy-stereoscopic-system .
+    skos:related oda:high-energy-stereoscopic-system,
+        ivoam:Gamma-ray .
 
 oda:isgri a oda:Workflow ;
     rdfs:label "isgri" ;
     dcterms:identifier "https://www.astro.unige.ch/mmoda/?instrument=isgri" ;
-    skos:related oda:imager-on-board-the-integral-satellite .
+    skos:related oda:imager-on-board-the-integral-satellite,
+        ivoam:X-ray .
 
 oda:jemx a oda:Workflow ;
     rdfs:label "jemx" ;
     dcterms:identifier "https://www.astro.unige.ch/mmoda/?instrument=jemx" ;
-    skos:related oda:joint-european-x-ray-monitor .
+    skos:related oda:joint-european-x-ray-monitor,
+        ivoam:X-ray .
 
 oda:icecube a oda:Workflow ;
     rdfs:label "icecube" ;
     dcterms:identifier "https://www.astro.unige.ch/mmoda/?instrument=icecube" ;
-    skos:related oda:iceCube-neutrino-observatory .
+    skos:related oda:iceCube-neutrino-observatory,
+        ivoam:Neutrino .
 
 oda:antares a oda:Workflow ;
     rdfs:label "antares" ;
     dcterms:identifier "https://www.astro.unige.ch/mmoda/?instrument=antares" ;
-    skos:related oda:astronomy-with-a-neutrino-telescope-and-abyss-environmental-research-project .
+    skos:related oda:astronomy-with-a-neutrino-telescope-and-abyss-environmental-research-project,
+        ivoam:Neutrino .
 
 oda:gw a oda:Workflow ;
     rdfs:label "gw" ;
     dcterms:identifier "https://www.astro.unige.ch/mmoda/?instrument=gw" ;
     skos:related oda:laser-interferometer-gravitational-wave-observatory,
-        oda:virgo .
+        oda:virgo,
+        ivoauat:gravitational-waves .
 
 oda:desi-legacysurvey-old a oda:Workflow ;
     rdfs:label "legacysurvey" ;
@@ -54,7 +62,9 @@ oda:desi-legacysurvey-old a oda:Workflow ;
     skos:altLabel "https://www.legacysurvey.org/status/"
     skos:related oda:v-ctor-m.-blanco-telescope,
         oda:nicholas-u.-mayall-telescope,
-        oda:bok-telescope .
+        oda:bok-telescope,
+        ivoam:Infrared,
+        ivoam:Optical .
 
 oda:desi-legacy-survey a oda:Workflow ;
     rdfs:label "desi_legacy_survey" ;
@@ -63,6 +73,8 @@ oda:desi-legacy-survey a oda:Workflow ;
     skos:related oda:v-ctor-m.-blanco-telescope,
         oda:nicholas-u.-mayall-telescope,
         oda:bok-telescope .
+        ivoam:Infrared,
+        ivoam:Optical .
 
 oda:sgwb a oda:Workflow ;
     rdfs:label "sgwb" ;
